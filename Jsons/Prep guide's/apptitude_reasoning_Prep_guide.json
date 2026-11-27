@@ -1,0 +1,1724 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Aptitude & Reasoning Interview Prep Guide for Fresh Graduates in Cross-Industry",
+      "proficiency_pathway_description": "A sequenced interview preparation pathway that equips fresh graduates in any role and industry to clear quantitative aptitude, logical reasoning, verbal ability and pseudocode assessments, and to handle reasoning puzzles and guesstimates in interviews.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will solve quantitative aptitude questions on numbers, percentages, ratios, rates, algebra, counting, probability and geometry accurately and within test time limits. They will interpret tables and charts and judge data sufficiency. They will solve verbal, analytical, critical and non-verbal reasoning questions using structured diagrams and elimination. They will answer grammar, vocabulary and reading comprehension questions with confidence, and trace pseudocode to predict output. Finally, they will tackle interview puzzles and guesstimates by explaining their reasoning aloud, and apply a deliberate strategy to any graduate aptitude assessment.",
+      "proficiency_pathway_pathway_json": "This proficiency pathway prepares fresh graduates from any discipline for the aptitude and reasoning rounds used by employers across industries, and for the puzzle and estimation questions asked in face-to-face interviews. It begins with calculation speed and number fundamentals, moves through commercial arithmetic, rates, algebra, counting, geometry and data interpretation, then covers verbal, analytical, critical and non-verbal reasoning, verbal ability, pseudocode reasoning, interview puzzles and guesstimates, and ends with test strategy. The pathway contains 18 subjects and 93 topics, to be studied in this order: 1. Mental Math and Calculation Speed Foundations; 2. Number System; 3. Percentages, Profit and Loss, and Interest; 4. Ratio, Proportion, Averages and Mixtures; 5. Time, Work, Speed and Distance; 6. Algebra, Equations and Progressions; 7. Permutations, Combinations and Probability; 8. Geometry and Mensuration; 9. Data Interpretation and Data Sufficiency; 10. Verbal Reasoning: Series, Analogies, Classification and Coding; 11. Logical Puzzles: Relations, Directions, Ranking, Clocks and Calendars; 12. Analytical Reasoning: Arrangements, Puzzles and Set Theory; 13. Critical and Deductive Reasoning; 14. Non-Verbal and Abstract Reasoning; 15. Verbal Ability and Reading Comprehension; 16. Pseudocode and Computational Reasoning; 17. Interview Puzzles and Guesstimates; 18. Aptitude Test Strategy and Practice.",
+      "no_of_subjects": "18",
+      "subjects": [
+        {
+          "subject_name": "Mental Math and Calculation Speed Foundations",
+          "subject_description": "This subject builds the fast, accurate calculation habits that every timed aptitude test and interview round depends on, covering multiplication shortcuts, squares, fractions, approximation and divisibility.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will perform common arithmetic operations mentally and accurately under time pressure. They will recall squares, cubes and fraction-percentage equivalents, apply multiplication and division shortcuts, approximate answers to eliminate options, and use divisibility rules to check results. By the end, learners will cut calculation time in quantitative sections and stay confident when asked to compute aloud in an interview.",
+          "subject_pathway_json": "The Mental Math and Calculation Speed Foundations subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Tables, Squares, Cubes and Fraction-Percentage Equivalents; 2. Multiplication and Division Shortcuts; 3. Approximation and Option Elimination; 4. Divisibility Rules and Digit Sum Checks; 5. BODMAS and Simplification.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Tables, Squares, Cubes and Fraction-Percentage Equivalents",
+              "learning_objective": "Learners will recall multiplication tables up to 30, squares up to 30, cubes up to 15 and common fraction-to-percentage conversions without hesitation.",
+              "description": "This topic covers memorising multiplication tables to 30, squares to 30, cubes to 15, square and cube roots of perfect powers, and fraction-percentage pairs such as 1/8 equals 12.5 percent and 1/7 equals about 14.28 percent. It explains why these anchors speed up percentage, ratio and data interpretation questions, and gives daily drill routines and self-test methods for retention.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multiplication and Division Shortcuts",
+              "learning_objective": "Learners will apply base-method, cross-multiplication and splitting techniques to multiply and divide two- and three-digit numbers mentally.",
+              "description": "This topic covers multiplying near a base such as 100 or 1000, the vertical-and-crosswise method, multiplying by 5, 25, 11 and 99, squaring numbers ending in 5, splitting numbers into convenient parts, and dividing by 5, 25 and 125 through scaling. Learners practise choosing the fastest method for a given pair of numbers and verifying results with digit sums.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Approximation and Option Elimination",
+              "learning_objective": "Learners will estimate results to the nearest convenient value and use the estimate to eliminate wrong answer options quickly.",
+              "description": "This topic covers rounding strategies, keeping track of rounding direction, estimating products, quotients and percentages, and using the answer options themselves to decide how precise a calculation needs to be. It also covers last-digit checks, order-of-magnitude checks and parity checks for eliminating options, and explains when approximation is risky because options sit close together.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Divisibility Rules and Digit Sum Checks",
+              "learning_objective": "Learners will apply divisibility rules for 2 to 13 and use digit sums to verify calculations.",
+              "description": "This topic covers divisibility rules for 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 and 13, composite divisibility such as 12, 15 and 72, and casting out nines to verify sums and products. Learners practise finding missing digits so a number becomes divisible by a given value, a frequent placement test question type.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "BODMAS and Simplification",
+              "learning_objective": "Learners will simplify multi-operation arithmetic expressions correctly using the order of operations and algebraic identities.",
+              "description": "This topic covers the BODMAS order, handling nested brackets and vinculum, simplifying fractions and decimals, recurring decimals converted to fractions, surds and indices basics, and using identities such as (a+b)(a-b) and a squared plus 2ab plus b squared to simplify numeric expressions quickly. Common traps in simplification questions are highlighted.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Number System",
+          "subject_description": "This subject covers the properties of numbers that underpin a large share of quantitative aptitude questions, including factors, HCF and LCM, remainders, unit digits and base systems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will classify numbers, compute HCF and LCM, count and sum factors, find remainders of large expressions and determine unit digits and trailing zeros. They will solve word problems built on these ideas and convert between number bases. By the end, learners will solve number system questions from campus placement tests accurately and explain their reasoning step by step in an interview.",
+          "subject_pathway_json": "The Number System subject is sequenced so that each topic builds on the previous one. Learners progress through the following 6 topics in order: 1. Classification of Numbers; 2. Factors, Multiples, HCF and LCM; 3. Remainders and Remainder Theorems; 4. Unit Digits, Cyclicity and Trailing Zeros; 5. Number Bases and Binary Conversions; 6. Number System Word Problems.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Classification of Numbers",
+              "learning_objective": "Learners will distinguish natural, whole, integer, rational, irrational, prime, composite, even and odd numbers and apply their properties.",
+              "description": "This topic covers the hierarchy of number sets, properties of primes and composites, co-primes, twin primes, perfect numbers, testing primality up to a few hundred, and properties of even and odd numbers under addition and multiplication. Learners practise identifying which statements about numbers are always, sometimes or never true.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Factors, Multiples, HCF and LCM",
+              "learning_objective": "Learners will compute HCF and LCM by prime factorisation and division methods and apply them to word problems.",
+              "description": "This topic covers prime factorisation, the number of factors, sum of factors, the product HCF times LCM equals product of two numbers, HCF and LCM of fractions, and word problems on bells tolling together, tiling floors, cutting rods into equal lengths and finding the least number leaving given remainders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Remainders and Remainder Theorems",
+              "learning_objective": "Learners will find remainders of large numbers and expressions using cyclicity, the binomial approach and standard theorems.",
+              "description": "This topic covers basic remainder rules for sums and products, negative remainders, remainders of large powers using cyclicity and binomial expansion, Fermat's little theorem, Wilson's theorem at an introductory level, and the Chinese remainder idea for finding a number from multiple remainder conditions. Worked placement-style examples are emphasised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Unit Digits, Cyclicity and Trailing Zeros",
+              "learning_objective": "Learners will determine unit digits of large powers and count trailing zeros in factorials.",
+              "description": "This topic covers cyclicity of last digits for 0 to 9, finding the unit digit of products and powers, the last two digits for simple cases, counting trailing zeros in n factorial by counting factors of 5, and finding the highest power of a prime dividing a factorial. These are frequent quick-scoring questions in placement tests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Number Bases and Binary Conversions",
+              "learning_objective": "Learners will convert numbers between decimal, binary, octal and hexadecimal and perform simple arithmetic in other bases.",
+              "description": "This topic covers place value in any base, converting decimal to binary, octal and hexadecimal and back, adding and subtracting in binary, and recognising base-related puzzle questions. These appear in many cross-industry placement tests and in technical screening rounds for graduates from any discipline.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Number System Word Problems",
+              "learning_objective": "Learners will translate number-based word problems into equations and solve them systematically.",
+              "description": "This topic covers problems on digits of two- and three-digit numbers, reversing digits, sums of consecutive numbers, numbers satisfying multiple divisibility conditions, and problems combining factors and remainders. Learners practise defining variables, setting up equations and checking answers against the conditions given.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Percentages, Profit and Loss, and Interest",
+          "subject_description": "This subject covers percentage reasoning and its commercial applications, including successive change, profit and loss, discounts, simple interest and compound interest.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will calculate percentage change, successive percentages and percentage points, and apply them to profit, loss, marked price, discount and interest problems. They will distinguish simple and compound interest and compute both, including half-yearly and quarterly compounding. By the end, learners will solve commercial arithmetic questions quickly and interpret percentage claims in business case discussions during interviews.",
+          "subject_pathway_json": "The Percentages, Profit and Loss, and Interest subject is sequenced so that each topic builds on the previous one. Learners progress through the following 6 topics in order: 1. Percentage Fundamentals and Percentage Change; 2. Successive Percentage Change and Applications; 3. Profit, Loss and Cost Price Relationships; 4. Marked Price, Discounts and Successive Discounts; 5. Simple Interest; 6. Compound Interest and Growth.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Percentage Fundamentals and Percentage Change",
+              "learning_objective": "Learners will compute percentages, percentage increase and decrease, and distinguish percentage change from percentage points.",
+              "description": "This topic covers converting between fractions, decimals and percentages, computing x percent of y, percentage increase and decrease, expressing one quantity as a percentage of another, the difference between percentage and percentage points, and the reverse calculation of finding the original value after a change. Common misreadings in interview questions are discussed.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Successive Percentage Change and Applications",
+              "learning_objective": "Learners will apply the successive change formula to price, population, consumption and expenditure problems.",
+              "description": "This topic covers the formula a plus b plus ab over 100 for successive changes, price and consumption problems where expenditure must stay constant, population growth and depreciation over several years, and problems on marks, votes and elections. Learners practise recognising when changes are successive versus additive.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Profit, Loss and Cost Price Relationships",
+              "learning_objective": "Learners will compute profit, loss and their percentages from cost price and selling price, including reverse problems.",
+              "description": "This topic covers cost price, selling price, profit and loss percentages calculated on cost, finding cost price from selling price and profit percentage, buying and selling multiple items, dishonest dealers using false weights, and selling two items at the same price with equal gain and loss. Shortcut fraction methods are emphasised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Marked Price, Discounts and Successive Discounts",
+              "learning_objective": "Learners will solve problems involving marked price, single and successive discounts and the resulting profit.",
+              "description": "This topic covers marked price, discount percentage on marked price, successive discounts and their single equivalent, buy-x-get-y-free offers, and linking markup, discount and profit in one problem. Learners practise comparing offers to determine which gives the customer the better deal, a common interview reasoning question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Simple Interest",
+              "learning_objective": "Learners will compute simple interest, principal, rate and time and solve instalment-based simple interest problems.",
+              "description": "This topic covers the formula SI equals PRT over 100, finding any one variable given the others, money doubling or tripling in a given time, problems with changing rates over periods, and equal annual instalment problems under simple interest. Units of time and rate are carefully aligned.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Compound Interest and Growth",
+              "learning_objective": "Learners will compute compound interest for annual, half-yearly and quarterly compounding and compare it with simple interest.",
+              "description": "This topic covers the compound amount formula, half-yearly and quarterly compounding, the difference between compound and simple interest for two and three years, population growth and depreciation as compound processes, instalments under compound interest, and the rule of 72 for estimating doubling time.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Ratio, Proportion, Averages and Mixtures",
+          "subject_description": "This subject covers comparative quantities, including ratio and proportion, partnership, ages, averages, and mixtures and alligation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will set up and manipulate ratios and proportions, divide amounts in a given ratio, solve partnership and age problems, compute simple and weighted averages, and use the alligation method for mixture and replacement problems. By the end, learners will solve these interconnected question types quickly and choose the most efficient method for each.",
+          "subject_pathway_json": "The Ratio, Proportion, Averages and Mixtures subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Ratio and Proportion Fundamentals; 2. Partnership; 3. Problems on Ages; 4. Averages and Weighted Averages; 5. Mixtures and Alligation.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Ratio and Proportion Fundamentals",
+              "learning_objective": "Learners will simplify, compare and combine ratios and solve problems using direct and inverse proportion.",
+              "description": "This topic covers simplifying ratios, comparing ratios, compound and duplicate ratios, combining ratios such as a to b and b to c, dividing a quantity in a given ratio, mean and third proportionals, and direct and inverse proportion. Problems on coins, salaries and income-expenditure ratios are practised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Partnership",
+              "learning_objective": "Learners will divide profits among partners based on capital invested and time period of investment.",
+              "description": "This topic covers simple partnership with equal time periods, compound partnership with different investment durations, partners joining or leaving midway, working partners with salaries or commission before profit sharing, and finding an unknown investment from a given profit share.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Problems on Ages",
+              "learning_objective": "Learners will form and solve equations from statements about present, past and future ages.",
+              "description": "This topic covers translating age statements into equations, ratio-based age problems, problems involving the sum and product of ages, and age problems across several time references. Learners practise the technique of fixing one variable on the timeline and checking answers by substituting back into every condition.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Averages and Weighted Averages",
+              "learning_objective": "Learners will compute simple and weighted averages and solve problems where items are added, removed or replaced.",
+              "description": "This topic covers the average as sum over count, deviation methods for quick averages, weighted averages of groups, the effect of adding or removing a member, wrongly recorded values, average speed, and cricket batting average problems. Learners practise the balancing method to avoid full sums.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mixtures and Alligation",
+              "learning_objective": "Learners will apply the alligation rule to find mixing ratios and solve repeated replacement problems.",
+              "description": "This topic covers the alligation cross method, finding the ratio in which two qualities are mixed to reach a mean price or concentration, mixing three or more quantities, and repeated removal and replacement problems using the formula for the remaining fraction. Applications to milk-water, alloy and interest-rate mixtures are practised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Time, Work, Speed and Distance",
+          "subject_description": "This subject covers rate-based problems, including time and work, pipes and cisterns, speed, distance and time, relative speed, trains, and boats and streams.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will model rates of work and motion, combine rates for people and pipes working together, apply relative speed for objects moving in the same or opposite directions, and solve train, boat and race problems. By the end, learners will use the LCM unit method and relative speed reasoning to solve these problems accurately within placement test time limits.",
+          "subject_pathway_json": "The Time, Work, Speed and Distance subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Time and Work; 2. Pipes and Cisterns; 3. Speed, Distance and Time Fundamentals; 4. Relative Speed and Trains; 5. Boats, Streams, Races and Circular Tracks.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Time and Work",
+              "learning_objective": "Learners will solve time and work problems using unit rates and the LCM method, including people joining or leaving.",
+              "description": "This topic covers work as rate multiplied by time, the LCM method of assigning total work units, combined work of two or more people, people leaving or joining midway, efficiency ratios, alternate-day working, and man-days problems where workers, hours and days vary together.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pipes and Cisterns",
+              "learning_objective": "Learners will solve problems involving filling and emptying pipes as positive and negative work rates.",
+              "description": "This topic covers inlet and outlet pipes, net filling rate, leaks discovered after some time, pipes opened at different times, and alternate opening of pipes. Learners practise mapping these problems onto time and work logic with negative rates for emptying pipes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Speed, Distance and Time Fundamentals",
+              "learning_objective": "Learners will apply the speed-distance-time relationship, unit conversions and average speed formulas.",
+              "description": "This topic covers the core relation distance equals speed times time, converting kilometres per hour to metres per second, average speed over equal distances and equal times, proportionality between speed and time for a fixed distance, and problems on reaching early or late at different speeds.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Relative Speed and Trains",
+              "learning_objective": "Learners will apply relative speed to trains crossing poles, platforms and other trains, and to chase and meeting problems.",
+              "description": "This topic covers relative speed in the same and opposite directions, train lengths in crossing problems, trains crossing platforms, bridges, people and each other, meeting-point problems, and chase problems with a head start. Learners practise drawing quick sketches to avoid length and direction errors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Boats, Streams, Races and Circular Tracks",
+              "learning_objective": "Learners will solve upstream and downstream problems and race and circular track meeting problems.",
+              "description": "This topic covers upstream and downstream speeds, finding boat and stream speed, round-trip time, linear races with head starts and dead heats, and circular tracks where runners meet for the first time or at the starting point. Learners practise relative speed and LCM reasoning for circular motion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Algebra, Equations and Progressions",
+          "subject_description": "This subject covers the algebra most often tested in aptitude rounds, including linear and quadratic equations, inequalities, progressions, logarithms and functions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will form and solve linear and quadratic equations from word problems, reason about inequalities and modulus, compute terms and sums of arithmetic and geometric progressions, apply logarithm and index laws, and evaluate simple functions. By the end, learners will handle algebraic aptitude questions with confidence and use substitution from answer options when it is faster than solving.",
+          "subject_pathway_json": "The Algebra, Equations and Progressions subject is sequenced so that each topic builds on the previous one. Learners progress through the following 6 topics in order: 1. Linear Equations and Word Problems; 2. Quadratic Equations; 3. Inequalities and Modulus; 4. Arithmetic, Geometric and Harmonic Progressions; 5. Logarithms, Indices and Surds; 6. Functions and Operator-Based Questions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Linear Equations and Word Problems",
+              "learning_objective": "Learners will form and solve linear equations in one, two and three variables from word problems.",
+              "description": "This topic covers translating statements into equations, solving by substitution and elimination, conditions for unique, infinite or no solutions, and classic word problems on coins, tickets, numbers and fractions. Learners practise checking answers and using option substitution when solving directly takes longer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Quadratic Equations",
+              "learning_objective": "Learners will solve quadratic equations and use the relationships between roots and coefficients.",
+              "description": "This topic covers factorisation, the quadratic formula, the discriminant and nature of roots, sum and product of roots, forming a quadratic from given roots, and quadratic word problems on areas and numbers. Comparison of roots of two quadratics, common in banking-style tests, is also covered.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Inequalities and Modulus",
+              "learning_objective": "Learners will solve linear and simple quadratic inequalities and reason about expressions involving absolute values.",
+              "description": "This topic covers rules for manipulating inequalities, sign changes when multiplying by negatives, solving linear and quadratic inequalities, the meaning of modulus as distance, solving equations and inequalities with modulus, and maximum and minimum value questions using AM-GM at an introductory level.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Arithmetic, Geometric and Harmonic Progressions",
+              "learning_objective": "Learners will compute nth terms and sums of arithmetic and geometric progressions and recognise harmonic progressions.",
+              "description": "This topic covers the nth term and sum of an AP, the nth term and sum of a GP including infinite GP, arithmetic, geometric and harmonic means and their relationship, and word problems on savings, seats in rows and bouncing balls. Sums of first n natural numbers, squares and cubes are included.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Logarithms, Indices and Surds",
+              "learning_objective": "Learners will apply the laws of indices, surds and logarithms to simplify expressions and solve equations.",
+              "description": "This topic covers laws of exponents, rationalising surds, comparing surds, logarithm definition, product, quotient and power rules, change of base, and solving exponential and logarithmic equations. Learners practise using logs to count digits in large powers, a recurring aptitude question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Functions and Operator-Based Questions",
+              "learning_objective": "Learners will evaluate functions, composite functions and custom operator definitions given in aptitude questions.",
+              "description": "This topic covers function notation, domain and range at a basic level, composite and inverse functions, even and odd functions, and questions that define custom symbols or operators and ask learners to evaluate expressions. Careful step-by-step substitution is emphasised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Permutations, Combinations and Probability",
+          "subject_description": "This subject covers counting principles and probability, which interviewers frequently use to test structured thinking.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will apply the fundamental counting principles, compute permutations and combinations with and without restrictions, handle arrangements with repetition and circular arrangements, and calculate probabilities of simple, compound and conditional events. By the end, learners will solve counting and probability questions in tests and explain their reasoning clearly when an interviewer asks a probability puzzle.",
+          "subject_pathway_json": "The Permutations, Combinations and Probability subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Fundamental Principles of Counting; 2. Permutations and Arrangements; 3. Combinations and Selections; 4. Basic Probability; 5. Conditional Probability and Independent Events.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Fundamental Principles of Counting",
+              "learning_objective": "Learners will apply the addition and multiplication principles and factorial notation to count outcomes.",
+              "description": "This topic covers the sum rule and product rule, factorial notation, counting choices in sequential decisions, and complementary counting for at-least problems. Learners practise identifying whether a problem involves order and whether choices are independent before choosing a method.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Permutations and Arrangements",
+              "learning_objective": "Learners will compute permutations including restrictions, repeated items and circular arrangements.",
+              "description": "This topic covers nPr, arranging letters of words with repeated letters, arrangements where certain items stay together or apart, forming numbers from digits with and without repetition, circular permutations and necklace arrangements, and rank of a word in dictionary order.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Combinations and Selections",
+              "learning_objective": "Learners will compute combinations for selection problems including restrictions and group formation.",
+              "description": "This topic covers nCr and its properties, selecting committees with conditions, at-least and at-most selections, dividing items into groups, distributing identical items using the stars-and-bars idea at an introductory level, handshakes, diagonals and triangles formed from points.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Basic Probability",
+              "learning_objective": "Learners will calculate probabilities of events involving coins, dice, cards and balls using classical probability.",
+              "description": "This topic covers sample spaces, equally likely outcomes, the probability formula, complementary events, mutually exclusive events, and standard problems with coins, dice, a deck of cards and balls drawn from bags with and without replacement. Card deck composition is reviewed for learners unfamiliar with it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Conditional Probability and Independent Events",
+              "learning_objective": "Learners will compute conditional probabilities and probabilities of independent and dependent events.",
+              "description": "This topic covers the addition rule, the multiplication rule for independent events, conditional probability, Bayes' theorem through simple two-stage examples, and probability puzzles often asked in interviews such as the Monty Hall problem and the birthday problem, explained intuitively.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Geometry and Mensuration",
+          "subject_description": "This subject covers the geometry and measurement formulas tested in aptitude rounds, including lines, triangles, circles, polygons, coordinate geometry, and areas and volumes of solids.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will apply properties of lines, angles, triangles, quadrilaterals, polygons and circles, use coordinate geometry formulas, and compute perimeters, areas, surface areas and volumes of plane figures and solids. By the end, learners will solve geometry and mensuration questions in placement tests and reason about real-world space and capacity problems.",
+          "subject_pathway_json": "The Geometry and Mensuration subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Lines, Angles and Triangles; 2. Quadrilaterals, Polygons and Circles; 3. Coordinate Geometry Basics; 4. Mensuration of Plane Figures; 5. Mensuration of Solids.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Lines, Angles and Triangles",
+              "learning_objective": "Learners will apply angle properties and triangle theorems including congruence, similarity and Pythagoras.",
+              "description": "This topic covers angles formed by parallel lines and transversals, the angle sum property, exterior angles, types of triangles, Pythagorean triplets, congruence and similarity criteria, ratio of areas of similar triangles, and centres of a triangle including centroid, incentre and circumcentre at an introductory level.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Quadrilaterals, Polygons and Circles",
+              "learning_objective": "Learners will apply properties of quadrilaterals, regular polygons and circles to solve geometry problems.",
+              "description": "This topic covers properties of parallelograms, rectangles, rhombuses, squares and trapeziums, interior and exterior angles of regular polygons, number of diagonals, circle theorems on chords, tangents and angles subtended by arcs, and cyclic quadrilaterals.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Coordinate Geometry Basics",
+              "learning_objective": "Learners will use distance, section, slope and area formulas in the coordinate plane.",
+              "description": "This topic covers the distance formula, midpoint and section formulas, slope of a line, equations of lines in slope-intercept and two-point forms, parallel and perpendicular lines, intercepts, and area of a triangle from coordinates. Learners practise identifying quadrants and collinear points.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mensuration of Plane Figures",
+              "learning_objective": "Learners will compute perimeters and areas of triangles, quadrilaterals, circles and composite figures.",
+              "description": "This topic covers area and perimeter formulas for triangles including Heron's formula, rectangles, squares, parallelograms, rhombuses, trapeziums, circles, sectors and arcs, and composite shapes such as paths around gardens and shaded regions. Percentage change in area when dimensions change is included.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mensuration of Solids",
+              "learning_objective": "Learners will compute surface areas and volumes of cubes, cuboids, cylinders, cones, spheres and hemispheres.",
+              "description": "This topic covers lateral and total surface area and volume of cubes, cuboids, cylinders, cones, frustums at an introductory level, spheres and hemispheres, melting and recasting problems, the number of small cubes cut from a larger cube, and painted cube questions that link to reasoning sections.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Interpretation and Data Sufficiency",
+          "subject_description": "This subject covers reading and analysing data presented in tables and charts, and judging whether given information is enough to answer a question.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will extract and compute values from tables, bar charts, line graphs, pie charts and caselets, calculate growth rates, ratios and averages from data, and evaluate whether statements in data sufficiency questions are adequate to answer a question. By the end, learners will interpret business data quickly and accurately, a skill valued in tests and in case-style interview discussions across industries.",
+          "subject_pathway_json": "The Data Interpretation and Data Sufficiency subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Tabular Data Interpretation; 2. Bar Charts and Line Graphs; 3. Pie Charts and Mixed Graphs; 4. Caselets and Text-Based Data; 5. Data Sufficiency.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Tabular Data Interpretation",
+              "learning_objective": "Learners will read tables and compute totals, percentages, growth rates and ratios from tabular data.",
+              "description": "This topic covers reading row and column headers and units carefully, computing year-on-year growth, percentage share, averages and ratios, comparing across categories, and using approximation to answer data interpretation sets quickly. Learners practise spotting trick questions that rely on misread units or bases.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bar Charts and Line Graphs",
+              "learning_objective": "Learners will interpret single, multiple and stacked bar charts and line graphs to answer quantitative questions.",
+              "description": "This topic covers reading values from axes, comparing series in grouped and stacked bars, identifying trends, peaks and the largest changes on line graphs, computing percentage changes from visual data, and recognising when a scale break or uneven axis could mislead a reader.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pie Charts and Mixed Graphs",
+              "learning_objective": "Learners will convert pie chart percentages and angles into values and combine data across multiple charts.",
+              "description": "This topic covers converting central angles to percentages and values, comparing segments, combining a pie chart with a table or bar chart, and answering questions requiring data from two sources. Learners practise organising intermediate results to avoid recalculation.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Caselets and Text-Based Data",
+              "learning_objective": "Learners will organise data presented in paragraph form into tables and answer questions from it.",
+              "description": "This topic covers reading a caselet, extracting numbers and relationships into a working table or Venn diagram, filling missing values from given constraints, and answering multi-step questions. Caselets mirror how business information arrives in real jobs, so the structured approach also helps in case interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Sufficiency",
+              "learning_objective": "Learners will judge whether one, both or neither of two statements is sufficient to answer a question.",
+              "description": "This topic covers the standard five answer options of data sufficiency, evaluating each statement independently and then together, avoiding the trap of actually solving the problem fully, and applying data sufficiency to arithmetic, algebra, geometry and reasoning questions. Learners practise yes-or-no versus value-based sufficiency questions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Verbal Reasoning: Series, Analogies, Classification and Coding",
+          "subject_description": "This subject covers pattern-recognition reasoning questions built on numbers, letters and words, which form a core part of most graduate aptitude tests.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will identify patterns in number and letter series, complete analogies, find the odd one out in classification sets, and decode coding-decoding schemes based on letter shifts, substitution and position. By the end, learners will recognise common pattern families quickly and test hypotheses systematically rather than guessing.",
+          "subject_pathway_json": "The Verbal Reasoning: Series, Analogies, Classification and Coding subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Number Series; 2. Letter and Alphanumeric Series; 3. Analogies; 4. Classification and Odd One Out; 5. Coding and Decoding.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Number Series",
+              "learning_objective": "Learners will identify the rule in number series and find missing or wrong terms.",
+              "description": "This topic covers series built on differences, second differences, multiplication and addition combinations, squares, cubes, primes, alternating series, and Fibonacci-type series. Learners practise a checklist approach for testing patterns in order and finding the wrong term in a given series.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Letter and Alphanumeric Series",
+              "learning_objective": "Learners will identify patterns in letter series and alphanumeric sequences using letter positions.",
+              "description": "This topic covers memorising letter positions forwards and backwards, the EJOTY anchor technique, letter-gap patterns, repeating-pattern series, and alphanumeric sequences in which learners count elements satisfying conditions such as a vowel immediately followed by a number.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analogies",
+              "learning_objective": "Learners will identify the relationship in a given pair and apply it to complete number, letter and word analogies.",
+              "description": "This topic covers word analogies based on relationships such as part-whole, tool-worker, cause-effect and synonym-antonym, number analogies based on arithmetic operations, and letter analogies based on position shifts. Learners practise stating the relationship explicitly before checking the options.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Classification and Odd One Out",
+              "learning_objective": "Learners will identify the item that does not belong to a group of numbers, letters or words.",
+              "description": "This topic covers grouping by category, property, function or numeric rule such as primes, squares and divisibility, letter-group patterns, and word classification. Learners practise generating several candidate rules and choosing the one that isolates exactly one item.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Coding and Decoding",
+              "learning_objective": "Learners will decode and encode words and numbers using letter-shift, substitution, reversal and mixed coding schemes.",
+              "description": "This topic covers letter shifting, reverse alphabet coding, number coding by letter positions, substitution coding, sentence or word-group coding where common words share codes, and newer symbol-condition coding formats. Learners practise working from a small set of examples to a confirmed rule.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Logical Puzzles: Relations, Directions, Ranking, Clocks and Calendars",
+          "subject_description": "This subject covers short logical reasoning question types frequently seen in placement tests, including blood relations, direction sense, order and ranking, and clock and calendar problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will draw family trees from relation statements, track movement and final direction on a grid, determine positions and ranks from given conditions, compute angles between clock hands and gains or losses of clocks, and find days of the week for any date. By the end, learners will solve these questions with quick, reliable diagrams.",
+          "subject_pathway_json": "The Logical Puzzles: Relations, Directions, Ranking, Clocks and Calendars subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Blood Relations; 2. Direction Sense and Distance; 3. Order and Ranking; 4. Clocks; 5. Calendars.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Blood Relations",
+              "learning_objective": "Learners will construct family trees from statements and coded relations to determine relationships.",
+              "description": "This topic covers standard relation vocabulary, drawing family trees with gender and generation symbols, pointing and introduction statements, coded relation questions using symbols such as plus and minus for relations, and avoiding assumptions about gender that are not stated.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Direction Sense and Distance",
+              "learning_objective": "Learners will track movements and turns to find final direction and shortest distance from a starting point.",
+              "description": "This topic covers the eight compass directions, left and right turns from a given facing, drawing movement paths, computing displacement using Pythagoras, shadow-based direction questions at sunrise and sunset, and coded direction questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Order and Ranking",
+              "learning_objective": "Learners will determine positions, ranks and total counts from position statements in rows and queues.",
+              "description": "This topic covers ranks from the top and bottom, total number of people from two ranks, positions after interchanging, comparison-based ordering such as tallest to shortest, and finding the number of people between two individuals. Learners practise using a simple line diagram.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Clocks",
+              "learning_objective": "Learners will compute angles between clock hands, times of coincidence and gains or losses of faulty clocks.",
+              "description": "This topic covers the relative speed of hour and minute hands, the angle formula, times when hands coincide, are opposite or at right angles, mirror images of clocks, and problems on clocks that gain or lose time over a period.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Calendars",
+              "learning_objective": "Learners will find the day of the week for any date using odd-day calculations.",
+              "description": "This topic covers ordinary and leap years including century rules, odd days in months, years and centuries, finding the day of the week for a given date, finding years with identical calendars, and questions about the number of specific weekdays in a month.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Analytical Reasoning: Arrangements, Puzzles and Set Theory",
+          "subject_description": "This subject covers multi-condition puzzles that test structured thinking, including linear and circular seating, scheduling, grouping and Venn diagram problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will translate multiple constraints into grids and diagrams, solve linear, circular and floor-based arrangements, complete scheduling and distribution puzzles, handle input-output machine questions, and solve set theory problems using Venn diagrams. By the end, learners will approach unfamiliar puzzles methodically, which is exactly what interviewers look for when they pose logic problems.",
+          "subject_pathway_json": "The Analytical Reasoning: Arrangements, Puzzles and Set Theory subject is sequenced so that each topic builds on the previous one. Learners progress through the following 6 topics in order: 1. Linear Seating Arrangement; 2. Circular and Polygon Seating Arrangement; 3. Floor, Box and Scheduling Puzzles; 4. Distribution and Grouping Puzzles; 5. Input-Output and Machine Rearrangement; 6. Venn Diagrams and Set Theory.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Linear Seating Arrangement",
+              "learning_objective": "Learners will arrange people in single and double rows from a set of conditions.",
+              "description": "This topic covers reading conditions carefully, distinguishing facing north from facing south, fixing definite information first, creating multiple cases when information is ambiguous, eliminating cases using later conditions, and answering questions about neighbours and positions. Double-row facing arrangements are included.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Circular and Polygon Seating Arrangement",
+              "learning_objective": "Learners will arrange people around circular, square and rectangular tables, including those facing in and out.",
+              "description": "This topic covers left and right conventions when facing the centre versus facing outward, arrangements around polygons with people at corners and sides, mixed facing directions, and techniques for case branching and elimination.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Floor, Box and Scheduling Puzzles",
+              "learning_objective": "Learners will solve puzzles involving floors, stacked boxes, days of the week and month-based schedules.",
+              "description": "This topic covers building grids for floors, boxes and schedules, assigning multiple attributes to each person, handling comparative and negative clues, and verifying a final solution against every condition. Learners practise choosing the right grid layout for each puzzle type.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Distribution and Grouping Puzzles",
+              "learning_objective": "Learners will match people to multiple attributes using a matrix and select groups that satisfy given conditions.",
+              "description": "This topic covers matrix-based multi-attribute puzzles, selection and team-formation questions with inclusion and exclusion conditions, and conditional grouping. Learners practise tracking yes and no marks in a grid and deducing remaining assignments.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Input-Output and Machine Rearrangement",
+              "learning_objective": "Learners will identify the step-wise rule in machine input-output questions and predict later steps.",
+              "description": "This topic covers word and number rearrangement machines, sorting-based rules, arithmetic-operation rules applied step by step, identifying the number of steps required to reach a final output, and working backwards from a later step to an earlier one.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Venn Diagrams and Set Theory",
+              "learning_objective": "Learners will solve problems on overlapping groups using Venn diagrams and set formulas.",
+              "description": "This topic covers union, intersection and complement, two- and three-set Venn diagrams, the inclusion-exclusion formula, problems on students taking several subjects, maximum and minimum overlap questions, and identifying the Venn diagram that best represents relationships among classes such as doctors, women and parents.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Critical and Deductive Reasoning",
+          "subject_description": "This subject covers reasoning about statements and arguments, including syllogisms, assumptions, inferences, arguments, cause and effect, and courses of action.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will draw valid conclusions from syllogisms, identify implicit assumptions, judge the strength of arguments, distinguish cause from effect, evaluate proposed courses of action and judge inferences as true, false or uncertain. By the end, learners will reason about claims rigorously, a skill tested in aptitude rounds and valued in group discussions and interviews across every industry.",
+          "subject_pathway_json": "The Critical and Deductive Reasoning subject is sequenced so that each topic builds on the previous one. Learners progress through the following 6 topics in order: 1. Syllogisms; 2. Statements and Assumptions; 3. Strength of Arguments; 4. Inferences and Conclusions; 5. Cause and Effect and Courses of Action; 6. Critical Reasoning: Strengthen, Weaken and Flaw.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Syllogisms",
+              "learning_objective": "Learners will determine which conclusions follow from categorical statements using Venn diagrams.",
+              "description": "This topic covers the four standard statement types, representing statements with Venn diagrams, definite versus possible conclusions, either-or complementary pairs, and only-a-few and reverse-condition variants found in newer test formats. Learners practise drawing the minimal diagram and testing conclusions against all valid cases.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Statements and Assumptions",
+              "learning_objective": "Learners will identify assumptions that are implicit in a statement.",
+              "description": "This topic covers what an assumption is, the difference between an assumption and a conclusion, tests for implicitness such as the negation test, and common traps including extreme words like only and always. Business announcements and public notices are used as examples.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Strength of Arguments",
+              "learning_objective": "Learners will evaluate whether arguments for and against a proposition are strong or weak.",
+              "description": "This topic covers criteria for strong arguments, including direct relevance, factual grounding and significance, and weak arguments based on ambiguity, emotional appeal or trivial reasoning. Learners practise evaluating arguments on policy proposals, which also prepares them for group discussions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Inferences and Conclusions",
+              "learning_objective": "Learners will judge inferences from a passage as definitely true, probably true, uncertain, probably false or definitely false.",
+              "description": "This topic covers the five-category inference scale, separating facts in a passage from outside knowledge, statement-conclusion questions, and drawing conclusions that go no further than the evidence. Learners practise justifying each judgment with a reference to the passage.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cause and Effect and Courses of Action",
+              "learning_objective": "Learners will identify causal relationships between events and evaluate the practicality of proposed actions.",
+              "description": "This topic covers identifying cause, effect, independent causes and effects of a common cause, and judging whether a course of action is practical, relevant and addresses the problem without causing bigger issues. These question types mirror workplace problem-solving and situational judgment questions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Critical Reasoning: Strengthen, Weaken and Flaw",
+              "learning_objective": "Learners will identify statements that strengthen or weaken an argument and recognise common logical fallacies.",
+              "description": "This topic covers identifying the premise and conclusion of an argument, strengthen and weaken questions, evaluating evidence, identifying flaws such as hasty generalisation, false cause, circular reasoning and false dichotomy, and paradox-resolution questions. Learners practise prephrasing an answer before reading options.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Non-Verbal and Abstract Reasoning",
+          "subject_description": "This subject covers figure-based reasoning, including figure series, mirror and water images, paper folding, embedded figures, cubes and dice.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will identify transformations in figure series and matrices, construct mirror and water images, predict the result of folding and cutting paper, find hidden figures, count shapes in complex figures, and reason about dice and painted cubes. By the end, learners will handle the abstract reasoning sections that many employers use as a language-neutral measure of reasoning ability.",
+          "subject_pathway_json": "The Non-Verbal and Abstract Reasoning subject is sequenced so that each topic builds on the previous one. Learners progress through the following 4 topics in order: 1. Figure Series, Analogy and Matrix; 2. Mirror Images, Water Images and Paper Folding; 3. Embedded Figures and Counting Figures; 4. Cubes, Dice and Painted Cubes.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Figure Series, Analogy and Matrix",
+              "learning_objective": "Learners will identify rotation, addition, deletion and movement patterns in figure sequences and matrices.",
+              "description": "This topic covers common transformations including clockwise and anticlockwise rotation by fixed angles, element addition and removal, shading changes and movement across positions, figure analogies, three-by-three figure matrices, and odd figure out questions. Learners practise tracking one element at a time.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mirror Images, Water Images and Paper Folding",
+              "learning_objective": "Learners will predict mirror and water images and the result of folding and cutting or punching paper.",
+              "description": "This topic covers vertical and horizontal mirror reflections of figures, letters and numbers, water images as vertical reflections, paper folding and unfolding with punched holes, and completing incomplete figures by symmetry.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Embedded Figures and Counting Figures",
+              "learning_objective": "Learners will find a figure hidden within a complex figure and count triangles, squares and lines systematically.",
+              "description": "This topic covers locating embedded figures, systematic counting of triangles and rectangles using labelled points, formulas for counting squares in a grid and triangles in subdivided shapes, and avoiding double counting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cubes, Dice and Painted Cubes",
+              "learning_objective": "Learners will reason about faces of dice from unfolded nets and multiple views and solve painted cube problems.",
+              "description": "This topic covers opposite-face rules for standard and non-standard dice, deducing faces from two or more views, folding nets into cubes, and painted cube problems on the number of small cubes with three, two, one or no painted faces when a large cube is cut.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Verbal Ability and Reading Comprehension",
+          "subject_description": "This subject covers the English language skills tested in graduate aptitude assessments, including grammar, vocabulary, sentence correction, para jumbles and reading comprehension.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will identify and correct grammatical errors, choose contextually correct vocabulary, arrange jumbled sentences into coherent paragraphs, and answer inference and main-idea questions from passages. By the end, learners will perform confidently in verbal sections and communicate more precisely in written and spoken interview responses.",
+          "subject_pathway_json": "The Verbal Ability and Reading Comprehension subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Grammar Essentials and Error Spotting; 2. Vocabulary: Synonyms, Antonyms and Contextual Usage; 3. Sentence Completion and Sentence Correction; 4. Para Jumbles and Paragraph Completion; 5. Reading Comprehension.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Grammar Essentials and Error Spotting",
+              "learning_objective": "Learners will identify and correct errors in subject-verb agreement, tenses, articles, prepositions and pronouns.",
+              "description": "This topic covers subject-verb agreement, tense consistency, correct use of articles and prepositions, pronoun case and reference, modifiers, parallelism, and conditional sentences. Learners practise spotting the erroneous part of a sentence, a format common in placement tests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Vocabulary: Synonyms, Antonyms and Contextual Usage",
+              "learning_objective": "Learners will choose words by meaning and context, including synonyms, antonyms, idioms and confusable words.",
+              "description": "This topic covers building vocabulary through roots, prefixes and suffixes, synonyms and antonyms, one-word substitutions, idioms and phrases, commonly confused words such as affect and effect, and fill-in-the-blank questions based on context and collocations.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sentence Completion and Sentence Correction",
+              "learning_objective": "Learners will complete sentences with the most appropriate words and select the grammatically correct version of a sentence.",
+              "description": "This topic covers single- and double-blank sentence completion using contextual clues and connectors, sentence improvement, choosing the correct version from options, and recognising redundancy and wordiness.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Para Jumbles and Paragraph Completion",
+              "learning_objective": "Learners will arrange jumbled sentences into a logical paragraph and identify the odd sentence out.",
+              "description": "This topic covers identifying the opening sentence, using pronouns, connectors and chronology to link sentences, finding mandatory pairs, odd-sentence-out questions, and choosing the best concluding sentence for a paragraph.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading Comprehension",
+              "learning_objective": "Learners will read passages efficiently and answer main idea, inference, tone and vocabulary-in-context questions.",
+              "description": "This topic covers active reading strategies, identifying the main idea and the author's purpose and tone, distinguishing explicit facts from inferences, vocabulary in context, and eliminating options that are too extreme or outside the passage. Passages on business, technology and social topics are used.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Pseudocode and Computational Reasoning",
+          "subject_description": "This subject covers the pseudocode, flowchart and logic-tracing questions now common in cross-industry graduate tests, which assess computational thinking without requiring a specific programming language.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will read pseudocode and flowcharts, trace variables through conditionals, loops and simple recursion, predict printed output, and evaluate Boolean and bitwise expressions. By the end, learners from any discipline will handle the pseudocode sections of tests from large recruiters confidently and explain step-by-step logic to an interviewer.",
+          "subject_pathway_json": "The Pseudocode and Computational Reasoning subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Reading Pseudocode and Flowcharts; 2. Conditionals and Boolean Logic; 3. Loop Tracing and Output Prediction; 4. Functions, Recursion and Arrays in Pseudocode; 5. Bitwise Operations and Number Logic.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Reading Pseudocode and Flowcharts",
+              "learning_objective": "Learners will interpret pseudocode conventions and flowchart symbols and trace a simple algorithm to its printed output.",
+              "description": "This topic covers common pseudocode conventions for variables, assignment, input and output, flowchart symbols for process, decision and terminal steps, and tracing short sequential programs on paper with a variable table to predict what they print.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Conditionals and Boolean Logic",
+              "learning_objective": "Learners will evaluate Boolean expressions and predict the output of nested if-else pseudocode.",
+              "description": "This topic covers relational operators, AND, OR and NOT, operator precedence, truth tables, short-circuit evaluation, and nested and chained if-else structures in pseudocode. Learners trace given snippets and predict output for different input values.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Loop Tracing and Output Prediction",
+              "learning_objective": "Learners will trace for, while and nested loops and predict the final variable values and printed output.",
+              "description": "This topic covers loop counters, entry and exit conditions, off-by-one errors, nested loops that print patterns, accumulators for sums and counts, and break and continue behaviour. Learners predict outputs and count how many times a statement executes in given pseudocode.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Functions, Recursion and Arrays in Pseudocode",
+              "learning_objective": "Learners will trace function calls, simple recursion and array operations in pseudocode to predict output.",
+              "description": "This topic covers passing parameters, return values, tracing recursive calls for factorial, Fibonacci and digit sums using a call stack, array indexing, traversal, swapping elements and simple searching and sorting passes, with output-prediction practice.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Bitwise Operations and Number Logic",
+              "learning_objective": "Learners will evaluate bitwise AND, OR, XOR and shift operations in pseudocode and predict results.",
+              "description": "This topic covers converting operands to binary, bitwise AND, OR, XOR and NOT, left and right shifts as multiplication and division by powers of two, and modulus and integer-division operators. Learners predict output of short snippets combining these operators, a frequent question type in graduate tests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Puzzles and Guesstimates",
+          "subject_description": "This subject covers the reasoning puzzles and estimation questions that interviewers ask face to face to see how candidates think, rather than whether they reach a memorised answer.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will solve classic interview puzzles involving weighing, measuring, river crossing and lateral thinking, structure guesstimate questions using top-down and bottom-up estimation, and communicate their reasoning aloud with clear assumptions. By the end, learners will stay calm with an unfamiliar puzzle, show a structured thought process and handle follow-up questions from interviewers.",
+          "subject_pathway_json": "The Interview Puzzles and Guesstimates subject is sequenced so that each topic builds on the previous one. Learners progress through the following 4 topics in order: 1. Classic Logic Puzzles; 2. Lateral Thinking and Brain Teasers; 3. Guesstimates and Market Sizing; 4. Thinking Aloud and Communicating Reasoning.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Classic Logic Puzzles",
+              "learning_objective": "Learners will solve well-known interview puzzles involving weighing, measuring, crossing and switching.",
+              "description": "This topic covers balance-scale puzzles to find a heavier or lighter coin, jug-measuring puzzles, river-crossing puzzles with constraints, light-bulb and switch puzzles, burning-rope timing puzzles, and egg-drop reasoning at an intuitive level. Learners practise reducing each puzzle to its core constraint.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Lateral Thinking and Brain Teasers",
+              "learning_objective": "Learners will approach lateral thinking questions by questioning assumptions and reframing the problem.",
+              "description": "This topic covers recognising hidden assumptions in a question, reframing, working backwards, considering extreme or edge cases, and answering trick questions gracefully. Learners practise explaining reasoning even when they do not reach a final answer, which interviewers often value most.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Guesstimates and Market Sizing",
+              "learning_objective": "Learners will structure estimation questions using population-based and supply-side approaches with stated assumptions.",
+              "description": "This topic covers top-down and bottom-up estimation, segmenting a population, choosing round and defensible assumptions, sanity-checking results, and typical questions such as how many cups of tea are sold in a city each day. Learners practise presenting a guesstimate in under five minutes.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Thinking Aloud and Communicating Reasoning",
+              "learning_objective": "Learners will communicate their reasoning clearly while solving a problem in front of an interviewer.",
+              "description": "This topic covers restating the problem, clarifying assumptions, narrating each step, handling hints and corrections, recovering from mistakes, and summarising the final answer and its limitations. Learners practise mock rounds to build composure and fairness in how they present uncertain answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Aptitude Test Strategy and Practice",
+          "subject_description": "This subject covers how to prepare for and take graduate aptitude assessments, including test formats, time management, mock test analysis and test-day readiness.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will describe the formats of common graduate assessments, including sectional and adaptive tests, plan a preparation schedule, apply time management and question-selection strategies, analyse mock test results to find weak areas, and follow the rules of online proctored tests. By the end, learners will walk into any aptitude round with a clear strategy and a realistic plan for improvement.",
+          "subject_pathway_json": "The Aptitude Test Strategy and Practice subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: 1. Graduate Assessment Formats and Patterns; 2. Preparation Planning and Practice Sources; 3. Time Management and Question Selection; 4. Mock Test Analysis and Improvement; 5. Online Proctored Test Readiness and Integrity.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Aptitude & Reasoning"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Graduate Assessment Formats and Patterns",
+              "learning_objective": "Learners will describe the structure of common graduate aptitude assessments and what each section measures.",
+              "description": "This topic covers typical sections such as quantitative, logical, verbal, pseudocode and situational judgment, differences between fixed and adaptive tests, sectional time limits and cut-offs, negative marking policies, and how employers use aptitude scores alongside interviews. Learners are advised to check each employer's current published pattern.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparation Planning and Practice Sources",
+              "learning_objective": "Learners will build a structured preparation plan with practice from standard books and mock platforms.",
+              "description": "This topic covers diagnosing current level with a baseline test, building a weekly plan across quantitative, reasoning and verbal subjects, using widely used aptitude books and reputable online practice platforms, spaced revision, and maintaining an error log of mistakes and their causes.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Time Management and Question Selection",
+              "learning_objective": "Learners will apply time allocation and question-selection strategies to maximise scores in timed tests.",
+              "description": "This topic covers scanning a section first, attempting easier questions first, the two-pass approach, setting time caps per question, deciding when to guess based on negative marking rules, and managing time in adaptive tests where questions cannot be revisited.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mock Test Analysis and Improvement",
+              "learning_objective": "Learners will analyse mock test results to identify weak areas and adjust their preparation plan.",
+              "description": "This topic covers reviewing accuracy and speed by topic, classifying errors as conceptual, calculation or careless, tracking percentile trends, re-solving wrong questions without time pressure, and updating the study plan based on evidence rather than preference.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Online Proctored Test Readiness and Integrity",
+              "learning_objective": "Learners will prepare their setup for online proctored tests and follow test rules and integrity expectations.",
+              "description": "This topic covers system checks, a stable internet connection, permitted materials, webcam and microphone requirements, behaviour that may be flagged by proctoring software, and why using unauthorised help can lead to disqualification or offer withdrawal. Learners also cover managing test anxiety and rest before the test day.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Aptitude & Reasoning",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Aptitude & Reasoning"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,2096 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Git & Version Control Prep Guide for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "A structured interview-preparation pathway that equips fresh graduates applying for Software Programmer roles in the Information Technology industry with the Git and version control knowledge interviewers expect, progressing from core concepts and internals through daily workflows, branching, merging, rebasing, remote collaboration, team workflows, releases, advanced features, CI/CD integration, security and realistic troubleshooting scenarios.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain the purpose of version control and how Git stores data internally, configure Git securely, and use the everyday workflow of staging, committing, inspecting history and undoing changes with confidence. They will be able to create and integrate branches through merging and rebasing, resolve conflicts, collaborate through remotes, forks and pull requests, and evaluate branching strategies for different teams. Learners will also be able to manage tags and releases, apply advanced features such as hooks, submodules and LFS, connect Git to CI/CD pipelines, follow security best practices, and answer technical, scenario-based and behavioural Git interview questions clearly and accurately.",
+      "proficiency_pathway_pathway_json": "This pathway prepares fresh graduates for Git and version control interview questions for Software Programmer roles by sequencing knowledge from foundations to applied problem solving. It includes the following subjects in learning order: 1. Version Control Fundamentals; 2. Installing and Configuring Git; 3. Git Architecture and Internals; 4. Basic Local Git Workflow; 5. Inspecting Project History; 6. Undoing Changes and Recovering Work; 7. Branching in Git; 8. Merging and Conflict Resolution; 9. Rebasing and Rewriting History; 10. Stashing and Working Tree Management; 11. Working with Remote Repositories; 12. Collaboration on Git Hosting Platforms; 13. Branching Strategies and Team Workflows; 14. Tags, Releases and Versioning; 15. Advanced Git Features; 16. Git in CI/CD and DevOps; 17. Git Security and Best Practices; 18. Troubleshooting and Scenario-Based Interview Questions. Each subject contains sequenced topics with learning objectives, descriptions and Bloom's taxonomy levels so that learners can study each subject independently while building towards complete interview readiness.",
+      "no_of_subjects": "18",
+      "subjects": [
+        {
+          "subject_name": "Version Control Fundamentals",
+          "subject_description": "This subject introduces the purpose of version control, the evolution of version control systems, and the core vocabulary interviewers expect every fresh graduate to use precisely when discussing Git.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why software teams use version control, distinguish local, centralized and distributed systems, describe Git's design goals and snapshot model, separate Git from hosting platforms such as GitHub, and use core terminology such as repository, commit, branch and merge accurately when answering foundational interview questions.",
+          "subject_pathway_json": "This subject builds the conceptual foundation for the pathway. It covers the problems version control solves, the categories of version control systems, the origin and design goals of Git, the snapshot-based storage model, the difference between Git and hosting services, and the essential vocabulary used throughout later subjects.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Is Version Control and Why It Matters",
+              "learning_objective": "Explain the purpose of version control and the problems it solves for individual developers and software teams.",
+              "description": "This topic explains version control as a system that records changes to files over time. It covers tracking history, restoring previous versions, collaborating without overwriting work, auditing who changed what and why, supporting parallel development, and enabling reliable releases. It also contrasts version control with manual approaches such as copying folders or emailing files, which interviewers often use to test whether candidates understand the real value of a version control system.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Types of Version Control Systems: Local, Centralized and Distributed",
+              "learning_objective": "Compare local, centralized and distributed version control systems and justify why distributed systems dominate modern development.",
+              "description": "This topic covers local systems such as RCS, centralized systems such as CVS and Subversion, and distributed systems such as Git and Mercurial. It explains single points of failure, offline work, full local history, network dependency, branching cost and collaboration models. Learners compare the advantages and drawbacks of each model, a frequently asked comparison question in fresher interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Introduction to Git and Its Design Goals",
+              "learning_objective": "Describe the origin of Git and the design goals that shaped its speed, integrity and branching model.",
+              "description": "This topic covers the creation of Git by Linus Torvalds in 2005 for Linux kernel development after the BitKeeper licensing change. It explains Git's design goals: speed, simple design, strong support for non-linear development with thousands of parallel branches, full distribution, data integrity through cryptographic hashing, and the ability to handle large projects efficiently.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Snapshots Versus Deltas",
+              "learning_objective": "Explain how Git stores project history as snapshots rather than file-based deltas.",
+              "description": "This topic explains that Git records a snapshot of the entire project at each commit, reusing unchanged files by reference, whereas many older systems store a list of file-level differences. It covers why snapshots make branching and switching fast, how unchanged files are linked rather than duplicated, and how Git later compresses data in packfiles using delta compression internally.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Git Versus GitHub, GitLab and Bitbucket",
+              "learning_objective": "Differentiate Git as a version control tool from hosting and collaboration platforms built around it.",
+              "description": "This topic clarifies that Git is an open-source command-line version control system, while GitHub, GitLab, Bitbucket and Azure Repos are hosting platforms that add remote storage, pull or merge requests, issue tracking, code review, access control, CI/CD and project management. It addresses the common interview confusion between the two and explains how one Git repository can be pushed to several platforms.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Version Control Vocabulary",
+              "learning_objective": "Define essential version control terms accurately and use them correctly in interview answers.",
+              "description": "This topic defines repository, working copy, commit, revision, hash, branch, merge, conflict, clone, fork, remote, origin, upstream, HEAD, tag, staging area, pull request and checkout. Learners practise using each term in context so that answers to later technical and scenario questions are precise and confident.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Installing and Configuring Git",
+          "subject_description": "This subject covers installing Git, understanding configuration scopes, and setting up identity, editors, aliases, line-ending rules and authentication so a developer is productive from the first day.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to install Git on common operating systems, explain system, global and local configuration scopes, configure their identity, editor and default branch name, manage line-ending behaviour across platforms, create time-saving aliases, and authenticate to remote repositories using SSH keys or HTTPS credentials, answering setup questions confidently.",
+          "subject_pathway_json": "This subject prepares the learner's environment. It covers installation and verification, configuration levels and precedence, identity and editor settings, cross-platform line-ending handling, command aliases, and secure authentication with SSH keys and credential helpers.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Installing Git and Verifying the Installation",
+              "learning_objective": "Install Git on Windows, macOS and Linux and verify the installed version.",
+              "description": "This topic covers installing Git through Git for Windows, Homebrew or Xcode command-line tools on macOS, and package managers such as apt and dnf on Linux. It explains verifying the installation with git --version, using Git Bash on Windows, and the role of graphical clients and IDE integrations such as VS Code and IntelliJ alongside the command line.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Configuration Levels: System, Global and Local",
+              "learning_objective": "Explain Git configuration scopes and how precedence between them is resolved.",
+              "description": "This topic explains system configuration in the Git installation directory, global configuration in the user's home directory, and local configuration inside a repository's .git/config file. It covers precedence where local overrides global and global overrides system, viewing settings with git config --list --show-origin, and when to use per-repository settings such as a work email address.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Setting Identity, Default Editor and Default Branch",
+              "learning_objective": "Configure user name, email, default editor and default branch name for new repositories.",
+              "description": "This topic covers git config --global user.name and user.email, why identity is embedded in every commit, setting core.editor to VS Code, Vim or Nano, and setting init.defaultBranch to main. It also explains how incorrect identity affects commit attribution on hosting platforms and how to correct it for future commits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Line Ending and Whitespace Settings",
+              "learning_objective": "Explain how Git handles line endings across operating systems and configure it to avoid noisy diffs.",
+              "description": "This topic explains CRLF on Windows versus LF on Unix systems, the core.autocrlf settings true, input and false, the core.whitespace option, and why inconsistent line endings create whole-file diffs. It introduces using .gitattributes for repository-wide normalisation, which is covered in depth in a later subject.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating Git Aliases",
+              "learning_objective": "Create Git aliases to shorten frequently used commands.",
+              "description": "This topic covers creating aliases with git config --global alias.<name>, common examples such as st for status, co for checkout, br for branch and lg for a decorated graph log, and running external shell commands from aliases using an exclamation prefix. It explains how aliases improve productivity while noting that interviews expect knowledge of the full commands.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SSH Keys and HTTPS Credential Management",
+              "learning_objective": "Set up SSH key authentication and HTTPS credential helpers to access remote repositories securely.",
+              "description": "This topic covers generating keys with ssh-keygen using ed25519, adding the public key to GitHub or GitLab, testing with ssh -T, using ssh-agent, and choosing SSH or HTTPS remote URLs. It also explains personal access tokens replacing passwords, credential helpers and Git Credential Manager, and why credentials must never be stored in repository files.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Git Architecture and Internals",
+          "subject_description": "This subject explains how Git works under the hood, including the three trees, file lifecycle states, the object database, hashing, references and repository maintenance, which interviewers use to separate memorisation from real understanding.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the working directory, staging area and repository, trace a file through its lifecycle states, explain blob, tree, commit and tag objects, describe how SHA hashes guarantee integrity, explain branches and HEAD as references, navigate the .git directory, and describe how packfiles and garbage collection keep repositories efficient.",
+          "subject_pathway_json": "This subject builds a mental model of Git internals. It covers the three-tree architecture, file states, the object model, content-addressable storage with hashing, references and HEAD, the structure of the .git directory, and storage optimisation through packfiles and garbage collection.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Three Trees: Working Directory, Staging Area and Repository",
+              "learning_objective": "Explain the roles of the working directory, the staging area (index) and the repository in Git's workflow.",
+              "description": "This topic explains the working directory as the editable checkout, the staging area or index as the proposed next commit, and the repository as the committed history in the .git directory. It covers how add moves changes to the index, how commit records the index as a snapshot, and why the staging area allows precise, logical commits, a classic interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "File Lifecycle States: Untracked, Modified, Staged and Committed",
+              "learning_objective": "Trace how a file moves between untracked, unmodified, modified, staged and committed states.",
+              "description": "This topic covers the lifecycle of files in Git: untracked files Git does not yet know about, unmodified tracked files, modified files with unstaged changes, staged files ready for commit, and committed files stored in history. It explains how git status reports each state and which commands move a file between states.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Git Objects: Blob, Tree, Commit and Tag",
+              "learning_objective": "Describe the four Git object types and how they combine to represent project history.",
+              "description": "This topic explains blobs storing file contents, trees storing directory listings with names and modes, commits storing a tree pointer, parent commits, author, committer and message, and annotated tag objects. It covers how commits form a directed acyclic graph and introduces inspection with git cat-file -t and -p to reinforce the object model.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SHA Hashing and Content Addressability",
+              "learning_objective": "Explain how Git uses cryptographic hashes to identify objects and guarantee data integrity.",
+              "description": "This topic explains that every object is identified by a hash of its content, traditionally SHA-1 with a transition path to SHA-256. It covers content-addressable storage, why identical content is stored once, how any change produces a new hash, why history is tamper-evident, abbreviated hashes, and why rewriting a commit changes all descendant commit hashes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "References, Branches and HEAD",
+              "learning_objective": "Explain branches, tags and HEAD as references that point to commits.",
+              "description": "This topic explains that a branch is a lightweight movable pointer to a commit stored in refs/heads, that tags live in refs/tags, that remote-tracking branches live in refs/remotes, and that HEAD normally points to the current branch. It covers how committing moves the branch pointer forward and introduces symbolic references.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Anatomy of the .git Directory",
+              "learning_objective": "Identify the main files and folders inside the .git directory and their purpose.",
+              "description": "This topic describes the objects directory, refs directory, HEAD file, config file, index file, hooks directory, logs directory used by the reflog, and the description and info folders. It explains why deleting the .git directory removes all history and why its contents should not be edited manually.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Packfiles and Garbage Collection",
+              "learning_objective": "Explain how Git compresses objects into packfiles and removes unreachable data through garbage collection.",
+              "description": "This topic covers loose objects versus packed objects, delta compression inside packfiles, git gc, automatic garbage collection, unreachable and dangling objects, reflog expiry, and git count-objects for repository size. It explains why deleted commits remain recoverable for a period and how maintenance keeps large repositories performant.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Basic Local Git Workflow",
+          "subject_description": "This subject covers the everyday local commands used to create repositories, stage and commit changes, write good commit messages, review differences, ignore files, and move or remove tracked files.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to create or clone a repository, check status, stage whole files or selected hunks, create well-structured commits with meaningful messages, review staged and unstaged differences, write ignore rules, and remove or rename tracked files correctly, demonstrating fluency with the core daily Git workflow during interviews.",
+          "subject_pathway_json": "This subject develops hands-on fluency with the everyday workflow. It covers initialising and cloning repositories, status and staging, committing, commit message conventions, viewing differences, ignore rules, and removing or renaming tracked files.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Creating Repositories with git init and git clone",
+              "learning_objective": "Create a new repository with git init and copy an existing one with git clone.",
+              "description": "This topic covers initialising a repository in a new or existing folder, what git init creates, bare repositories with --bare, cloning over HTTPS and SSH, cloning into a named folder, the automatic origin remote, and cloning a specific branch. It explains the difference between starting fresh and cloning a project that already has history.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Checking Status and Staging Changes",
+              "learning_objective": "Use git status and git add to review the working tree and stage changes precisely.",
+              "description": "This topic covers git status and its short format, staging individual files, directories and all changes with git add, the difference between git add . and git add -A, and interactive partial staging with git add -p to commit only selected hunks. It explains why careful staging produces focused, reviewable commits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Making Commits",
+              "learning_objective": "Create commits from staged changes and understand what each commit records.",
+              "description": "This topic covers git commit with -m, opening the editor for multi-line messages, git commit -a to stage tracked modifications automatically, empty commits, and the author and committer metadata stored in each commit. It explains commit granularity and why frequent, small commits make history easier to understand and revert.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Effective Commit Messages",
+              "learning_objective": "Write clear, conventional commit messages that explain what changed and why.",
+              "description": "This topic covers the subject line of about fifty characters in the imperative mood, a blank line, a wrapped body explaining motivation and impact, referencing issue numbers, and avoiding vague messages such as fix or update. It introduces the Conventional Commits prefixes feat, fix, docs and refactor, which are revisited in the versioning subject.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Viewing Differences with git diff",
+              "learning_objective": "Use git diff to compare the working tree, the staging area and commits.",
+              "description": "This topic covers git diff for unstaged changes, git diff --staged or --cached for staged changes, comparing two commits or branches, limiting a diff to a path, --stat and --name-only summaries, and --word-diff. It explains how to read unified diff output including hunk headers and added and removed lines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ignoring Files with .gitignore",
+              "learning_objective": "Write .gitignore rules to keep build outputs, dependencies and secrets out of the repository.",
+              "description": "This topic covers .gitignore pattern syntax including wildcards, directory patterns with trailing slashes, double-asterisk globs and negation with an exclamation mark. It explains repository-level, global and .git/info/exclude ignore files, common entries for Java and Python projects, why already tracked files are not ignored, untracking with git rm --cached, and debugging rules with git check-ignore -v.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Removing and Renaming Tracked Files",
+              "learning_objective": "Remove and rename tracked files using Git commands so that changes are recorded correctly.",
+              "description": "This topic covers git rm to delete and stage a removal, git rm --cached to stop tracking while keeping the file locally, git mv for renaming and moving, and how Git detects renames heuristically by content similarity rather than storing rename metadata. It also explains following a renamed file's history with git log --follow.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Inspecting Project History",
+          "subject_description": "This subject covers the commands used to explore, search and reason about project history, including log filtering, commit inspection, line attribution, history search, binary-search debugging and revision syntax.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to navigate commit history with formatted and filtered logs, inspect individual commits, attribute lines of code to commits, search history for content changes, locate the commit that introduced a bug with bisect, and use relative references and commit ranges correctly in interview questions and practical tasks.",
+          "subject_pathway_json": "This subject builds investigative skills. It covers git log formatting and filtering, git show, git blame, pickaxe and grep searches, git bisect, and revision and range syntax such as HEAD~, HEAD^, two-dot and three-dot ranges.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Exploring Commit History with git log",
+              "learning_objective": "Use git log with formatting and filtering options to view relevant commit history.",
+              "description": "This topic covers git log options including --oneline, --graph, --decorate, --all, -p, --stat, -n, --author, --since and --until, --grep, path-limited logs, and custom --pretty=format strings. It explains reading a branch graph in the terminal and combining options to answer questions such as which commits a teammate made last week.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Inspecting Commits with git show",
+              "learning_objective": "Use git show to view the details and changes of a specific commit, tag or file version.",
+              "description": "This topic covers displaying a commit's metadata and patch, showing an annotated tag, viewing a file as it existed at a commit with commit:path syntax, and limiting output with --stat or --name-only. It explains when to use git show instead of git log or git diff.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Line-Level Attribution with git blame",
+              "learning_objective": "Use git blame to identify which commit and author last changed each line of a file.",
+              "description": "This topic covers git blame output, limiting to line ranges with -L, ignoring whitespace changes with -w, detecting moved or copied lines with -M and -C, and ignoring bulk formatting commits with --ignore-rev or an ignore-revs file. It emphasises using blame to understand context rather than to assign fault.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Searching History with Pickaxe and git grep",
+              "learning_objective": "Search project history and the current tree for specific code or text changes.",
+              "description": "This topic covers git log -S to find commits that added or removed a string, git log -G for regular-expression matches in diffs, git log -L to trace a function's evolution, and git grep to search tracked files quickly in the working tree or any commit. It shows how these commands answer when a piece of code was introduced.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Finding Bugs with git bisect",
+              "learning_objective": "Use git bisect to locate the commit that introduced a regression through binary search.",
+              "description": "This topic covers starting a bisect session, marking commits good and bad, how binary search reduces the number of tests to roughly log2 of the commit count, skipping untestable commits, automating with git bisect run and a test script, and ending the session with git bisect reset. It is a popular interview question on debugging with Git.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Revision Syntax: Relative References and Commit Ranges",
+              "learning_objective": "Interpret revision syntax including relative references and two-dot and three-dot ranges.",
+              "description": "This topic covers HEAD~n for ancestors along the first parent, HEAD^n for selecting parents of a merge commit, branch@{n} and branch@{date} reflog syntax, two-dot ranges showing commits reachable from one ref but not another, three-dot ranges showing the symmetric difference, and the meaning of these ranges in git log versus git diff.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Undoing Changes and Recovering Work",
+          "subject_description": "This subject covers every major way to undo work in Git, from discarding local edits to rewriting or reverting commits and recovering apparently lost commits, which is among the most heavily tested interview areas.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to discard working-tree changes, unstage files, amend the latest commit, apply soft, mixed and hard resets appropriately, revert commits safely on shared branches, choose correctly between reset, revert and restore, clean untracked files safely, and recover lost commits and branches using the reflog.",
+          "subject_pathway_json": "This subject teaches safe correction of mistakes. It covers git restore, unstaging, commit amendment, the three reset modes, git revert, a comparison of undo commands, git clean, and recovery through the reflog.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Discarding Working Directory Changes with git restore",
+              "learning_objective": "Discard unwanted local modifications using git restore and its older checkout equivalent.",
+              "description": "This topic covers git restore <file> to discard unstaged changes, restoring a file from a specific commit with --source, the older git checkout -- <file> form, and the split of git checkout into git switch and git restore in Git 2.23. It warns that discarded uncommitted changes cannot be recovered by Git.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Unstaging Files",
+              "learning_objective": "Remove changes from the staging area without losing them in the working directory.",
+              "description": "This topic covers git restore --staged <file>, the older git reset HEAD <file> form, and unstaging all changes at once. It explains that unstaging only changes the index and leaves working-directory edits intact, and how git status suggests the correct command for each situation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Amending the Last Commit",
+              "learning_objective": "Use git commit --amend to fix the most recent commit's message or contents.",
+              "description": "This topic covers changing the last commit message, adding forgotten files with --amend and --no-edit, and changing the author with --reset-author. It explains that amending creates a new commit with a new hash, and therefore should not be done on commits already pushed to a shared branch without coordination.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "git reset: Soft, Mixed and Hard",
+              "learning_objective": "Analyse how soft, mixed and hard resets affect HEAD, the index and the working directory.",
+              "description": "This topic explains that --soft moves only the branch pointer, keeping changes staged; --mixed, the default, also resets the index, leaving changes unstaged; and --hard also overwrites the working directory, discarding changes. It covers resetting to HEAD~1 to undo commits, squashing commits with a soft reset, the risks of hard reset, and why reset rewrites history.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "git revert for Safe Undo on Shared History",
+              "learning_objective": "Use git revert to undo the effect of a commit by creating a new inverse commit.",
+              "description": "This topic covers reverting a single commit, reverting a range, reverting without immediately committing using --no-commit, reverting a merge commit with -m to choose the mainline parent, and resolving conflicts during a revert. It explains why revert is the preferred undo method on public branches because it preserves existing history.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing Between reset, revert and restore",
+              "learning_objective": "Evaluate which undo command fits a given scenario based on scope and whether history is shared.",
+              "description": "This topic compares restore, which affects files in the working tree or index; reset, which moves branch pointers and can rewrite local history; and revert, which adds new commits that undo earlier ones. It presents scenario questions such as undoing a pushed commit, discarding local experiments and splitting the last commit, and the reasoning interviewers expect.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cleaning Untracked Files with git clean",
+              "learning_objective": "Remove untracked files and directories safely using git clean.",
+              "description": "This topic covers previewing with git clean -n, deleting with -f, including directories with -d, removing ignored files with -x or only ignored files with -X, and interactive mode with -i. It stresses that cleaned files are not recoverable through Git and that a dry run should always come first.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recovering Lost Work with git reflog",
+              "learning_objective": "Use the reflog to find and restore commits and branches that appear to be lost.",
+              "description": "This topic explains the reflog as a local log of where HEAD and branch tips have pointed, viewing it with git reflog, recovering from an accidental hard reset, restoring a deleted branch by creating a branch at a reflog entry, and reflog expiry. It clarifies that the reflog is local only and is not shared with remotes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Branching in Git",
+          "subject_description": "This subject covers the branching model that makes Git distinctive, including creating, switching, renaming and deleting branches, the detached HEAD state, comparing branches and configuring upstream tracking.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why Git branches are lightweight, create, list, switch, rename and delete branches, recognise and safely leave a detached HEAD state, compare branches to understand divergence, and configure tracking relationships between local and remote branches, answering branching questions with clarity and accuracy.",
+          "subject_pathway_json": "This subject develops branching fluency. It covers branch concepts, creating and switching branches, renaming and deleting branches, the detached HEAD state, comparing branches, and upstream tracking configuration.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Branching Concepts and Why Branches Are Cheap",
+              "learning_objective": "Explain what a branch is in Git and why creating and switching branches is fast.",
+              "description": "This topic explains that a branch is simply a file containing a commit hash, so creating one is nearly instantaneous and uses minimal space. It covers how branches enable isolated feature work, experimentation and parallel development, and contrasts this with older systems where branches were full directory copies.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating, Switching and Listing Branches",
+              "learning_objective": "Create, switch between and list branches using modern and traditional commands.",
+              "description": "This topic covers git branch <name>, git switch, git switch -c, git checkout -b, creating a branch from a specific commit or tag, listing local branches, remote branches with -r and all branches with -a, viewing last commits with -v, and how uncommitted changes carry over or block switching.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Renaming and Deleting Branches",
+              "learning_objective": "Rename and delete local and remote branches safely.",
+              "description": "This topic covers git branch -m to rename, git branch -d to delete merged branches, git branch -D to force-delete unmerged branches, deleting a remote branch with git push origin --delete, listing merged and unmerged branches with --merged and --no-merged, and updating teammates after renaming a shared branch.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Detached HEAD State",
+              "learning_objective": "Explain what a detached HEAD is, when it occurs and how to keep or discard work made in it.",
+              "description": "This topic explains that a detached HEAD occurs when HEAD points directly to a commit rather than a branch, typically after checking out a commit hash, tag or remote branch. It covers why new commits can become unreachable, saving work by creating a branch, returning to a branch, and using detached HEAD intentionally for inspection.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Comparing Branches",
+              "learning_objective": "Compare branches to identify commits and changes unique to each.",
+              "description": "This topic covers git log main..feature to list commits on a feature branch that are not on main, git diff main...feature to view changes since the branches diverged, git merge-base to find the common ancestor, and git branch --contains to check whether a commit has been merged. It supports review and merge preparation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tracking Branches and Upstream Configuration",
+              "learning_objective": "Configure local branches to track remote branches and interpret ahead and behind status.",
+              "description": "This topic covers what an upstream branch is, setting it with git push -u or git branch --set-upstream-to, creating tracking branches automatically when switching to a remote branch name, viewing tracking information with git branch -vv, and interpreting ahead and behind counts reported by git status.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Merging and Conflict Resolution",
+          "subject_description": "This subject explains how Git integrates branches through fast-forward and three-way merges, the options that control merge behaviour, why conflicts occur, and how to resolve, tool-assist or abort them.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to distinguish fast-forward and three-way merges, choose merge options such as --no-ff, --squash and --ff-only, explain why conflicts arise, resolve conflicts by editing conflict markers, use merge tools, abort merges safely, and describe the main merge strategies and strategy options available in Git.",
+          "subject_pathway_json": "This subject covers integration of work. It includes fast-forward merges, three-way merges and merge commits, merge options, the causes of conflicts, manual conflict resolution, merge tools and aborting, and merge strategies.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Fast-Forward Merges",
+              "learning_objective": "Explain when Git performs a fast-forward merge and what happens to the branch pointer.",
+              "description": "This topic explains that a fast-forward merge occurs when the target branch has no new commits since the source branch was created, so Git simply moves the pointer forward without creating a merge commit. It covers the resulting linear history, the --ff-only option to refuse non-fast-forward merges, and when teams prefer or avoid fast-forwards.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Three-Way Merges and Merge Commits",
+              "learning_objective": "Explain how Git performs a three-way merge using the common ancestor and creates a merge commit.",
+              "description": "This topic explains that when both branches have new commits, Git compares the two branch tips with their merge base, combines non-overlapping changes automatically, and records a merge commit with two parents. It covers how merge commits preserve the context of when branches were integrated and how they appear in git log --graph.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Merge Options: --no-ff, --squash and --ff-only",
+              "learning_objective": "Apply merge options to control whether merge commits are created and how history looks.",
+              "description": "This topic covers --no-ff to always create a merge commit for feature visibility, --squash to combine all branch changes into one staged change without a merge commit, --ff-only to allow only fast-forwards, and editing merge commit messages. It discusses the history trade-offs each option creates for team workflows.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Why Merge Conflicts Occur",
+              "learning_objective": "Explain the situations that cause merge conflicts and how to minimise them.",
+              "description": "This topic explains that conflicts occur when both branches change the same lines, when one branch edits a file the other deletes, or when both add different files at the same path. It covers how git status reports unmerged paths and practices that reduce conflicts, such as frequent integration, small pull requests and consistent formatting.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resolving Conflicts Using Conflict Markers",
+              "learning_objective": "Resolve a merge conflict by editing conflict markers in the affected source file and completing the merge.",
+              "description": "This topic covers reading conflict markers separating the current branch's version, the incoming version and optionally the base version in diff3 or zdiff3 style. It explains editing the file to the correct combined code, removing markers, staging the resolved file, completing the merge with git commit, and choosing a whole side with git checkout --ours or --theirs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Merge Tools and Aborting Merges",
+              "learning_objective": "Use graphical merge tools and abort a merge safely when needed.",
+              "description": "This topic covers configuring and launching git mergetool with tools such as VS Code, KDiff3 or Meld, IDE conflict resolution views, viewing conflicting versions with git diff, and stopping an in-progress merge with git merge --abort to return to the pre-merge state. It also covers git merge --continue.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Merge Strategies and Strategy Options",
+              "learning_objective": "Describe Git's merge strategies and when strategy options are useful.",
+              "description": "This topic covers the default ort strategy that replaced recursive, the resolve strategy, octopus merges for more than two branches, and the ours strategy that discards the other branch's changes. It distinguishes the ours strategy from the -X ours and -X theirs strategy options, which only prefer one side for conflicting hunks.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Rebasing and Rewriting History",
+          "subject_description": "This subject covers rebasing and related history-rewriting techniques, including interactive rebase, conflict handling during rebase, the golden rule, cherry-picking, fixup workflows and advanced rebase --onto usage.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain how rebase replays commits, compare merging and rebasing with their trade-offs, clean up commits with interactive rebase, resolve conflicts mid-rebase, apply the golden rule of never rebasing shared history, cherry-pick specific commits, use fixup and autosquash workflows, and move branches with rebase --onto.",
+          "subject_pathway_json": "This subject develops history-management skills. It covers how rebase works, merge versus rebase, interactive rebase operations, conflict handling during rebase, the golden rule, cherry-picking, autosquash, and rebase --onto.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "How git rebase Works",
+              "learning_objective": "Explain how rebase replays commits onto a new base and why it produces new commit hashes.",
+              "description": "This topic explains that rebase finds the common ancestor, temporarily removes the branch's commits, moves the branch to the new base, and reapplies each commit as a new commit with a new hash. It covers the resulting linear history, git rebase main from a feature branch, and how rebase changes the apparent order of development.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Merge Versus Rebase: Trade-offs",
+              "learning_objective": "Evaluate when to merge and when to rebase based on history clarity, safety and team conventions.",
+              "description": "This topic compares merge, which preserves true history and is safe for shared branches but can create noisy graphs, with rebase, which produces clean linear history but rewrites commits. It covers team conventions, impact on debugging with bisect, preserving context, and the frequently asked interview question on which approach to choose and why.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interactive Rebase: Pick, Squash, Fixup, Reword, Edit and Drop",
+              "learning_objective": "Use interactive rebase to reorder, combine, edit, reword and remove commits before sharing them.",
+              "description": "This topic covers git rebase -i HEAD~n and the todo list commands pick, reword, edit, squash, fixup, drop and exec. It explains reordering lines to reorder commits, splitting a commit using edit with reset and new commits, and cleaning up a feature branch before opening a pull request.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resolving Conflicts During a Rebase",
+              "learning_objective": "Resolve conflicts that arise while replaying commits and control the rebase process.",
+              "description": "This topic covers how conflicts can occur at each replayed commit, resolving files and staging them, continuing with git rebase --continue, skipping a commit with --skip, and abandoning the operation with --abort. It explains that ours and theirs are reversed during a rebase compared with a merge, a common source of confusion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Golden Rule of Rebasing",
+              "learning_objective": "Evaluate why commits already pushed to shared branches should not be rebased.",
+              "description": "This topic explains that rebasing published commits creates new hashes, causing collaborators' histories to diverge, duplicate commits and force-push conflicts. It covers when rebasing is safe, such as on private local branches, how teams coordinate when rewriting is unavoidable, and how to recover when others have rebased a shared branch.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cherry-Picking Commits",
+              "learning_objective": "Apply specific commits from one branch onto another using git cherry-pick.",
+              "description": "This topic covers cherry-picking a single commit or a range, using -x to record the original commit reference, --no-commit to stage without committing, resolving cherry-pick conflicts, and aborting or continuing. It explains common uses such as backporting hotfixes to release branches and the risk of duplicate changes when branches are later merged.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Fixup Commits and Autosquash",
+              "learning_objective": "Use fixup commits with autosquash to keep feature branch history tidy with minimal manual effort.",
+              "description": "This topic covers creating targeted fixes with git commit --fixup=<commit> or --squash=<commit>, then automatically placing and combining them with git rebase -i --autosquash. It also covers enabling rebase.autoSquash in configuration and how this workflow supports responding to code review comments cleanly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Moving Branches with git rebase --onto",
+              "learning_objective": "Use rebase --onto to transplant a range of commits onto a different base.",
+              "description": "This topic covers the three-argument form git rebase --onto <newbase> <upstream> <branch>, moving a feature branch that was mistakenly based on another feature branch, removing a range of commits from a branch, and verifying the result with git log --graph before pushing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Stashing and Working Tree Management",
+          "subject_description": "This subject covers temporarily shelving unfinished work with git stash and working on multiple branches at once with git worktree, both common in real-world interruption scenarios.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to save unfinished changes with git stash, list, apply, pop and drop stashes, include untracked files or stash only selected changes, convert a stash into a branch, and use git worktree to check out multiple branches simultaneously, choosing the right approach when urgent work interrupts in-progress changes.",
+          "subject_pathway_json": "This subject covers handling interruptions. It includes saving work with stash, managing multiple stashes, stashing untracked and partial changes, creating branches from stashes, and using multiple working trees.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Saving Work with git stash",
+              "learning_objective": "Use git stash to temporarily save uncommitted changes and return to a clean working directory.",
+              "description": "This topic covers git stash and git stash push with a descriptive message, what is saved by default, namely staged and unstaged changes to tracked files, and common scenarios such as switching branches to fix an urgent bug. It explains that stashes are stored locally as special commits and are not pushed to remotes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Listing, Applying, Popping and Dropping Stashes",
+              "learning_objective": "Manage multiple stashes by listing, inspecting, applying, popping and dropping them.",
+              "description": "This topic covers git stash list, inspecting a stash with git stash show -p stash@{n}, git stash apply to reapply while keeping the stash, git stash pop to reapply and remove it, git stash drop, git stash clear, and handling conflicts that occur when a stash is applied to changed code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stashing Untracked and Partial Changes",
+              "learning_objective": "Stash untracked files or only selected changes using stash options.",
+              "description": "This topic covers git stash -u to include untracked files, -a to include ignored files, --keep-index to stash only unstaged changes, git stash push -- <path> to stash specific files, and -p for interactive hunk selection. It explains when each option prevents accidental loss or mixing of unrelated work.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating a Branch from a Stash",
+              "learning_objective": "Convert stashed work into a new branch to avoid conflicts and preserve context.",
+              "description": "This topic covers git stash branch <name> stash@{n}, which creates a branch at the commit where the stash was made, applies the stash and drops it on success. It explains why this avoids conflicts when the original branch has moved on and when to commit work to a branch rather than keep a long-lived stash.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multiple Working Trees with git worktree",
+              "learning_objective": "Use git worktree to check out several branches simultaneously in separate directories.",
+              "description": "This topic covers git worktree add, list, remove and prune, how linked worktrees share one repository's object database, the restriction that one branch cannot be checked out in two worktrees at once, and when worktrees are preferable to stashing, such as reviewing a pull request while a long build runs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Working with Remote Repositories",
+          "subject_description": "This subject covers synchronising work with remote repositories, including managing remotes, fetching, pulling, pushing, remote-tracking branches, diverged histories, force pushes and pruning stale references.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain remotes and the origin convention, add and manage remotes, distinguish fetch from pull, push branches and set upstreams, interpret remote-tracking branches, resolve diverged branches using merge or rebase pulls, use force-with-lease responsibly, and prune stale branches, confidently answering frequently asked remote-collaboration questions.",
+          "subject_pathway_json": "This subject covers synchronisation with shared repositories. It includes remote concepts, managing remotes, fetch versus pull, pushing and upstreams, remote-tracking branches, pulling with rebase and diverged branches, force pushing safely, and pruning.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding Remotes and origin",
+              "learning_objective": "Explain what a remote is and the conventions around origin and upstream.",
+              "description": "This topic explains a remote as a named reference to another copy of the repository, typically hosted on a server, origin as the default name created by clone, and upstream as the conventional name for the original repository when working from a fork. It covers how Git distributes history so every clone is a full backup.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Adding, Viewing and Removing Remotes",
+              "learning_objective": "Manage remotes using git remote commands.",
+              "description": "This topic covers git remote -v, git remote add, git remote rename, git remote remove, git remote set-url to switch between HTTPS and SSH or to point at a moved repository, and git remote show origin to inspect branch tracking and stale references. It also covers working with multiple remotes in one repository.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "git fetch Versus git pull",
+              "learning_objective": "Analyse the difference between fetch and pull and when each should be used.",
+              "description": "This topic explains that git fetch downloads new commits and updates remote-tracking branches without changing local branches, while git pull runs a fetch followed by a merge or rebase into the current branch. It covers reviewing incoming changes after fetching, fetching all remotes, and why many developers prefer fetch before integrating, a top fresher interview question.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pushing Branches and Setting Upstream",
+              "learning_objective": "Push local branches to a remote and configure upstream tracking.",
+              "description": "This topic covers git push origin <branch>, git push -u to set upstream on first push, pushing all branches, pushing to a differently named remote branch, the push.default and push.autoSetupRemote settings, and why pushes are rejected when the remote has commits the local branch lacks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Remote-Tracking Branches",
+              "learning_objective": "Interpret remote-tracking branches and how they reflect the last known state of the remote.",
+              "description": "This topic explains remote-tracking branches such as origin/main, stored in refs/remotes, which are read-only local references updated only by fetch, pull or push. It covers inspecting them, creating local branches from them, and why they may be out of date until the next fetch.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pulling with Rebase and Handling Diverged Branches",
+              "learning_objective": "Integrate remote changes into a diverged local branch using merge or rebase pulls.",
+              "description": "This topic covers git pull --rebase, configuring pull.rebase or pull.ff, the divergent branches warning in recent Git versions, choosing between merge and rebase for local unpublished commits, and resolving conflicts that appear during a pull. It explains how rebasing pulls avoid unnecessary merge commits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Force Pushing Safely with --force-with-lease",
+              "learning_objective": "Evaluate when force pushing is appropriate and use --force-with-lease to avoid overwriting others' work.",
+              "description": "This topic explains why rewritten history requires a force push, the danger of git push --force overwriting collaborators' commits, how --force-with-lease refuses the push if the remote changed unexpectedly, and team rules such as never force pushing to main. It covers safe use on personal feature branches after a rebase.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pruning Stale Remote Branches",
+              "learning_objective": "Remove references to remote branches that no longer exist.",
+              "description": "This topic covers git fetch --prune, git remote prune origin, enabling fetch.prune in configuration, identifying local branches whose upstream is gone using git branch -vv, and deleting merged local branches to keep a repository tidy after pull requests are merged.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Collaboration on Git Hosting Platforms",
+          "subject_description": "This subject covers collaborative development on GitHub, GitLab and Bitbucket, including forks, pull or merge requests, code review, merge methods, branch protection, code ownership and linking work items.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the fork-and-pull model, keep a fork synchronised with its upstream repository, open well-structured pull requests, participate constructively in code reviews, compare merge commit, squash and rebase merge methods, describe protected branches and CODEOWNERS, and link issues to commits and pull requests in professional team settings.",
+          "subject_pathway_json": "This subject covers team collaboration on hosting platforms. It includes forking, syncing forks, pull requests, code review, pull request merge methods, branch protection and code ownership, and linking issues with code changes.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Forking and the Fork-and-Pull Model",
+              "learning_objective": "Explain forking and how the fork-and-pull model enables contributions without direct write access.",
+              "description": "This topic explains that a fork is a server-side copy of a repository under a contributor's account, and that contributors push to their fork and open pull requests to the original repository. It compares forking with branching in a shared repository and explains why open-source projects use the fork-and-pull model.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Keeping a Fork in Sync with Upstream",
+              "learning_objective": "Synchronise a fork with the original repository using an upstream remote.",
+              "description": "This topic covers adding the original repository as an upstream remote, fetching upstream changes, merging or rebasing them into the local default branch, pushing the updated branch to the fork, and using platform sync buttons. It explains why outdated forks cause conflicts in pull requests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating Effective Pull Requests",
+              "learning_objective": "Create pull requests that are easy to review, test and merge.",
+              "description": "This topic covers creating pull or merge requests from a feature branch, writing clear titles and descriptions, linking issues, keeping changes small and focused, using draft pull requests, requesting reviewers, pull request templates, responding to CI results, and updating a pull request by pushing new commits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Code Review Practices",
+              "learning_objective": "Evaluate code review practices for giving and receiving feedback professionally.",
+              "description": "This topic covers what reviewers check, including correctness, readability, tests, security and consistency; writing constructive inline comments; approving or requesting changes; resolving conversations; responding to feedback without defensiveness; and review etiquette. Interviewers often ask freshers how they handle review comments they disagree with.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pull Request Merge Methods",
+              "learning_objective": "Analyse merge commit, squash and merge, and rebase and merge methods offered by hosting platforms.",
+              "description": "This topic compares creating a merge commit that preserves all branch commits, squash and merge that combines a pull request into one commit, and rebase and merge that replays commits linearly without a merge commit. It covers effects on history readability, revertability, bisecting and attribution, and how repositories restrict allowed methods.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Protected Branches, Required Reviews and CODEOWNERS",
+              "learning_objective": "Describe branch protection rules and code ownership mechanisms that safeguard important branches.",
+              "description": "This topic covers protected branch settings such as required pull request reviews, required status checks, preventing force pushes and deletions, requiring linear history and signed commits, and rulesets. It also explains CODEOWNERS files that automatically request reviews from owners of specific paths.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Linking Issues, Commits and Pull Requests",
+              "learning_objective": "Link issues to commits and pull requests so that work is traceable.",
+              "description": "This topic covers referencing issues with hash numbers, closing keywords such as fixes and closes, Jira keys in branch names and commit messages, the traceability this provides for audits and release notes, and how project boards track issues through to merged pull requests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Branching Strategies and Team Workflows",
+          "subject_description": "This subject covers the branching strategies teams use to organise development and releases, including feature branches, Git Flow, GitHub Flow, trunk-based development, release and hotfix management, and repository structure choices.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the feature branch workflow, Git Flow, GitHub Flow and trunk-based development with feature flags, manage release and hotfix branches, evaluate which workflow suits a team's release cadence and size, and analyse monorepo versus polyrepo trade-offs, giving well-reasoned answers to workflow design interview questions.",
+          "subject_pathway_json": "This subject covers how teams organise work in Git. It includes the feature branch workflow, Git Flow, GitHub Flow, trunk-based development, release and hotfix management, workflow selection, and monorepo versus polyrepo structures.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Feature Branch Workflow",
+              "learning_objective": "Explain the feature branch workflow and its benefits for isolated development and review.",
+              "description": "This topic explains developing each feature or bug fix on a dedicated branch created from the main branch, naming conventions such as feature/ and bugfix/ prefixes, opening a pull request for review, and deleting the branch after merging. It covers how this keeps the main branch stable and forms the basis of most other workflows.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Git Flow",
+              "learning_objective": "Describe the Git Flow model and its branch types.",
+              "description": "This topic explains the Git Flow model with long-lived main and develop branches, plus supporting feature, release and hotfix branches. It covers how releases are prepared and tagged, how hotfixes are merged back into both main and develop, the git-flow extension, and why the model suits scheduled releases but can be heavy for continuous delivery.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "GitHub Flow",
+              "learning_objective": "Describe the lightweight GitHub Flow model built around a single deployable main branch.",
+              "description": "This topic explains GitHub Flow: branching from main, committing, opening a pull request, discussing and reviewing, passing automated checks, deploying, and merging to main. It covers why the model suits web applications with continuous deployment and how it differs from Git Flow's multiple long-lived branches.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Trunk-Based Development and Feature Flags",
+              "learning_objective": "Explain trunk-based development and how feature flags allow incomplete work to be merged safely.",
+              "description": "This topic explains integrating small changes into the main trunk at least daily, very short-lived branches, reliance on strong automated testing and continuous integration, and using feature flags to hide unfinished features. It covers benefits such as fewer merge conflicts and faster feedback, and its relationship with DevOps practices.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Release and Hotfix Branch Management",
+              "learning_objective": "Apply release and hotfix branching to stabilise releases and patch production issues.",
+              "description": "This topic covers creating release branches for stabilisation, restricting them to bug fixes, tagging versions, maintaining several supported release lines, creating hotfix branches from a production tag, cherry-picking or merging fixes back to main, and ensuring a fix is not lost in future releases.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing a Workflow for a Team",
+              "learning_objective": "Evaluate which branching strategy best fits a team based on release cadence, size and tooling.",
+              "description": "This topic covers criteria including team size, deployment frequency, product type such as mobile apps versus web services, need to support multiple versions, test automation maturity and regulatory requirements. Learners practise justifying a recommended workflow in scenario-based interview questions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Monorepo Versus Polyrepo",
+              "learning_objective": "Analyse the trade-offs between keeping many projects in one repository and splitting them across many repositories.",
+              "description": "This topic compares monorepos, which simplify atomic cross-project changes, shared tooling and code reuse, with polyrepos, which offer independent versioning, simpler access control and smaller clones. It covers scaling challenges, tooling such as sparse checkout and build systems, and examples of organisations using each approach.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Tags, Releases and Versioning",
+          "subject_description": "This subject covers marking release points with tags, semantic versioning, structured commit conventions for changelogs, publishing releases on hosting platforms, and identifying builds with git describe.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to distinguish lightweight and annotated tags, create, list, push and delete tags, apply semantic versioning rules, use Conventional Commits to drive changelogs and version bumps, publish releases on GitHub or GitLab, and identify the version of a build using git describe in release-related interview discussions.",
+          "subject_pathway_json": "This subject covers release management with Git. It includes tag types, tag operations, semantic versioning, Conventional Commits and changelogs, publishing releases, and build identification with git describe.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Lightweight Versus Annotated Tags",
+              "learning_objective": "Distinguish lightweight and annotated tags and choose the right type for releases.",
+              "description": "This topic explains that a lightweight tag is a simple named pointer to a commit, while an annotated tag is a full object storing the tagger, date, message and optional signature. It covers why annotated tags are recommended for releases and how git describe treats each type by default.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating, Listing, Pushing and Deleting Tags",
+              "learning_objective": "Manage tags locally and on remote repositories.",
+              "description": "This topic covers git tag, git tag -a with -m, tagging an earlier commit, listing and filtering tags with patterns, viewing a tag with git show, pushing a single tag or all tags with --tags or --follow-tags, deleting local tags with -d, deleting remote tags, and checking out a tag in detached HEAD.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Semantic Versioning",
+              "learning_objective": "Explain semantic versioning rules and apply them when tagging releases.",
+              "description": "This topic explains the MAJOR.MINOR.PATCH format, incrementing MAJOR for incompatible API changes, MINOR for backward-compatible features and PATCH for backward-compatible bug fixes. It covers pre-release labels such as alpha and rc, build metadata, the special meaning of version 0.x, and the v prefix convention in tag names.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Conventional Commits and Changelog Generation",
+              "learning_objective": "Apply Conventional Commits so that changelogs and version bumps can be automated.",
+              "description": "This topic covers the Conventional Commits format with types such as feat, fix, docs, chore and refactor, optional scopes, breaking change markers, and how tools such as semantic-release and standard-version derive version numbers and changelogs from commit history. It connects commit discipline with release automation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Publishing Releases on Hosting Platforms",
+              "learning_objective": "Publish releases with notes and assets on GitHub or GitLab based on tags.",
+              "description": "This topic covers creating a release from a tag, writing or auto-generating release notes, attaching binaries or build artifacts, marking pre-releases, and creating releases from the GitHub CLI. It explains the difference between a Git tag and a platform release object built on top of it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Identifying Builds with git describe",
+              "learning_objective": "Use git describe to produce human-readable version identifiers for builds.",
+              "description": "This topic covers how git describe finds the nearest tag and outputs the tag name, the number of commits since it and an abbreviated hash, using --tags to include lightweight tags, --always as a fallback, --dirty to flag uncommitted changes, and embedding the output into build version strings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Advanced Git Features",
+          "subject_description": "This subject covers advanced features used in larger or more automated projects, including hooks, submodules, subtrees, large file storage, partial and sparse checkouts, attributes and recorded conflict resolution.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write simple client-side hooks, add and update submodules, explain subtrees as an alternative, manage large binary files with Git LFS, reduce clone size with shallow, partial and sparse checkouts, define attributes for line endings and diff behaviour, and use rerere to reuse conflict resolutions, demonstrating depth beyond everyday commands.",
+          "subject_pathway_json": "This subject extends the learner's toolkit. It covers Git hooks, submodules, subtrees, Git LFS, shallow, partial and sparse checkouts, .gitattributes, and rerere.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Git Hooks: Client-Side and Server-Side",
+              "learning_objective": "Write a simple client-side Git hook script to automate checks before commits or pushes.",
+              "description": "This topic covers the hooks directory, client-side hooks such as pre-commit, prepare-commit-msg, commit-msg and pre-push, server-side hooks such as pre-receive and post-receive, making hook scripts executable, exit codes that block operations, sharing hooks through core.hooksPath, bypassing with --no-verify, and example scripts that run linters or validate commit message formats.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Git Submodules",
+              "learning_objective": "Add, clone and update submodules to include external repositories at fixed commits.",
+              "description": "This topic covers git submodule add, the .gitmodules file, cloning with --recurse-submodules, git submodule update --init --recursive, updating a submodule to a newer commit, how the parent repository records a specific submodule commit, and common pitfalls such as detached HEAD inside submodules and forgetting to push submodule changes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Git Subtree",
+              "learning_objective": "Explain git subtree as an alternative to submodules for embedding other repositories.",
+              "description": "This topic explains merging another repository's history into a subdirectory with git subtree add, pulling updates, pushing changes back with git subtree push, the --squash option, and the trade-offs compared with submodules, including simpler cloning for users but more complex upstream contribution.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Git LFS for Large Files",
+              "learning_objective": "Use Git Large File Storage to manage large binary files without bloating the repository.",
+              "description": "This topic covers why large binaries inflate repository size, installing Git LFS, tracking file patterns with git lfs track, the pointer files stored in Git, how LFS objects are stored on the server, migrating existing files with git lfs migrate, and storage quotas on hosting platforms.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Shallow, Partial and Sparse Checkouts",
+              "learning_objective": "Reduce clone time and disk usage using shallow clones, partial clones and sparse checkout.",
+              "description": "This topic covers shallow clones with --depth and unshallowing later, partial clones with --filter=blob:none that fetch file contents on demand, and git sparse-checkout to populate only selected directories in large repositories or monorepos. It explains typical uses such as CI pipelines and limitations of each technique.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defining Attributes with .gitattributes",
+              "learning_objective": "Write .gitattributes rules to control line endings, diff behaviour, merge behaviour and LFS tracking per path.",
+              "description": "This topic covers .gitattributes pattern syntax, the text and eol attributes for line-ending normalisation, marking files as binary, custom diff drivers, merge=ours for specific files, linguist overrides on GitHub, export-ignore for archives, and how LFS tracking is recorded as filter attributes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Reusing Conflict Resolutions with rerere",
+              "learning_objective": "Use rerere to record and automatically reuse previous conflict resolutions.",
+              "description": "This topic explains rerere, meaning reuse recorded resolution, enabling it with rerere.enabled, how Git records the conflicted and resolved states, automatically applying stored resolutions when the same conflict reappears during repeated rebases or merges, and inspecting or forgetting recorded resolutions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Git in CI/CD and DevOps",
+          "subject_description": "This subject connects Git with continuous integration, continuous delivery and DevOps practices, covering pipeline triggers, workflow files, pre-commit automation, GitOps and branch-based environments.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain how Git events trigger CI/CD pipelines, write a basic GitHub Actions workflow that builds and tests code on pushes and pull requests, configure pre-commit automation with status checks, describe GitOps principles, and map branches and tags to deployment environments, answering DevOps-related Git questions with confidence.",
+          "subject_pathway_json": "This subject links Git to automation. It covers pipeline triggers, writing a GitHub Actions workflow, pre-commit tooling and required status checks, GitOps, and branch-based deployment environments.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "How Git Events Trigger CI/CD Pipelines",
+              "learning_objective": "Explain how pushes, pull requests and tags trigger automated pipelines on CI/CD platforms.",
+              "description": "This topic explains webhooks and native integrations that start pipelines on GitHub Actions, GitLab CI, Jenkins and Azure Pipelines, filtering triggers by branch, tag or path, pull request validation builds, and how commit status checks are reported back to pull requests. It covers why fast feedback on every commit improves quality.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing a Basic GitHub Actions Workflow",
+              "learning_objective": "Write a basic GitHub Actions workflow file that checks out code, builds it and runs tests.",
+              "description": "This topic covers the .github/workflows directory, YAML workflow structure with name, on, jobs, runs-on and steps, the actions/checkout action, setting up language runtimes, running build and test commands, triggering on push and pull_request, and using secrets securely. Learners write a minimal working workflow for a Java or Python project.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Pre-commit Automation and Required Status Checks",
+              "learning_objective": "Write a pre-commit configuration that runs formatters and linters before commits, and connect checks to branch protection.",
+              "description": "This topic covers the pre-commit framework and its .pre-commit-config.yaml file, adding hooks for formatting, linting and secret detection, installing hooks locally, running them in CI, and configuring required status checks so pull requests cannot be merged until checks pass.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "GitOps Principles",
+              "learning_objective": "Describe GitOps and how Git acts as the single source of truth for infrastructure and deployments.",
+              "description": "This topic explains GitOps principles: declarative configuration stored in Git, versioned and immutable desired state, automated pulling of changes by agents such as Argo CD and Flux, and continuous reconciliation. It covers benefits including auditability, easy rollback through Git history, and pull request-based change management for infrastructure.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Branch-Based Deployment Environments",
+              "learning_objective": "Explain how branches and tags map to development, staging and production environments.",
+              "description": "This topic covers mapping main or develop to automatic staging deployments, tags or release branches to production, preview environments for pull requests, environment protection rules and approvals, and rolling back deployments by redeploying an earlier tag or reverting commits.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Git Security and Best Practices",
+          "subject_description": "This subject covers professional habits and security practices for Git, including commit hygiene, secret prevention, removing sensitive data from history, signing commits, access control and repository health.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to produce atomic, well-described commits, prevent secrets from entering repositories, remove sensitive data from history using git filter-repo or BFG, sign and verify commits with GPG or SSH keys, explain repository permission models, and keep repositories healthy and performant, demonstrating professional maturity that interviewers value in fresh graduates.",
+          "subject_pathway_json": "This subject builds professional and secure Git habits. It covers commit hygiene, secret prevention, history cleanup of sensitive data, commit signing, access control, and repository health and maintenance.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Atomic Commits and Commit Hygiene",
+              "learning_objective": "Apply commit hygiene practices that keep history readable, reviewable and revertible.",
+              "description": "This topic covers atomic commits containing one logical change, committing often but pushing deliberately, never committing broken builds to shared branches, separating formatting changes from logic changes, avoiding committing generated files, and reviewing staged changes before every commit. It explains how good hygiene supports review, bisecting and reverting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preventing Secrets in Repositories",
+              "learning_objective": "Apply practices and tools that stop passwords, keys and tokens from being committed.",
+              "description": "This topic covers why secrets in Git history are dangerous even after deletion, using environment variables and secret managers, ignoring configuration files with credentials, secret-scanning tools such as gitleaks and GitHub secret scanning with push protection, and the immediate response of rotating any credential that was exposed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Removing Sensitive Data from History",
+              "learning_objective": "Remove accidentally committed secrets or large files from the entire repository history.",
+              "description": "This topic covers rewriting history with git filter-repo or the BFG Repo-Cleaner, the deprecated git filter-branch, force pushing rewritten history, coordinating with collaborators to re-clone, contacting the hosting platform to purge cached views, and why credential rotation remains essential because copies may already exist.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Signing and Verifying Commits and Tags",
+              "learning_objective": "Sign commits and tags with GPG or SSH keys and verify signatures.",
+              "description": "This topic covers why signing proves authorship since author names are easily forged, generating a GPG key or using an SSH key for signing, configuring user.signingkey and commit.gpgsign, signing with -S, verifying with git log --show-signature and git verify-tag, and the verified badge on hosting platforms.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Repository Access Control and Permissions",
+              "learning_objective": "Explain repository permission models and the principle of least privilege on hosting platforms.",
+              "description": "This topic covers repository roles such as read, triage, write, maintain and admin, organisation teams, deploy keys, fine-grained personal access tokens, two-factor authentication, audit logs, and applying least privilege when granting access to contributors, bots and CI systems.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Keeping Repositories Healthy and Performant",
+              "learning_objective": "Explain practices that keep repositories small, fast and maintainable over time.",
+              "description": "This topic covers avoiding committing large binaries and dependencies, using LFS where appropriate, deleting merged branches, running git maintenance and git gc, monitoring repository size, using shallow clones in CI, and keeping a clear README, contribution guide and consistent structure.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Troubleshooting and Scenario-Based Interview Questions",
+          "subject_description": "This subject brings together all previous knowledge through realistic problem scenarios, error diagnosis and communication practice that mirror the practical and behavioural Git questions asked in fresher interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to recover from commits on the wrong branch, restore deleted branches and lost commits, fix bad pushes to shared branches safely, resolve rejected pushes and diverged histories, diagnose common Git error messages, explain Git concepts clearly under interview conditions, and answer behavioural questions about collaboration, mistakes and conflicts in version-controlled teams.",
+          "subject_pathway_json": "This subject consolidates the pathway through applied practice. It covers common recovery scenarios, fixing bad pushes, rejected pushes and diverged branches, error message diagnosis, clear technical explanation, and behavioural questions on collaboration.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Recovering from a Commit on the Wrong Branch",
+              "learning_objective": "Apply the correct sequence of Git commands to move commits made on the wrong branch to the intended branch.",
+              "description": "This topic covers scenarios such as committing to main instead of a feature branch, creating a new branch at the current commit and resetting main, cherry-picking commits onto an existing branch, handling the case where the commits were already pushed, and verifying results with git log --graph. Learners practise explaining each step aloud.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recovering Deleted Branches and Lost Commits",
+              "learning_objective": "Restore deleted branches and commits lost through resets or rebases.",
+              "description": "This topic covers finding lost commit hashes through git reflog or the output of the delete command, recreating branches at those commits, using git fsck --lost-found for dangling commits, recovering from an accidental hard reset or a bad rebase using ORIG_HEAD, and understanding the time limits imposed by reflog expiry and garbage collection.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Fixing a Bad Push to a Shared Branch",
+              "learning_objective": "Evaluate the safest way to undo a faulty commit that has already been pushed to a shared branch.",
+              "description": "This topic compares reverting the commit, which is safe for collaborators, with resetting and force pushing, which rewrites shared history. It covers reverting merge commits, communicating with the team, handling pushed secrets, and when an administrator-approved force push may be justified, framing a classic scenario interview question.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resolving Rejected Pushes and Diverged Branches",
+              "learning_objective": "Analyse why a push is rejected and choose the correct way to reconcile local and remote histories.",
+              "description": "This topic covers the non-fast-forward rejection message, fetching and inspecting remote changes, choosing between merging and rebasing local commits, resolving conflicts, handling the divergent branches warning, rejections from protected branch rules, and why force pushing is not the default solution.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Diagnosing Common Git Error Messages",
+              "learning_objective": "Analyse common Git error messages and identify their causes and fixes.",
+              "description": "This topic covers errors such as not a git repository, pathspec did not match, refusing to merge unrelated histories, your local changes would be overwritten, permission denied (publickey), authentication failed, detached HEAD warnings, fatal: no upstream branch, and index.lock file exists. Learners practise identifying the cause and the safe corrective command for each.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Git Concepts Clearly in Interviews",
+              "learning_objective": "Create concise, structured explanations of Git concepts and workflows suitable for interview answers.",
+              "description": "This topic covers structuring answers with a definition, how it works, an example and a trade-off; explaining commonly asked comparisons such as merge versus rebase, fetch versus pull and reset versus revert; sketching commit graphs on a whiteboard; and describing one's own Git workflow from academic or internship projects confidently.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions on Collaboration and Version Control",
+              "learning_objective": "Evaluate personal experiences to answer behavioural questions about teamwork, mistakes and conflicts involving version control.",
+              "description": "This topic covers using the STAR method to answer questions such as describing a time you broke a build, handled a difficult merge conflict, disagreed with a code reviewer, or recovered lost work. It emphasises ownership, communication, learning from mistakes and following team conventions, qualities interviewers assess in fresh graduates.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Git & Version Control",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Git & Version Control"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

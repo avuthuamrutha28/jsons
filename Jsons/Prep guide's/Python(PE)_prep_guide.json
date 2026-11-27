@@ -1,0 +1,1926 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Python - Prompt Engineer Prep Guide for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for Prompt Engineer interviews in the Information Technology industry. It progresses from Python programming and text processing, through machine learning, NLP and large language model fundamentals, to core and advanced prompt engineering, LLM API integration, structured outputs and tool use, retrieval-augmented generation, frameworks and agents, evaluation, security and responsible AI, production operations, and finally interview readiness. Content is drawn from widely used books, popular courses, provider documentation, research papers, articles and university resources.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to write correct and idiomatic Python code to build, call and evaluate language model applications. They will be able to explain how large language models work, including transformers, tokenisation, training stages, context windows and sampling parameters, and recognise their limitations. They will design clear, effective prompts using zero-shot, few-shot, role, chain-of-thought and advanced reasoning patterns, and produce reliable structured outputs with function calling. They will build retrieval-augmented generation pipelines and simple agents, evaluate prompts systematically, apply security, privacy and responsible AI practices, and explain how LLM features are deployed and monitored in production. Finally, they will perform confidently in live prompt design, Python coding, system design and behavioural interview rounds for Prompt Engineer roles.",
+      "proficiency_pathway_pathway_json": "This pathway contains 14 subjects sequenced in the order in which they should be learned, so that each subject builds on the knowledge of the previous ones. The subjects are: 1. Python Programming Fundamentals for Prompt Engineering; 2. Python for Text and Data Processing; 3. Machine Learning and NLP Foundations; 4. Large Language Model Fundamentals; 5. Core Prompt Engineering Techniques; 6. Advanced Prompting and Reasoning Patterns; 7. Working with LLM APIs in Python; 8. Structured Outputs, Function Calling and Tool Use; 9. Embeddings, Vector Search and Retrieval-Augmented Generation; 10. LLM Application Frameworks and AI Agents; 11. Prompt Evaluation and Testing; 12. Prompt Security, Safety and Responsible AI; 13. Prompt Optimisation and Production LLM Operations; 14. Interview Readiness for Prompt Engineer Roles. Together these subjects cover the complete set of programming, conceptual, practical, safety and interview competencies a fresh graduate needs to qualify for a Prompt Engineer role.",
+      "no_of_subjects": "14",
+      "subjects": [
+        {
+          "subject_name": "Python Programming Fundamentals for Prompt Engineering",
+          "subject_description": "This subject builds the core Python programming foundation that interviewers expect from a Prompt Engineer, covering the language features used daily to script prompts, call model APIs and process model outputs.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write clean, readable and correct Python programs using core data types, control flow, functions, data structures, classes and exception handling. They will answer common fresher-level Python interview questions confidently, predict the output of short code snippets, and explain why Python is the dominant language for building, testing and automating prompts and LLM-powered applications.",
+          "subject_pathway_json": "The Python Programming Fundamentals for Prompt Engineering subject is sequenced so that each topic builds on the previous one. It covers 8 topics in the following order: 1. Python Environment Setup and Tooling; 2. Core Data Types, Variables and Operators; 3. Control Flow and Comprehensions; 4. Functions, Arguments and Lambda Expressions; 5. Core Data Structures: Lists, Tuples, Dictionaries and Sets; 6. Object-Oriented Programming Basics; 7. Exception Handling and Debugging; 8. Modules, Packages and Type Hints. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Python Environment Setup and Tooling",
+              "learning_objective": "Explain how to set up an isolated, reproducible Python environment for LLM projects and manage secrets safely.",
+              "description": "This topic covers installing Python, choosing a version, and creating virtual environments with venv or conda. It explains package management with pip and requirements.txt, the role of pyproject.toml, and working in Jupyter notebooks versus scripts in VS Code. It also covers storing API keys in environment variables or .env files with python-dotenv, never hard-coding credentials, and adding secrets files to .gitignore. Interview questions on why virtual environments matter and how dependency conflicts arise are discussed.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Data Types, Variables and Operators",
+              "learning_objective": "Use Python's built-in data types and operators correctly and predict the result of expressions involving them.",
+              "description": "This topic covers integers, floats, strings, booleans and None, dynamic typing, and variable assignment as name binding. It explains arithmetic, comparison, logical, membership and identity operators, including the difference between == and is. It covers mutability versus immutability, truthy and falsy values, integer division, and type conversion functions. Learners practise predicting outputs of short snippets, a frequent fresher interview format, and understand common pitfalls such as floating-point precision.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Control Flow and Comprehensions",
+              "learning_objective": "Write conditional logic, loops and comprehensions to process collections of prompts and responses.",
+              "description": "This topic covers if, elif and else statements, for and while loops, range, enumerate and zip, and the break, continue and pass keywords. It explains the loop else clause, list, dictionary and set comprehensions, and generator expressions for memory-efficient iteration. Learners write code that loops over batches of prompts, filters responses and builds lookup tables, and compare comprehensions with equivalent loops for readability. Interview-style output prediction questions on nested loops are included.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Functions, Arguments and Lambda Expressions",
+              "learning_objective": "Define reusable functions with positional, keyword, default and variable arguments, and use lambda expressions appropriately.",
+              "description": "This topic covers defining functions, return values, docstrings, positional and keyword arguments, default values, and *args and **kwargs. It explains the mutable default argument pitfall, variable scope and the LEGB rule, first-class functions, closures, and simple decorators. Lambda expressions are covered with sorted, map and filter. Learners write helper functions such as build_prompt and call_model wrappers, which mirror real prompt engineering code and common interview exercises.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Data Structures: Lists, Tuples, Dictionaries and Sets",
+              "learning_objective": "Select and manipulate the appropriate built-in data structure for storing prompts, messages and metadata.",
+              "description": "This topic covers lists, tuples, dictionaries and sets, their methods, slicing, unpacking and time complexity of common operations. It explains why chat messages are usually represented as a list of dictionaries with role and content keys. It covers nested structures, copying versus aliasing, shallow and deep copy, sorting with keys, and collections such as Counter, defaultdict and deque. Interview questions comparing lists and tuples, and dictionary lookup efficiency, are practised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Object-Oriented Programming Basics",
+              "learning_objective": "Design simple classes to encapsulate prompt templates, model clients and conversation state.",
+              "description": "This topic covers classes, objects, the __init__ method, instance and class attributes, and methods. It explains encapsulation, inheritance, method overriding, polymorphism and the use of super. It introduces dunder methods such as __str__ and __repr__, the @property decorator, and dataclasses for lightweight data containers. Learners build a PromptTemplate class and a Conversation class, and answer interview questions on the four pillars of object-oriented programming with short code illustrations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Exception Handling and Debugging",
+              "learning_objective": "Handle runtime errors gracefully and debug Python programs that interact with external services.",
+              "description": "This topic covers try, except, else and finally blocks, catching specific exceptions, raising exceptions, and defining custom exception classes. It explains the exception hierarchy, why bare except clauses are an anti-pattern, and how to use context managers with the with statement. Debugging techniques include reading tracebacks, print and logging statements, and the pdb debugger. Learners write robust code that handles network failures, timeouts and invalid JSON returned by language models.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Modules, Packages and Type Hints",
+              "learning_objective": "Organise code into modules and packages and use type hints to make prompt engineering code clearer and safer.",
+              "description": "This topic covers importing modules, creating packages with __init__.py, the if __name__ == '__main__' idiom, and relative versus absolute imports. It introduces the standard library modules most used by Prompt Engineers, including os, json, re, pathlib, datetime and logging. It explains type hints for variables and functions, Optional, List, Dict, Literal and TypedDict, and static checking with mypy. Learners annotate a small prompt utility module with appropriate type hints.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Python for Text and Data Processing",
+          "subject_description": "This subject teaches the Python skills used to prepare inputs for language models and to clean, parse and analyse their outputs, including strings, regular expressions, JSON, files, pandas, HTTP and asynchronous programming.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to manipulate and format text, extract information with regular expressions, read and write JSON, CSV and document files, analyse prompt and response datasets with pandas, and call web APIs using HTTP libraries. They will also understand asynchronous programming for concurrent requests and text encoding issues, enabling them to answer practical data-handling interview questions for Prompt Engineer roles.",
+          "subject_pathway_json": "The Python for Text and Data Processing subject is sequenced so that each topic builds on the previous one. It covers 8 topics in the following order: 1. String Manipulation and Formatting; 2. Regular Expressions for Text Extraction; 3. Working with JSON and Serialization; 4. File Handling: Text, CSV and Document Ingestion; 5. Data Analysis with pandas for Prompt Datasets; 6. HTTP Requests and Consuming REST APIs; 7. Asynchronous Programming with asyncio; 8. Unicode, Encoding and Text Normalisation. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "String Manipulation and Formatting",
+              "learning_objective": "Build, clean and format prompt text dynamically using Python string methods and formatting techniques.",
+              "description": "This topic covers string indexing and slicing, common methods such as split, join, strip, replace, lower and startswith, and string immutability. It compares f-strings, str.format, percent formatting and string.Template for constructing prompts with variables. It covers multi-line strings, escaping braces inside f-strings, and textwrap.dedent for neatly indented prompts. Learners write functions that safely insert user input into prompt templates and normalise whitespace in model responses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Regular Expressions for Text Extraction",
+              "learning_objective": "Write regular expressions to validate inputs and extract structured information from model outputs.",
+              "description": "This topic covers the re module, including search, match, fullmatch, findall, finditer, sub and compile. It explains character classes, quantifiers, anchors, groups, named groups, alternation, and greedy versus non-greedy matching. Learners extract code blocks, JSON fragments, email addresses, dates and numbered list items from LLM responses, and clean unwanted markdown. Common interview questions on writing patterns and on when regular expressions are the wrong tool are also covered.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with JSON and Serialization",
+              "learning_objective": "Serialise and deserialise JSON data reliably when sending requests to and parsing responses from language models.",
+              "description": "This topic covers the json module, including dumps, loads, dump and load, the mapping between JSON and Python types, indentation, ensure_ascii and handling of non-serialisable objects. It explains JSON Lines format for datasets and logs, and the common errors raised by malformed JSON such as JSONDecodeError. Learners write code that parses model output into dictionaries, safely accesses nested keys with get, and writes evaluation results to JSONL files.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "File Handling: Text, CSV and Document Ingestion",
+              "learning_objective": "Read and write text, CSV and common document formats to supply context and data to language models.",
+              "description": "This topic covers opening files with context managers, file modes, encodings, and pathlib for path handling. It explains reading and writing CSV files with the csv module, reading large files line by line, and extracting text from PDF and DOCX documents using libraries such as pypdf and python-docx. Learners build a small script that loads a folder of documents, cleans the extracted text and prepares it for summarisation or retrieval prompts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Analysis with pandas for Prompt Datasets",
+              "learning_objective": "Use pandas to load, filter, transform and summarise datasets of prompts, responses and evaluation scores.",
+              "description": "This topic covers pandas Series and DataFrame, reading CSV, Excel and JSON files, selecting columns, filtering rows, and using loc and iloc. It explains apply, groupby, aggregations, merging, handling missing values, and exporting results. Learners analyse an evaluation dataset to compare prompt versions by accuracy, response length and token cost, and apply a function that calls a model to each row. Interview questions on vectorisation versus row-wise loops are included.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "HTTP Requests and Consuming REST APIs",
+              "learning_objective": "Call REST APIs from Python using HTTP libraries and interpret status codes, headers and JSON payloads.",
+              "description": "This topic covers REST principles, HTTP methods, status codes, headers and authentication with bearer tokens. It explains making GET and POST requests with the requests and httpx libraries, sending JSON bodies, setting timeouts, and inspecting responses. Learners call a language model endpoint directly over HTTP without an SDK, which demonstrates what SDKs do internally. Status codes such as 400, 401, 429 and 500 are mapped to their typical causes in LLM APIs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Asynchronous Programming with asyncio",
+              "learning_objective": "Explain asynchronous programming and use asyncio to send multiple model requests concurrently.",
+              "description": "This topic covers the difference between concurrency and parallelism, the Global Interpreter Lock, and when to choose threading, multiprocessing or asyncio. It explains async and await syntax, coroutines, the event loop, asyncio.gather, semaphores for limiting concurrency, and asynchronous HTTP clients. Learners rewrite a sequential loop of model calls as concurrent requests and measure the speed improvement, while respecting provider rate limits. Typical interview questions on I/O-bound versus CPU-bound work are discussed.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Unicode, Encoding and Text Normalisation",
+              "learning_objective": "Handle Unicode text, encodings and normalisation correctly when processing multilingual prompts and outputs.",
+              "description": "This topic covers the difference between str and bytes, UTF-8 encoding and decoding, and errors such as UnicodeDecodeError. It explains Unicode normalisation forms using unicodedata, case folding, removing control characters, and handling emojis and Indic scripts. Learners predict the output of len on strings with combining characters and write a normalisation function applied before tokenisation or comparison. The relevance of consistent encoding to token counts and evaluation matching is explained.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Machine Learning and NLP Foundations",
+          "subject_description": "This subject provides the essential machine learning and natural language processing background a Prompt Engineer needs to understand how language models learn and how their performance is measured.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the relationships between artificial intelligence, machine learning and deep learning, describe the main learning paradigms and how neural networks are trained, and apply classic NLP preprocessing techniques. They will understand vector representations of words and use standard evaluation metrics, allowing them to answer foundational conceptual interview questions and to reason about why language models behave as they do.",
+          "subject_pathway_json": "The Machine Learning and NLP Foundations subject is sequenced so that each topic builds on the previous one. It covers 7 topics in the following order: 1. The AI, Machine Learning and Deep Learning Landscape; 2. Learning Paradigms: Supervised, Unsupervised and Reinforcement Learning; 3. Neural Network Fundamentals; 4. Classic NLP Preprocessing Techniques; 5. Word Embeddings and Vector Representations; 6. Model Evaluation Metrics; 7. Generalisation, Overfitting and Data Quality. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The AI, Machine Learning and Deep Learning Landscape",
+              "learning_objective": "Distinguish between artificial intelligence, machine learning, deep learning and generative AI using accurate terminology.",
+              "description": "This topic covers definitions of artificial intelligence, machine learning, deep learning and generative AI, and how they relate to each other. It explains discriminative versus generative models, narrow versus general AI, and the major application areas such as computer vision, speech and natural language processing. It also introduces where large language models fit in this landscape and the vocabulary interviewers expect freshers to use precisely, such as model, training, inference and parameters.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Learning Paradigms: Supervised, Unsupervised and Reinforcement Learning",
+              "learning_objective": "Explain the main machine learning paradigms and identify which paradigm applies to a given problem.",
+              "description": "This topic covers supervised learning for classification and regression, unsupervised learning for clustering and dimensionality reduction, self-supervised learning used to pretrain language models, and reinforcement learning with agents, rewards and policies. It explains labelled versus unlabelled data and how each paradigm contributes to modern LLM development, including next-token prediction and reinforcement learning from human feedback. Learners classify example business problems by paradigm, a common interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Neural Network Fundamentals",
+              "learning_objective": "Describe how neural networks are structured and trained using forward propagation, loss functions and backpropagation.",
+              "description": "This topic covers neurons, weights, biases, layers and activation functions such as ReLU, sigmoid and softmax. It explains forward propagation, loss functions such as cross-entropy, gradient descent, backpropagation, learning rate, epochs and batches. It introduces the concept of parameters as learned weights and why large models have billions of them. Learners explain in plain language how a network learns from errors, which is frequently asked in fresher interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Classic NLP Preprocessing Techniques",
+              "learning_objective": "Apply classic NLP preprocessing steps in Python using libraries such as NLTK and spaCy.",
+              "description": "This topic covers text cleaning, sentence and word tokenisation, stop-word removal, stemming versus lemmatisation, part-of-speech tagging and named entity recognition. Learners run these steps with NLTK and spaCy and compare their outputs. It explains bag-of-words and TF-IDF representations, and which preprocessing steps remain useful in the LLM era, for example cleaning documents before retrieval, versus steps that modern subword tokenisers make unnecessary.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Word Embeddings and Vector Representations",
+              "learning_objective": "Explain how words and texts are represented as vectors and why semantic similarity can be measured geometrically.",
+              "description": "This topic covers one-hot encoding and its limitations, distributed representations, Word2Vec, GloVe and FastText, and the idea that similar meanings produce nearby vectors. It explains cosine similarity, vector arithmetic analogies, and the move from static word embeddings to contextual embeddings produced by transformer models. This foundation prepares learners for embeddings-based retrieval and semantic search topics later in the pathway.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Model Evaluation Metrics",
+              "learning_objective": "Apply standard evaluation metrics to judge the quality of classification and generation tasks.",
+              "description": "This topic covers the confusion matrix, accuracy, precision, recall, F1 score and when accuracy is misleading with imbalanced data. It introduces perplexity for language models and overlap metrics such as BLEU and ROUGE for generated text, with their limitations. Learners calculate metrics by hand for small examples and decide which metric best suits tasks like spam detection or summarisation, mirroring typical interview reasoning questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Generalisation, Overfitting and Data Quality",
+              "learning_objective": "Analyse the causes of overfitting and underfitting and the role of data quality in model performance.",
+              "description": "This topic covers training, validation and test splits, overfitting and underfitting, the bias-variance trade-off, regularisation, and data leakage. It explains how data quality, representativeness and labelling errors affect models, and how benchmark contamination can inflate reported LLM scores. Learners relate these ideas to prompt engineering, such as overfitting a prompt to a few test examples, and why held-out evaluation sets are necessary.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Large Language Model Fundamentals",
+          "subject_description": "This subject explains how large language models work, from the transformer architecture and tokenisation to training stages, context windows, decoding parameters and known limitations.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the transformer architecture and self-attention, describe tokenisation and count tokens, outline pretraining, instruction tuning and alignment, and analyse how context windows and sampling parameters affect outputs. They will evaluate model limitations such as hallucination and compare open and proprietary models, giving them the conceptual depth interviewers expect when assessing a fresher's understanding of the systems they will prompt.",
+          "subject_pathway_json": "The Large Language Model Fundamentals subject is sequenced so that each topic builds on the previous one. It covers 8 topics in the following order: 1. Evolution of Language Models; 2. Transformer Architecture and Self-Attention; 3. Tokenisation and Token Counting; 4. Pretraining, Instruction Tuning and Alignment; 5. Context Windows and Model Memory; 6. Decoding Strategies and Sampling Parameters; 7. Hallucinations and Model Limitations; 8. The LLM Landscape and Model Selection. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Evolution of Language Models",
+              "learning_objective": "Recall the key milestones in language modelling from statistical models to modern large language models.",
+              "description": "This topic covers n-gram language models, recurrent neural networks, LSTMs and their limitations with long sequences, the 2017 Attention Is All You Need paper, and the rise of BERT and GPT-style models. It explains encoder-only, decoder-only and encoder-decoder families, scaling laws, emergent abilities, and the shift from task-specific models to general-purpose instruction-following assistants. Learners summarise this history concisely, a common opening interview question.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Transformer Architecture and Self-Attention",
+              "learning_objective": "Explain how the transformer architecture uses self-attention to model relationships between tokens.",
+              "description": "This topic covers token embeddings, positional encodings, queries, keys and values, scaled dot-product attention, multi-head attention, feed-forward layers, residual connections and layer normalisation. It explains causal masking in decoder-only models and why attention cost grows with sequence length. Learners describe in plain language how a model attends to earlier words when predicting the next token, and why instruction placement within a prompt can influence results.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tokenisation and Token Counting",
+              "learning_objective": "Apply tokenisation concepts to count tokens and estimate how prompt text is split by a model's tokeniser.",
+              "description": "This topic covers why models operate on tokens rather than words, subword algorithms such as byte-pair encoding, WordPiece and SentencePiece, and vocabulary size. It explains how tokenisation affects cost, context limits, arithmetic, spelling tasks and non-English languages. Learners count tokens in Python using libraries such as tiktoken or a Hugging Face tokenizer, inspect token boundaries, and compare token counts for English and Indic-language prompts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Pretraining, Instruction Tuning and Alignment",
+              "learning_objective": "Describe the stages through which a base model becomes a helpful instruction-following assistant.",
+              "description": "This topic covers self-supervised pretraining on large text corpora, supervised fine-tuning on instruction data, reinforcement learning from human feedback, direct preference optimisation, and constitutional or rule-based alignment approaches. It explains the difference between base and chat models and why the same prompt behaves differently on each. Learners also understand system prompts and chat templates as artefacts of instruction tuning, a frequent interview discussion point.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Context Windows and Model Memory",
+              "learning_objective": "Explain what a context window is and how its limits affect prompt design and conversation handling.",
+              "description": "This topic covers the context window as the maximum tokens of input plus output, the statelessness of model API calls, and why conversation history must be resent each turn. It explains truncation, summarisation of history, the lost-in-the-middle effect, and the trade-offs of very long context models in cost and latency. Learners reason about how to fit instructions, examples, retrieved documents and user input within a fixed token budget.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Decoding Strategies and Sampling Parameters",
+              "learning_objective": "Analyse how decoding strategies and sampling parameters change the determinism, creativity and length of model outputs.",
+              "description": "This topic covers greedy decoding, beam search, temperature, top-p nucleus sampling, top-k sampling, maximum output tokens, stop sequences, and frequency and presence penalties. It explains why low temperature suits extraction and classification while higher temperature suits brainstorming, and why even temperature zero may not guarantee identical outputs. Learners analyse scenarios and recommend parameter settings with justification, a common interview task.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hallucinations and Model Limitations",
+              "learning_objective": "Analyse why language models hallucinate and identify prompt-level and system-level mitigations.",
+              "description": "This topic covers hallucination types, including factual errors, fabricated citations and unfaithful summaries, and their causes such as next-token prediction, knowledge cutoffs and ambiguous prompts. It explains other limitations including weak arithmetic, sensitivity to phrasing, sycophancy and position bias. Mitigations covered include grounding with retrieved context, asking the model to cite sources, allowing it to say it does not know, verification steps and human review.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The LLM Landscape and Model Selection",
+              "learning_objective": "Evaluate and compare proprietary and open-weight language models to select a suitable model for a use case.",
+              "description": "This topic covers major model families from providers such as OpenAI, Anthropic, Google and Meta, and open-weight models available through Hugging Face. It explains selection criteria including quality, context length, latency, cost per token, multimodality, licensing, data privacy and on-premises deployment needs. Learners interpret public benchmarks critically and justify choosing a small, fast model or a larger reasoning model for a given task in an interview scenario.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Core Prompt Engineering Techniques",
+          "subject_description": "This subject covers the fundamental techniques for writing clear, effective prompts, including prompt structure, clarity principles, zero-shot and few-shot prompting, role prompting, chain-of-thought, output formatting and iterative refinement.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to construct well-structured prompts that clearly specify the task, context, constraints and output format, and apply zero-shot, few-shot, role and chain-of-thought techniques appropriately. They will refine prompts iteratively based on observed failures, recognise common anti-patterns, and implement reusable prompt templates in Python, enabling them to complete live prompt-writing exercises during interviews.",
+          "subject_pathway_json": "The Core Prompt Engineering Techniques subject is sequenced so that each topic builds on the previous one. It covers 9 topics in the following order: 1. Anatomy of an Effective Prompt; 2. Principles of Clear and Specific Prompting; 3. Zero-Shot and Few-Shot Prompting; 4. Role Prompting and System Prompts; 5. Chain-of-Thought Prompting; 6. Controlling Output Format, Length and Style; 7. Iterative Prompt Development; 8. Prompt Templates in Python; 9. Common Prompting Anti-Patterns. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Anatomy of an Effective Prompt",
+              "learning_objective": "Identify the components of an effective prompt and explain the purpose of each component.",
+              "description": "This topic covers the core components of a prompt: instruction, context, input data, examples, constraints and output indicator. It explains the difference between system and user messages, how to state the audience and goal, and how ordering of components can affect results. Learners dissect sample prompts, label each component, and rewrite an underspecified prompt into a complete one, which is a typical warm-up exercise in prompt engineering interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Principles of Clear and Specific Prompting",
+              "learning_objective": "Apply clarity principles to write prompts that are specific, unambiguous and easy for a model to follow.",
+              "description": "This topic covers being explicit about the task, length, tone and audience, using delimiters such as XML tags or triple quotes to separate instructions from data, preferring positive instructions over prohibitions, and explaining the reason behind constraints. It also covers breaking complex instructions into numbered steps and avoiding vague words. Learners apply these principles to rewrite weak prompts and justify each improvement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Zero-Shot and Few-Shot Prompting",
+              "learning_objective": "Apply zero-shot and few-shot prompting and decide when examples improve model performance.",
+              "description": "This topic covers zero-shot prompting, one-shot and few-shot prompting with in-context examples, and how examples demonstrate format, style and edge cases. It explains selecting diverse and representative examples, example ordering, label balance, and the risk that the model copies example content too closely. Learners design few-shot prompts for sentiment classification and entity extraction and compare their outputs with zero-shot versions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Role Prompting and System Prompts",
+              "learning_objective": "Apply role prompting and system prompts to set behaviour, expertise, tone and boundaries for a model.",
+              "description": "This topic covers assigning a role or persona, writing effective system prompts that define purpose, audience, style, rules and refusal behaviour, and the difference between instructions in system and user turns. It explains how personas can improve domain focus, their limits in adding real knowledge, and how to keep a consistent voice across a conversation. Learners write a system prompt for a customer-support assistant with clear scope boundaries.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Chain-of-Thought Prompting",
+              "learning_objective": "Apply chain-of-thought prompting to improve performance on multi-step reasoning tasks.",
+              "description": "This topic covers zero-shot chain-of-thought instructions, few-shot chain-of-thought with worked examples, and separating reasoning from the final answer using tags. It explains why step-by-step reasoning helps with arithmetic, logic and multi-step questions, its cost in tokens and latency, and how reasoning-optimised models reduce the need for explicit instructions. Learners apply the technique to word problems and extract only the final answer for downstream use.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Controlling Output Format, Length and Style",
+              "learning_objective": "Apply prompting techniques to produce outputs in a required format, length and style consistently.",
+              "description": "This topic covers specifying formats such as bullet lists, tables, markdown, JSON and CSV, controlling length using words, sentences or paragraphs, and setting tone and reading level. It explains providing an output template, prefilling the start of a response where supported, and asking for no preamble. Learners write prompts that reliably return a fixed structure and discuss why explicit format specifications reduce downstream parsing errors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Iterative Prompt Development",
+              "learning_objective": "Analyse model failures and refine prompts systematically through iteration.",
+              "description": "This topic covers the prompt development cycle of drafting, testing on varied inputs, analysing failures, hypothesising causes, and revising one change at a time. It explains keeping a log of prompt versions and results, testing edge cases and adversarial inputs, and knowing when a prompt problem is really a data, model or task-design problem. Learners walk through a documented refinement example, a common way interviewers probe practical experience.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prompt Templates in Python",
+              "learning_objective": "Implement reusable, parameterised prompt templates in Python for consistent prompt generation.",
+              "description": "This topic covers building prompt templates with f-strings, string.Template and Jinja2, including variables, loops for inserting few-shot examples, and conditionals for optional sections. It explains separating prompt text from code by storing templates in files, validating required variables, and escaping user input to avoid broken delimiters. Learners implement a function that renders a classification prompt from a template and a list of examples.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Prompting Anti-Patterns",
+              "learning_objective": "Analyse flawed prompts to identify anti-patterns and propose corrected versions.",
+              "description": "This topic covers frequent mistakes such as vague instructions, conflicting constraints, overloading a single prompt with many tasks, burying key instructions, excessive capitalisation and threats, leading questions that bias answers, and examples that contradict instructions. It explains how each anti-pattern harms reliability and how to correct it. Learners critique sample prompts, identify the anti-patterns present and rewrite them, mirroring prompt review questions asked by interviewers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Advanced Prompting and Reasoning Patterns",
+          "subject_description": "This subject covers advanced prompting patterns that improve reliability on complex tasks, including self-consistency, tree-of-thoughts, prompt chaining, ReAct, decomposition strategies, meta-prompting, long-context and multimodal prompting.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain and apply advanced reasoning patterns such as self-consistency, tree-of-thoughts and ReAct, decompose complex tasks into chained prompts implemented in Python, and use techniques like least-to-most and step-back prompting. They will understand automatic prompt optimisation and design prompts for long documents and images, preparing them for interview questions that go beyond basic prompting.",
+          "subject_pathway_json": "The Advanced Prompting and Reasoning Patterns subject is sequenced so that each topic builds on the previous one. It covers 8 topics in the following order: 1. Self-Consistency and Output Ensembling; 2. Tree-of-Thoughts and Search-Based Reasoning; 3. Prompt Chaining and Task Decomposition; 4. ReAct: Reasoning and Acting; 5. Least-to-Most, Step-Back and Generated Knowledge Prompting; 6. Meta-Prompting and Automatic Prompt Optimisation; 7. Prompting for Long Documents and Long Context; 8. Multimodal Prompting with Images and Documents. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Self-Consistency and Output Ensembling",
+              "learning_objective": "Explain how self-consistency and ensembling improve the reliability of model answers.",
+              "description": "This topic covers sampling multiple reasoning paths at non-zero temperature and selecting the most common final answer by majority vote. It explains why aggregation reduces random reasoning errors, the cost trade-off of multiple calls, and related ensembling ideas such as combining different prompts or models. Learners describe scenarios where self-consistency is worthwhile, such as high-stakes classification, and where its cost is not justified.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tree-of-Thoughts and Search-Based Reasoning",
+              "learning_objective": "Explain the tree-of-thoughts approach and how it differs from linear chain-of-thought reasoning.",
+              "description": "This topic covers the tree-of-thoughts framework, in which a model generates multiple candidate intermediate steps, evaluates them and explores promising branches using breadth-first or depth-first search. It compares this with chain-of-thought and self-consistency, explains suitable problems such as puzzles and planning, and discusses its high computational cost. Learners outline how a tree-of-thoughts process would solve a simple planning problem.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prompt Chaining and Task Decomposition",
+              "learning_objective": "Implement multi-step prompt chains in Python where each step's output feeds the next step.",
+              "description": "This topic covers decomposing complex tasks into smaller sub-tasks, such as extract, then analyse, then summarise, and passing outputs between prompts. It explains the benefits of chaining for accuracy, debuggability and specialised instructions, sequential versus parallel chains, and validating intermediate outputs. Learners implement a three-step chain in Python that extracts key points from a document, critiques them and produces a final report.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "ReAct: Reasoning and Acting",
+              "learning_objective": "Explain the ReAct pattern and how it interleaves reasoning with tool actions and observations.",
+              "description": "This topic covers the ReAct framework of Thought, Action and Observation cycles, in which a model reasons about what to do, calls a tool such as search or a calculator, observes the result and continues. It explains how ReAct reduces hallucination by grounding answers in external information and why it underpins most AI agents. Learners trace a ReAct transcript step by step and identify where errors could occur.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Least-to-Most, Step-Back and Generated Knowledge Prompting",
+              "learning_objective": "Apply decomposition-based prompting strategies to solve problems that require structured reasoning or background knowledge.",
+              "description": "This topic covers least-to-most prompting, which solves simpler sub-problems first, step-back prompting, which asks the model to identify general principles before answering, and generated knowledge prompting, which has the model produce relevant facts before responding. It also covers self-ask and self-critique or self-refine loops. Learners apply each technique to sample questions and compare answer quality against a direct prompt.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Meta-Prompting and Automatic Prompt Optimisation",
+              "learning_objective": "Explain how language models can be used to generate, critique and optimise prompts automatically.",
+              "description": "This topic covers meta-prompting, where a model writes or improves prompts, and automatic prompt optimisation approaches such as APE, OPRO and DSPy, which search over prompt variants using an evaluation metric. It explains the requirement for a good evaluation dataset, the risk of overfitting to it, and the continuing need for human judgement. Learners describe how they would use a model to improve a weak prompt responsibly.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prompting for Long Documents and Long Context",
+              "learning_objective": "Apply prompting strategies that improve accuracy when working with long documents and large contexts.",
+              "description": "This topic covers placing long documents before the question, wrapping documents in tags with metadata, asking the model to quote relevant passages before answering, and handling multiple documents. It explains map-reduce and refine summarisation patterns for documents exceeding the context window, and the lost-in-the-middle effect. Learners design a prompt for answering questions over a long policy document and explain their structural choices.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multimodal Prompting with Images and Documents",
+              "learning_objective": "Apply prompting techniques to tasks that combine text with images, charts, scanned documents or audio.",
+              "description": "This topic covers vision-capable models, prompting for image description, optical character recognition, chart and table interpretation, and visual question answering. It explains giving the image before instructions, asking for specific details, limitations such as counting and spatial reasoning errors, and privacy considerations for personal images. Learners design prompts to extract fields from an invoice image and to summarise a chart accurately.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Working with LLM APIs in Python",
+          "subject_description": "This subject teaches how to integrate language models into Python applications through provider SDKs and APIs, covering authentication, requests, parameters, conversations, streaming, error handling, cost management, concurrency and local models.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to call language model APIs from Python using official SDKs, configure generation parameters, manage multi-turn conversation history, stream responses, and handle errors and rate limits with retries. They will estimate and control token costs, send concurrent and batch requests, and run open-weight models locally, giving them the hands-on API skills tested in Prompt Engineer coding interviews.",
+          "subject_pathway_json": "The Working with LLM APIs in Python subject is sequenced so that each topic builds on the previous one. It covers 9 topics in the following order: 1. LLM API Concepts and Secure Authentication; 2. Making API Calls with Provider SDKs; 3. Configuring Generation Parameters via the API; 4. Managing Multi-Turn Conversations; 5. Streaming Responses; 6. Error Handling, Rate Limits and Retries; 7. Token Usage, Cost Estimation and Budgeting; 8. Concurrent and Batch Requests; 9. Running Open-Weight Models Locally. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "LLM API Concepts and Secure Authentication",
+              "learning_objective": "Explain how LLM provider APIs are structured and how to authenticate with them securely.",
+              "description": "This topic covers API keys, endpoints, request and response structures, chat message roles of system, user and assistant, model identifiers and API versioning. It explains storing keys in environment variables or secret managers, key rotation, organisation and project scoping, and why keys must never be exposed in client-side code or public repositories. Learners describe the end-to-end flow of an API call and its security considerations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Making API Calls with Provider SDKs",
+              "learning_objective": "Implement basic text generation calls in Python using an official provider SDK.",
+              "description": "This topic covers installing and initialising SDK clients such as the OpenAI and Anthropic Python libraries, sending a system prompt and user message, and reading the generated text, stop reason and usage fields from the response object. It explains SDK differences between providers, and wrapping calls in a reusable function. Learners write a script that sends a prompt, prints the answer and logs token usage.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Configuring Generation Parameters via the API",
+              "learning_objective": "Apply API parameters to control output length, randomness and stopping behaviour in code.",
+              "description": "This topic covers setting temperature, top_p, maximum tokens, stop sequences and, where supported, seeds and reasoning-effort options through API calls. It explains how to detect truncated responses through the stop or finish reason and handle them in code. Learners write experiments in Python that run the same prompt at several temperatures and compare outputs, building practical intuition for parameter tuning questions in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Multi-Turn Conversations",
+              "learning_objective": "Implement multi-turn chat applications that correctly maintain and trim conversation history.",
+              "description": "This topic covers representing a conversation as a list of message dictionaries, appending user and assistant turns, and resending history each call because APIs are stateless. It explains strategies to stay within the context window, including sliding windows, token-based trimming and summarising older turns. Learners implement a command-line chatbot class in Python that keeps history, enforces a token budget and preserves the system prompt.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Streaming Responses",
+              "learning_objective": "Implement streaming of model responses in Python to improve perceived latency.",
+              "description": "This topic covers server-sent events, the streaming options in provider SDKs, iterating over response chunks or events, and assembling the final text. It explains time-to-first-token versus total latency, handling usage information and errors during streams, and when streaming is unnecessary, such as background batch jobs. Learners implement a function that prints tokens as they arrive while also returning the complete response for logging.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Error Handling, Rate Limits and Retries",
+              "learning_objective": "Implement robust error handling with retries and exponential backoff for LLM API calls.",
+              "description": "This topic covers common API errors including authentication failures, invalid requests, context length exceeded, rate limit 429 errors, server errors and timeouts. It explains which errors are retryable, exponential backoff with jitter, using libraries such as tenacity, honouring retry-after headers, and setting timeouts. Learners implement a resilient call_model function in Python and explain how they would avoid overwhelming an API during peak load.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Token Usage, Cost Estimation and Budgeting",
+              "learning_objective": "Calculate token usage and API costs in Python and apply strategies to stay within budget.",
+              "description": "This topic covers reading input and output token counts from API responses, different pricing for input and output tokens, and calculating cost per request and per thousand requests. It explains pre-counting tokens, setting maximum output limits, choosing smaller models for simple tasks, and tracking spend. Learners write a Python function that estimates monthly cost for a workload given request volume and average tokens.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Concurrent and Batch Requests",
+              "learning_objective": "Implement concurrent and batch processing of many prompts efficiently and within rate limits.",
+              "description": "This topic covers asynchronous SDK clients, asyncio.gather with a semaphore to cap concurrency, thread pools, and provider batch APIs that process large jobs asynchronously at lower cost. It explains collecting results with their inputs, handling partial failures, and checkpointing progress to resume long jobs. Learners implement a script that classifies a CSV of customer reviews concurrently and writes the results back to a file.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Running Open-Weight Models Locally",
+              "learning_objective": "Implement inference with open-weight language models locally using Hugging Face Transformers or Ollama.",
+              "description": "This topic covers the Hugging Face Hub, loading a model and tokenizer with the Transformers pipeline, applying chat templates, and running models through Ollama's local API. It explains hardware requirements, quantisation, model licences, and when local models are preferable for privacy, cost or offline use. Learners write Python code that sends the same prompt to a local model and a hosted model and compare the results.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Structured Outputs, Function Calling and Tool Use",
+          "subject_description": "This subject covers how to obtain reliable, machine-readable outputs from language models and how to let models call external functions and tools from Python applications.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why structured outputs matter, obtain schema-conforming JSON from models, validate it with Pydantic, and recover from malformed responses. They will define tools, implement the tool-calling loop in Python, and build extraction and classification pipelines, enabling them to answer interview questions on integrating language models into software systems that depend on predictable outputs.",
+          "subject_pathway_json": "The Structured Outputs, Function Calling and Tool Use subject is sequenced so that each topic builds on the previous one. It covers 7 topics in the following order: 1. Why Structured Outputs Matter; 2. JSON Mode and Schema-Constrained Outputs; 3. Validating Outputs with Pydantic; 4. Parsing and Repairing Malformed Outputs; 5. Function Calling and Tool Definitions; 6. Implementing the Tool-Use Loop; 7. Building Extraction and Classification Pipelines. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Structured Outputs Matter",
+              "learning_objective": "Explain why downstream software requires structured, predictable model outputs and the risks of free-form text.",
+              "description": "This topic covers the difference between human-readable and machine-readable outputs, failures caused by inconsistent formats, extra commentary and missing fields, and the importance of contracts between prompts and code. It compares approaches including prompt-only formatting, JSON mode, schema-constrained decoding and function calling, with their reliability trade-offs. Learners identify which approach suits scenarios such as data extraction, routing and report generation.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "JSON Mode and Schema-Constrained Outputs",
+              "learning_objective": "Implement API requests that return JSON conforming to a defined schema.",
+              "description": "This topic covers JSON Schema basics including types, required fields, enums and nested objects, and provider features for JSON mode and strict structured outputs. It explains writing schema-aware prompts, describing fields clearly, and handling optional values with null. Learners write Python code that requests structured output for a resume-parsing task and loads the response directly into a dictionary for further processing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Validating Outputs with Pydantic",
+              "learning_objective": "Implement Pydantic models to define, validate and parse structured model outputs.",
+              "description": "This topic covers defining Pydantic BaseModel classes with typed fields, constraints, enums, default values and nested models, generating JSON Schema from models, and validating raw JSON with model_validate_json. It explains handling ValidationError, custom validators, and libraries such as Instructor that combine Pydantic with LLM calls. Learners build a Pydantic model for a support ticket and validate several sample model responses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Parsing and Repairing Malformed Outputs",
+              "learning_objective": "Implement defensive parsing and repair strategies for model outputs that fail validation.",
+              "description": "This topic covers extracting JSON from markdown code fences, handling trailing commas and truncated output, and using regular expressions or partial parsers. It explains re-prompting the model with the validation error message, limiting retry attempts, and falling back gracefully. Learners write a Python function that tries to parse a response, repairs common issues, re-asks the model once on failure and logs unrecoverable cases for review.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Function Calling and Tool Definitions",
+              "learning_objective": "Understand how function calling works and write tool definitions that models can use correctly.",
+              "description": "This topic covers the function calling mechanism in which a model returns a structured request naming a tool and its arguments rather than executing anything itself. It explains writing tool definitions with clear names, descriptions and JSON Schema parameters, tool choice settings, and parallel tool calls. Learners write tool definitions in Python for a weather lookup and a database query and explain how descriptions influence the model's decisions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing the Tool-Use Loop",
+              "learning_objective": "Implement the complete loop of receiving tool calls, executing functions and returning results to the model.",
+              "description": "This topic covers detecting tool call requests in the response, dispatching to the matching Python function, validating arguments, handling execution errors, and sending tool results back in the correct message format until the model produces a final answer. It explains limiting iterations, timeouts, and requiring confirmation for sensitive actions. Learners implement a calculator and lookup assistant that completes a multi-step question using tools.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Extraction and Classification Pipelines",
+              "learning_objective": "Create an end-to-end pipeline that extracts structured data or classifies text at scale.",
+              "description": "This topic covers designing a pipeline that loads input texts, applies a structured-output prompt, validates results with Pydantic, handles errors and stores outputs in CSV or a database. It explains designing label sets, adding confidence or uncertain options, sampling outputs for human review, and measuring accuracy against labelled data. Learners build a pipeline that classifies support tickets by category and priority and reports accuracy.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Embeddings, Vector Search and Retrieval-Augmented Generation",
+          "subject_description": "This subject covers how to ground language model responses in external knowledge using embeddings, vector databases and retrieval-augmented generation, including chunking, retrieval quality, grounded prompting and evaluation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to compute text embeddings and semantic similarity in Python, explain how vector databases index and search embeddings, chunk documents effectively, and build a working retrieval-augmented generation pipeline. They will improve retrieval quality, write grounded prompts with citations, evaluate RAG systems, and justify choosing between RAG, fine-tuning and long context in interview discussions.",
+          "subject_pathway_json": "The Embeddings, Vector Search and Retrieval-Augmented Generation subject is sequenced so that each topic builds on the previous one. It covers 8 topics in the following order: 1. Text Embeddings and Semantic Similarity; 2. Vector Databases and Indexing; 3. Document Loading and Chunking Strategies; 4. Building a Retrieval-Augmented Generation Pipeline; 5. Improving Retrieval Quality; 6. Grounded Prompting and Citations; 7. Evaluating RAG Systems; 8. Choosing Between RAG, Fine-Tuning and Long Context. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Text Embeddings and Semantic Similarity",
+              "learning_objective": "Explain text embeddings and compute semantic similarity between texts in Python.",
+              "description": "This topic covers sentence and document embeddings produced by embedding models, embedding dimensions, and normalisation. It explains cosine similarity, dot product and Euclidean distance, and how semantic search differs from keyword search. Learners generate embeddings with an embedding API or the sentence-transformers library, compute cosine similarity with NumPy, and rank sentences by similarity to a query, observing how paraphrases score highly despite different wording.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Vector Databases and Indexing",
+              "learning_objective": "Explain how vector databases store and search embeddings efficiently at scale.",
+              "description": "This topic covers exact versus approximate nearest neighbour search, indexing approaches such as HNSW and IVF, and the trade-offs between recall, speed and memory. It compares tools such as FAISS, Chroma, Pinecone, Weaviate, Qdrant, Milvus and pgvector, and explains metadata storage and filtering, namespaces and updates. Learners explain how they would choose a vector store for a prototype versus a production system.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Document Loading and Chunking Strategies",
+              "learning_objective": "Implement document loading and chunking strategies in Python that preserve meaning for retrieval.",
+              "description": "This topic covers loading documents from PDFs, web pages and text files, cleaning extracted text, and splitting it into chunks. It explains fixed-size chunking with overlap, recursive character splitting, sentence and paragraph-based chunking, semantic chunking, and attaching metadata such as source and page number. Learners implement a chunking function with configurable size and overlap and analyse how chunk size affects retrieval precision and context completeness.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Retrieval-Augmented Generation Pipeline",
+              "learning_objective": "Create a working retrieval-augmented generation application in Python from ingestion to answer generation.",
+              "description": "This topic covers the full RAG workflow: ingesting and chunking documents, embedding chunks, storing them in a vector database, embedding the user query, retrieving the top-k chunks, inserting them into a prompt, and generating an answer. Learners build a question-answering assistant over a set of college or company policy documents using Python, an embedding model, Chroma or FAISS, and an LLM API, returning answers with source references.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Improving Retrieval Quality",
+              "learning_objective": "Analyse retrieval failures and apply techniques that improve the relevance of retrieved context.",
+              "description": "This topic covers hybrid search combining BM25 keyword search with vector search, re-ranking with cross-encoders, query rewriting and expansion, hypothetical document embeddings, multi-query retrieval, metadata filtering, and choosing top-k. It explains diagnosing whether a wrong answer came from retrieval or generation. Learners analyse sample failure cases and recommend the most appropriate improvement for each with justification.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Grounded Prompting and Citations",
+              "learning_objective": "Apply prompt designs that keep answers faithful to retrieved context and cite their sources.",
+              "description": "This topic covers instructing the model to answer only from the provided context, to state when the answer is not present, and to cite chunk identifiers or quote supporting passages. It explains formatting retrieved chunks with tags and metadata, handling conflicting sources, and preventing the model from mixing in unsupported prior knowledge. Learners write and test a grounded answering prompt that returns answers with inline citations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Evaluating RAG Systems",
+              "learning_objective": "Evaluate retrieval-augmented generation systems using retrieval and generation quality metrics.",
+              "description": "This topic covers retrieval metrics such as recall at k, precision at k and mean reciprocal rank, and generation metrics such as faithfulness, answer relevance and context relevance. It explains building question-answer test sets, frameworks such as Ragas, and common failure modes including missing content, poor chunking, irrelevant retrieval and unfaithful synthesis. Learners evaluate a sample RAG output and identify which component needs improvement.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing Between RAG, Fine-Tuning and Long Context",
+              "learning_objective": "Evaluate when to use retrieval-augmented generation, fine-tuning, long-context prompting or a combination.",
+              "description": "This topic covers the strengths of RAG for fresh, private and citable knowledge, fine-tuning for consistent style, format or specialised behaviour, and long-context prompting for small document sets. It compares cost, latency, maintenance, data freshness, privacy and accuracy. Learners analyse business scenarios, such as a frequently updated product catalogue or a fixed brand voice, and justify the most appropriate approach, a classic interview question.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "LLM Application Frameworks and AI Agents",
+          "subject_description": "This subject introduces popular frameworks for building LLM applications and the design of AI agents, including chains, memory, agent loops, multi-agent systems, tool integration standards and demo user interfaces.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to compare major LLM frameworks, build simple chains and conversational memory, explain the components of AI agents, and implement a basic agent loop in plain Python. They will understand multi-agent orchestration and tool integration standards such as the Model Context Protocol, and build quick demo interfaces, preparing them to discuss and demonstrate LLM application projects in interviews.",
+          "subject_pathway_json": "The LLM Application Frameworks and AI Agents subject is sequenced so that each topic builds on the previous one. It covers 8 topics in the following order: 1. Overview of LLM Application Frameworks; 2. Building Chains with LangChain; 3. Memory and State in Conversational Applications; 4. AI Agent Concepts and Architecture; 5. Building a Simple Agent Loop in Python; 6. Multi-Agent Systems and Orchestration; 7. Model Context Protocol and Tool Integration Standards; 8. Building Demo Interfaces with Streamlit and Gradio. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Overview of LLM Application Frameworks",
+              "learning_objective": "Compare popular LLM application frameworks and decide when a framework adds value over plain SDK code.",
+              "description": "This topic covers the purpose and core abstractions of frameworks such as LangChain, LangGraph, LlamaIndex, Haystack, Semantic Kernel and DSPy, including prompts, models, retrievers, chains, agents and memory. It explains benefits such as integrations and faster prototyping, and drawbacks such as abstraction overhead, version churn and debugging difficulty. Learners explain when they would use a framework versus writing direct SDK calls.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Chains with LangChain",
+              "learning_objective": "Implement simple prompt-model-parser chains using LangChain in Python.",
+              "description": "This topic covers LangChain prompt templates, chat model wrappers, output parsers, and composing components with the LangChain Expression Language pipe syntax. It explains invoking, batching and streaming chains, passing variables, and adding a retriever to form a simple RAG chain. Learners implement a chain that summarises text into a structured format and compare the code with an equivalent implementation using the provider SDK directly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Memory and State in Conversational Applications",
+              "learning_objective": "Implement conversation memory strategies that balance context quality against token cost.",
+              "description": "This topic covers buffer memory, window memory, summary memory and retrieval-based long-term memory, and storing state per user session. It explains persisting conversations to a database, separating short-term and long-term memory, and privacy considerations when storing user data. Learners implement a summary-plus-recent-messages memory strategy in Python and explain how it keeps long conversations within the context window.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "AI Agent Concepts and Architecture",
+              "learning_objective": "Explain what AI agents are and describe their core components and design patterns.",
+              "description": "This topic covers the definition of an agent as a model that decides actions in a loop, and its components: instructions, model, tools, memory, planning and stopping conditions. It distinguishes workflows with predefined steps from autonomous agents, and covers patterns such as routing, orchestrator-worker, evaluator-optimiser and plan-and-execute. It also explains reliability, cost and safety concerns that make simpler designs preferable when possible.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Simple Agent Loop in Python",
+              "learning_objective": "Create a minimal tool-using AI agent in plain Python without relying on a framework.",
+              "description": "This topic covers implementing the agent loop: sending the goal and tool definitions to the model, executing requested tools, appending observations, and repeating until a final answer or maximum step limit. It explains logging each step, handling tool errors, preventing infinite loops, and adding human approval for risky actions. Learners build a research assistant agent that uses search and calculator tools to answer a multi-step question.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Multi-Agent Systems and Orchestration",
+              "learning_objective": "Explain how multiple specialised agents can collaborate and the trade-offs of multi-agent designs.",
+              "description": "This topic covers multi-agent patterns such as supervisor and worker, hand-offs, debate and critique, and parallel specialists, and frameworks such as LangGraph, CrewAI, AutoGen and provider agent SDKs. It explains shared state, communication between agents, and challenges including error propagation, high cost, latency and difficult evaluation. Learners describe a multi-agent design for a content-generation workflow and justify whether it beats a single agent.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Model Context Protocol and Tool Integration Standards",
+              "learning_objective": "Explain how standard protocols such as the Model Context Protocol connect models to tools and data sources.",
+              "description": "This topic covers the Model Context Protocol and its client-server architecture, the concepts of tools, resources and prompts exposed by servers, and how standard protocols reduce custom integration work. It explains security considerations such as permissions, trusted servers, and prompt injection through tool outputs. Learners describe how an assistant could use an MCP server to access a company knowledge base and the safeguards required.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Demo Interfaces with Streamlit and Gradio",
+              "learning_objective": "Implement simple web interfaces in Python to demonstrate LLM applications.",
+              "description": "This topic covers building chat and form-based interfaces with Streamlit and Gradio, handling user input, displaying streamed responses, managing session state, and uploading files for document question answering. It explains deploying demos to free hosting platforms such as Hugging Face Spaces or Streamlit Community Cloud while protecting API keys. Learners build a chat interface for their RAG assistant to showcase in a portfolio and during interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Prompt Evaluation and Testing",
+          "subject_description": "This subject teaches systematic methods for measuring and improving prompt quality, including evaluation datasets, automatic metrics, LLM-as-a-judge, Python test harnesses, human evaluation, tools and regression testing.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why prompts must be evaluated systematically, build representative test datasets, choose appropriate automatic and model-based metrics, and implement an evaluation harness in Python. They will design human evaluations and A/B tests, use common evaluation tools, and perform error analysis and regression testing, enabling them to demonstrate an engineering mindset that interviewers value in Prompt Engineer candidates.",
+          "subject_pathway_json": "The Prompt Evaluation and Testing subject is sequenced so that each topic builds on the previous one. It covers 8 topics in the following order: 1. Why Systematic Prompt Evaluation Matters; 2. Building Evaluation Datasets and Test Cases; 3. Automatic Evaluation Metrics; 4. LLM-as-a-Judge and Grading Rubrics; 5. Building an Evaluation Harness in Python; 6. Human Evaluation and A/B Testing; 7. Evaluation and Prompt Management Tools; 8. Error Analysis and Regression Testing. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Systematic Prompt Evaluation Matters",
+              "learning_objective": "Explain why prompt changes must be measured systematically rather than judged by a few examples.",
+              "description": "This topic covers the non-deterministic nature of model outputs, the danger of anecdotal testing, and quality dimensions such as correctness, faithfulness, relevance, format compliance, safety, tone, latency and cost. It explains defining success criteria before writing prompts and the idea of evaluation-driven development. Learners write measurable success criteria for a summarisation feature, a task often used in interviews to test structured thinking.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Evaluation Datasets and Test Cases",
+              "learning_objective": "Apply methods to create representative evaluation datasets with expected outputs and edge cases.",
+              "description": "This topic covers collecting real or realistic inputs, writing reference answers or grading criteria, covering typical cases, edge cases, adversarial inputs and out-of-scope requests, and balancing categories. It explains generating synthetic test cases with a model and reviewing them, versioning datasets, and keeping a held-out set. Learners design a twenty-case evaluation set for a customer-support classifier with documented expected labels.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Automatic Evaluation Metrics",
+              "learning_objective": "Explain automatic metrics for evaluating model outputs and their strengths and limitations.",
+              "description": "This topic covers exact match, accuracy and F1 for classification and extraction, schema validity checks, string containment checks, BLEU and ROUGE for overlap, and embedding-based semantic similarity and BERTScore. It explains why overlap metrics correlate weakly with quality for open-ended generation and when deterministic code-based checks are preferable. Learners match metrics to tasks such as translation, extraction and creative writing.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "LLM-as-a-Judge and Grading Rubrics",
+              "learning_objective": "Apply LLM-as-a-judge techniques with clear rubrics to grade open-ended outputs.",
+              "description": "This topic covers using a model to score or compare outputs, writing rubrics with explicit criteria and score levels, pairwise comparison, and asking the judge to reason before scoring. It explains known biases such as position bias, verbosity bias and self-preference, and mitigations including swapping order and calibrating against human labels. Learners write a judging prompt for answer helpfulness and discuss how to validate its agreement with humans.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building an Evaluation Harness in Python",
+              "learning_objective": "Create a Python evaluation harness that runs prompts against a test set and reports scores.",
+              "description": "This topic covers loading a test dataset, running each case through one or more prompt versions, applying code-based checks and judge-based scoring, and aggregating results into a summary table with pandas. It explains writing assertions with pytest, caching outputs, recording latency and cost, and saving results for comparison. Learners build a harness that compares two prompt versions and reports accuracy and average cost.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Human Evaluation and A/B Testing",
+              "learning_objective": "Evaluate prompt variants using human review and controlled A/B experiments.",
+              "description": "This topic covers designing human evaluation guidelines, rating scales, pairwise preferences and inter-annotator agreement. It explains online A/B testing of prompts in production, choosing success metrics such as task completion or user ratings, sample size, statistical significance and guarding against novelty effects. Learners plan an A/B test for a new chatbot system prompt and explain how they would decide whether to roll it out.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Evaluation and Prompt Management Tools",
+              "learning_objective": "Explain the purpose and typical use of popular prompt evaluation and observability tools.",
+              "description": "This topic covers tools such as promptfoo, OpenAI Evals, LangSmith, Langfuse, Arize Phoenix, Ragas and DeepEval, and the features they provide, including test configuration, side-by-side comparison, tracing, datasets and dashboards. It explains how such tools fit into a team workflow and continuous integration. Learners compare two tools and explain which they would choose for a small team, without needing deep product-specific knowledge.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Error Analysis and Regression Testing",
+              "learning_objective": "Analyse failing outputs to find patterns and prevent regressions when prompts or models change.",
+              "description": "This topic covers reviewing failures, categorising them into error types, prioritising by frequency and impact, and forming hypotheses for prompt changes. It explains regression testing to ensure fixes do not break previously passing cases, re-evaluating when a provider updates or deprecates a model, and pinning model versions. Learners perform error analysis on a sample set of failures and propose targeted prompt revisions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Prompt Security, Safety and Responsible AI",
+          "subject_description": "This subject covers the security risks, safety practices, privacy obligations, fairness considerations and regulatory requirements that Prompt Engineers must understand to build trustworthy LLM applications.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain prompt injection and jailbreak attacks, design layered defences, and implement input and output validation in Python. They will handle personal data responsibly, analyse bias and toxicity risks, and describe key regulations and frameworks such as the EU AI Act and India's Digital Personal Data Protection Act, enabling them to answer risk-aware interview questions on responsible deployment of language models.",
+          "subject_pathway_json": "The Prompt Security, Safety and Responsible AI subject is sequenced so that each topic builds on the previous one. It covers 8 topics in the following order: 1. Prompt Injection Attacks; 2. Jailbreaks and Adversarial Prompting; 3. Defensive Prompt Design and Guardrails; 4. Implementing Input and Output Validation in Python; 5. Data Privacy and Handling Personal Information; 6. Bias, Fairness and Toxicity; 7. AI Regulations, Standards and Governance; 8. Responsible AI Principles and Transparency. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Prompt Injection Attacks",
+              "learning_objective": "Explain direct and indirect prompt injection attacks and their potential impact on LLM applications.",
+              "description": "This topic covers direct prompt injection, where users try to override system instructions, and indirect prompt injection, where malicious instructions are hidden in web pages, emails, documents or tool outputs. It explains impacts such as data leakage, system prompt disclosure, unauthorised actions by agents and misinformation. It references the OWASP Top 10 for LLM Applications. Learners identify injection risks in a sample RAG and agent design.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Jailbreaks and Adversarial Prompting",
+              "learning_objective": "Explain common jailbreak strategies conceptually and why models remain vulnerable to adversarial prompts.",
+              "description": "This topic covers categories of jailbreak attempts at a conceptual level, such as role-play framing, hypothetical scenarios, instruction obfuscation, many-shot attacks and multi-turn escalation, and why alignment training cannot eliminate them entirely. It explains red teaming as an authorised, responsible practice for finding weaknesses, and responsible disclosure. Learners discuss how organisations test and monitor for misuse without reproducing harmful content.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defensive Prompt Design and Guardrails",
+              "learning_objective": "Apply layered defensive techniques to reduce the risk and impact of prompt attacks.",
+              "description": "This topic covers separating trusted instructions from untrusted input with delimiters, instructing models to treat retrieved content as data, least-privilege tool access, human confirmation for consequential actions, and moderation and guardrail layers. It explains why prompt-only defences are insufficient and why defence in depth is required. Learners redesign an insecure email-summarising assistant with appropriate controls and justify each control.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing Input and Output Validation in Python",
+              "learning_objective": "Implement input screening and output validation checks in Python to enforce application policies.",
+              "description": "This topic covers validating input length and format, screening inputs with moderation APIs or classifier prompts, detecting likely injection patterns, and validating outputs against schemas, allow-lists and content policies before display or execution. It explains logging blocked requests and failing safely. Learners implement a guard function in Python that checks user input and model output and returns a safe fallback response when a check fails.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Privacy and Handling Personal Information",
+              "learning_objective": "Apply privacy-preserving practices when sending data to language models and storing prompts and responses.",
+              "description": "This topic covers identifying personal and sensitive data, data minimisation, redaction or pseudonymisation before sending text to external APIs, provider data retention and training policies, consent, access controls and secure logging. It explains the Digital Personal Data Protection Act 2023 in India and GDPR principles at a high level. Learners describe how they would design a compliant workflow for summarising customer support conversations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bias, Fairness and Toxicity",
+              "learning_objective": "Analyse how bias and toxic content can appear in model outputs and how to detect and mitigate them.",
+              "description": "This topic covers sources of bias in training data, stereotyping, unequal performance across languages and demographic groups, and toxic or offensive outputs. It explains testing with counterfactual inputs that change only demographic attributes, measuring disparities, using moderation tools, writing inclusive prompts, and human review for sensitive use cases such as hiring. Learners analyse a biased output example and propose evaluation and mitigation steps.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "AI Regulations, Standards and Governance",
+              "learning_objective": "Explain the key AI regulations, standards and governance frameworks relevant to LLM applications.",
+              "description": "This topic covers the risk-based approach of the EU AI Act, transparency obligations for generative AI, India's Digital Personal Data Protection Act and national AI governance guidance, the NIST AI Risk Management Framework and ISO/IEC 42001. It also covers intellectual property and copyright considerations for generated content and provider usage policies. Learners explain at a high level how these affect design decisions, without offering legal advice.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responsible AI Principles and Transparency",
+              "learning_objective": "Explain responsible AI principles and how Prompt Engineers apply them in day-to-day work.",
+              "description": "This topic covers principles of fairness, reliability and safety, privacy and security, inclusiveness, transparency and accountability. It explains disclosing AI use to users, documenting prompts and limitations, model and system cards, human oversight for high-impact decisions, and escalation paths for harmful outputs. Learners articulate their personal approach to responsible prompt engineering, a common behavioural and values-based interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Prompt Optimisation and Production LLM Operations",
+          "subject_description": "This subject covers how prompts and LLM features are managed, optimised, monitored and deployed in production, including versioning, cost and latency optimisation, caching, observability, fine-tuning decisions and deployment.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to manage prompts as versioned assets, evaluate strategies for reducing cost and latency, implement response caching in Python, and explain logging and monitoring for LLM applications. They will judge when fine-tuning is appropriate, deploy an LLM feature as an API with FastAPI, and describe containerised cloud deployment, preparing them for interview questions about taking prompt-based solutions to production.",
+          "subject_pathway_json": "The Prompt Optimisation and Production LLM Operations subject is sequenced so that each topic builds on the previous one. It covers 7 topics in the following order: 1. Prompt Versioning and Management; 2. Optimising Cost and Latency; 3. Implementing Response Caching in Python; 4. Logging, Observability and Monitoring; 5. Fine-Tuning Fundamentals and When to Use It; 6. Serving LLM Features with FastAPI; 7. Containerisation and Cloud Deployment Basics. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Prompt Versioning and Management",
+              "learning_objective": "Apply practices for storing, versioning, reviewing and releasing prompts as managed assets.",
+              "description": "This topic covers storing prompts outside application code in files or prompt registries, version control with Git, naming and change logs, peer review of prompt changes, linking versions to evaluation results, and environment promotion from development to production. It explains rollback, feature flags for gradual rollout, and documenting a prompt's intent and known limitations. Learners describe a prompt release workflow for a team.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Optimising Cost and Latency",
+              "learning_objective": "Evaluate strategies for reducing the cost and latency of LLM applications without unacceptable quality loss.",
+              "description": "This topic covers shortening prompts, limiting output length, model routing that sends simple tasks to smaller models, provider prompt caching for repeated prefixes, batching, streaming, parallelising independent calls and reducing retrieved context. It explains measuring quality before and after each optimisation and the trade-offs involved. Learners evaluate a scenario with high costs and recommend a prioritised optimisation plan with expected impact.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing Response Caching in Python",
+              "learning_objective": "Implement caching of model responses in Python to avoid redundant API calls.",
+              "description": "This topic covers exact-match caching keyed on a hash of the model, parameters and prompt, in-memory caching with functools.lru_cache or dictionaries, persistent caching with SQLite or Redis, cache expiry, and semantic caching using embedding similarity. It explains when caching is unsafe, such as personalised or time-sensitive responses. Learners implement a disk-backed cache decorator for an LLM call function and measure the savings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Logging, Observability and Monitoring",
+              "learning_objective": "Explain how to log, trace and monitor LLM applications to detect quality, cost and safety issues in production.",
+              "description": "This topic covers logging prompts, responses, model versions, token usage, latency and errors, tracing multi-step chains and agents, and dashboards for key metrics. It explains monitoring for quality drift, user feedback signals, safety incidents and spend anomalies, and alerting. It also covers redacting personal data in logs and retention policies. Learners specify what they would log for a production chatbot and why.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Fine-Tuning Fundamentals and When to Use It",
+              "learning_objective": "Evaluate when fine-tuning a model is justified and describe the fine-tuning process at a high level.",
+              "description": "This topic covers full fine-tuning versus parameter-efficient methods such as LoRA and QLoRA, preparing instruction datasets in JSONL chat format, provider fine-tuning services, and evaluating fine-tuned models against prompted baselines. It explains costs, data requirements, maintenance, and risks such as catastrophic forgetting. Learners decide whether prompting, RAG or fine-tuning best solves given scenarios and justify the decision.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Serving LLM Features with FastAPI",
+              "learning_objective": "Implement a REST API in Python with FastAPI that exposes an LLM-powered feature.",
+              "description": "This topic covers creating FastAPI endpoints, defining request and response models with Pydantic, calling the LLM asynchronously, returning streamed responses, handling errors with proper status codes, and reading configuration from environment variables. It explains basic authentication, input limits and rate limiting for public endpoints. Learners build a summarisation API endpoint and test it with the interactive documentation and a Python client.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Containerisation and Cloud Deployment Basics",
+              "learning_objective": "Explain how LLM applications are packaged with Docker and deployed to cloud platforms.",
+              "description": "This topic covers Docker images and containers, writing a simple Dockerfile conceptually, environment variables and secrets, and deployment options such as cloud run services, virtual machines and managed AI platforms including Azure OpenAI, AWS Bedrock and Google Vertex AI. It explains scaling, regions and data residency, and basic continuous integration and deployment. Learners describe how they would deploy their FastAPI LLM service.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness for Prompt Engineer Roles",
+          "subject_description": "This subject prepares fresh graduates for the complete Prompt Engineer interview process, including role understanding, portfolio building, live prompt and Python coding rounds, case studies, project explanations, behavioural questions and mock interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the Prompt Engineer role and its variations, build a credible portfolio, and perform confidently in live prompt design, Python coding and LLM system design rounds. They will explain their projects using the STAR method, answer behavioural and HR questions professionally, and evaluate their own readiness through mock interviews and structured self-assessment.",
+          "subject_pathway_json": "The Interview Readiness for Prompt Engineer Roles subject is sequenced so that each topic builds on the previous one. It covers 8 topics in the following order: 1. The Prompt Engineer Role and Career Landscape; 2. Building a Prompt Engineering Portfolio; 3. Live Prompt Design Exercises; 4. Python Coding Rounds for LLM Roles; 5. Case Studies and LLM System Design; 6. Explaining Projects Using the STAR Method; 7. Behavioural and HR Interview Questions; 8. Mock Interviews and Self-Assessment. Completing these topics in sequence enables the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Prompt Engineering with Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Prompt Engineer Role and Career Landscape",
+              "learning_objective": "Recall the responsibilities, required skills and career paths associated with Prompt Engineer roles.",
+              "description": "This topic covers typical responsibilities such as designing and testing prompts, building evaluation sets, integrating LLM APIs and collaborating with product and domain teams. It explains related titles such as AI Engineer, LLM Application Developer, Conversational AI Designer and GenAI Developer, the skills listed in job descriptions, and how the role is evolving. Learners map their current skills against a sample job description to identify gaps.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Prompt Engineering Portfolio",
+              "learning_objective": "Create a portfolio of projects that demonstrates prompt engineering and Python skills to employers.",
+              "description": "This topic covers selecting three to five portfolio projects such as a RAG assistant, an extraction pipeline with evaluation, and a tool-using agent, documenting problem, approach, prompt iterations, evaluation results and limitations. It explains well-structured GitHub repositories with README files, hosted demos, short write-ups or blogs, and protecting API keys. Learners plan a portfolio and draft a README for one project.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Live Prompt Design Exercises",
+              "learning_objective": "Apply prompt engineering techniques under time pressure during live interview exercises.",
+              "description": "This topic covers common live exercises such as improving a weak prompt, designing a prompt for extraction or classification, handling edge cases, and making output structured. It explains thinking aloud, clarifying requirements, stating assumptions, testing with sample inputs, and explaining trade-offs. Learners practise timed exercises and receive a checklist for structuring their approach and communicating clearly with the interviewer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Python Coding Rounds for LLM Roles",
+              "learning_objective": "Apply Python skills to solve coding questions typical of Prompt Engineer and LLM developer interviews.",
+              "description": "This topic covers frequently asked coding tasks such as string and text processing, parsing JSON outputs, counting word frequencies, implementing retries, writing a simple prompt templating function, chunking text, computing cosine similarity, and basic data structure and algorithm problems. It explains writing clean, tested code, discussing time complexity, and handling edge cases. Learners solve practice problems and review idiomatic solutions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Case Studies and LLM System Design",
+              "learning_objective": "Create high-level designs for LLM-powered applications in response to case study interview questions.",
+              "description": "This topic covers a structured approach to design questions: clarifying requirements, choosing between prompting, RAG, tools and fine-tuning, sketching architecture, defining evaluation, and addressing cost, latency, safety and privacy. Example cases include a customer support assistant, a document question-answering system and a resume screening tool with fairness safeguards. Learners present a complete design and defend their trade-offs.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Projects Using the STAR Method",
+              "learning_objective": "Apply the STAR method to explain academic and personal projects clearly and convincingly.",
+              "description": "This topic covers structuring answers by Situation, Task, Action and Result, quantifying outcomes such as accuracy improvements or cost reductions, explaining personal contributions in team projects, and discussing failures and lessons learned honestly. It explains preparing for deep follow-up questions on prompt choices, evaluation methods and limitations. Learners prepare STAR narratives for two projects and practise delivering them within two minutes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural and HR Interview Questions",
+              "learning_objective": "Apply effective strategies for answering behavioural and HR questions professionally and honestly.",
+              "description": "This topic covers common questions on motivation for the role, strengths and weaknesses, teamwork, handling ambiguity, learning new technologies quickly, and ethical concerns about AI. It explains researching the company, asking thoughtful questions, discussing career goals, and handling compensation, notice period and relocation questions politely. Learners prepare concise answers and understand appropriate interview etiquette for in-person and virtual interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mock Interviews and Self-Assessment",
+              "learning_objective": "Evaluate personal interview readiness through mock interviews, feedback and a structured improvement plan.",
+              "description": "This topic covers conducting mock interviews with peers, mentors or AI interview simulators, using scoring rubrics for technical depth, communication and problem-solving, and recording sessions for review. It explains maintaining a question bank, tracking weak areas across subjects in this pathway, and creating a focused revision schedule before interviews. Learners complete a self-assessment and build a two-week improvement plan.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Prompt Engineering with Python"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,1776 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Case Interview Skills Interview Questions for Fresh Graduates in Consulting",
+      "proficiency_pathway_description": "A complete, sequenced interview preparation pathway that equips fresh graduates with the industry understanding, structured problem-solving, quantitative, case execution, communication and behavioural skills needed to succeed in Management Consultant case and fit interviews. Content is drawn from widely used consulting case books, popular preparation courses, published articles, firm career resources and university consulting club materials.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain how the consulting industry works and what an entry-level Management Consultant does, navigate the recruitment process and assessment formats, and solve case interviews using structured, hypothesis-driven problem solving. They will perform accurate case mathematics and market sizing, adapt core case frameworks to unfamiliar problems, interpret charts and data exhibits, and generate and prioritise creative, practical ideas. Learners will communicate in a top-down, synthesised manner, deliver confident recommendations, present authentic and well-structured behavioural stories, and demonstrate interview readiness through deliberate practice and full mock interview simulations.",
+      "proficiency_pathway_pathway_json": "This proficiency pathway prepares fresh graduates for Management Consultant interviews in the Consulting industry by sequencing subjects from understanding the role, through core analytical and case-solving skills, to communication, behavioural preparation and final interview readiness. The pathway includes the following subjects in learning order: 1. Consulting Industry and the Management Consultant Role; 2. Consulting Recruitment Process and Interview Formats; 3. Structured Problem Solving Fundamentals; 4. Business and Economics Fundamentals for Cases; 5. Case Math and Quantitative Reasoning; 6. Market Sizing and Estimation; 7. Core Case Types and Frameworks; 8. Case Interview Execution: Opening to Recommendation; 9. Chart, Exhibit and Data Interpretation; 10. Brainstorming and Business Judgement; 11. Communication, Synthesis and Executive Presence; 12. Behavioural and Fit Interview Preparation; 13. Industry Primers for Case Interviews; 14. Case Practice, Mock Interviews and Final Readiness.",
+      "no_of_subjects": "14",
+      "subjects": [
+        {
+          "subject_name": "Consulting Industry and the Management Consultant Role",
+          "subject_description": "This subject introduces how the management consulting industry works, who its clients are, how firms are organised and what a fresh graduate actually does as an entry-level consultant, so that interview answers reflect a realistic understanding of the job.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain what management consultants do, describe the main types of consulting firms and their business models, outline the typical project lifecycle and entry-level responsibilities, and articulate the core competencies interviewers test. They will use this understanding to answer \"Why consulting?\" and \"What does a consultant do?\" questions credibly and to tailor their preparation to the firms they target.",
+          "subject_pathway_json": "The subject moves from the industry landscape to firm types, the engagement lifecycle, daily work of an analyst or associate, career progression and finally the competency model that case and fit interviews are designed to assess.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Management Consulting Industry Landscape",
+              "learning_objective": "Describe the purpose of management consulting and the value it creates for client organisations.",
+              "description": "This topic explains why organisations hire consultants: access to specialised expertise, an independent perspective, extra capacity and structured problem solving. It covers major service lines such as strategy, operations, organisation and people, digital and technology, and mergers and acquisitions. Learners review how the industry earns revenue through project fees and retainers, the main client sectors served, and recent trends including digital transformation, sustainability, analytics and AI-enabled delivery. Common interview questions about industry trends are discussed.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Types of Consulting Firms",
+              "learning_objective": "Differentiate between strategy houses, Big Four advisory practices, boutique, implementation and in-house consulting teams.",
+              "description": "This topic compares the main categories of consulting employers: global strategy firms, professional services and Big Four advisory practices, technology and implementation consultancies, specialist boutiques focused on a sector or function, and internal strategy teams within corporations. Learners examine differences in project types, team size, client level, travel expectations, training and recruitment processes. The topic helps candidates decide where to apply and how to explain why a particular firm type suits their goals.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Consulting Engagement Lifecycle",
+              "learning_objective": "Explain the stages of a typical consulting project from proposal to implementation support.",
+              "description": "This topic walks through how an engagement unfolds: business development and proposal, scoping and problem definition, hypothesis development, workplan creation, data gathering through interviews and analysis, synthesis of findings, steering committee presentations, recommendations and implementation support. Learners understand the roles of partner, manager, consultant and analyst at each stage and how deliverables such as slide decks and models are produced. This context makes case interview behaviour feel like real project work.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Day-to-Day Work of an Entry-Level Consultant",
+              "learning_objective": "Describe the responsibilities, tools and working style expected from an analyst or associate consultant.",
+              "description": "This topic covers what a fresh graduate does on a project: research, data collection, building spreadsheet models, conducting expert and client interviews, creating slides, preparing for workshops and contributing to problem-solving sessions. It discusses working hours, travel, teamwork, feedback culture, staffing models and ethical obligations such as client confidentiality. Learners use this knowledge to answer questions like \"What do you think a typical day looks like?\" with realism rather than clichés.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Career Progression and Exit Opportunities",
+              "learning_objective": "Outline the typical consulting career ladder and how performance is evaluated at each level.",
+              "description": "This topic describes progression from analyst or associate to consultant, engagement manager, principal and partner, including the up-or-out philosophy used by some firms, performance reviews, promotion criteria and internal training. It also covers common exit paths such as corporate strategy, start-ups, private equity, the public sector and further study. Learners prepare honest, motivation-driven answers about their career goals without overstating ambitions or appearing likely to leave early.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Competencies Assessed in Consulting Interviews",
+              "learning_objective": "Identify the core competencies interviewers evaluate and how they map to case and fit interviews.",
+              "description": "This topic decodes the evaluation criteria consulting interviewers commonly use: structured problem solving, quantitative ability, business judgement, creativity, communication, synthesis, leadership, teamwork, drive and personal impact. Learners see how each competency appears in case questions, behavioural questions and written or online assessments, and how scoring rubrics generally reward process over a single correct answer. A self-assessment against these competencies forms the basis for a personal preparation plan.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Consulting Recruitment Process and Interview Formats",
+          "subject_description": "This subject explains the end-to-end consulting recruitment funnel for fresh graduates, from application and screening tests to first and final round interviews, so learners know what to expect at each stage and prepare accordingly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe each stage of the consulting recruitment process, prepare a strong application and CV, approach networking ethically and effectively, recognise different case interview formats and plan a realistic preparation timeline. They will understand that formats differ across firms and change over time, and will verify current details on official firm career websites before interviewing.",
+          "subject_pathway_json": "Topics are sequenced along the recruitment journey: understanding the funnel, applications and CVs, networking, screening assessments, case interview formats, round structure and preparation planning.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Consulting Recruitment Funnel",
+              "learning_objective": "Describe the stages of campus and off-campus consulting recruitment and typical timelines.",
+              "description": "This topic outlines the stages fresh graduates move through: online application, CV and cover letter screening, online tests or written assessments, first-round interviews, final-round interviews and offers. It covers campus recruitment cycles, internships as a pathway to full-time roles, off-campus applications, referrals and diversity programmes. Learners understand typical conversion rates, why early preparation matters, and how to track deadlines across multiple firms without missing application windows.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Consulting-Ready CV and Cover Letter",
+              "learning_objective": "Create a one-page CV and cover letter that evidences consulting competencies with quantified achievements.",
+              "description": "This topic teaches CV conventions commonly expected by consulting recruiters: one page, reverse chronological order, achievement-oriented bullet points using action verbs and quantified impact, and clear sections for education, experience, leadership and additional information. Learners learn to highlight academic performance, leadership, analytical work and initiative. Cover letters covering motivation, fit and firm-specific reasons are addressed. Learners are reminded that all claims must be truthful and verifiable.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Networking and Firm Research",
+              "learning_objective": "Apply ethical networking techniques to learn about firms and strengthen applications.",
+              "description": "This topic covers how to research firms using official websites, annual reports and published insights, and how to approach alumni, campus events, coffee chats and professional platforms professionally. Learners prepare thoughtful questions, follow-up etiquette and ways to record learnings. The topic emphasises respecting people's time, not requesting confidential information and not misrepresenting connections. Insights gained are used later to answer \"Why this firm?\" with genuine, specific reasons.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Online Assessments and Screening Tests",
+              "learning_objective": "Explain common screening formats such as numerical reasoning, logical reasoning, written cases and gamified assessments.",
+              "description": "This topic reviews the kinds of screening tests consulting firms have used: numerical and verbal reasoning tests, problem-solving tests with business scenarios, gamified or simulation-based assessments, chatbot-led case simulations and timed written cases. Learners understand what each format measures, general time-management strategies and how to practise with reputable materials. Because formats change frequently, learners are guided to confirm current requirements through official firm career pages.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case Interview Formats: Candidate-Led and Interviewer-Led",
+              "learning_objective": "Differentiate candidate-led and interviewer-led case interviews and adapt behaviour to each.",
+              "description": "This topic contrasts candidate-led cases, where the candidate drives the analysis and decides what to explore next, with interviewer-led cases, where the interviewer asks a sequence of specific questions on structure, quantitative analysis, exhibits and recommendations. It also introduces written cases, group cases, presentation cases and market-sizing-only interviews. Learners practise recognising the format early and adjusting how much they lead, ask permission or wait for prompts.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interview Rounds, Evaluation and Decisions",
+              "learning_objective": "Describe how first and final rounds differ and how interviewers reach hiring decisions.",
+              "description": "This topic explains the structure of interview days, typical number of interviews per round, the balance between fit and case segments, and the seniority of interviewers in final rounds. It covers how interviewers document performance against competencies, how decisions are calibrated in debrief meetings and why consistent performance across interviews matters. Learners also learn professional conduct for virtual and in-person interviews, including technology setup and note-taking etiquette.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating a Personal Case Preparation Plan",
+              "learning_objective": "Create a structured multi-week preparation plan covering cases, maths, fit and practice partners.",
+              "description": "This topic helps learners design a preparation plan based on their starting level and application deadlines. It covers allocating time to reading foundational books, drilling mental maths, solo case practice, peer mock interviews, behavioural story development and industry reading. Learners set measurable targets such as number of live cases completed, track feedback in a log and schedule rest to avoid burnout. The plan is revisited as weaknesses are identified.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Structured Problem Solving Fundamentals",
+          "subject_description": "This subject builds the core thinking toolkit of consultants: defining the problem precisely, breaking it into MECE components, building issue trees and working in a hypothesis-driven way, which together form the backbone of every case interview.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define a business problem precisely, decompose it into mutually exclusive and collectively exhaustive components, build issue trees and hypothesis trees, prioritise the most important branches using the 80/20 principle, and apply hypothesis-driven reasoning to guide analysis. These skills will enable learners to structure unfamiliar case problems logically rather than relying on memorised frameworks.",
+          "subject_pathway_json": "The subject progresses from problem definition to the MECE principle, issue trees, hypothesis-driven thinking, prioritisation and logical reasoning, ending with building custom structures for unfamiliar problems.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Defining the Problem Statement",
+              "learning_objective": "Apply problem-definition techniques to clarify the objective, scope, constraints and success metrics of a case.",
+              "description": "This topic teaches how to convert a vague client question into a precise problem statement. Learners practise identifying the decision maker, the objective, the measurable success criteria, the time frame, constraints and what is out of scope. Tools such as the SMART question and problem-statement worksheets are introduced. The topic shows how restating the problem and confirming the objective at the start of a case prevents solving the wrong problem.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The MECE Principle",
+              "learning_objective": "Explain the mutually exclusive, collectively exhaustive principle and apply it to segment problems.",
+              "description": "This topic explains MECE thinking, a principle popularised in consulting literature, where components do not overlap and together cover the whole problem. Learners practise common segmentation approaches such as mathematical splits like revenue minus cost, process steps, internal versus external factors, customer segments, geographies and stakeholder groups. Common errors including overlapping buckets, missing categories and mixing levels of abstraction are illustrated with examples and corrected.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Issue Trees and Logic Trees",
+              "learning_objective": "Construct issue trees that decompose a key question into logically linked sub-questions.",
+              "description": "This topic covers building issue trees from a single key question into branches and sub-branches, maintaining MECE logic at every level. Learners distinguish diagnostic trees answering why something is happening from solution trees answering how to achieve a goal. They practise drawing trees on paper, keeping branches parallel and specific, and deciding appropriate depth. Examples include declining profits, slow growth and low customer satisfaction.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hypothesis-Driven Problem Solving",
+              "learning_objective": "Apply a hypothesis-driven approach to focus analysis and test assumptions efficiently.",
+              "description": "This topic explains how consultants form an early, falsifiable hypothesis and use it to prioritise analyses. Learners build hypothesis trees, identify the data needed to prove or disprove each hypothesis, and update their view as evidence arrives. The balance between committing to a hypothesis and staying open-minded is discussed. In interviews, learners practise stating hypotheses explicitly and explaining how each question they ask tests that hypothesis.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prioritisation and the 80/20 Principle",
+              "learning_objective": "Evaluate which branches of a problem matter most and focus effort accordingly.",
+              "description": "This topic introduces the Pareto principle and prioritisation techniques such as impact versus ease matrices, sizing each branch, and asking where the biggest variance or opportunity lies. Learners practise explaining why they choose to explore one branch first and when to move on. The topic also covers avoiding analysis paralysis, recognising diminishing returns and signposting priorities clearly to the interviewer during a case.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Deductive and Inductive Reasoning in Cases",
+              "learning_objective": "Analyse arguments using deductive and inductive logic to draw sound conclusions.",
+              "description": "This topic distinguishes deductive reasoning, where conclusions follow necessarily from premises, from inductive reasoning, where patterns in evidence suggest a likely conclusion. Learners practise identifying assumptions, spotting logical fallacies, separating correlation from causation and recognising root causes rather than symptoms. Techniques such as the five whys and root-cause analysis are introduced. These skills support sharper insights when interpreting data during a case.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Custom Structures for Unfamiliar Problems",
+              "learning_objective": "Create tailored case structures for unusual prompts instead of forcing standard frameworks.",
+              "description": "This topic teaches how to design bespoke structures by combining first principles, the client objective and relevant business drivers. Learners practise unconventional prompts such as non-profit, public sector, social impact and operational puzzles. They learn to explain the logic behind each bucket, link buckets back to the objective and include case-specific sub-points. The topic stresses that interviewers reward tailored thinking over recited frameworks.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Business and Economics Fundamentals for Cases",
+          "subject_description": "This subject equips graduates from any academic background with the business, finance and economics concepts that case interviews routinely draw on, so they can reason about profitability, markets and strategy with confidence.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain and apply core business concepts used in case interviews, including revenue and cost structures, financial statements, unit economics, investment metrics, microeconomic principles, competitive strategy and marketing fundamentals. They will use correct terminology, connect these concepts to case questions and avoid common conceptual errors that undermine credibility in front of interviewers.",
+          "subject_pathway_json": "Topics are ordered from basic profit mechanics to financial statements, unit economics, investment evaluation, microeconomics, competitive strategy and marketing, building the vocabulary needed before learning frameworks.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Revenue, Cost and Profit Mechanics",
+              "learning_objective": "Explain how revenue, fixed costs, variable costs and profit relate to each other.",
+              "description": "This topic covers the profit equation, revenue as price multiplied by volume, fixed versus variable costs, contribution margin, gross and operating margin, and economies of scale. Learners practise decomposing revenue by product, customer segment, channel and geography and costs by function or value-chain step. Breakeven analysis is introduced as a link between cost structure and volume. These concepts underpin most profitability and growth cases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading Financial Statements",
+              "learning_objective": "Interpret the income statement, balance sheet and cash flow statement at a business-case level.",
+              "description": "This topic introduces the three core financial statements and how they connect. Learners interpret key line items including revenue, cost of goods sold, operating expenses, EBITDA, net income, assets, liabilities, equity, working capital and free cash flow. Common ratios such as margins, return on investment, return on assets and asset turnover are explained. The emphasis is on business interpretation needed in cases rather than detailed accounting rules.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Unit Economics and Customer Metrics",
+              "learning_objective": "Apply unit economics to evaluate the profitability of a product, customer or transaction.",
+              "description": "This topic covers per-unit revenue and cost analysis, customer acquisition cost, customer lifetime value, churn and retention, average revenue per user, conversion rates and payback periods. Learners practise building simple unit-economics calculations for subscription, retail, marketplace and service businesses. The topic shows how unit economics reveal whether scaling a business creates or destroys value, a frequent theme in growth and start-up cases.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Investment Evaluation Metrics",
+              "learning_objective": "Calculate and interpret payback period, ROI, NPV and IRR for investment decisions.",
+              "description": "This topic explains how businesses evaluate investments using payback period, return on investment, net present value, internal rate of return and the time value of money. Learners practise simple calculations with round numbers, perpetuity approximations and sensitivity to key assumptions. The topic covers when each metric is appropriate, the limitations of payback, and how to present an investment recommendation with risks, which commonly appears in capacity expansion and acquisition cases.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Microeconomics for Case Interviews",
+              "learning_objective": "Explain supply and demand, elasticity, market structures and their implications for strategy.",
+              "description": "This topic reviews microeconomic concepts that appear in cases: supply and demand, price elasticity of demand, substitutes and complements, market structures such as perfect competition, oligopoly and monopoly, barriers to entry, network effects and switching costs. Learners connect each concept to business decisions such as pricing, capacity and entry. Simple game theory concepts relevant to competitor responses, such as price wars, are also introduced.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Competitive Strategy Concepts",
+              "learning_objective": "Analyse a company's competitive position using established strategy concepts.",
+              "description": "This topic covers widely taught strategy concepts including Porter's Five Forces, generic strategies of cost leadership, differentiation and focus, the value chain, core competencies, competitive advantage, the BCG growth-share matrix and the Ansoff growth matrix. Learners practise using these concepts as thinking aids rather than rigid checklists, selecting only relevant elements for the case. Examples link strategy concepts to market entry, growth and competitive response cases.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Marketing and Customer Fundamentals",
+              "learning_objective": "Apply marketing concepts such as segmentation, positioning and the marketing mix to case problems.",
+              "description": "This topic introduces segmentation, targeting and positioning, customer needs and buying behaviour, the 4Ps of product, price, place and promotion, customer journey stages, brand equity and channel strategy. Learners practise analysing customer segments by size, growth, profitability and needs. The topic prepares learners for product launch, customer retention and go-to-market questions frequently embedded in cases.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Math and Quantitative Reasoning",
+          "subject_description": "This subject develops fast, accurate mental and paper-based arithmetic and business calculations so that learners can handle the quantitative portions of case interviews confidently and communicate numbers clearly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to perform rapid mental arithmetic with large numbers, percentages, fractions and growth rates; set up and solve business calculations such as breakeven, margins and weighted averages; check answers for reasonableness; and communicate their quantitative approach clearly to the interviewer. These skills will reduce calculation errors, which are among the most common reasons candidates fail case interviews.",
+          "subject_pathway_json": "Topics progress from arithmetic fundamentals to large-number handling, percentages, growth, business formulas, estimation shortcuts, structuring calculations and sanity-checking results under time pressure.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Mental Arithmetic Fundamentals",
+              "learning_objective": "Apply mental arithmetic techniques for addition, subtraction, multiplication and division.",
+              "description": "This topic builds speed with basic operations using techniques such as breaking numbers into parts, rounding and compensating, multiplying by factors of ten, halving and doubling, and dividing by converting to fractions. Learners memorise key multiplication facts and common fraction-to-decimal conversions. Daily drill routines using reputable practice tools and timed sets are recommended. Accuracy is prioritised before speed to build reliable habits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with Large Numbers and Zeros",
+              "learning_objective": "Apply scientific notation and zero-management techniques to calculate with millions and billions.",
+              "description": "This topic teaches how to handle large figures common in cases, such as populations, market sizes and revenues. Learners practise expressing numbers in thousands, millions and billions, using powers of ten, tracking zeros systematically and converting between units. The topic covers writing numbers clearly on paper, labelling units, and verbally confirming magnitudes with the interviewer, which prevents the frequent error of being off by a factor of ten or more.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Percentages, Ratios and Fractions",
+              "learning_objective": "Calculate percentages, percentage changes, ratios and percentage points accurately.",
+              "description": "This topic covers calculating percentages of totals, percentage increases and decreases, percentage points versus percent changes, reverse percentages, ratios, proportions and mix effects. Learners practise converting between fractions, decimals and percentages quickly. Common traps such as adding percentages from different bases, confusing margin with markup and misreading percentage-point changes are highlighted with corrected examples relevant to case exhibits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Growth Rates and Compounding",
+              "learning_objective": "Calculate growth rates, CAGR and compounded values using estimation shortcuts.",
+              "description": "This topic explains simple growth, year-on-year growth, compound annual growth rate, and projecting values forward with compounding. Learners use approximation shortcuts such as the rule of 72 for doubling time and linear approximations for small rates. Practice problems include projecting market size, revenue trajectories and cost inflation. The topic also covers interpreting growth figures in exhibits and recognising when growth is driven by price versus volume.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Business Calculations",
+              "learning_objective": "Apply formulas for breakeven, margins, weighted averages and payback in case scenarios.",
+              "description": "This topic consolidates business calculations frequently tested: profit and margin, contribution margin, breakeven volume and price, weighted average price or cost, market share, capacity utilisation, payback period and simple return on investment. Learners practise setting up each calculation from a case narrative, defining variables clearly and solving step by step. Short interviewer-led drills simulate the quantitative questions typically asked mid-case.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structuring and Communicating Calculations",
+              "learning_objective": "Apply a clear approach to laying out, explaining and verifying calculations during a case.",
+              "description": "This topic teaches the practice of explaining the calculation approach before computing, writing neat calculation trees on paper, and talking the interviewer through key steps. Learners practise pausing at the right moments, asking for clarification on data, and labelling results with units. The topic also covers how to recover gracefully when an error is spotted, which interviewers often view positively when handled transparently.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sanity Checks and Interpreting Results",
+              "learning_objective": "Evaluate calculated answers for reasonableness and translate them into business implications.",
+              "description": "This topic teaches learners to check answers against benchmarks, orders of magnitude and common sense, and to cross-check using an alternative method. Learners practise the habit of stating the so-what of every number, such as what a result implies for profitability, feasibility or the hypothesis being tested. This converts arithmetic into insight, which distinguishes strong candidates from those who simply compute.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Market Sizing and Estimation",
+          "subject_description": "This subject teaches how to estimate unknown quantities such as market sizes, demand and capacity using logical assumptions and segmentation, a staple of consulting interviews and a frequent standalone question.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to approach any estimation question by clarifying the scope, choosing a top-down or bottom-up approach, segmenting the population, making reasonable and explicit assumptions, calculating efficiently and sanity-checking the result. They will also be able to explain the business relevance of their estimate and discuss how they would refine it with real data.",
+          "subject_pathway_json": "Topics move from understanding estimation questions to approaches, segmentation, assumptions, supply-side methods, worked practice across types and communicating results.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding Estimation and Market Sizing Questions",
+              "learning_objective": "Describe the purpose and common types of estimation questions in consulting interviews.",
+              "description": "This topic explains why interviewers ask estimation questions: to test structure, comfort with numbers, business judgement and composure. Learners review types including market size in value or volume, number of units in use, demand for a service, capacity of a facility and abstract guesstimates. The topic covers clarifying questions to ask about geography, time frame, units, and whether value or volume is required before starting.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Top-Down and Bottom-Up Approaches",
+              "learning_objective": "Differentiate top-down and bottom-up estimation and select the appropriate method for a question.",
+              "description": "This topic contrasts top-down estimation, starting from a large population and narrowing with filters, and bottom-up estimation, building from a single unit such as a store or customer and scaling up. Learners practise choosing the approach that relies on the most reliable assumptions and using the other as a cross-check. Concepts such as total addressable market, serviceable available market and serviceable obtainable market are introduced.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Segmentation in Estimation",
+              "learning_objective": "Apply MECE segmentation by demographics, usage or geography to improve estimate accuracy.",
+              "description": "This topic shows how segmenting a population improves accuracy and demonstrates structure. Learners practise segmenting by age group, income level, household versus business users, urban versus rural, usage frequency and product type. The topic balances detail against time, encouraging two or three meaningful segments rather than excessive splitting. Learners also practise explaining why each segment behaves differently, which shows business judgement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Making and Stating Assumptions",
+              "learning_objective": "Apply reasonable, rounded and explicitly stated assumptions using anchor figures.",
+              "description": "This topic teaches learners to build a small library of anchor figures such as approximate national and global populations, household sizes, life expectancy and working days per year, and to state them as approximations. Learners practise rounding for easier maths, justifying assumptions briefly and inviting interviewer input. The topic emphasises transparency, since interviewers assess the logic of assumptions more than numerical precision.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Supply-Side and Capacity-Based Estimation",
+              "learning_objective": "Apply supply-side logic such as capacity, throughput and utilisation to estimate quantities.",
+              "description": "This topic covers estimating from the supply side: number of outlets multiplied by capacity, throughput per hour, operating hours and utilisation rates. Examples include the number of haircuts per day in a city, cars passing through a toll booth, or meals served by restaurants. Learners practise combining supply and demand views to triangulate an answer and identify which side gives a more credible estimate for a given question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Estimation Practice Across Question Types",
+              "learning_objective": "Create complete structured solutions for a variety of estimation questions within time limits.",
+              "description": "This topic provides guided practice on representative questions such as estimating the market for electric scooters in a city, annual coffee consumption in a country, number of ATMs required, or revenue of a cinema. Learners write structures, perform calculations and deliver answers within roughly ten minutes. Self-review checklists covering clarification, structure, assumptions, maths, sanity check and business implication help learners improve after each attempt.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating and Refining Estimates",
+              "learning_objective": "Evaluate the reliability of an estimate and explain how it could be refined with real data.",
+              "description": "This topic teaches how to present an estimate with a clear headline number, the key drivers and the most sensitive assumptions. Learners practise discussing the range of uncertainty, identifying which assumption would change the answer most, and suggesting how to validate it using surveys, industry reports or expert interviews. They also connect the estimate back to the client decision, for example whether the market is large enough to enter.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Core Case Types and Frameworks",
+          "subject_description": "This subject covers the most common business case types encountered by fresh graduates and the logical drivers behind each, teaching learners to adapt established frameworks into tailored structures rather than reciting them.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to recognise the major case types, including profitability, market entry, growth, pricing, mergers and acquisitions, new product launch, cost reduction, operations and competitive response, and construct tailored structures for each using their underlying business drivers. They will understand the strengths and limits of popular published frameworks and use them flexibly to address the client objective.",
+          "subject_pathway_json": "Topics begin with how frameworks should be used, then cover each major case type from the most frequent, profitability, to more complex types such as M&A, operations, competitive response and non-traditional cases.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Using Frameworks Effectively",
+              "learning_objective": "Evaluate the role of frameworks and adapt them to the specific case rather than memorising them.",
+              "description": "This topic discusses how popular frameworks from well-known case books and courses provide useful starting points but can appear generic when recited. Learners compare canned frameworks with tailored structures, learn to customise buckets with case-specific drivers, and avoid forcing unrelated elements into a structure. The topic encourages building an internal library of business drivers that can be recombined for any problem.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Profitability Cases",
+              "learning_objective": "Analyse declining profit problems by decomposing revenue and cost drivers to find root causes.",
+              "description": "This topic covers the most common case type: a client experiencing falling profits. Learners decompose profit into revenue components of price, volume and mix, and costs into fixed and variable elements, then compare trends over time and against competitors. They practise isolating whether the problem is internal or market-driven, drilling to root causes and proposing targeted solutions, with attention to short-term and long-term actions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Market Entry Cases",
+              "learning_objective": "Evaluate whether and how a client should enter a new market, geography or segment.",
+              "description": "This topic covers assessing market attractiveness through size, growth, profitability and trends; competitive landscape and barriers to entry; the client's capabilities and fit; and modes of entry such as organic build, partnership, joint venture or acquisition. Learners also analyse financial viability, risks, regulatory considerations and success criteria. They practise forming a clear go or no-go recommendation with conditions and next steps.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Growth Strategy Cases",
+              "learning_objective": "Analyse growth opportunities using organic and inorganic levers and prioritise them.",
+              "description": "This topic explores how a client can grow revenue or market share through existing products and customers, new customers, new products, new geographies, new channels, pricing and partnerships, or acquisitions. Learners use growth matrices as a thinking aid and evaluate opportunities by impact, feasibility, cost, time and risk. The topic emphasises prioritising a few high-impact levers rather than listing every possible idea.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pricing Cases",
+              "learning_objective": "Evaluate pricing options using cost-based, competitor-based and value-based approaches.",
+              "description": "This topic covers setting or changing prices, including cost-plus pricing, competitive benchmarking, customer value and willingness to pay, price elasticity, and strategic considerations such as penetration versus skimming, bundling and discounting. Learners analyse the impact of a price change on volume and profit, likely competitor responses and brand positioning. Legal sensitivities such as avoiding price collusion are noted conceptually, without legal advice.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mergers, Acquisitions and Investment Cases",
+              "learning_objective": "Evaluate whether an acquisition or investment creates value for the client.",
+              "description": "This topic covers the logic of acquisition cases: the acquirer's strategic objective, attractiveness of the target's market, target's standalone performance and capabilities, potential revenue and cost synergies, valuation and price paid, integration risks and alternatives such as partnerships or organic growth. Learners also consider private equity style questions about investment returns and exit options. They practise delivering a balanced recommendation highlighting key risks.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "New Product Launch Cases",
+              "learning_objective": "Create a structured approach to evaluating and planning a new product launch.",
+              "description": "This topic covers evaluating customer need and target segments, market size and competition, product features and differentiation, the client's capabilities, pricing, distribution channels, marketing and launch plan, and financial projections including breakeven. Learners also assess cannibalisation of existing products and key risks. They practise building a structure that leads to a clear launch recommendation and a prioritised go-to-market plan.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cost Reduction and Operations Cases",
+              "learning_objective": "Analyse cost structures and operational processes to identify improvement opportunities.",
+              "description": "This topic covers cost reduction by breaking costs down along the value chain or by category, benchmarking against competitors and identifying drivers. It also introduces operations concepts including capacity, bottlenecks, process flow, utilisation, supply chain, inventory and quality. Learners practise identifying quick wins and structural changes while considering impacts on customers, employees and quality, avoiding recommendations that cut costs at the expense of long-term value.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Competitive Response and Non-Traditional Cases",
+              "learning_objective": "Create tailored structures for competitive threats, public sector, social impact and unusual cases.",
+              "description": "This topic covers responding to a new competitor or disruptive technology by understanding the threat, its impact on customers and economics, and response options. It also addresses non-traditional prompts such as public sector service improvement, non-profit fundraising, sustainability, digital transformation and human resource challenges. Learners practise defining success differently when profit is not the objective and building bespoke structures from first principles.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Interview Execution: Opening to Recommendation",
+          "subject_description": "This subject teaches the step-by-step flow of a live case interview, from receiving the prompt to delivering the final recommendation, focusing on the behaviours and techniques that interviewers reward.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to manage a case interview from start to finish: listening and note-taking, summarising and clarifying the prompt, presenting a structured approach, driving the analysis with hypotheses, handling data requests and new information, managing time and pressure, and delivering a concise, action-oriented recommendation with risks and next steps.",
+          "subject_pathway_json": "Topics follow the chronological flow of a case interview so learners can rehearse each stage in order and then integrate them in full mock cases.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Listening, Note-Taking and Case Setup",
+              "learning_objective": "Apply structured note-taking to capture all key information from the case prompt.",
+              "description": "This topic teaches active listening and organised note-taking when the case is presented. Learners practise capturing the client, industry, situation, objective, key numbers and constraints on a dedicated sheet, using clear layouts that separate prompt notes, structure and calculations. The topic also covers professional etiquette such as asking for a moment to write, and managing paper or digital notes in virtual interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Summarising and Clarifying the Prompt",
+              "learning_objective": "Apply summarising and clarifying techniques to confirm understanding of the objective.",
+              "description": "This topic covers restating the case in one or two sentences, confirming the objective and success metrics, and asking a small number of high-value clarifying questions about the business model, geography, time frame or constraints. Learners distinguish clarifying questions that shape the structure from data requests that belong later. The topic shows how a crisp summary builds early credibility with the interviewer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting the Structure",
+              "learning_objective": "Create and communicate a clear, tailored case structure after a brief pause to think.",
+              "description": "This topic teaches how to request time to structure, draw a clean framework and walk the interviewer through it top-down. Learners practise presenting three to four buckets with specific sub-questions, explaining why each matters to the objective, and stating an initial hypothesis or where they would start. Common pitfalls such as excessively long silent pauses, unreadable drawings and generic buckets are addressed.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Driving the Case with Hypotheses",
+              "learning_objective": "Apply hypothesis-led navigation to choose which area to explore and what data to request.",
+              "description": "This topic covers how to lead the analysis by prioritising the most promising branch, requesting specific data that tests the hypothesis and explaining the reasoning behind each request. Learners practise transitioning between branches, updating their hypothesis as evidence emerges and summarising progress periodically. In interviewer-led cases, learners adapt by answering each question directly and linking it back to the overall objective.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling New Information and Interviewer Cues",
+              "learning_objective": "Analyse new data and interviewer hints to adjust the analysis appropriately.",
+              "description": "This topic teaches how to interpret data and comments as they arrive, recognise when the interviewer is steering the candidate toward a specific area, and respond flexibly. Learners practise asking for missing information, acknowledging when a hypothesis is disproven and pivoting gracefully. The topic stresses that hints are part of the conversation, and that demonstrating coachability and receptiveness is a positive signal.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interim Synthesis and Time Management",
+              "learning_objective": "Apply interim summaries and pacing techniques to keep the case on track.",
+              "description": "This topic explains how to summarise findings at key milestones, link each insight back to the objective and state what remains to be analysed. Learners practise pacing a typical case so that structure, analysis and recommendation all fit the available time. The topic also covers recognising when to stop analysing, avoiding rabbit holes and moving to a recommendation when sufficient evidence has been gathered.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delivering the Final Recommendation",
+              "learning_objective": "Create a concise, answer-first recommendation with supporting reasons, risks and next steps.",
+              "description": "This topic teaches the answer-first final synthesis: a clear recommendation, two or three supporting reasons backed by case findings, key risks, and concrete next steps. Learners practise standing up as if speaking to a client chief executive, delivering the synthesis in under two minutes and avoiding re-telling the case chronologically. Variations for incomplete analysis, where the candidate must recommend under uncertainty, are also covered.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Pressure and Recovering from Mistakes",
+              "learning_objective": "Evaluate personal performance under pressure and apply recovery strategies during a case.",
+              "description": "This topic covers managing nerves, maintaining composure when stuck, and recovering from calculation errors, wrong turns or blank moments. Learners practise techniques such as stepping back to the objective, revisiting the structure, thinking aloud and asking clarifying questions. The topic also discusses handling stress-test challenges from interviewers, holding a reasoned position politely and conceding gracefully when presented with contrary evidence.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Chart, Exhibit and Data Interpretation",
+          "subject_description": "This subject builds the ability to read charts, tables and data exhibits quickly, extract the key insight and connect it to the case objective, a core skill tested in both interviewer-led cases and written assessments.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to interpret common chart types and tables used in case exhibits, identify trends, outliers and relationships, perform supporting calculations, avoid misreading scales and units, and articulate a concise so-what insight linked to the client objective. They will also be able to analyse multiple exhibits together and identify what additional data would strengthen the conclusion.",
+          "subject_pathway_json": "Topics progress from chart literacy to a systematic reading method, quantitative extraction, common pitfalls, multi-exhibit synthesis and written case analysis.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Common Chart Types in Case Exhibits",
+              "learning_objective": "Identify common chart types and the kind of information each best conveys.",
+              "description": "This topic introduces chart types frequently used in consulting exhibits: bar and column charts, stacked and 100 percent stacked bars, line charts, pie charts, waterfall charts, scatter plots, bubble charts, Marimekko charts and data tables. Learners understand what each chart is designed to show, such as comparisons, composition, trends, distributions or bridges between values, which speeds up interpretation during interviews.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "A Systematic Method for Reading Exhibits",
+              "learning_objective": "Apply a step-by-step method to read titles, axes, units, legends and footnotes before analysing.",
+              "description": "This topic teaches a disciplined reading routine: read the title, identify axes and units, check the legend and time period, note footnotes and sources, and then scan for the most striking pattern. Learners practise taking a few seconds to orient themselves and verbally describe what the exhibit shows before interpreting it. This habit prevents misreading and signals a structured approach to the interviewer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Extracting Trends, Outliers and Relationships",
+              "learning_objective": "Analyse exhibits to identify trends, outliers, comparisons and correlations relevant to the case.",
+              "description": "This topic covers spotting increases and decreases over time, differences between segments, unusual outliers, shifts in mix and correlations between variables. Learners practise distinguishing meaningful patterns from noise, questioning whether correlation implies causation and quantifying the size of a difference. They connect each observation to the case hypothesis to decide whether it supports, refutes or refines it.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Calculations from Exhibits",
+              "learning_objective": "Apply quick calculations such as growth rates, shares and differences to data in exhibits.",
+              "description": "This topic provides practice in deriving numbers from charts and tables: computing growth, market shares, ratios, per-unit figures and gaps between segments. Learners practise selecting only the calculations needed to answer the question, estimating values read from charts and rounding sensibly. The topic reinforces case maths skills in the specific context of exhibit-based questions common in interviewer-led formats.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Avoiding Common Data Interpretation Pitfalls",
+              "learning_objective": "Evaluate exhibits critically to avoid errors from truncated axes, mixed units and misleading visuals.",
+              "description": "This topic highlights traps such as non-zero axis baselines, dual axes, logarithmic scales, inconsistent units, nominal versus real values, percentages of different bases and small sample sizes. Learners practise detecting these issues and adjusting their interpretation. The topic encourages asking clarifying questions about data definitions and noting limitations when presenting conclusions, which demonstrates analytical maturity.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Synthesising Multiple Exhibits",
+              "learning_objective": "Analyse several exhibits together to build an integrated insight and recommendation.",
+              "description": "This topic teaches how to combine information from multiple charts or tables, reconcile apparently conflicting data and build a coherent story. Learners practise identifying which exhibit answers which sub-question, linking insights into a chain of reasoning and stating the overall implication. This skill is essential for later stages of interviewer-led cases and for written case assessments with data packs.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Written Case Analysis and Slide Creation",
+              "learning_objective": "Create concise slides or written summaries from a data pack under time constraints.",
+              "description": "This topic prepares learners for written or presentation case formats that some firms use. Learners practise skimming a data pack, prioritising relevant information, performing analyses, and building a small number of slides with action titles, a supporting chart and key takeaways. They then rehearse presenting the slides and handling questions. Time management and clear storylines are emphasised over visual polish.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Brainstorming and Business Judgement",
+          "subject_description": "This subject develops the ability to generate structured, creative and practical ideas during cases and to apply sound business judgement when evaluating options, both of which interviewers assess in open-ended questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to respond to open-ended brainstorming questions with ideas that are structured, creative and relevant, prioritise ideas using clear criteria, apply commercial common sense, and consider stakeholder, implementation and ethical implications. They will be able to demonstrate business judgement by weighing trade-offs and making practical recommendations.",
+          "subject_pathway_json": "Topics progress from structured brainstorming to creativity techniques, prioritising ideas, stakeholder thinking, implementation and risk assessment, and responsible business judgement.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Structured Brainstorming",
+              "learning_objective": "Apply MECE structures to generate comprehensive ideas for open-ended case questions.",
+              "description": "This topic teaches how to answer questions such as \"What could explain this decline?\" or \"How could the client increase sales?\" by first creating a structure such as internal versus external, short-term versus long-term, or by stakeholder, and then populating each bucket with ideas. Learners practise generating breadth before depth and communicating ideas in organised groups rather than as a random list.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creativity Techniques for Cases",
+              "learning_objective": "Create original and practical ideas using analogies, lateral thinking and customer perspectives.",
+              "description": "This topic introduces techniques for generating less obvious ideas: drawing analogies from other industries, reversing assumptions, considering the customer journey, using technology enablers and exploring partnership models. Learners practise balancing creativity with feasibility so that ideas remain grounded in the client's situation. Examples from retail, technology, healthcare and public services illustrate how creative ideas strengthen case answers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prioritising Ideas and Options",
+              "learning_objective": "Evaluate ideas using criteria such as impact, cost, feasibility, time and risk.",
+              "description": "This topic teaches how to move from a long list to a short list using explicit criteria and simple tools such as impact versus effort matrices or scoring tables. Learners practise justifying their top choices, quantifying impact where possible and acknowledging trade-offs. The topic demonstrates that interviewers value clear prioritisation and reasoning as much as the volume of ideas generated.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stakeholder Analysis",
+              "learning_objective": "Analyse how decisions affect customers, employees, shareholders, regulators and communities.",
+              "description": "This topic introduces stakeholder mapping, assessing each group's interests, influence and likely reaction to a recommendation. Learners practise considering second-order effects such as employee morale after cost cuts, customer response to price changes or regulatory attention after a merger. Incorporating stakeholder considerations makes recommendations more realistic and shows mature business judgement during cases and partner-level discussions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementation and Risk Assessment",
+              "learning_objective": "Evaluate implementation feasibility and key risks of recommended actions.",
+              "description": "This topic covers thinking beyond the recommendation to how it would be executed: required capabilities, resources, timeline, sequencing, quick wins, key performance indicators and change management. Learners practise identifying major risks such as execution, market, financial, regulatory and reputational risks, and suggesting mitigations. This prepares learners for interviewer questions like \"What would you be worried about?\" or \"How would you implement this?\"",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ethical and Responsible Business Judgement",
+              "learning_objective": "Evaluate recommendations against ethical, legal-compliance and sustainability considerations.",
+              "description": "This topic encourages learners to consider whether a recommendation is lawful, fair and responsible, including data privacy, consumer protection, labour practices, environmental impact and corporate reputation. Learners practise flagging when specialist legal or regulatory advice would be needed rather than offering legal conclusions. The topic shows that raising such considerations thoughtfully demonstrates maturity and aligns with the professional standards consulting firms expect.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Communication, Synthesis and Executive Presence",
+          "subject_description": "This subject focuses on how candidates communicate during case and fit interviews, including top-down communication, concise synthesis, active listening and professional presence in both virtual and in-person settings.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to communicate in a structured, top-down manner using the pyramid principle, synthesise complex information into clear messages, think aloud effectively, signpost their reasoning, use professional body language and voice, and adapt their communication to virtual interviews. They will also be able to receive feedback constructively and engage the interviewer as a collaborative partner.",
+          "subject_pathway_json": "Topics progress from the pyramid principle to thinking aloud, synthesis, listening, presence, virtual communication and collaborative engagement with the interviewer.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Pyramid Principle and Top-Down Communication",
+              "learning_objective": "Apply answer-first, top-down communication to structure verbal responses.",
+              "description": "This topic introduces the pyramid principle, a widely taught communication approach in consulting, where the main message comes first, followed by grouped supporting arguments and then detail. Learners practise structuring answers as governing thought plus three supporting points, using the situation-complication-resolution storyline, and grouping ideas logically. The approach is applied to case structures, interim updates, final recommendations and behavioural answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Thinking Aloud and Signposting",
+              "learning_objective": "Apply thinking aloud and signposting so the interviewer can follow the reasoning.",
+              "description": "This topic teaches candidates to verbalise their reasoning clearly, announce what they are about to do, number their points and summarise transitions. Learners practise balancing silence for thinking with commentary, and avoiding rambling or filler words. Signposting phrases and structured transitions are practised to make the candidate's logic transparent, which allows interviewers to award credit even when the final answer differs from expectations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Synthesis and the So-What",
+              "learning_objective": "Create concise syntheses that convert facts into implications for the client.",
+              "description": "This topic distinguishes summarising, which restates facts, from synthesising, which explains what the facts mean for the decision. Learners practise converting observations into insights using the so-what test, writing action titles for slides and delivering one-sentence takeaways after each analysis. Synthesis is practised at multiple points in a case and in answering abstract questions such as describing a complex project simply.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Active Listening and Responding to Questions",
+              "learning_objective": "Apply active listening to answer the question actually asked, concisely and directly.",
+              "description": "This topic covers listening carefully, pausing briefly before responding, answering the exact question first and then elaborating if useful. Learners practise paraphrasing complex questions, asking for clarification politely and handling challenging or ambiguous questions calmly. The topic addresses common failures such as answering a different question, over-explaining and interrupting, all of which reduce perceived client-readiness.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Presence and Non-Verbal Communication",
+              "learning_objective": "Apply confident body language, voice control and professional etiquette in interviews.",
+              "description": "This topic covers eye contact, posture, gestures, vocal pace and tone, energy level and professional attire appropriate to the firm and location. Learners practise projecting calm confidence without arrogance, showing enthusiasm authentically, and building rapport through warmth and curiosity. Practical exercises include recording mock answers and reviewing them to identify distracting habits and improve overall executive presence.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Virtual Interview Communication",
+              "learning_objective": "Apply best practices for communicating and sharing work in video-based case interviews.",
+              "description": "This topic addresses virtual interview logistics and communication: testing technology, lighting and audio, camera framing, managing eye contact with the camera, sharing written structures by holding notes up or using digital tools if permitted, and handling connection issues gracefully. Learners practise compensating for reduced non-verbal cues by signposting more and checking in with the interviewer. Firm-specific platform rules should be confirmed in advance.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collaborating with the Interviewer",
+              "learning_objective": "Evaluate ways to treat the interviewer as a client or teammate while remaining in control of the case.",
+              "description": "This topic explains how to create a collaborative dynamic by checking alignment, inviting input, incorporating hints and responding to pushback constructively. Learners practise balancing leadership with openness, defending reasoned views respectfully and adjusting when evidence warrants. The topic also covers asking thoughtful questions at the end of the interview, which reinforces genuine interest in the firm and the role.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Behavioural and Fit Interview Preparation",
+          "subject_description": "This subject prepares learners for the fit or personal experience portion of consulting interviews, which often carries significant weight, by building authentic stories and structured answers to common behavioural questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to craft compelling answers to motivation questions such as \"Why consulting?\" and \"Why this firm?\", develop a portfolio of authentic stories demonstrating leadership, teamwork, impact, resilience and integrity, structure answers using STAR or similar frameworks, handle deep-dive follow-up probing, and ask insightful questions of interviewers, while remaining truthful and professional throughout.",
+          "subject_pathway_json": "Topics move from understanding the fit interview to self-introduction, motivation questions, building a story bank, structuring stories, competency-specific answers, deep-dive interviews and closing questions.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Purpose and Structure of the Fit Interview",
+              "learning_objective": "Explain what fit interviews assess and how they are scored alongside cases.",
+              "description": "This topic explains that fit interviews assess motivation, interpersonal skills, leadership, drive, teamwork and cultural alignment. Learners review typical formats, from brief questions before a case to extended personal experience interviews with deep probing, as described in publicly available firm materials. They understand why strong fit answers can differentiate otherwise similar candidates and why weak fit performance can lead to rejection despite strong case work.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Introduction and \"Walk Me Through Your CV\"",
+              "learning_objective": "Create a concise and engaging self-introduction linked to consulting.",
+              "description": "This topic teaches learners to deliver a one to two-minute introduction covering education, key experiences, achievements and the thread leading to consulting. Learners practise selecting highlights rather than reciting the CV, connecting experiences to consulting competencies and ending with a clear statement of motivation. Tailoring the introduction to different interviewer seniority levels and interview formats is also covered.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering \"Why Consulting?\" and \"Why This Firm?\"",
+              "learning_objective": "Create authentic, specific motivation answers grounded in personal experience and firm research.",
+              "description": "This topic helps learners articulate genuine reasons for choosing consulting, such as problem-solving variety, learning pace and impact, supported by personal examples. For \"Why this firm?\", learners use networking conversations, official firm publications, practice areas, training programmes and culture to give specific reasons. Pitfalls such as generic statements, focusing only on prestige or compensation, and inaccurate claims about firms are addressed.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Personal Story Bank",
+              "learning_objective": "Create a portfolio of experiences mapped to commonly assessed competencies.",
+              "description": "This topic guides learners to inventory experiences from academics, internships, projects, student organisations, sports, volunteering and personal challenges. Learners map each story to competencies such as leadership, teamwork, influencing, overcoming adversity, entrepreneurial drive, failure and ethical dilemmas. They select five to eight versatile, truthful stories with clear personal contribution and measurable outcomes that can be adapted to multiple questions.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structuring Stories with STAR and Similar Frameworks",
+              "learning_objective": "Apply the STAR structure to deliver concise, impact-focused behavioural answers.",
+              "description": "This topic teaches the Situation, Task, Action, Result structure and variations that add reflection or learnings. Learners practise emphasising their own actions using first-person language, quantifying results, and keeping answers to about two minutes. The topic covers answering questions about failures and weaknesses honestly, demonstrating self-awareness and showing what was learned, without exaggeration or fabricated details.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Leadership, Teamwork and Personal Impact Questions",
+              "learning_objective": "Apply story bank examples to common competency-based consulting questions.",
+              "description": "This topic provides practice on frequently asked behavioural questions such as describing a time you led a team, influenced someone without authority, resolved a conflict, worked under pressure, achieved something difficult or made a decision with incomplete information. Learners practise selecting the most suitable story, adapting emphasis to the competency being tested and connecting the learning to how they would contribute as a consultant.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Deep-Dive Probing",
+              "learning_objective": "Analyse personal stories in depth to withstand detailed follow-up questioning.",
+              "description": "This topic prepares learners for interviews in which a single story is probed in detail, sometimes for fifteen minutes or more. Learners practise recalling specifics such as stakeholders involved, their own reasoning at each decision point, obstacles, alternatives considered, emotions and outcomes. The topic stresses that only real, accurately described experiences survive deep probing and that honesty is essential to credibility.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asking Insightful Questions and Closing the Interview",
+              "learning_objective": "Create thoughtful questions for interviewers and close the interview professionally.",
+              "description": "This topic teaches learners to prepare questions about the interviewer's experience, firm culture, learning and development, and recent work, avoiding questions answered easily on the firm website. Learners practise closing with a brief reaffirmation of interest, thanking the interviewer and following up appropriately afterwards. The topic also covers handling questions about competing offers and timelines honestly and professionally.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Industry Primers for Case Interviews",
+          "subject_description": "This subject gives learners concise primers on industries that frequently appear in case interviews, enabling them to ask relevant questions, identify key value drivers quickly and add industry-informed insight without needing deep sector expertise.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the business models, key revenue and cost drivers, important metrics and current trends of commonly tested industries, and apply this knowledge to generate relevant hypotheses during cases. They will understand that interviewers do not expect specialist knowledge from fresh graduates but reward the ability to reason sensibly about how an industry works.",
+          "subject_pathway_json": "Topics begin with a method for learning any industry quickly and then cover frequently tested sectors, from consumer-facing industries to industrial, financial, healthcare, technology and public sector contexts.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "A Method for Learning Any Industry Quickly",
+              "learning_objective": "Apply a repeatable approach to understand a new industry's economics during a case.",
+              "description": "This topic provides a checklist for understanding any industry: customers and segments, products and services, value chain, revenue model, cost structure, key performance indicators, competitive dynamics, regulation and major trends. Learners practise asking intelligent clarifying questions about an unfamiliar industry and reasoning from first principles. The method allows candidates to handle sectors not covered by specific primers without losing confidence.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Retail and Consumer Goods",
+              "learning_objective": "Explain the business models, key metrics and trends of retail and consumer packaged goods.",
+              "description": "This topic covers store-based and online retail, consumer packaged goods manufacturers and distribution channels. Key metrics include same-store sales, footfall, conversion, basket size, inventory turnover, gross margin and shelf space. Learners explore trends such as omnichannel retail, private labels, direct-to-consumer brands, quick commerce and sustainability. Typical case questions on declining store profits and launching new products are discussed.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Financial Services",
+              "learning_objective": "Explain the business models and key drivers of banking, insurance and payments.",
+              "description": "This topic introduces retail and commercial banking, insurance and payments businesses. Learners review revenue sources such as net interest income, fees, premiums and investment income, and key metrics including customer acquisition, cost-to-income ratio, loss ratios and default rates. Trends such as digital banking, fintech partnerships, embedded finance and regulatory scrutiny are covered conceptually, with a reminder that regulatory specifics vary by jurisdiction.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Healthcare and Pharmaceuticals",
+              "learning_objective": "Explain key stakeholders, economics and trends in healthcare delivery and pharmaceuticals.",
+              "description": "This topic covers healthcare providers such as hospitals and clinics, payers, pharmaceutical and medical device companies and patients. Learners review drivers such as capacity utilisation, patient volumes, reimbursement, research and development pipelines, patent expiry and regulatory approval timelines. Trends including digital health, telemedicine, generics and value-based care are introduced. Sensitivity around patient outcomes and ethics in healthcare recommendations is emphasised.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Technology, Telecom and Media",
+              "learning_objective": "Explain business models such as subscription, advertising, platform and hardware in technology sectors.",
+              "description": "This topic covers software-as-a-service, digital platforms and marketplaces, telecommunications operators, hardware makers and media companies. Learners review metrics such as monthly active users, average revenue per user, churn, customer acquisition cost, lifetime value, network utilisation and content costs. Trends including cloud, AI adoption, data privacy expectations, streaming and network effects are discussed in the context of growth and pricing cases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Manufacturing, Energy and Industrials",
+              "learning_objective": "Explain cost drivers, capacity economics and trends in manufacturing, energy and industrial sectors.",
+              "description": "This topic introduces capital-intensive industries such as manufacturing, automotive, chemicals, oil and gas, utilities and renewable energy. Learners review fixed versus variable cost structures, capacity utilisation, supply chain dynamics, commodity price exposure and capital investment decisions. Trends such as the energy transition, electric vehicles, automation, reshoring and supply chain resilience are covered, preparing learners for capacity expansion and cost reduction cases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Travel, Transport and Logistics",
+              "learning_objective": "Explain economics of airlines, hospitality and logistics businesses including utilisation metrics.",
+              "description": "This topic covers airlines, hotels, logistics and last-mile delivery. Learners review metrics such as load factor, revenue per available seat kilometre, occupancy, revenue per available room, cost per delivery and fleet utilisation. Concepts such as yield management, dynamic pricing and hub-and-spoke networks are introduced. Typical cases on route profitability, pricing and operational efficiency are discussed using these industry metrics.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Public Sector, Education and Social Impact",
+              "learning_objective": "Analyse objectives and success measures for public sector and non-profit cases.",
+              "description": "This topic addresses cases where profit is not the main objective, such as government service delivery, education, public health programmes and non-profit organisations. Learners practise defining success through outcomes, reach, cost-effectiveness and equity, and considering stakeholders such as citizens, funders and policymakers. Constraints including budgets, regulation, procurement rules and political considerations are discussed in a neutral, non-partisan manner.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Practice, Mock Interviews and Final Readiness",
+          "subject_description": "This subject turns knowledge into performance through deliberate practice, structured feedback and final-round readiness, culminating in the ability to perform consistently across multiple case and fit interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to practise cases deliberately with peers and solo, give and receive structured feedback, diagnose and close skill gaps, simulate full interview days, manage final-round logistics and wellbeing, and handle offers and rejections professionally. By the end, learners will be able to perform complete case and fit interviews at a standard expected of entry-level consulting candidates.",
+          "subject_pathway_json": "Topics progress from practice methods to case partner work, feedback, gap diagnosis, full simulations, final-round readiness and post-interview professionalism.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Interview Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Solo Practice Methods",
+              "learning_objective": "Apply solo practice techniques such as drills, written structures and recorded cases.",
+              "description": "This topic covers ways to practise without a partner: drilling mental maths, writing structures for case prompts from reputable case books, timing market sizing exercises, interpreting exhibits and recording spoken answers for self-review. Learners build a weekly routine that targets weaknesses and track improvement over time. The topic also points to reputable sources such as official firm practice cases and university consulting club case books.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Partner Practice and Being a Good Interviewer",
+              "learning_objective": "Apply effective techniques for practising cases with peers, including giving cases.",
+              "description": "This topic explains how to run productive mock interviews with peers, including preparing case materials, playing the interviewer role realistically, sharing data only when requested, and keeping time. Learners understand that giving cases builds insight into interviewer expectations. Etiquette for finding practice partners through university clubs and online communities, and keeping a balance between giving and receiving cases, is also covered.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Giving and Receiving Structured Feedback",
+              "learning_objective": "Evaluate case performance using a competency-based rubric and actionable feedback.",
+              "description": "This topic introduces a scoring rubric covering structure, quantitative accuracy, analysis, creativity, synthesis, communication and presence. Learners practise giving specific, balanced feedback with examples and improvement suggestions, and receiving feedback openly without defensiveness. They maintain a feedback log to identify recurring issues across sessions and track progress, turning each mock interview into a targeted learning opportunity.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Diagnosing and Closing Skill Gaps",
+              "learning_objective": "Analyse recurring weaknesses and create targeted improvement actions.",
+              "description": "This topic helps learners diagnose root causes behind common problems such as generic structures, calculation errors, weak synthesis, poor time management or nervousness. Learners map each issue to a specific drill or resource, for example extra structuring practice, timed maths sets, synthesis exercises or relaxation routines. The topic emphasises quality of practice over quantity and recognising when diminishing returns signal readiness.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Full Interview Day Simulation",
+              "learning_objective": "Create and complete a simulated multi-interview day combining case and fit segments.",
+              "description": "This topic guides learners through simulating a realistic interview day with two or three back-to-back interviews, each combining fit questions and a case, delivered by different practice interviewers. Learners practise sustaining energy, resetting mentally between interviews and handling varied interviewer styles and case formats. A debrief after the simulation consolidates lessons and confirms readiness for actual first or final rounds.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Final Round Readiness and Wellbeing",
+              "learning_objective": "Apply logistics, mindset and wellbeing strategies to perform at one's best on interview day.",
+              "description": "This topic covers final preparation in the days before interviews: light review instead of cramming, preparing materials such as paper, pens, calculator policy checks and identification, confirming venue or video links, planning travel and rest. Learners practise routines for managing anxiety, maintaining a positive mindset and recovering between interviews. Healthy sleep, nutrition and balanced preparation are encouraged to sustain performance.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Offers, Rejections and Professional Follow-Up",
+              "learning_objective": "Evaluate offers professionally and respond constructively to outcomes.",
+              "description": "This topic covers responding to offers, understanding offer components and timelines, asking clarifying questions respectfully and honouring commitments. It also addresses handling rejection constructively by requesting feedback where available, reflecting on lessons and planning reapplication. Learners understand the importance of professional conduct, including timely communication and honesty about other processes, since the consulting community is interconnected and reputation matters.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Interview Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Case Interview Skills"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

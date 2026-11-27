@@ -1,0 +1,95 @@
+{
+  "no_of_proficiency_pathways": 1,
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "NCERT Class 6 Polity Foundations: Diversity, Government and Grassroots Democracy(TEST-1)",
+      "proficiency_pathway_description": "This pathway builds the earliest conceptual foundations of Indian polity for UPSC Civil Services aspirants using the NCERT Class 6 Social and Political Life curriculum as the primary knowledge base. It moves from the lived experience of diversity and discrimination in Indian society, to the meaning and necessity of government, to the forms government can take, and finally to the concrete institutions of rural and urban local self-government and the livelihoods they serve. Every subject is treated as a self-contained atomic unit of foundational knowledge that develops a specific civic concept, so that a learner transitioning from school-level understanding to competitive examination preparation acquires clear definitional clarity, causal reasoning about why institutions exist, and familiarity with the constitutional vocabulary that later NCERT classes and UPSC General Studies Paper I expand upon.",
+      "proficiency_pathway_course_category": "UPSC",
+      "proficiency_pathway_prompt_category": "upsc_prelims_ncert_foundations_polity_Test",
+      "proficiency_pathway_certification_name": "UPSC",
+      "proficiency_pathway_learning_objective": "By the end of this pathway, the learner will be able to explain what diversity means in the Indian context and how prejudice, stereotyping and inequality translate into discrimination. The learner will be able to define government, justify why societies need one, and distinguish monarchy, dictatorship and democracy along with direct and representative forms. The learner will be able to describe the key elements of democratic government, map the three levels of Indian government, and explain in institutional detail how Panchayati Raj bodies, rural revenue and police administration, and urban municipal bodies function, are financed and are held accountable by citizens.",
+      "proficiency_pathway_pathway_json": "The pathway is sequenced so that social understanding precedes political understanding, and conceptual understanding precedes institutional detail. It opens with Understanding Diversity in Indian Society, which establishes the plural social base on which Indian democracy rests, and follows with Diversity, Inequality and Discrimination, which introduces prejudice, stereotype, caste and gender inequality and the constitutional response to them. It then moves to Understanding Government: Meaning, Need and Levels, which defines government and its three tiers, and to Forms of Government and the Idea of Democracy, which contrasts monarchy, dictatorship and democracy and introduces universal adult franchise. Key Elements of a Democratic Government consolidates participation, conflict resolution, equality and justice through the comparative case of apartheid in South Africa. The pathway then descends to institutions with Grassroots Democracy: Panchayati Raj and Rural Local Government, Rural Administration: Land Records, Police and Justice, and Urban Local Government and Municipal Administration. It grounds these institutions in economic reality through Rural Livelihoods and the Village Economy and Urban Livelihoods and the World of Work in Cities. It closes with Constitutional Foundations and Citizenship at Class Six Level, which retrospectively ties diversity, equality, government and local democracy back to the Preamble, Fundamental Rights and Fundamental Duties of the Constitution of India.",
+      "no_of_subjects": 1,
+      "indicator_status": "complete",
+      "tags": [
+        "UPSC",
+        "NCERT",
+        "Foundations",
+        "IAS Study",
+        "Polity"
+      ],
+      "subjects": [
+        {
+          "subject_name": "Understanding Diversity in Indian Society(TEST-1)",
+          "subject_description": "This subject establishes diversity as the foundational social fact of the Indian republic. It examines what diversity means in everyday life, how geography, history, migration and livelihood patterns produce it, and how linguistic, religious, cultural and regional plurality coexist within a single political community. It connects the experience of diversity to the ideal of unity in diversity articulated during the freedom struggle and embedded in the Constitution.",
+          "course_pathway_course_category": "UPSC",
+          "course_pathway_prompt_category": "upsc_prelims_ncert_foundations_polity_Test",
+          "course_certification_name": "UPSC",
+          "subject_learning_objective": "The learner will be able to define diversity, identify its principal sources in the Indian context, and give concrete examples of linguistic, religious, cultural and regional plurality. The learner will be able to explain how historical migration, geography and interaction between communities generated India's composite culture, and will be able to articulate the constitutional and nationalist idea of unity in diversity with reference to the freedom struggle and the national symbols of the republic.",
+          "subject_pathway_json": "Topics progress from the everyday meaning of diversity, to its causes in geography, history and migration, to its specific linguistic, religious and cultural expressions, and finally to the political idea of unity in diversity as expressed in the freedom struggle, the National Anthem and the Constitution.",
+          "no_of_topics": 2,
+          "indicator_status": "complete",
+          "tags": [
+            "UPSC",
+            "NCERT",
+            "Foundations",
+            "IAS Study",
+            "Polity"
+          ],
+          "topics": [
+            {
+              "topic_name": "What is Diversity? Meaning and Everyday Experience(TEST-1)",
+              "learning_objective": "The learner will be able to define diversity in simple conceptual terms and identify differences of language, food, clothing, festivals, occupation and belief within their own immediate surroundings.",
+              "description": "This topic introduces diversity as the presence of many kinds of people, practices and ways of living within one society. It covers the everyday markers of difference such as language spoken at home, food habits, dress, festivals celebrated, games played and forms of worship. It distinguishes difference from inequality at an introductory level, establishing that being different is not the same as being unequal, and it prepares the learner for the later distinction between diversity and discrimination.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "year_of_occurrence": {
+                    "start_range": "",
+                    "end_range": ""
+                  },
+                  "key_people": [],
+                  "key_organizations": [],
+                  "key_countries": [
+                    "India"
+                  ],
+                  "key_events": [],
+                  "class": "6",
+                  "subject": "Polity",
+                  "syllabus": "NCERT",
+                  "affiliation": "NCERT",
+                  "country": "India"
+                }
+              ]
+            },
+            {
+              "topic_name": "Sources of Diversity: Geography, History and Migration(TEST-1)",
+              "learning_objective": "The learner will be able to explain how physical geography, historical interaction and the movement of people over time have produced the diversity observed in different regions of India.",
+              "description": "This topic explains the causal origins of diversity. It covers how terrain, climate, rivers and coastlines shaped distinct livelihoods, crops, housing and clothing across regions, and how migration for work, trade, safety or opportunity brought communities into contact. It examines the historical mixing of peoples through trade routes, invasions, pilgrimage and settlement, and shows how prolonged interaction created composite regional cultures rather than isolated ones.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "year_of_occurrence": {
+                    "start_range": "",
+                    "end_range": ""
+                  },
+                  "key_people": [],
+                  "key_organizations": [],
+                  "key_countries": [
+                    "India"
+                  ],
+                  "key_events": [],
+                  "class": "6",
+                  "subject": "Polity",
+                  "syllabus": "NCERT",
+                  "affiliation": "NCERT",
+                  "country": "India"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

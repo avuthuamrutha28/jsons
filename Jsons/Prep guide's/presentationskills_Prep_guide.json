@@ -1,0 +1,1814 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Presentation Skills Interview Prep Guide for Fresh Graduates in Consulting",
+      "proficiency_pathway_description": "A complete interview preparation pathway for fresh graduates targeting entry-level management consultant roles, with a strong emphasis on presentation skills. It takes learners from understanding the consulting industry and recruitment process, through structured problem solving, business fundamentals, case maths, market sizing and case interviews, to structured communication, executive presence, slide-based communication, written and group cases, fit interviews, professional ethics and a final practice plan. Content draws on widely used consulting preparation books, university consulting club casebooks, firm recruiting guidance and established communication works such as The Pyramid Principle and Say It With Charts.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain how the consulting industry works and what an entry-level management consultant does, and navigate each stage of the consulting recruitment process with confidence. They will structure ambiguous business problems using MECE issue trees and hypotheses, apply business and financial fundamentals, perform case maths accurately and solve market sizing and case interview questions of all common types. Learners will communicate answer-first using the Pyramid Principle, present structures, insights and recommendations with executive presence in person and virtually, interpret and build consulting-style charts and slides, and perform well in written and group cases. They will also deliver compelling fit stories, behave ethically and professionally, and follow a disciplined practice plan that prepares them to succeed in consulting interviews.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that each subject builds on the previous one, moving from awareness of the role, through analytical foundations and case performance, to presentation mastery, behavioural interviews and final preparation. The exhaustive set of subjects included in the pathway is: (1) Consulting Industry and the Management Consultant Role; (2) Consulting Recruitment Process and Interview Formats; (3) Resume, Cover Letter and Personal Story; (4) Structured Thinking and Problem Solving Foundations; (5) Business and Financial Fundamentals for Case Interviews; (6) Commercial Awareness and Industry Knowledge; (7) Case Math and Quantitative Reasoning; (8) Market Sizing and Estimation Questions; (9) Case Interview Types and Tailored Frameworks; (10) Structured Communication and the Pyramid Principle; (11) Presentation Delivery and Executive Presence in Interviews; (12) Leading and Driving the Case Interview; (13) Data Visualisation and Slide-Based Communication; (14) Consulting Analysis Toolkit: Excel, PowerPoint and Research; (15) Written Cases, Group Cases and Presentation Rounds; (16) Fit and Behavioural Interviews; (17) Professionalism, Ethics and Interview Etiquette; (18) Interview Practice Plan and Final Preparation.",
+      "no_of_subjects": "18",
+      "subjects": [
+        {
+          "subject_name": "Consulting Industry and the Management Consultant Role",
+          "subject_description": "Introduces the management consulting industry, how firms are organised, how engagements run and what entry-level consultants actually do, so that graduates can speak credibly about the role in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain what management consultants do, how consulting firms create value for clients and how engagements are structured. They will distinguish the main types of firms and practice areas, describe the responsibilities of an entry-level analyst or associate, and identify the competencies interviewers assess. By the end, learners will be able to give a convincing, well-researched answer to why they want to join consulting and a specific firm.",
+          "subject_pathway_json": "This subject builds the foundational awareness every candidate needs before interview preparation begins. It covers the purpose of management consulting, firm types and practice areas, the engagement lifecycle, the entry-level career path and the competencies firms screen for, and it closes with researching target firms to build a credible motivation story.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Management Consulting Is and How Firms Create Value",
+              "learning_objective": "Explain the purpose of management consulting and the ways consultants create value for client organisations.",
+              "description": "This topic defines management consulting as independent, structured problem solving for organisations. It covers why clients hire consultants, including specialist expertise, objectivity, extra capacity and access to cross-industry insight. It explains typical problem types such as growth strategy, cost reduction, operations, organisation design, digital transformation and mergers. It also introduces how consulting fees relate to measurable client impact and common criticisms of the industry.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Types of Consulting Firms and Practice Areas",
+              "learning_objective": "Differentiate the main categories of consulting firms and the practice areas in which they operate.",
+              "description": "This topic compares strategy houses such as McKinsey, BCG and Bain, the consulting arms of the Big Four, technology and implementation consultancies, boutique specialists and in-house strategy teams. It explains functional practices such as strategy, operations, technology, people and finance, and industry practices such as healthcare, energy, financial services and consumer goods. Learners also examine how firm type shapes project length, client level, travel and the interview process.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Consulting Engagement Lifecycle",
+              "learning_objective": "Describe the stages of a consulting engagement from proposal to implementation support.",
+              "description": "This topic walks through business development and proposals, scoping and problem definition, the kickoff, hypothesis development, data gathering through interviews, surveys and analysis, interim steering committee presentations, final recommendations and implementation support. It introduces team structure, including partner, principal or manager, consultant and analyst, and explains workstreams, deliverables, client counterparts and the central role of presentations at every stage.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Career Path and Daily Work of an Entry-Level Consultant",
+              "learning_objective": "Describe the responsibilities, working rhythm and career progression of an entry-level business analyst or associate consultant.",
+              "description": "This topic explains the typical analyst week, covering data analysis in Excel, building slides, conducting desk research, interviewing client staff and experts, and preparing for team problem-solving sessions. It discusses travel, working hours, staffing models, performance reviews and the up-or-out progression path. It also covers exit opportunities, training programmes and the realistic challenges of the job, so learners can discuss the role honestly and maturely.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Competencies Consulting Firms Assess",
+              "learning_objective": "Identify the competencies consulting interviewers evaluate and relate each to observable interview behaviours.",
+              "description": "This topic outlines the competencies most firms assess: structured problem solving, quantitative ability, business judgement, communication and presentation, leadership, teamwork, personal impact and drive. It links each competency to observable behaviours in case and fit interviews, such as clear structuring, accurate maths, concise synthesis, confident delivery and well-evidenced stories. Learners map their own strengths and gaps against this competency model.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Researching Firms and Answering Why Consulting and Why This Firm",
+              "learning_objective": "Construct a specific, evidence-based answer to why consulting and why a particular firm.",
+              "description": "This topic shows how to research firms using their websites, published insights, annual reports, recruiting events and conversations with current consultants. It covers identifying differentiators such as culture, practice strengths, training, geography and client mix. Learners then build structured answers that connect personal motivation and skills to the role and firm, avoiding generic answers about prestige, money or learning curve alone.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Consulting Recruitment Process and Interview Formats",
+          "subject_description": "Explains the end-to-end consulting recruitment journey, from application and online assessments through first and final round interviews, and clarifies how candidates are evaluated at each stage.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe each stage of the consulting recruitment process and the purpose of each assessment. They will recognise the differences between online tests, candidate-led and interviewer-led cases, fit interviews, written cases and group exercises. Learners will understand how interviewers score performance and will be able to use networking and referrals ethically to strengthen their applications.",
+          "subject_pathway_json": "This subject gives learners a map of the recruiting journey so preparation is targeted. It covers recruitment timelines and stages, online assessments and games, the main interview formats, how evaluators score candidates, and how to network effectively and professionally.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Recruitment Timelines and Stages",
+              "learning_objective": "Recall the typical stages and timelines of graduate consulting recruitment.",
+              "description": "This topic outlines campus and off-campus recruitment cycles, application windows, internship-to-full-time conversion and lateral entry for graduates. It explains the usual sequence of online application, resume screen, online assessment, first round interviews, final round interviews and offer. Learners also review differences across firm types and regions, and how to build a personal application calendar to avoid missing deadlines.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Online Assessments and Aptitude Tests",
+              "learning_objective": "Explain the formats of consulting online assessments and the skills each one measures.",
+              "description": "This topic describes numerical, verbal and logical reasoning tests, situational judgement tests and gamified assessments such as McKinsey's Solve and BCG's Casey case tool, noting that formats change frequently. It covers what each assessment measures, time pressure, scoring and common preparation strategies, including practising data interpretation and reading questions carefully. Learners are advised to check each firm's official guidance for the current format.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interview Formats: Case, Fit, Written and Group",
+              "learning_objective": "Distinguish the main consulting interview formats and the expectations of each.",
+              "description": "This topic explains candidate-led cases where the candidate drives the analysis, interviewer-led cases with a sequence of set questions, fit or personal experience interviews, written cases with a data pack and presentation, group cases and video or virtual interviews. For each format, learners study length, flow, evaluation focus and the specific presentation demands, such as presenting a structure, summarising findings or delivering slides.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "How Interviewers Evaluate Candidates",
+              "learning_objective": "Analyse typical interviewer evaluation criteria and use them to diagnose one's own performance.",
+              "description": "This topic examines the scoring dimensions commonly used by consulting interviewers: problem structuring, analytical rigour, quantitative accuracy, creativity, business sense, synthesis and communication, plus fit dimensions such as leadership and drive. It explains the difference between a pass, a strong pass and a weak answer, how final decisions combine interviewer feedback, and how learners can self-score practice cases against these criteria.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Networking, Coffee Chats and Referrals",
+              "learning_objective": "Apply ethical and effective networking practices to learn about firms and strengthen applications.",
+              "description": "This topic covers identifying alumni and consultants through university networks and professional platforms, writing concise outreach messages, preparing for coffee chats, asking insightful questions and following up with thanks. It explains how referrals work, how to represent oneself honestly and how to avoid pushing for confidential information. Learners also practise presenting a short professional introduction suitable for networking events.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Resume, Cover Letter and Personal Story",
+          "subject_description": "Shows graduates how to present their background in the concise, achievement-focused style consulting firms expect, and how to turn it into a compelling spoken personal story.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write a one-page consulting resume and a targeted cover letter that emphasise quantified achievements and relevant competencies. They will create a coherent personal narrative, deliver a confident sixty-to-ninety second introduction, and answer motivation questions such as why consulting and where they see themselves in future. Learners will present their story with clarity, honesty and structure.",
+          "subject_pathway_json": "This subject turns a graduate's experience into written and spoken material that passes resume screens and opens interviews strongly. It covers consulting resume conventions, cover letters, building a personal narrative, delivering the tell-me-about-yourself pitch and answering common motivation questions.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Writing a Consulting-Style Resume",
+              "learning_objective": "Apply consulting resume conventions to produce a concise, achievement-focused one-page resume.",
+              "description": "This topic covers the standard one-page format, section order, education details, grades and test scores where relevant, and leadership and extracurricular sections. It teaches action-verb bullets that state the action, the method and the quantified result. Learners study how to show leadership, analytical work, teamwork and impact, remove filler, keep formatting consistent and ensure every claim is truthful and defensible in interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing a Targeted Cover Letter",
+              "learning_objective": "Apply a clear structure to write a cover letter tailored to a specific consulting firm and office.",
+              "description": "This topic explains when cover letters are still required and how to structure one: an opening stating the role and hook, a body linking two or three strongest experiences to consulting competencies, a firm-specific paragraph showing research, and a confident close. It covers tone, length, avoiding repetition of the resume, referencing networking conversations accurately and proofreading for errors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Your Personal Narrative",
+              "learning_objective": "Create a coherent personal narrative that connects past choices to a career in consulting.",
+              "description": "This topic helps learners identify the themes that link their education, projects, internships and activities, such as curiosity, problem solving or impact. It covers selecting the most relevant milestones, explaining transitions logically, framing setbacks honestly and ending with a clear reason for pursuing consulting. Learners practise walking an interviewer through their resume in a logical, story-driven sequence rather than a list.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delivering the Tell-Me-About-Yourself Pitch",
+              "learning_objective": "Create and deliver a structured sixty-to-ninety second introduction with confident presentation.",
+              "description": "This topic provides a present-past-future or headline-evidence-motivation structure for the opening question. It covers choosing two or three proof points, signposting, managing length and ending with a natural bridge to the role. Delivery techniques include steady pace, eye contact, natural gestures and avoiding memorised-sounding scripts. Learners record themselves and refine content and delivery through repeated practice.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering Motivation and Career Goal Questions",
+              "learning_objective": "Apply structured answers to questions about motivation, career goals and firm preference.",
+              "description": "This topic covers common motivation questions: why consulting, why this firm, why this office, what other firms you are considering, where you see yourself in five years and what you would do if not consulting. It explains how to give honest, specific and structured answers, how to handle questions about competing applications diplomatically and how to show realistic understanding of the role.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Structured Thinking and Problem Solving Foundations",
+          "subject_description": "Builds the core structured-thinking skills behind every consulting case: defining problems precisely, breaking them down logically and using hypotheses to focus analysis.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define a business problem precisely, decompose it into mutually exclusive and collectively exhaustive components, and build issue trees and driver trees. They will apply hypothesis-driven reasoning, prioritise analysis using the 80/20 principle, and synthesise findings into a clear so-what. These skills form the foundation for case interviews and structured presentations.",
+          "subject_pathway_json": "This subject develops the thinking toolkit that case interviews test. It covers problem definition, the MECE principle, issue and driver trees, hypothesis-driven problem solving, prioritisation and synthesis, preparing learners to structure any unfamiliar problem quickly.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Defining the Problem Precisely",
+              "learning_objective": "Apply techniques to restate a vague business situation as a specific, answerable problem statement.",
+              "description": "This topic covers clarifying the client's objective, success metrics, scope, timeframe and constraints before solving anything. It introduces problem statement worksheets and the SMART question format, distinguishes symptoms from root problems, and explains how to confirm understanding with the interviewer. Learners practise turning ambiguous prompts into precise questions such as how a client can restore a specified profit margin within a defined period.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The MECE Principle",
+              "learning_objective": "Apply the mutually exclusive, collectively exhaustive principle to break problems into clean components.",
+              "description": "This topic explains what MECE means, why it matters for complete and non-overlapping analysis, and common ways to achieve it: mathematical splits, process steps, stakeholder groups, internal versus external factors and segment splits. It covers typical errors such as overlapping buckets, missing categories and mixed levels of detail. Learners practise testing and fixing structures for MECE quality.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Issue Trees and Driver Trees",
+              "learning_objective": "Apply issue trees and driver trees to decompose business questions into analysable parts.",
+              "description": "This topic distinguishes question-based issue trees, hypothesis trees and quantitative driver trees. It covers building trees level by level, keeping branches MECE, deciding appropriate depth, and linking leaf nodes to specific analyses and data sources. Examples include a profit driver tree split into revenue and cost drivers and a growth issue tree. Learners also practise drawing trees neatly for interviewers to follow.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hypothesis-Driven Problem Solving",
+              "learning_objective": "Understand how consultants form, test and refine hypotheses to focus analysis efficiently.",
+              "description": "This topic explains the hypothesis-driven approach: stating an early, testable answer, identifying what must be true for it to hold, gathering data to prove or disprove it and updating the hypothesis. It contrasts this with exhaustive data collection, discusses the risk of confirmation bias, and shows how candidates state hypotheses during cases without sounding rigid or closed to new evidence.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prioritisation and the 80/20 Principle",
+              "learning_objective": "Analyse a set of possible analyses and prioritise those with the greatest impact on the answer.",
+              "description": "This topic covers the Pareto principle, impact-versus-effort prioritisation and the idea of the critical path in problem solving. It explains how to decide which branch of an issue tree to investigate first, how to avoid boiling the ocean, and how to explain prioritisation choices to an interviewer. Learners practise ranking analyses by their likely effect on the final recommendation.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Synthesis and the So-What",
+              "learning_objective": "Analyse findings and synthesise them into concise insights and implications.",
+              "description": "This topic distinguishes summarising facts from synthesising insight. It teaches asking so-what repeatedly to move from data point to implication to recommended action. It covers synthesising after each piece of analysis, linking findings back to the original question and hypothesis, and expressing insights in one crisp sentence. Learners practise turning tables and chart data into spoken insights.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Business and Financial Fundamentals for Case Interviews",
+          "subject_description": "Provides the business, economics and finance concepts that appear repeatedly in consulting cases, so graduates from any discipline can reason commercially.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use core business vocabulary accurately, interpret basic financial statements, and calculate profitability, breakeven, unit economics and simple investment returns. They will understand market concepts such as segmentation, market share and competitive dynamics, and will apply classic strategy frameworks appropriately rather than mechanically. This commercial foundation enables credible case analysis and recommendations.",
+          "subject_pathway_json": "This subject equips non-business graduates with the commercial grounding case interviews assume. It covers revenue and cost concepts, financial statements, unit economics, investment evaluation, market and competitive concepts, and classic strategy frameworks.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Revenue, Costs, Margins and Breakeven",
+              "learning_objective": "Remember core business definitions relating to revenue, costs, profit and breakeven.",
+              "description": "This topic defines revenue as price times volume, fixed versus variable costs, contribution margin, gross, operating and net margin, economies of scale and breakeven volume. It explains capital versus operating expenditure and how cost structure affects profitability. Learners memorise the key formulas and practise explaining each concept clearly in plain language, as an interviewer may test vocabulary directly.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading Basic Financial Statements",
+              "learning_objective": "Understand the structure of the income statement, balance sheet and cash flow statement and how they connect.",
+              "description": "This topic introduces the three financial statements, key line items such as revenue, cost of goods sold, operating expenses, EBITDA, assets, liabilities, equity and working capital, and how profit differs from cash. It covers simple ratio analysis including margins, return on investment and asset turnover, so learners can interpret financial exhibits in cases without specialist accounting training.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Unit Economics and Customer Economics",
+              "learning_objective": "Apply unit economics concepts to evaluate the profitability of products, customers and business models.",
+              "description": "This topic covers revenue and cost per unit, contribution per unit, customer acquisition cost, customer lifetime value, churn, retention, payback period and average revenue per user. It explains how subscription, marketplace, retail and manufacturing models differ in their key metrics, and how to use unit economics to judge whether growth will create or destroy value.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Investment Evaluation: ROI, Payback and NPV",
+              "learning_objective": "Apply simple investment metrics to decide whether a project or acquisition is attractive.",
+              "description": "This topic explains return on investment, payback period, the time value of money, net present value with simple discounting and perpetuity shortcuts, and the idea of an internal rate of return. It covers how consultants frame investment decisions in cases, including comparing options, considering risk and recognising non-financial factors such as strategic fit and capabilities.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Markets, Customers and Competition",
+              "learning_objective": "Understand market structure, customer segmentation and competitive dynamics used in case analysis.",
+              "description": "This topic covers market size and growth, market share and relative share, customer segmentation by demographics, needs and behaviour, the value chain, supply and demand, pricing power, barriers to entry and substitutes. It introduces Porter's Five Forces and competitive advantage concepts, and explains how to assess industry attractiveness and competitor responses in market entry and growth cases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Classic Strategy Frameworks and Their Limits",
+              "learning_objective": "Understand classic strategy frameworks and when each is useful or misleading in a case.",
+              "description": "This topic reviews the 3Cs, the 4Ps of marketing, SWOT, the BCG growth-share matrix, the Ansoff matrix, value chain analysis and the profit tree. It explains the questions each framework answers and why interviewers penalise forcing generic frameworks onto specific problems. Learners practise extracting the useful ideas from frameworks to build tailored, case-specific structures instead.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Commercial Awareness and Industry Knowledge",
+          "subject_description": "Develops the habit of following business news and the basic industry knowledge needed to generate realistic hypotheses and hold intelligent business conversations.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to follow business developments systematically, explain the economics and key value drivers of major industries, and discuss important cross-industry trends. They will form and present a structured, balanced point of view on a current business issue, demonstrating the commercial awareness consulting interviewers expect from strong graduate candidates.",
+          "subject_pathway_json": "This subject builds the business context that makes case answers realistic and fit conversations engaging. It covers building a news habit, industry primers, major business trends and presenting a point of view on a current issue.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Building a Business News and Insight Habit",
+              "learning_objective": "Apply a routine for following business news and consulting insights efficiently.",
+              "description": "This topic recommends reputable business newspapers, magazines, podcasts and consulting firm publications, and explains how to skim efficiently, take short notes and connect stories to underlying business drivers. It covers maintaining a small file of interesting company examples and data points, and avoiding passive reading by summarising each article's so-what in one or two sentences.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Industry Primers and Key Value Drivers",
+              "learning_objective": "Understand the business models and key value drivers of industries common in consulting cases.",
+              "description": "This topic introduces the economics of retail, consumer goods, technology and software, telecommunications, banking and insurance, healthcare and pharmaceuticals, energy and utilities, airlines, manufacturing and the public sector. For each, learners study how companies make money, main cost drivers, typical metrics and common challenges, helping them generate relevant hypotheses quickly during cases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Major Business Trends Shaping Clients",
+              "learning_objective": "Understand major cross-industry trends and their implications for companies.",
+              "description": "This topic covers digital transformation, artificial intelligence and automation, sustainability and decarbonisation, ESG reporting, supply chain resilience, changing consumer behaviour, regulation and geopolitical shifts, and the future of work. Learners examine how each trend creates opportunities and risks for clients and how to reference trends thoughtfully, rather than as buzzwords, in cases and conversations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting a Point of View on a Current Business Issue",
+              "learning_objective": "Evaluate a current business issue and present a structured, balanced point of view.",
+              "description": "This topic prepares learners for questions such as tell me about a business story you have followed or what would you advise this company. It covers selecting a story, summarising context briefly, presenting an answer-first view with two or three supporting arguments, acknowledging counterarguments and risks, and responding confidently to follow-up challenges from the interviewer.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Math and Quantitative Reasoning",
+          "subject_description": "Builds the fast, accurate mental and paper-based maths, data interpretation and number communication skills that case interviews demand.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to perform case calculations quickly and accurately without a calculator, handle large numbers, percentages, growth rates and weighted averages, and calculate breakeven and profitability. They will interpret charts and tables under time pressure, sanity check results against common sense, and communicate numbers and their implications clearly to an interviewer.",
+          "subject_pathway_json": "This subject removes maths as a source of anxiety in cases. It covers mental maths techniques, percentages and growth, breakeven and profitability calculations, exhibit interpretation, and sanity checking and verbally communicating numerical results.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Mental Maths Techniques for Large Numbers",
+              "learning_objective": "Apply mental maths shortcuts to calculate quickly and accurately with large numbers.",
+              "description": "This topic covers rounding strategically, tracking zeros with thousands, millions and billions notation, scientific notation, breaking multiplication into parts, dividing by converting to fractions, and keeping calculations organised on paper. Learners practise common case quantities such as population, prices and volumes, and learn to announce approximations to the interviewer before rounding significantly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Percentages, Growth Rates and Weighted Averages",
+              "learning_objective": "Apply percentage, growth rate and weighted average calculations in business contexts.",
+              "description": "This topic covers percentage change, percentage points versus percent, compound annual growth rate approximations, the rule of 72, market share, margin calculations and weighted averages across segments. It explains common traps, such as averaging percentages incorrectly or confusing margin with markup, and gives practice calculations based on realistic case data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Breakeven, Profitability and Scenario Calculations",
+              "learning_objective": "Apply breakeven and profitability calculations to evaluate business decisions.",
+              "description": "This topic covers calculating breakeven volume and price, contribution margin, profit impact of price or volume changes, cost savings from initiatives and simple scenario comparisons. Learners set up calculations clearly before computing, label units, and practise translating results into decisions such as whether a new product line or investment is worthwhile.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interpreting Charts, Tables and Exhibits",
+              "learning_objective": "Analyse charts and data exhibits quickly to extract the key insight relevant to the case question.",
+              "description": "This topic teaches a routine for exhibits: read the title, axes, units, legend and footnotes, identify the overall pattern, spot outliers and differences between segments, and link the insight back to the question. It covers bar, line, pie, waterfall, scatter and stacked charts and dense tables, and practises articulating the most important takeaway first.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sanity Checking and Communicating Numbers",
+              "learning_objective": "Evaluate the plausibility of numerical results and communicate them clearly with their implications.",
+              "description": "This topic covers checking results against benchmarks, orders of magnitude and common sense, and quickly finding errors if a result looks wrong. It teaches thinking aloud during calculations, stating the approach before computing, presenting results with units, and always following a number with its so-what. Learners practise recovering composedly when they discover or are told about a calculation mistake.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Market Sizing and Estimation Questions",
+          "subject_description": "Teaches a repeatable approach to market sizing and estimation questions, with emphasis on clearly presenting assumptions and logic to the interviewer.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to choose between top-down and bottom-up estimation approaches, build a clear logical structure, state reasonable assumptions, calculate accurately and sanity check the final estimate. They will present their estimation step by step in a way that an interviewer can follow easily, and adapt it when challenged on assumptions.",
+          "subject_pathway_json": "This subject covers a classic consulting interview question type in depth. It addresses estimation approaches, demand-side and supply-side structures, stating assumptions, calculating and sanity checking, and presenting the estimate clearly.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Top-Down and Bottom-Up Estimation Approaches",
+              "learning_objective": "Understand the difference between top-down and bottom-up estimation and when to use each.",
+              "description": "This topic explains top-down approaches starting from a total population or market and narrowing by segment, and bottom-up approaches building from units, outlets or capacity. It discusses which approach fits different questions, such as annual market value, number of units sold or capacity of a facility, and how combining both approaches provides a useful cross-check.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Demand-Side and Supply-Side Structures",
+              "learning_objective": "Apply demand-side and supply-side structures to build estimation logic.",
+              "description": "This topic covers population-based and household-based demand structures, segmentation by age, income or usage, purchase frequency and replacement cycles. It also covers supply-side structures based on number of outlets, throughput, capacity and utilisation. Learners practise building structures for common prompts such as the number of coffee cups sold daily in a city or the size of a regional electric vehicle charger market.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stating and Justifying Assumptions",
+              "learning_objective": "Apply techniques for making and justifying reasonable assumptions during estimation.",
+              "description": "This topic covers making assumptions explicit, basing them on known anchors such as population, household size or life expectancy, choosing round numbers for convenience, and explaining the reasoning briefly. It discusses when to ask the interviewer for data, how to accept a corrected assumption gracefully, and how to segment the population when one assumption would be unrealistic for everyone.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Calculating and Sanity Checking the Estimate",
+              "learning_objective": "Evaluate an estimate for accuracy and plausibility using cross-checks and benchmarks.",
+              "description": "This topic covers organising calculations in a clear table or tree, tracking units and zeros, and performing the maths step by step. It explains sanity checking against known benchmarks, alternative approaches and per-capita reasonableness, and discussing which assumptions most influence the result. Learners also consider how the estimate would be refined with real data on a project.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting the Estimation to the Interviewer",
+              "learning_objective": "Apply structured communication to walk an interviewer through an estimation clearly and confidently.",
+              "description": "This topic covers announcing the approach before calculating, drawing the structure visibly on paper and turning it towards the interviewer, signposting each step, pausing for agreement on key assumptions and stating the final answer with its implications. Learners practise concise delivery, steady pace and clean page layout so the interviewer can follow the logic without confusion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Interview Types and Tailored Frameworks",
+          "subject_description": "Covers the common case interview types and teaches how to build tailored, MECE structures rather than relying on memorised frameworks.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the standard flow of a case interview and recognise common case types including profitability, market entry, growth, mergers and acquisitions, pricing, new product launch, operations and unconventional cases. They will apply suitable analytical approaches to each case type and create tailored frameworks that are specific to the client situation, MECE and hypothesis-driven.",
+          "subject_pathway_json": "This subject applies the structured thinking and business fundamentals to real interview cases. It covers the case flow, profitability, market entry and growth, mergers and investments, pricing, new products, operations and unconventional cases, and building custom frameworks.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Standard Case Interview Flow",
+              "learning_objective": "Understand the standard stages of a case interview and the expectations at each stage.",
+              "description": "This topic outlines the case flow: listening to the prompt and taking notes, summarising and clarifying, asking for a moment to structure, presenting the structure, analysing quantitative and qualitative information, brainstorming, synthesising interim findings and delivering a final recommendation. It explains how candidate-led and interviewer-led cases differ in flow, and the typical time spent at each stage.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Profitability Cases",
+              "learning_objective": "Apply a structured approach to diagnose and solve profitability problems.",
+              "description": "This topic covers declining profit cases, breaking profit into revenue and cost drivers, segmenting by product, customer, channel and region, comparing trends with competitors and the market, and identifying root causes. It also covers generating solutions to raise revenue or reduce costs, assessing their impact and risks, and presenting a prioritised recommendation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Market Entry and Growth Strategy Cases",
+              "learning_objective": "Apply structured approaches to evaluate market entry and growth opportunities.",
+              "description": "This topic covers assessing market attractiveness through size, growth, profitability and competition, evaluating the client's capabilities and right to win, choosing entry modes such as building, partnering or acquiring, and estimating financial returns and risks. It also covers organic and inorganic growth levers, new geographies, new customer segments and adjacent products.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mergers, Acquisitions and Investment Cases",
+              "learning_objective": "Apply structured approaches to evaluate acquisitions, joint ventures and investment decisions.",
+              "description": "This topic covers the strategic rationale for a deal, target attractiveness, market and competitive context, financial valuation basics, revenue and cost synergies, integration risks and alternatives to acquisition. It also covers private equity style due diligence cases and capital investment decisions, such as building a new plant, and explains how to give a clear go or no-go recommendation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pricing Cases",
+              "learning_objective": "Apply cost-based, competitor-based and value-based approaches to pricing decisions.",
+              "description": "This topic covers the three main pricing approaches, customer willingness to pay, price elasticity, competitor reactions, positioning, pricing models such as subscription, tiered and bundled pricing, and the profit impact of price changes. Learners practise pricing new products and responding to competitor price cuts, and presenting a recommended price range with justification.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "New Product, Operations and Unconventional Cases",
+              "learning_objective": "Apply structured thinking to new product launch, operations, cost reduction and unconventional cases.",
+              "description": "This topic covers product launch cases using customer, competition, company and economics lenses, operations cases involving capacity, process efficiency and supply chain, cost reduction cases, public sector and non-profit cases, and unconventional or creative prompts. It emphasises adapting structure to the objective rather than forcing a standard framework onto an unusual problem.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating Tailored Case Frameworks",
+              "learning_objective": "Create tailored, MECE, hypothesis-driven frameworks specific to the client situation.",
+              "description": "This topic teaches building custom structures by starting from the client objective, identifying the key decision criteria, breaking each criterion into specific questions and linking each question to data needed. It covers adding industry-specific drivers, keeping the structure to three or four buckets, labelling branches clearly and checking for MECE. Learners compare generic and tailored frameworks for the same case.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Structured Communication and the Pyramid Principle",
+          "subject_description": "Teaches the answer-first, top-down communication style used across consulting, enabling candidates to present structures, findings and recommendations with clarity and impact.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply the Pyramid Principle to organise ideas top-down with a governing thought supported by logically grouped arguments. They will build storylines using the situation, complication, question and answer structure, check vertical and horizontal logic, write executive summaries and deliver concise syntheses in thirty seconds. These skills underpin every spoken and written presentation in consulting interviews.",
+          "subject_pathway_json": "This subject is the core presentation-thinking module of the pathway. It covers answer-first communication, SCQA storylines, vertical and horizontal logic, inductive and deductive grouping, executive summaries and short spoken syntheses.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Answer-First Communication and the Pyramid Principle",
+              "learning_objective": "Understand the principles of top-down, answer-first communication based on the Pyramid Principle.",
+              "description": "This topic introduces Barbara Minto's Pyramid Principle: start with the governing thought or answer, support it with a small number of key arguments, and support each argument with evidence. It explains why senior clients prefer answer-first communication, contrasts it with chronological storytelling, and shows how it applies in case interviews, emails, slides and fit answers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SCQA Storylines",
+              "learning_objective": "Apply the situation, complication, question and answer structure to frame a business story.",
+              "description": "This topic explains how to set context with the situation, introduce tension with the complication, state the key question and lead to the answer. It covers variations of the order for different audiences, keeping the introduction brief and using SCQA to open case recommendations, written case presentations and project updates. Learners practise drafting SCQA introductions for case scenarios.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Vertical and Horizontal Logic",
+              "learning_objective": "Analyse a storyline for sound vertical and horizontal logic and correct weaknesses.",
+              "description": "This topic explains vertical logic, where each point answers the question raised by the point above, and horizontal logic, where points at the same level are MECE and consistent. It contrasts inductive grouping of similar reasons with deductive chains of argument, and explains when each is persuasive. Learners analyse sample storylines, identify gaps or overlaps and restructure them.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Executive Summaries",
+              "learning_objective": "Create a concise executive summary that communicates the answer, rationale and next steps.",
+              "description": "This topic covers the structure of a consulting executive summary: headline recommendation, three supporting findings with key evidence, risks or considerations and next steps. It addresses writing in short declarative sentences, using numbers precisely, removing jargon and keeping to a single page or slide. Learners practise writing summaries from case data and peer-reviewing them for clarity.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Thirty-Second Synthesis and Elevator Pitch",
+              "learning_objective": "Create and deliver a crisp spoken synthesis of findings within thirty to sixty seconds.",
+              "description": "This topic covers synthesising mid-case and at the end of a case, structuring the spoken summary as answer, two or three reasons and next step, and practising the elevator test of explaining a recommendation to a busy executive. It also covers adapting the synthesis when the interviewer interrupts, asks for the bottom line or requests only one supporting reason.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Presentation Delivery and Executive Presence in Interviews",
+          "subject_description": "Develops the verbal, non-verbal and virtual presentation skills that make a candidate come across as a credible, client-ready consultant during interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to demonstrate executive presence through composed, confident communication. They will use voice, pace, signposting and concise language effectively, apply positive body language, present well in virtual interviews, use paper or whiteboards to visualise their thinking, think aloud productively and manage nerves. They will recover professionally from mistakes and maintain presence throughout the interview.",
+          "subject_pathway_json": "This subject focuses directly on the presentation skill dimension of consulting interviews. It covers executive presence, vocal delivery and signposting, body language, virtual interview presence, visualising structures on paper and whiteboards, thinking aloud and managing nerves and mistakes.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Executive Presence and Client-Readiness",
+              "learning_objective": "Understand what executive presence means in consulting and how interviewers judge client-readiness.",
+              "description": "This topic defines executive presence as the combination of composure, confidence, clarity and credibility that makes others trust a person in front of clients. It explains the interviewer's test of whether they would put the candidate in front of a client, and covers behaviours that build or undermine presence, such as owning the conversation, listening actively, avoiding filler and staying calm under challenge.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Voice, Pace, Signposting and Concise Language",
+              "learning_objective": "Apply vocal techniques and signposting to make spoken answers clear and easy to follow.",
+              "description": "This topic covers speaking at a measured pace, varying tone for emphasis, using pauses, projecting confidence and reducing filler words. It teaches signposting phrases such as stating the number of points upfront and numbering them, using transitions and summarising before moving on. Learners practise replacing hedging and jargon with concise, precise language and record themselves to monitor progress.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Body Language for In-Person Interviews",
+              "learning_objective": "Apply positive body language to reinforce confidence and engagement in face-to-face interviews.",
+              "description": "This topic covers greeting interviewers professionally, posture, eye contact, natural hand gestures, facial expressions and active listening cues such as nodding. It explains how to position notes so the interviewer can see the structure, avoid distracting habits, and adapt to cultural norms and panel settings. Learners practise mock interviews with feedback focused specifically on non-verbal communication.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presence in Virtual and Video Interviews",
+              "learning_objective": "Apply technical setup and delivery techniques to present effectively in virtual interviews.",
+              "description": "This topic covers camera height and framing, lighting, audio quality, stable internet, a quiet and neutral background, and testing the platform beforehand. It explains looking at the camera to simulate eye contact, slightly slower speech, explicit verbal signposting, sharing written structures by holding up paper or using digital whiteboards, and handling connectivity issues calmly. It also covers recorded one-way video interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Visualising Structures on Paper and Whiteboards",
+              "learning_objective": "Apply clear note-taking and visual layout to present case structures and calculations effectively.",
+              "description": "This topic covers organising the page into areas for case facts, structure, calculations and synthesis, drawing neat issue trees with clear labels, writing large enough for the interviewer to read and turning the page to walk through the structure. It also covers whiteboard use in final rounds and group cases, including standing position, writing legibly and talking while writing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Thinking Aloud and Managing Silence",
+              "learning_objective": "Apply thinking-aloud techniques and appropriate pauses to keep the interviewer engaged in your reasoning.",
+              "description": "This topic explains why interviewers want to hear the reasoning behind each step, how to narrate thinking without rambling, and when to ask for time to structure or calculate. It covers acceptable lengths of silence, phrases for requesting a moment, and checking in with the interviewer at key points. Learners balance transparency of thought with concise, purposeful communication.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Nerves and Recovering from Mistakes",
+              "learning_objective": "Apply techniques to manage interview anxiety and recover composedly from errors or challenges.",
+              "description": "This topic covers preparation-based confidence, breathing and grounding techniques, reframing nerves as energy and pre-interview routines. It explains how to acknowledge a calculation or logic error, correct it calmly and continue, how to respond when an interviewer pushes back or appears unconvinced, and how to stay focused after a weaker section instead of letting it affect the rest of the interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Leading and Driving the Case Interview",
+          "subject_description": "Teaches candidates how to take ownership of a case from opening to final recommendation, combining structured analysis with clear, confident presentation at every step.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to open a case professionally with a summary and focused clarifying questions, present their structure persuasively, drive the analysis with hypotheses and clear next steps, respond constructively to interviewer hints and pushback, generate structured brainstorming ideas and deliver a compelling final recommendation with risks and next steps.",
+          "subject_pathway_json": "This subject integrates thinking and presentation into candidate-led case performance. It covers opening the case, presenting the structure, driving the analysis, handling hints and pushback, structured brainstorming and delivering the final recommendation.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Opening the Case: Summarising and Clarifying",
+              "learning_objective": "Apply a professional opening routine to confirm understanding and gather essential information.",
+              "description": "This topic covers taking organised notes while the prompt is read, playing back the situation and objective concisely, and asking a small number of high-value clarifying questions about the objective, metrics, timeframe, business model and constraints. It explains how to avoid asking for information too early, and how to request a short pause to structure without appearing unprepared.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting Your Structure",
+              "learning_objective": "Apply clear presentation techniques to walk an interviewer through a case structure.",
+              "description": "This topic covers announcing the number of areas to investigate, explaining each branch and why it matters, linking the structure to the client objective and stating an initial hypothesis or where to start. It addresses keeping the presentation to about one to two minutes, turning the page to show the structure, and inviting interviewer input without seeking approval excessively.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Driving the Analysis and Requesting Data",
+              "learning_objective": "Apply hypothesis-driven navigation to lead the case through analysis efficiently.",
+              "description": "This topic covers choosing which branch to explore first and explaining why, asking for specific data rather than general information, interpreting each new data point, summarising implications and proposing the next step. It explains how to keep track of progress against the structure and how to transition between branches smoothly, demonstrating ownership similar to leading a client workstream.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Hints, Pushback and Course Correction",
+              "learning_objective": "Evaluate interviewer cues and adjust the analysis or argument appropriately.",
+              "description": "This topic covers recognising hints embedded in questions or data, distinguishing a challenge that tests conviction from one signalling an error, and responding by either defending the reasoning with evidence or updating the approach graciously. It also covers asking clarifying questions when the direction is unclear and maintaining composure and presence when the case changes direction unexpectedly.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structured Brainstorming",
+              "learning_objective": "Create creative yet structured lists of ideas in response to brainstorming questions.",
+              "description": "This topic covers responding to prompts such as how might the client increase revenue or what risks should they consider. It teaches organising ideas into MECE buckets such as internal and external, short and long term, or by stakeholder, generating several ideas per bucket, prioritising the most promising ones and presenting them with signposting. Learners practise balancing creativity with business realism.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delivering the Final Recommendation",
+              "learning_objective": "Evaluate case findings and deliver a decisive, well-supported final recommendation.",
+              "description": "This topic covers structuring the recommendation as an answer first, two or three supporting reasons with evidence from the case, key risks and mitigations, and next steps. It addresses taking a clear position despite incomplete data, speaking as though presenting to the client chief executive, keeping to about one minute and handling follow-up questions confidently.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Visualisation and Slide-Based Communication",
+          "subject_description": "Covers how consultants communicate insights with charts and slides, preparing candidates for exhibit interpretation, written cases and presentation rounds.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to select the right chart type for a message, write action titles that state the insight, structure slides with one clear message each, apply decluttering and design principles, and interpret client exhibits accurately. They will create a short, logically sequenced storyline deck that presents a recommendation persuasively within interview time limits.",
+          "subject_pathway_json": "This subject prepares candidates for the visual side of consulting presentations. It covers chart selection, action titles and storylines, slide anatomy, decluttering and design, interpreting exhibits and building a short recommendation deck.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Choosing the Right Chart for the Message",
+              "learning_objective": "Apply chart selection principles to match the visual format to the intended message.",
+              "description": "This topic follows the approach popularised by Gene Zelazny's Say It With Charts: decide the message, identify the comparison type, then choose the chart. It covers component, item, time-series, frequency and correlation comparisons and their matching charts, such as bar, column, line, waterfall, stacked and scatter charts. It also covers when tables are better than charts and charts to avoid.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Action Titles and Storyline Flow",
+              "learning_objective": "Apply action titles and horizontal logic to build a coherent slide storyline.",
+              "description": "This topic explains action titles as full-sentence headlines that state the insight rather than the topic, the reading-the-titles test for checking a deck tells a complete story, and linking titles to the Pyramid Principle storyline. Learners practise rewriting descriptive titles into insight titles and sequencing slides so each one builds logically towards the recommendation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Anatomy of a Consulting Slide",
+              "learning_objective": "Understand the standard components and conventions of a consulting slide.",
+              "description": "This topic covers the title, optional tracker, body content, chart labels, call-out or takeaway boxes, footnotes and sources. It explains the one-message-per-slide principle, consistency in fonts, colours and alignment, and common slide types such as executive summary, situation overview, analysis, options comparison and next steps. Learners examine published consulting reports for examples of these conventions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Decluttering and Visual Design Principles",
+              "learning_objective": "Apply decluttering and visual design principles to make slides clear and persuasive.",
+              "description": "This topic covers removing chartjunk, reducing text, using white space, emphasising key data with colour and labels, ordering data meaningfully and keeping visual hierarchy clear. It draws on data visualisation guidance such as Storytelling with Data. Learners practise transforming dense, text-heavy slides into clean visuals that communicate one insight within a few seconds.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interpreting and Presenting Client Exhibits",
+              "learning_objective": "Analyse client exhibits and present the key insight and its implications verbally.",
+              "description": "This topic covers a structured approach to unfamiliar exhibits handed over during a case: orient to the chart, identify the main trend, compare segments, spot anomalies, quantify the insight and state the implication for the client. Learners practise presenting the insight in one or two sentences, linking it back to the hypothesis and proposing the next analysis.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Short Recommendation Deck",
+              "learning_objective": "Create a concise slide deck that presents a case recommendation persuasively within time limits.",
+              "description": "This topic covers planning a three-to-six slide deck by drafting the storyline first, sketching ghost slides, choosing evidence for each slide, writing action titles and building an executive summary and next steps slide. It addresses working under time pressure, prioritising content over formatting and rehearsing delivery so slides support rather than replace the spoken story.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Consulting Analysis Toolkit: Excel, PowerPoint and Research",
+          "subject_description": "Introduces the practical tools analysts use daily, giving candidates credible answers about technical readiness and the skills needed for written cases and early project work.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe and apply core Excel functions for business analysis, use PowerPoint efficiently to build clean consulting slides and conduct structured desk research using credible sources. They will explain these capabilities confidently in interviews and use them to complete written case and presentation exercises more effectively.",
+          "subject_pathway_json": "This subject covers the practical tool skills that support analysis and presentation. It includes Excel for business analysis, PowerPoint efficiency and slide-building, and desk research with credible sources.",
+          "no_of_topics": "3",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Excel Essentials for Business Analysis",
+              "learning_objective": "Apply core Excel functions and features to analyse business data efficiently.",
+              "description": "This topic covers organising data, basic formulas, absolute and relative references, SUMIFS, COUNTIFS, lookup functions such as XLOOKUP and INDEX-MATCH, pivot tables, simple charts and scenario or sensitivity tables. It explains clear model layout with separated inputs, calculations and outputs, and checking work for errors. Learners also practise describing their Excel experience accurately in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "PowerPoint Efficiency and Slide Building",
+              "learning_objective": "Apply PowerPoint features to build clean, consistent consulting slides quickly.",
+              "description": "This topic covers using slide masters and templates, alignment and distribution tools, grids and guides, consistent fonts and colours, inserting and formatting charts and tables, and keyboard shortcuts for speed. It addresses converting a hand-drawn ghost deck into slides and checking the deck for consistency, typos and alignment before presenting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Desk Research and Credible Sources",
+              "learning_objective": "Apply structured desk research methods to gather reliable information quickly.",
+              "description": "This topic covers defining research questions, using company reports, industry associations, government statistics, reputable news and analyst publications, and evaluating source credibility, recency and bias. It explains triangulating figures across sources, recording sources for slides, respecting copyright and confidentiality, and summarising findings into usable insights for cases and interview preparation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Written Cases, Group Cases and Presentation Rounds",
+          "subject_description": "Prepares candidates for assessment formats that combine analysis with formal presentation, including written cases, group exercises and panel question-and-answer sessions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to manage time when reading a case pack, prioritise relevant data, prepare and deliver a structured written-case presentation, collaborate effectively in group cases and handle questions from a panel with composure. They will present within strict time limits while maintaining clarity, logical flow and executive presence.",
+          "subject_pathway_json": "This subject addresses the formats where presentation skills are assessed most directly. It covers written case formats, analysing data packs, preparing and delivering the presentation, group case collaboration, handling panel questions and presenting within time limits.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Written Case Formats and Time Management",
+              "learning_objective": "Understand the formats of written cases and plan time effectively across reading, analysis and preparation.",
+              "description": "This topic explains common written case formats, including printed or digital case packs with exhibits, preparation times typically ranging from under an hour to a few hours, and outputs such as slides, a memo or a verbal presentation. It covers a time plan for skimming, deep reading, analysis, storyline building and rehearsal, and checking the instructions carefully for required deliverables.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing Case Packs and Prioritising Data",
+              "learning_objective": "Analyse a case data pack to identify the information most relevant to the client question.",
+              "description": "This topic covers reading the question first, skimming the pack to map available information, flagging irrelevant or distracting exhibits, performing the key calculations and linking evidence to a hypothesis. It teaches noting insights on a single synthesis page as analysis progresses and stopping analysis in time to build the storyline.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparing and Delivering the Written Case Presentation",
+              "learning_objective": "Create and deliver a structured presentation of written case findings to an interviewer or panel.",
+              "description": "This topic covers building an answer-first storyline, drafting a small number of clear slides or a handwritten flipchart, preparing opening and closing statements and rehearsing key transitions. Delivery covers standing or sitting presence, referring to slides without reading them, pointing to key data, maintaining eye contact with all panel members and keeping to the time allowed.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collaborating in Group Cases",
+              "learning_objective": "Apply collaborative behaviours to contribute effectively and visibly in group case exercises.",
+              "description": "This topic explains what assessors look for in group cases: structured contributions, listening, building on others' ideas, constructive disagreement, time-keeping and moving the group towards a recommendation. It covers useful roles such as structuring the discussion or synthesising, avoiding dominating or disappearing, and contributing fairly to the group's final presentation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Panel Questions and Challenges",
+              "learning_objective": "Evaluate panel questions and respond with clear, concise and composed answers.",
+              "description": "This topic covers listening to the full question, pausing briefly, answering first and then supporting with evidence, and acknowledging limitations honestly. It addresses challenging questions on assumptions, risks and alternative recommendations, handling questions you cannot answer without bluffing, and bridging back to the key message. Learners rehearse with peers playing sceptical client executives.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting Under Strict Time Limits",
+              "learning_objective": "Apply timing techniques to deliver a complete, prioritised presentation within a fixed time.",
+              "description": "This topic covers planning time per section, prioritising the recommendation and key evidence, preparing a short and a long version of each point, monitoring time discreetly and adapting when interrupted. It explains what to cut when time runs short and how to close strongly with the recommendation and next steps even if the presentation is compressed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Fit and Behavioural Interviews",
+          "subject_description": "Prepares graduates for fit, behavioural and personal experience interviews, focusing on well-structured stories delivered with presence and depth.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the dimensions assessed in consulting fit interviews, structure answers using the STAR or similar method, build a story bank covering leadership, impact, teamwork, resilience and drive, and deliver stories with detail and confidence. They will handle deep follow-up questions honestly and present their experiences persuasively and authentically.",
+          "subject_pathway_json": "This subject covers the half of the interview that many candidates under-prepare. It addresses fit interview dimensions, the STAR method, building a story bank, leadership and influence stories, teamwork, conflict and failure questions, and delivering stories with presence under deep probing.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Purpose and Dimensions of Fit Interviews",
+              "learning_objective": "Understand what consulting fit interviews assess and how each dimension is tested.",
+              "description": "This topic explains the purpose of fit interviews in evaluating leadership, personal impact, teamwork, entrepreneurial drive, resilience and motivation. It describes formats including short behavioural questions and deep-dive formats such as McKinsey's Personal Experience Interview, where one story is probed in detail. Learners map each dimension to the evidence interviewers seek in a strong answer.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The STAR Method for Structured Answers",
+              "learning_objective": "Apply the situation, task, action and result method to structure behavioural answers.",
+              "description": "This topic covers each part of STAR, keeping situation and task brief, focusing most time on personal actions and reasoning, quantifying results and adding reflection or learning. It also introduces related structures such as CARL. Learners practise converting unstructured anecdotes into crisp, answer-first STAR stories of about two minutes and avoid using we when describing their own contribution.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Story Bank",
+              "learning_objective": "Create a portfolio of personal stories that covers all major fit dimensions.",
+              "description": "This topic guides learners in mining academic projects, internships, part-time jobs, clubs, sports, volunteering and personal challenges for stories. It covers selecting six to eight versatile stories, mapping each to dimensions such as leadership, influence, teamwork, conflict, failure, initiative and analytical achievement, and preparing details, numbers and reflections for each so stories can be adapted to different questions.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Leadership, Influence and Impact Stories",
+              "learning_objective": "Apply storytelling techniques to demonstrate leadership, influence and personal impact convincingly.",
+              "description": "This topic covers questions such as tell me about a time you led a team or persuaded someone who disagreed. It explains how to show leadership without a formal title, describe stakeholders and resistance, explain the reasoning behind actions, show emotional intelligence and quantify impact. Learners prepare for in-depth probing on what they personally did and why.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Teamwork, Conflict, Failure and Resilience Questions",
+              "learning_objective": "Apply honest, reflective answers to questions about teamwork, conflict, failure and setbacks.",
+              "description": "This topic covers questions about difficult teammates, disagreements, missed deadlines, mistakes and failures. It explains choosing genuine examples, taking appropriate ownership without blaming others, describing constructive actions and showing what was learned and applied later. It also covers common questions on strengths, weaknesses, feedback received and handling pressure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delivering Stories with Presence and Handling Deep Follow-Ups",
+              "learning_objective": "Evaluate and refine story delivery to remain authentic, detailed and composed under probing questions.",
+              "description": "This topic covers delivering stories conversationally rather than reciting scripts, using vivid but concise detail, showing enthusiasm through tone and expression and managing length. It explains how to handle deep follow-up questions about thoughts, feelings, alternatives considered and outcomes, and why honesty matters because exaggeration usually becomes visible under probing. Learners rehearse with peers who probe deeply.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Professionalism, Ethics and Interview Etiquette",
+          "subject_description": "Covers the professional conduct, ethics and practical etiquette expected of consulting candidates, including confidentiality, honesty and awareness of fair interview practices.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the importance of confidentiality and integrity in consulting, conduct themselves honestly throughout the recruitment process, follow professional interview etiquette, ask thoughtful questions of interviewers and recognise inappropriate interview questions and their rights, including requesting reasonable accommodations, so they can respond professionally and safely.",
+          "subject_pathway_json": "This subject ensures candidates present themselves professionally and act ethically and safely. It covers confidentiality, honesty and integrity, interview etiquette and follow-up, asking good questions, and understanding fair interviewing practices and candidate rights.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Confidentiality and Client Trust",
+              "learning_objective": "Understand why confidentiality is central to consulting and how it applies to candidates.",
+              "description": "This topic explains client confidentiality, non-disclosure agreements, conflicts of interest and data protection in consulting. It covers how candidates should discuss previous internships and projects without revealing confidential client or employer information, by anonymising names and figures, and why interviewers view discretion as a signal of professional maturity and trustworthiness.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Honesty and Integrity in the Recruitment Process",
+              "learning_objective": "Understand the ethical standards expected of candidates throughout recruitment.",
+              "description": "This topic covers representing qualifications, grades and experience accurately, not misusing online assessments or sharing test content, not using unauthorised assistance during assessments or interviews, and being transparent about competing offers and deadlines. It explains firm professional standards and the potential consequences of dishonesty, including withdrawn offers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interview Etiquette and Professional Follow-Up",
+              "learning_objective": "Apply professional etiquette before, during and after consulting interviews.",
+              "description": "This topic covers punctuality, appropriate business attire, preparing materials such as pen, paper and copies of the resume, respectful conduct with everyone including recruiters and receptionists, and virtual interview etiquette. It also covers sending concise thank-you notes, responding to recruiters promptly and professionally, and managing communication about scheduling and offers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asking Insightful Questions of Interviewers",
+              "learning_objective": "Apply research and curiosity to ask thoughtful questions at the end of an interview.",
+              "description": "This topic covers preparing questions about the interviewer's experiences, projects, training, culture and firm direction, and avoiding questions easily answered online or focused only on compensation and holidays in early rounds. It explains how good questions demonstrate genuine interest and research, and how to listen and respond naturally to the interviewer's answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Fair Interviewing Practices and Candidate Rights",
+              "learning_objective": "Understand fair interviewing practices, recognise inappropriate questions and respond professionally.",
+              "description": "This topic gives general awareness that many jurisdictions restrict employers from making hiring decisions based on protected characteristics such as age, religion, marital status, pregnancy or disability. It covers recognising inappropriate questions, responding politely by redirecting to job-relevant strengths, requesting reasonable accommodations, and raising concerns with recruiting teams. Learners are advised to consult local regulations or advisers for specific legal guidance.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Practice Plan and Final Preparation",
+          "subject_description": "Brings all previous subjects together into a disciplined practice plan, self-assessment routine and interview-day approach to maximise performance.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to create a realistic preparation plan, practise cases effectively with partners and casebooks, record and evaluate their own presentation delivery, assess mock interview performance against a consulting-style rubric, prepare logistically and mentally for interview day, and handle offers, rejections and feedback constructively to support continued improvement.",
+          "subject_pathway_json": "This subject converts knowledge into interview performance through deliberate practice. It covers creating a practice plan, case practice and peer feedback, self-recording, mock interview rubrics, interview-day preparation and managing outcomes.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Presentation Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Building a Preparation Plan and Timeline",
+              "learning_objective": "Create a structured, time-bound preparation plan aligned to application deadlines.",
+              "description": "This topic covers assessing current skill levels, setting goals for case, maths, fit and presentation skills, and planning weekly practice volume over several weeks. It explains balancing solo drills such as mental maths and market sizing with partner cases, building in review and rest, and increasing difficulty as interview dates approach. Learners create their own preparation calendar.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case Practice with Partners and Casebooks",
+              "learning_objective": "Apply effective case practice methods with peers, casebooks and firm-provided examples.",
+              "description": "This topic covers sourcing practice cases from university consulting club casebooks, firm websites and preparation books, practising both as candidate and interviewer, and giving specific, actionable feedback. It explains varying case types and interviewer styles, practising with experienced coaches or consultants where possible and keeping a log of recurring mistakes and improvements.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Recording and Reviewing Presentation Delivery",
+              "learning_objective": "Evaluate one's own presentation delivery through recorded practice and structured review.",
+              "description": "This topic covers recording mock cases, fit answers and presentations on video, then reviewing pace, filler words, clarity of structure, body language, eye contact and energy. It explains using a simple checklist, comparing recordings over time and focusing on one or two improvements per session. Learners refine their tell-me-about-yourself pitch and final recommendations through this method.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mock Interview Self-Assessment Rubric",
+              "learning_objective": "Evaluate mock interview performance using a consulting-style scoring rubric.",
+              "description": "This topic provides a rubric covering structuring, analysis, maths, creativity, synthesis, communication, presence and fit storytelling, with descriptors for weak, adequate and strong performance. Learners score themselves and peers, compare scores with interviewer feedback, identify priority gaps and adjust their preparation plan accordingly to improve consistently before real interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interview Day Logistics and Mindset",
+              "learning_objective": "Apply practical and mental preparation routines for the day of the interview.",
+              "description": "This topic covers confirming schedules, locations and video links, preparing materials and attire, planning travel or testing technology, eating and resting well, and reviewing key stories and firm notes briefly. It also covers warm-up routines such as a short mental maths drill, managing energy across multiple back-to-back interviews and resetting mentally between rounds.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Offers, Rejections and Feedback",
+              "learning_objective": "Understand how to respond professionally to offers, rejections and feedback after interviews.",
+              "description": "This topic covers evaluating and accepting offers professionally, managing deadlines across firms honestly, requesting and using feedback after rejections, maintaining relationships for future applications and reapplication timelines. It also addresses maintaining wellbeing and motivation during the recruitment season and reflecting on lessons learned to plan the next steps in a consulting career.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Presentation Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Presentation Skills"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

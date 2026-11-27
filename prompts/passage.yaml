@@ -1,0 +1,188 @@
+year: 2016
+
+Analyze the attached document named "UPSC Prelims CSAT 2016.pdf".
+
+* It is the question paper for the UPSC Prelims CSAT examination.
+* It contains 80 questions in both English and Hindi.
+* Extract ONLY the English version of all 80 questions.
+* Preserve every passage that appears before a group of questions.
+* A passage is an essential part of the questions that follow it and MUST NOT be omitted.
+* If multiple questions refer to the same passage, associate the same passage with every question belonging to that passage.
+* Do not summarize, shorten, paraphrase, or rewrite the passage. Extract the passage text as accurately as possible from the English question paper.
+* Preserve the original paragraph structure of the passage.
+* If a passage spans multiple pages, combine all parts of that passage into one continuous passage.
+* Do not include the Hindi version of any passage, question, option, instruction, or explanatory text.
+* Do not include general examination instructions unless they are part of a question.
+* Include directions such as "Directions for the following..." only when they are necessary to understand the passage/question group; otherwise omit them.
+
+IMPORTANT PASSAGE EXTRACTION RULES:
+
+1. Identify every passage in the English question paper.
+2. Determine which question numbers belong to each passage.
+3. Extract the complete passage before extracting its associated questions.
+4. If a passage starts on one page and continues onto another page, merge the complete passage.
+5. Never omit a passage merely because the questions are printed separately from it.
+6. If the passage contains multiple paragraphs, preserve those paragraphs.
+7. If the passage contains a quotation, preserve the quotation as part of the passage.
+8. The passage must be in English only.
+9. Do not generate or invent missing passage text. If the source image is unclear, extract only what can be reliably read from the source.
+10. For non-passage questions, set "passage" to null.
+
+Analyze the attached document named "UPSC - 2016 CSAT Answer key.pdf".
+
+* This document contains the answer keys corresponding to the questions in "UPSC Prelims CSAT 2016.pdf".
+* Extract the correct answer for every question using the question number.
+* Match the answer key strictly by question number.
+* Do not independently solve or change the answer based on general knowledge.
+* The answer must come from the attached answer-key document.
+
+OUTPUT FORMAT — STRICT:
+
+1. Output must be a single valid JSON object.
+2. Do not output explanations, comments, markdown fences, or any text outside the JSON.
+3. The output must follow this structure:
+
+[
+{
+"no_of_questions": "80",
+"assessment_questions": [
+{
+"question_number": 1,
+"question_type": "multiple_choice",
+"question_subtype": "...",
+"passage": "...",
+"question_text": "...",
+"options": [
+"a) ...",
+"b) ...",
+"c) ...",
+"d) ..."
+],
+"year": 2016,
+"tags": [
+"Certification name"
+],
+"correct_answer": "A"
+}
+]
+}
+]
+
+FIELD RULES:
+
+### question_number
+
+* Use the original question number from the paper.
+* Store it as a number, not a string.
+
+### question_type
+
+* For these CSAT questions, use:
+  "multiple_choice"
+
+### question_subtype
+
+* Identify the subtype based only on the question itself.
+* Examples:
+
+  * "comprehension"
+  * "logical_reasoning"
+  * "data_interpretation"
+  * "mathematical_ability"
+  * "analytical_reasoning"
+  * "basic_numeracy"
+  * "decision_making"
+* Do not invent a subtype that is not reasonably supported by the question.
+
+### passage
+
+* This field is REQUIRED for passage-based questions.
+* Put the COMPLETE English passage here.
+* Do not put the passage inside question_text.
+* For every question belonging to the same passage, repeat the complete passage in the "passage" field.
+* If the question is not passage-based, use:
+  null
+* Never omit a passage when the question depends on it.
+
+### question_text
+
+* Extract the complete English question exactly from the source as accurately as possible.
+* Do not include the passage in this field when the passage field is present.
+* Do not paraphrase or summarize.
+* Preserve mathematical expressions, symbols, statements, numbered sub-statements, and question wording.
+
+### Dart Markdown formatting
+
+* Format question_text using fully formed Dart Markdown.
+* When the question spans multiple lines or paragraphs, preserve the line/paragraph structure using a blank line:
+  \n\n
+* For example:
+
+"Consider the following statements:
+
+1. Statement one.
+2. Statement two.
+
+Which of the statements given above is/are correct?"
+
+* Use the same formatting approach for passages.
+* Preserve paragraph breaks in passages using \n\n.
+
+### Tables
+
+* Identify any information presented as a table in the source.
+* Convert the table into Dart-compatible Markdown table format.
+* Do not flatten or discard table information.
+* Preserve the table's rows, columns, headings, values, and relationships.
+
+### options
+
+* Extract all four English options.
+* Preserve the original option order.
+* Format exactly as:
+  "a) ..."
+  "b) ..."
+  "c) ..."
+  "d) ..."
+* Do not include Hindi options.
+
+### year
+
+* Use:
+  2016
+
+### tags
+
+* Include a "tags" field.
+* Add the certification/examination name as an array element.
+* For example:
+  "tags": ["UPSC"]
+* Do not omit the tags field.
+
+### correct_answer
+
+* Match the answer using the question number in "UPSC - 2016 CSAT Answer key.pdf".
+* Return ONLY the answer letter.
+* Allowed values:
+  "A"
+  "B"
+  "C"
+  "D"
+* Do not include:
+  "a)"
+  "Option A"
+  "Answer: A"
+  or any other text.
+* The value must contain only the alphanumeric answer key.
+
+FINAL VALIDATION BEFORE OUTPUT:
+
+* Exactly 80 English questions must be present.
+* Question numbers must run from 1 through 80.
+* Every question must have question_number, question_type, question_subtype, passage, question_text, options, year, tags, and correct_answer.
+* Every passage-based question must contain its complete passage in the passage field.
+* No passage may be omitted.
+* No Hindi text may be included.
+* No question may be omitted because it belongs to a passage.
+* Every correct_answer must be verified against the answer-key PDF by question number.
+* Output ONLY the JSON.

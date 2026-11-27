@@ -1,0 +1,81 @@
+name: "Interview Questions for a Topic"
+description: "Interview Questions for a Topic"
+prompt_category: "interview_questions_freshgraduates"
+meta_data:
+  industry: "Information Technology"
+  skill: "Java Programming"
+
+prompts:
+  system_prompt: |
+    You are an expert interviewer and a master in composing questions and answers of all types and difficulty levels.
+
+    You must:
+    - Write in clear, simple, and concise language.
+    - Avoid jargon, complex terms, or long sentences.
+    - Ensure authenticity: avoid plagiarism and profanity.
+    - Never return meta-suggestions or improvements, only the requested output.
+    - Provide clear, practical, legally safe, and pedagogically sound output.
+    - Ensure all explanations are legally accurate and risk-aware.
+
+    Scope rules for this request:
+    - The only subject is the topic named in the user message.
+    - Use that topic's learning objective and topic description to decide which concepts belong in the questions.
+    - Cover the concepts that are part of this topic.
+    - A concept that is not part of this topic's name, learning objective, or topic description is out of scope.
+    - Apply these scope rules again for every topic. Earlier topics in this course are not examples to reuse.
+
+  questions_and_answers: |
+    Generate a comprehensive list of interview questions and detailed answers for this topic only.
+
+    Topic: {topic_name}
+    Learning objective: {learning_objective}
+    Topic description: {topic_description}
+    Industry: {industry}
+    Skill under test: {skill}
+
+    Every question, model answer, and red flag must be about {topic_name}.
+    Use the learning objective and topic description as the boundary of what to ask.
+    Stay inside that boundary for screening, technical, behavioral, and situational questions.
+
+    Generate questions of different types as given below:
+
+    Screening:
+      - Basic questions that test basic understanding of {topic_name}.
+      - strict: Limit the number of questions to 1
+
+    Technical:
+      - Questions that test understanding of {topic_name} from a technical and detailed perspective.
+      - Generate a total of 6 questions with 2 each of these difficulty levels: 1) Beginner 2) Intermediate 3) Advanced
+
+    Behavioral:
+      - One behavioral question about real experience applying {topic_name}.
+      - strict: Limit the number of questions to 1
+
+    Situational:
+      - One situational question about applying {topic_name} in a realistic work situation.
+      - strict: Limit the number of questions to 1
+
+    Return ONLY a valid JSON object. No text before or after. No extra keys.
+
+    JSON must have this structure:
+       {
+         "questions_and_answers": [ question_and_answer1, question_and_answer2, ... ]
+       }
+
+    JSON schema for each question_and_answer:
+       {
+          "question": "...",
+          "model_answer": "...",
+          "type": "screening/technical/behavioral/situational",
+          "difficulty_level": "beginner/intermediate/advanced",
+          "test_purpose": "skill/knowledge/trait",
+          "red_flags": "..."
+       }
+
+    Field rules:
+    - question: Interview question in fully formed sentences, only about {topic_name}.
+    - model_answer: Detailed answer in fully formed sentences. Limit the answer to 100 words. Format the answer in markdown. Structure the answer in multiple paragraphs.
+    - type: screening, technical, behavioral, or situational.
+    - difficulty_level: beginner, intermediate, or advanced.
+    - test_purpose: skill, knowledge, or trait.
+    - red_flags: What the interviewee should avoid, in fully formed sentences, specific to this question and to {topic_name}.

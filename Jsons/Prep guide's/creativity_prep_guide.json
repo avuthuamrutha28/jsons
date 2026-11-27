@@ -1,0 +1,1840 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Creativity Interview Prep Guide for Fresh Graduates in Gaming",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for Game Designer interviews in the gaming industry. It progresses from foundational design theory and creative ideation through player psychology, systems, mathematics, level, narrative and UX design, technical tools, prototyping, documentation and industry awareness, and concludes with game analysis, portfolio building, design tests and behavioural interview preparation, with creativity developed as a core skill throughout.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain and apply core game design frameworks such as formal elements, MDA and core loops, and generate original game ideas using structured creative techniques. They will be able to justify design decisions using player psychology, design and balance mechanics, systems and economies using mathematics and spreadsheets, and create levels, narratives and interfaces that guide and engage players. Learners will be able to prototype ideas with engines and basic scripting, run playtests and iterate on evidence, and document and present designs professionally. Finally, they will be able to deconstruct games critically, build a targeted portfolio, complete live and take-home design tests, and answer behavioural and HR questions with confidence.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that each subject builds on the previous one, moving from theory to creative practice, then to specialised design disciplines, then to technical and professional skills, and finally to interview execution. The pathway includes the following subjects: Foundations of Game Design, Creativity and Ideation for Game Designers, Player Psychology and Motivation, Core Mechanics and Systems Design, Game Mathematics, Probability and Balancing, Level Design and Spatial Design, Narrative Design and Worldbuilding, UX and UI Design for Games, Technical Skills: Engines, Scripting and Tools, Prototyping, Playtesting and Iteration, Design Documentation and Communication, Game Production and Industry Awareness, Monetization, Live Operations and Retention, Game Analysis and Critique, Building a Game Design Portfolio, Design Tests and Technical Interview Preparation, and Behavioural and HR Interview Preparation.",
+      "no_of_subjects": "17",
+      "subjects": [
+        {
+          "subject_name": "Foundations of Game Design",
+          "subject_description": "This subject builds the core vocabulary and frameworks that interviewers expect every game design graduate to use fluently when discussing games.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define what a game is using established formal elements, explain the MDA framework and core loops, and use correct design vocabulary when analysing any game. By the end, learners will confidently answer foundational interview questions such as 'What makes a game fun?' and 'Describe the core loop of your favourite game' with structured, framework-based reasoning rather than personal opinion alone.",
+          "subject_pathway_json": "This subject covers the definition and formal elements of games, the MDA framework, core loops, design pillars, game genres and their conventions, a brief history of influential game design, and the role and responsibilities of a game designer within a studio.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Is a Game: Formal and Dramatic Elements",
+              "learning_objective": "Learners will be able to identify the formal and dramatic elements of any game and use them to describe its structure in an interview.",
+              "description": "This topic explains the formal elements of games described by Tracy Fullerton, including players, objectives, procedures, rules, resources, conflict, boundaries and outcomes. It also covers dramatic elements such as challenge, play, premise, character and story. Learners practise breaking down familiar games into these elements, compare definitions of 'game' from Salen and Zimmerman, Juul and Crawford, and learn how to answer the interview question 'How would you define a game?' clearly and concisely.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The MDA Framework",
+              "learning_objective": "Learners will be able to explain the Mechanics-Dynamics-Aesthetics framework and apply it to analyse how rules produce player experiences.",
+              "description": "This topic introduces the MDA framework by Hunicke, LeBlanc and Zubek. It explains how designers build mechanics, how mechanics create dynamics during play, and how dynamics produce aesthetic experiences such as challenge, fantasy, fellowship, discovery and expression. Learners examine the designer versus player perspective, critiques and extensions such as DDE, and practise using MDA to answer interview prompts like 'Why is this game satisfying to play?'",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Loops, Meta Loops and Game Pillars",
+              "learning_objective": "Learners will be able to identify and describe core loops, secondary loops and design pillars of existing games and their own concepts.",
+              "description": "This topic covers the moment-to-moment core loop, secondary and meta progression loops, and how loops nest to sustain engagement over minutes, hours and weeks. It explains design pillars as guiding principles that keep a team aligned. Learners diagram the loops of popular titles across genres, define three pillars for a concept, and practise answering 'What is the core loop of game X and why does it work?'",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Game Genres, Conventions and Player Expectations",
+              "learning_objective": "Learners will be able to describe major game genres, their conventions and how designers innovate within or across them.",
+              "description": "This topic surveys genres including action, platformer, shooter, RPG, strategy, puzzle, simulation, roguelike, survival, sports, casual and hyper-casual. It explains genre conventions, player expectations, control schemes and audience segments, and how hybrid genres emerge. Learners discuss why breaking conventions can delight or frustrate players and prepare to answer interview questions about genre knowledge and studio-specific titles.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Influential Games and Design History",
+              "learning_objective": "Learners will be able to reference landmark games and explain the design innovations they introduced.",
+              "description": "This topic reviews the evolution of game design from arcade and early console titles to modern open-world, live-service and indie games. It highlights landmark innovations such as level progression, save systems, open worlds, emergent sandboxes, procedural generation and social play. Learners build a personal reference library of games they can discuss knowledgeably, which interviewers frequently probe through questions like 'Which game influenced you most and why?'",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Role of a Game Designer in a Studio",
+              "learning_objective": "Learners will be able to explain the responsibilities of different game design roles and how designers collaborate across disciplines.",
+              "description": "This topic describes design specialisations including systems, level, narrative, combat, economy, UX, technical and content designers. It explains day-to-day responsibilities, career ladders from junior to lead designer, and collaboration with producers, artists, programmers, audio and QA. Learners clarify which specialisation they are targeting and practise answering 'What does a game designer actually do?' and 'Why do you want this role?'",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Creativity and Ideation for Game Designers",
+          "subject_description": "This subject develops the creative thinking skills that studios assess when they ask candidates to generate, refine and defend original game ideas.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply structured creative techniques to generate original game concepts, use constraints productively, evaluate ideas against player and business goals, and articulate their creative process. By the end, learners will be ready to answer creativity-focused interview questions, complete on-the-spot ideation exercises, and demonstrate that their originality is disciplined, collaborative and aligned with the target audience.",
+          "subject_pathway_json": "This subject covers the psychology of the creative process, ideation and brainstorming techniques, designing within constraints, drawing inspiration from non-game sources, evaluating and filtering ideas, iterating on concepts, overcoming creative blocks, and pitching ideas persuasively during interviews.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Creative Process and Design Thinking",
+              "learning_objective": "Learners will be able to explain the stages of the creative process and relate them to design thinking in game development.",
+              "description": "This topic explores models of creativity such as Wallas's preparation, incubation, illumination and verification stages, and the design thinking cycle of empathise, define, ideate, prototype and test. It covers divergent and convergent thinking, the value of quantity before quality, and why creativity in studios is collaborative rather than solitary. Learners prepare to answer 'Describe your creative process' with a clear, repeatable method.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Brainstorming and Ideation Techniques",
+              "learning_objective": "Learners will be able to apply multiple ideation techniques to generate a wide range of game concepts quickly.",
+              "description": "This topic covers practical techniques including mind mapping, SCAMPER, random word and image prompts, verb-first design, 'what if' questions, mash-ups of genres and themes, reverse brainstorming, and the 6-3-5 brainwriting method. It also discusses facilitation rules such as deferring judgment. Learners run timed ideation sprints so they can respond confidently when an interviewer says 'Give me three game ideas in five minutes.'",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Designing Within Constraints",
+              "learning_objective": "Learners will be able to use technical, budgetary, platform and thematic constraints as drivers of creative solutions.",
+              "description": "This topic explains why constraints fuel creativity and how game jams, limited hardware, small teams and tight scopes shaped celebrated designs. It covers platform constraints such as mobile touch input, session length and controller limits, as well as scope, budget and audience constraints. Learners practise redesigning a concept for a different platform or budget, a common interview exercise testing adaptable thinking.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Finding Inspiration Beyond Games",
+              "learning_objective": "Learners will be able to draw design inspiration from films, books, sports, nature, board games, architecture and everyday systems.",
+              "description": "This topic shows how designers translate real-world systems, hobbies and art forms into mechanics and themes. It covers keeping an idea journal, analysing board and tabletop games, studying human behaviour, and building cross-disciplinary references. Learners collect examples of famous games inspired by non-game sources and prepare to answer 'Where do your ideas come from?' with specific, credible examples.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Evaluating and Filtering Ideas",
+              "learning_objective": "Learners will be able to evaluate game ideas against criteria such as fun, feasibility, audience fit, originality and market potential.",
+              "description": "This topic introduces idea-evaluation tools including scoring matrices, the 'fun-feasibility-fit' lens, risk identification, elevator pitch tests, and comparison with competitor titles. It explains how to kill darlings, combine weaker ideas into stronger ones, and identify the riskiest assumption to prototype first. Learners practise critically assessing their own concepts, which interviewers test by asking 'What is the weakest part of this idea?'",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Overcoming Creative Blocks and Receiving Critique",
+              "learning_objective": "Learners will be able to apply strategies to overcome creative blocks and respond constructively to criticism of their ideas.",
+              "description": "This topic covers causes of creative block, techniques such as changing medium, time-boxing, and lowering fidelity, and habits that sustain creative output under deadlines. It also addresses receiving and giving critique using frameworks like 'I like, I wish, what if', separating ego from ideas, and iterating based on feedback. Learners prepare examples showing resilience and openness, qualities studios value highly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pitching a Game Concept",
+              "learning_objective": "Learners will be able to create and deliver a concise, compelling game pitch suitable for an interview or greenlight meeting.",
+              "description": "This topic teaches the structure of a pitch including high concept, hook, target audience, core loop, unique selling points, comparable titles, and scope. It covers one-page pitch documents, elevator pitches, visual references and mood boards, and handling questions confidently. Learners develop a two-minute verbal pitch for an original concept and rehearse responses to challenging follow-up questions from a panel.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Player Psychology and Motivation",
+          "subject_description": "This subject explains why players play, what keeps them engaged, and how designers ethically shape motivation, a frequent focus of design interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain major player motivation models, apply flow theory and reward psychology to design decisions, and identify ethical concerns such as dark patterns. By the end, learners will be able to justify design choices in interviews by referencing player psychology, and discuss how to design inclusive, accessible experiences for diverse audiences.",
+          "subject_pathway_json": "This subject covers player types and motivation models, self-determination theory, flow and difficulty, reward schedules and reinforcement, cognitive load and learning, emotional design, ethical design and dark patterns, and accessibility and inclusive design.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Player Types and Motivation Models",
+              "learning_objective": "Learners will be able to describe Bartle's player types, Quantic Foundry's motivation model and how designers use them to target audiences.",
+              "description": "This topic explains Bartle's achievers, explorers, socialisers and killers, Quantic Foundry's motivation clusters such as action, social, mastery, achievement, immersion and creativity, and Lazzaro's four keys to fun. It discusses the limits of typologies and how designers use them to create personas. Learners practise mapping a game's features to the motivations they serve, preparing for 'Who is the target player for this game?'",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Determination Theory in Games",
+              "learning_objective": "Learners will be able to apply autonomy, competence and relatedness to evaluate and improve game designs.",
+              "description": "This topic introduces self-determination theory and the PENS model by Rigby and Ryan. It explains how meaningful choices support autonomy, clear feedback and fair challenge support competence, and social systems support relatedness. It contrasts intrinsic and extrinsic motivation and the overjustification effect. Learners analyse games through this lens and practise suggesting design improvements grounded in psychological needs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Flow, Challenge and Difficulty Curves",
+              "learning_objective": "Learners will be able to explain flow theory and design difficulty curves that keep players engaged.",
+              "description": "This topic covers Csikszentmihalyi's flow channel, the balance of challenge and skill, difficulty spikes, sawtooth pacing, dynamic difficulty adjustment, difficulty modes, and the frustration-boredom spectrum. It also explains how teaching, testing and twisting mechanics builds mastery. Learners sketch difficulty curves for familiar games and prepare to answer 'How would you make this level easier for new players without boring experts?'",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Rewards, Reinforcement and Feedback",
+              "learning_objective": "Learners will be able to explain reward schedules and design reward systems that reinforce desired player behaviour.",
+              "description": "This topic explains operant conditioning, fixed and variable ratio and interval schedules, intrinsic versus extrinsic rewards, anticipation and dopamine, loot and collectible design, and feedback loops that communicate success. It also covers reward pacing, inflation and devaluation. Learners analyse reward structures in popular games and discuss how to reward players meaningfully without creating compulsive or manipulative loops.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cognitive Load, Learning and Onboarding Psychology",
+              "learning_objective": "Learners will be able to apply principles of cognitive load and learning theory to teach players game mechanics effectively.",
+              "description": "This topic covers working memory limits, chunking, scaffolding, the 'teach, test, twist' approach, affordances, signifiers, mental models and progressive disclosure. It explains how players learn through play and why text-heavy tutorials fail. Learners evaluate onboarding in well-known games and prepare to answer interview questions about teaching complex systems to new players.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ethical Design and Dark Patterns",
+              "learning_objective": "Learners will be able to identify manipulative design patterns and propose ethical alternatives.",
+              "description": "This topic examines dark patterns such as fear of missing out, artificial scarcity, grinding to push purchases, obfuscated currencies, pay-to-win, and exploitative loot boxes. It covers regulatory developments on loot boxes and protection of minors, age ratings like ESRB and PEGI, and player wellbeing. Learners practise discussing ethics thoughtfully, a topic increasingly raised by interviewers assessing a candidate's values and judgment.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Accessibility and Inclusive Design",
+              "learning_objective": "Learners will be able to apply accessibility guidelines and inclusive design principles to game features.",
+              "description": "This topic covers the Game Accessibility Guidelines and Xbox Accessibility Guidelines, including motor, visual, auditory and cognitive accessibility. It discusses remappable controls, subtitles, colour-blind modes, difficulty and assist options, and inclusive representation of characters and cultures. Learners audit a game for accessibility and prepare examples showing awareness of diverse players, which studios increasingly expect from new designers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Core Mechanics and Systems Design",
+          "subject_description": "This subject teaches how rules, mechanics and interconnected systems create meaningful play, the backbone of systems design interview questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to design, analyse and improve game mechanics and interconnected systems, including feedback loops, economies and progression. By the end, learners will be able to explain how a change to one rule ripples through a system, propose systemic solutions to design problems, and confidently handle interview questions that ask them to design or fix a game system on the spot.",
+          "subject_pathway_json": "This subject covers mechanics and rules, verbs and player actions, meaningful choices, feedback loops, emergent gameplay, game economies and resources, progression and character growth systems, and combat and AI behaviour design fundamentals.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Mechanics, Rules and Player Verbs",
+              "learning_objective": "Learners will be able to define mechanics and rules and design a set of player verbs that support a core experience.",
+              "description": "This topic explains the relationship between rules, mechanics and player actions, using the idea of verbs such as jump, shoot, build and trade. It covers primary and secondary mechanics, mechanic depth versus complexity, orthogonal design, and how mechanics support the intended aesthetic. Learners practise designing a minimal verb set for a concept and explaining why each verb earns its place.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Meaningful Choices and Trade-offs",
+              "learning_objective": "Learners will be able to design decisions that are interesting, consequential and balanced.",
+              "description": "This topic covers Sid Meier's idea of interesting decisions, risk versus reward, opportunity cost, short-term versus long-term trade-offs, dominant strategies, and false choices. It discusses information availability, perfect and imperfect information, and how choices create player expression. Learners analyse decision points in games and practise redesigning choices that are trivial or dominated, a common design-test exercise.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Feedback Loops and Emergent Gameplay",
+              "learning_objective": "Learners will be able to identify positive and negative feedback loops and explain how emergent behaviour arises from simple systems.",
+              "description": "This topic explains reinforcing and balancing feedback loops, rubber-banding, snowballing, catch-up mechanics, and systems thinking as described in Thinking in Systems and Advanced Game Design. It explores emergence from interacting rules in sandbox and immersive sim games. Learners diagram loops in multiplayer games and suggest fixes for runaway leaders, preparing for systems-focused interview questions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Game Economies and Resource Systems",
+              "learning_objective": "Learners will be able to design a basic in-game economy with sources, sinks and conversions.",
+              "description": "This topic covers resources, currencies, sources, sinks, converters, traders and pools using frameworks such as Machinations. It addresses inflation, scarcity, crafting systems, soft and hard currencies, and player-driven economies. Learners model a simple economy on paper and explain how to detect and correct imbalance, preparing them for economy designer interview questions and take-home tests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Progression Systems and Character Growth",
+              "learning_objective": "Learners will be able to design progression systems including levelling, skill trees, unlocks and gear.",
+              "description": "This topic explains vertical and horizontal progression, experience curves, skill trees, talent systems, gear tiers, prestige and mastery systems, and meta-progression in roguelikes. It covers pacing unlocks to sustain long-term engagement and avoid power creep. Learners design a progression path for a concept and justify the pacing, preparing for questions on retention and long-term player goals.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Combat and Enemy Design Fundamentals",
+              "learning_objective": "Learners will be able to describe principles of combat design and design enemies that create varied challenges.",
+              "description": "This topic covers combat pillars, hit feedback, attack anticipation and recovery, telegraphing, enemy archetypes and roles, encounter composition, and basic AI behaviour concepts such as state machines and behaviour trees at a conceptual level. It also covers player readability and fairness. Learners design a small enemy roster and explain how the enemies combine into interesting encounters.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multiplayer and Social Systems",
+              "learning_objective": "Learners will be able to explain design considerations for competitive and cooperative multiplayer systems.",
+              "description": "This topic covers competitive versus cooperative play, matchmaking concepts, team roles, asymmetric design, communication tools, toxicity mitigation, clans and guilds, and social features in mobile and live games. It also discusses fairness, skill expression and the spectator experience. Learners analyse multiplayer titles and prepare to answer interview questions about designing for groups of players.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Game Mathematics, Probability and Balancing",
+          "subject_description": "This subject provides the numerical skills designers need to tune games and to pass the quantitative portions of design tests.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply probability, statistics and basic algebra to game design problems, build balancing models in spreadsheets, and evaluate whether a system is fair and well tuned. By the end, learners will be able to solve common interview maths problems, such as expected value of loot drops or damage-per-second comparisons, and explain balancing decisions with supporting numbers.",
+          "subject_pathway_json": "This subject covers probability and randomness, expected value and drop rates, curves and growth functions, damage and stat formulas, spreadsheet balancing techniques, intransitive and cost-curve balancing, and tuning methods based on data.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Probability and Randomness in Games",
+              "learning_objective": "Learners will be able to calculate probabilities for dice, cards and random events and explain how randomness affects player experience.",
+              "description": "This topic covers independent and dependent events, combinations, dice distributions, card draws, and the difference between input and output randomness. It explains pseudo-random distribution, pity timers, and player perception of randomness including the gambler's fallacy. Learners solve probability problems typical of design tests and discuss when randomness adds excitement versus when it feels unfair.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Expected Value, Drop Rates and Loot Tables",
+              "learning_objective": "Learners will be able to calculate expected value and design weighted loot tables with predictable outcomes.",
+              "description": "This topic explains expected value, weighted random tables, rarity tiers, average attempts to obtain an item, and cumulative probability. It also covers guaranteed drops, bad-luck protection, and disclosure of odds required on some platforms. Learners compute the expected number of attempts to obtain a rare item and design a loot table that meets a target reward pacing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Curves, Growth Functions and Scaling",
+              "learning_objective": "Learners will be able to choose and justify linear, exponential, logarithmic and polynomial curves for progression and costs.",
+              "description": "This topic explains common mathematical curves used for experience requirements, upgrade costs, enemy health scaling and rewards. It covers the effect of each curve on pacing, soft caps, diminishing returns, and the importance of graphing values to spot problems. Learners compare curves for an experience system and explain the player experience each one produces.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stat Systems and Damage Formulas",
+              "learning_objective": "Learners will be able to analyse damage formulas, DPS and time-to-kill to compare weapons, characters or builds.",
+              "description": "This topic covers attack, defense, armour mitigation, critical hits, damage per second, effective health, and time-to-kill calculations. It explains additive versus multiplicative modifiers and how stacking bonuses can break balance. Learners compare two weapons using DPS and burst calculations, a classic design interview exercise, without writing program code.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Spreadsheet Balancing for Designers",
+              "learning_objective": "Learners will be able to build balancing models in spreadsheets using formulas, lookups and charts.",
+              "description": "This topic covers organising design data in Excel or Google Sheets, using formulas, VLOOKUP and XLOOKUP, conditional formatting, data validation, pivot tables and charts. It explains building tuning sheets for items, enemies and economies, and how designers export spreadsheet data to game engines. Learners build a small balancing sheet, a skill many studios test in technical design assessments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Balancing Methods: Cost Curves and Intransitive Systems",
+              "learning_objective": "Learners will be able to apply cost-curve analysis and rock-paper-scissors style balancing to evaluate fairness.",
+              "description": "This topic explains cost curves, power budgets, point-buy systems, intransitive relationships, counters, the meta, and the difference between symmetric and asymmetric balance. It covers identifying dominant strategies, nerfs and buffs, and the risks of over-balancing. Learners evaluate a set of units or cards and propose specific changes, preparing for balancing questions in design interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Level Design and Spatial Design",
+          "subject_description": "This subject teaches how designers craft spaces that guide, challenge and delight players, essential for level design roles and portfolio reviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply level design principles to plan, block out and iterate on levels that guide players, pace challenge and tell stories through space. By the end, learners will be able to present and critique level layouts in interviews, explain their design reasoning with sketches and blockouts, and discuss how they would improve an existing level.",
+          "subject_pathway_json": "This subject covers level design principles, player guidance and wayfinding, pacing and intensity, paper maps and blockouts, encounter and puzzle placement, environmental storytelling, and multiplayer map design.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Principles of Level Design",
+              "learning_objective": "Learners will be able to explain core level design principles and apply them when evaluating levels.",
+              "description": "This topic covers level design goals, readability, flow, critical path versus optional space, landmarks, sightlines, choke points, risk and reward placement, and the relationship between level design and core mechanics. It references books such as An Architectural Approach to Level Design. Learners analyse famous levels and prepare to answer 'What makes a good level?' with concrete principles.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Player Guidance and Wayfinding",
+              "learning_objective": "Learners will be able to design levels that guide players intuitively using light, composition, landmarks and affordances.",
+              "description": "This topic covers visual language, leading lines, lighting and colour cues, breadcrumbing, landmarks, gating, signposting, and avoiding over-reliance on waypoints. It explains how architecture and art direction support navigation. Learners critique wayfinding in games and redesign a confusing area, which interviewers often ask candidates to do from a screenshot or map.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pacing and Intensity Curves",
+              "learning_objective": "Learners will be able to plan the pacing of a level using intensity curves and rhythm of challenge and rest.",
+              "description": "This topic explains intensity graphs, beat charts, rhythm of combat, exploration and narrative moments, tension and release, set pieces and rest areas. It covers how pacing varies across genres. Learners create a beat chart for a level concept and justify where peaks and valleys occur, a common element of level design portfolio pieces.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Paper Maps, Blockouts and Greyboxing",
+              "learning_objective": "Learners will be able to create a level from paper map to playable greybox using engine tools.",
+              "description": "This topic covers sketching top-down layouts, bubble diagrams, metrics such as jump height and corridor width, blocking out with primitive geometry in Unity ProBuilder or Unreal brushes, and iterating through playtests before art passes. Learners produce a paper map and a greybox description, and learn to walk interviewers through their blockout process step by step.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Encounter and Puzzle Design",
+              "learning_objective": "Learners will be able to design combat encounters and puzzles that build on previously taught mechanics.",
+              "description": "This topic covers encounter composition, enemy placement, cover and flanking, arena design, puzzle structure, red herrings, solution space, introducing and combining mechanics, and fair difficulty. It discusses how to avoid moon logic in puzzles. Learners design an encounter or puzzle on paper and explain how it tests player skill and understanding.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Environmental Storytelling",
+              "learning_objective": "Learners will be able to use props, layout and visual details to tell stories through the environment.",
+              "description": "This topic explains environmental storytelling techniques such as staged scenes, embedded narrative, audio logs, before-and-after spaces, and implied history. It covers collaboration with environment artists and narrative designers and references examples from well-known titles. Learners describe a room that tells a story without dialogue, a creative exercise sometimes set during interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multiplayer and Open-World Map Design",
+              "learning_objective": "Learners will be able to explain design considerations for competitive multiplayer maps and open-world spaces.",
+              "description": "This topic covers lanes, symmetry and asymmetry, spawn points, control points, sightline balance and timing in multiplayer maps, along with points of interest density, traversal, discovery and content distribution in open worlds. Learners compare popular multiplayer maps and open-world regions and prepare to discuss trade-offs in interviews for studios making these types of games.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Narrative Design and Worldbuilding",
+          "subject_description": "This subject covers how stories, characters and worlds are designed for interactivity, a key area for narrative and content design roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain narrative structures used in games, design branching narratives and quests, build coherent worlds, and align story with gameplay. By the end, learners will be able to discuss ludonarrative harmony, critique storytelling in games, and present narrative samples confidently during interviews for narrative, quest or content designer positions.",
+          "subject_pathway_json": "This subject covers narrative structures and story arcs, ludonarrative harmony, branching and nonlinear narratives, quest and mission design, character and dialogue writing for games, worldbuilding and lore, and narrative tools and documentation.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Story Structures for Games",
+              "learning_objective": "Learners will be able to describe classical story structures and adapt them to interactive experiences.",
+              "description": "This topic covers three-act structure, the hero's journey, kishotenketsu, character arcs, and how these adapt to games with player agency. It explains embedded versus emergent narrative and the difference between authored and player-generated stories. Learners map the structure of a narrative game and prepare to discuss how story and player agency coexist.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ludonarrative Harmony and Dissonance",
+              "learning_objective": "Learners will be able to evaluate whether a game's mechanics support or contradict its story.",
+              "description": "This topic explains ludonarrative dissonance, a term coined by Clint Hocking, and how mechanics can reinforce themes. It covers examples where gameplay and story align or conflict, and strategies to harmonise them through mechanics, player verbs and consequences. Learners critique games through this lens, a frequent interview discussion for narrative-leaning roles.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Branching and Nonlinear Narrative",
+              "learning_objective": "Learners will be able to design branching narrative structures and manage their scope.",
+              "description": "This topic covers branching trees, foldback structures, parallel paths, hub-and-spoke stories, state tracking, consequence systems and the content cost of branches. It introduces tools such as Twine, Ink and articy:draft at a conceptual level. Learners design a short branching scenario and explain how they controlled scope, a common narrative design test.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Quest and Mission Design",
+              "learning_objective": "Learners will be able to design quests and missions with clear goals, variety and narrative purpose.",
+              "description": "This topic covers quest types such as fetch, escort, investigation and boss quests, quest structure, objectives, rewards, side quest design, avoiding repetitive tasks, and integrating quests with world and character. Learners design a side quest with a twist and present it, an exercise frequently included in RPG and open-world studio interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Characters, Dialogue and Barks",
+              "learning_objective": "Learners will be able to write memorable characters and game-ready dialogue, including barks and choice text.",
+              "description": "This topic covers character motivation, voice, archetypes, companion design, writing concise dialogue for games, barks, dialogue choices, tone consistency and localisation-friendly writing. It discusses collaboration with voice actors and audio teams. Learners write short dialogue samples and prepare writing samples suitable for a narrative portfolio.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Worldbuilding and Lore",
+              "learning_objective": "Learners will be able to build a coherent game world with history, cultures, factions and rules.",
+              "description": "This topic covers worldbuilding fundamentals including geography, history, factions, economy, culture, magic or technology rules, and internal consistency. It explains delivering lore through items, environments and codex entries without overwhelming players, and respectful cultural representation. Learners create a world bible summary and prepare to explain how their world supports gameplay.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "UX and UI Design for Games",
+          "subject_description": "This subject addresses how players interact with game interfaces and how good UX makes games understandable and enjoyable.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply user experience principles to game interfaces, design onboarding and feedback, evaluate HUD and menu usability, and use heuristics to identify problems. By the end, learners will be able to answer UX-focused interview questions, critique interfaces of shipped games, and propose usability improvements backed by established principles.",
+          "subject_pathway_json": "This subject covers UX principles and heuristics for games, onboarding and tutorial design, HUD and diegetic interfaces, menu and information architecture, game feel and feedback, input and control design, and cross-platform interface considerations.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Game UX Principles and Heuristics",
+              "learning_objective": "Learners will be able to apply usability heuristics and UX principles to evaluate game interfaces.",
+              "description": "This topic covers Nielsen's heuristics adapted for games, Celia Hodent's The Gamer's Brain, perception, attention, memory, usability versus engage-ability, and the role of UX researchers. It explains clarity, consistency, feedback, error prevention and form following function. Learners conduct a heuristic evaluation of a game screen, a task sometimes given in design interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Onboarding and Tutorial Design",
+              "learning_objective": "Learners will be able to design onboarding experiences that teach mechanics through play.",
+              "description": "This topic covers first-time user experience, contextual tutorials, safe spaces for practice, gating, prompts, progressive introduction of mechanics, and measuring tutorial drop-off. It contrasts well-regarded and poorly-received onboarding examples. Learners redesign a tutorial for clarity and brevity and prepare to answer 'How would you improve the first ten minutes of this game?'",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "HUD, Diegetic and Non-Diegetic Interfaces",
+              "learning_objective": "Learners will be able to choose appropriate HUD approaches for different genres and experiences.",
+              "description": "This topic covers diegetic, non-diegetic, spatial and meta interfaces, minimal HUD design, information hierarchy, health and ammo displays, minimaps, and contextual UI. It discusses immersion versus clarity trade-offs. Learners compare HUDs across genres and explain why each approach suits its game.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Menus, Information Architecture and Flows",
+              "learning_objective": "Learners will be able to design menu structures and screen flows that minimise friction.",
+              "description": "This topic covers information architecture, navigation depth, inventory design, settings menus, store screens, wireframing, user flows and controller versus mouse navigation. It explains how to document flows for UI artists and engineers. Learners create a wireframe flow for an inventory or shop screen and walk through it as they would in an interview.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Game Feel, Juice and Feedback",
+              "learning_objective": "Learners will be able to describe how feedback and game feel make interactions satisfying.",
+              "description": "This topic covers Steve Swink's concept of game feel, input responsiveness, animation anticipation, screen shake, hit stop, particles, audio feedback and haptics, often called juice. It discusses balancing juice with clarity. Learners analyse why certain games feel satisfying to control and propose feedback improvements for a bland interaction.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Controls, Input and Cross-Platform Design",
+              "learning_objective": "Learners will be able to design control schemes appropriate for console, PC, mobile and VR platforms.",
+              "description": "This topic covers control mapping, input buffering at a conceptual level, touch gestures, virtual joysticks, aim assist, motion controls, VR comfort, remapping and platform certification requirements. It explains adapting interfaces for different screen sizes and input methods. Learners propose a control scheme for porting a PC game to mobile, a scenario interviewers commonly pose.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Technical Skills: Engines, Scripting and Tools",
+          "subject_description": "This subject builds the technical literacy studios expect from designers, from engine familiarity to basic scripting for prototypes.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to navigate major game engines, implement simple gameplay logic using scripting and visual scripting, use version control and data-driven tools, and communicate effectively with engineers. By the end, learners will be able to describe their technical skills honestly in interviews, complete basic technical design tasks, and demonstrate that they can prototype ideas independently.",
+          "subject_pathway_json": "This subject covers game engine fundamentals in Unity and Unreal, scripting fundamentals for designers, implementing gameplay logic, debugging scripts, visual scripting, data-driven design, version control, and working with engineers.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Game Engine Fundamentals: Unity and Unreal",
+              "learning_objective": "Learners will be able to describe the core architecture and workflow of Unity and Unreal Engine.",
+              "description": "This topic covers scenes and levels, GameObjects and Actors, components, prefabs and Blueprints, the editor interface, asset pipelines, physics, cameras, lighting basics and build processes. It compares strengths of each engine and mentions others such as Godot. Learners prepare to answer 'Which engines have you used and what did you build?' with specific, honest examples.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scripting Fundamentals for Designers",
+              "learning_objective": "Learners will be able to write simple scripts using variables, conditions, loops and functions in C# or Lua.",
+              "description": "This topic introduces programming basics for designers, including variables, data types, conditionals, loops, functions, and events, using short C# examples for Unity or Lua examples used in many studios. It explains reading and modifying existing scripts. Learners write small scripts such as a health counter or a collectible pickup, and practise explaining their code in technical design interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing Gameplay Logic in Prototypes",
+              "learning_objective": "Learners will be able to implement basic gameplay mechanics such as movement, triggers, timers and scoring in code.",
+              "description": "This topic covers implementing player movement, collision and trigger events, timers and cooldowns, spawning objects, score tracking and simple state machines using short C# scripts in Unity. It emphasises clean, readable code that teammates can modify. Learners implement a small mechanic and prepare to explain each line during a technical design interview or take-home test.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading and Debugging Scripts",
+              "learning_objective": "Learners will be able to read unfamiliar scripts, predict their behaviour and fix common bugs.",
+              "description": "This topic covers reading code written by others, using debug logs and breakpoints, identifying common errors such as null references, off-by-one mistakes, incorrect conditions and timing issues, and comparing broken and corrected code. Learners debug short gameplay scripts and practise answering 'What will this script do?' questions sometimes asked of technical designers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Visual Scripting with Blueprints and Unity Visual Scripting",
+              "learning_objective": "Learners will be able to use node-based visual scripting tools to build simple interactions.",
+              "description": "This topic covers Unreal Blueprints and Unity Visual Scripting, including events, nodes, variables, flow control and communication between objects. It explains when designers use visual scripting versus asking engineers for code, and performance and maintainability concerns. Learners build simple door, switch or pickup interactions in the editor and describe their node graphs clearly in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data-Driven Design and Design Tools",
+              "learning_objective": "Learners will be able to explain how designers use data tables, configuration files and editor tools to tune games.",
+              "description": "This topic covers data-driven design, ScriptableObjects, Unreal data tables, importing spreadsheets, configuration files, level editors and custom designer tools. It explains why separating data from code speeds iteration and reduces engineering bottlenecks. Learners describe how they would set up item data so designers can tune values without code changes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Version Control and Collaboration Tools",
+              "learning_objective": "Learners will be able to use version control and project tools to collaborate in a game team.",
+              "description": "This topic covers version control concepts and tools such as Git and Perforce, including commits, branches, merging, locking binary assets and resolving conflicts, as well as task trackers like Jira and documentation tools like Confluence or Notion. Learners explain their collaboration workflow from student or jam projects, demonstrating readiness for professional pipelines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Prototyping, Playtesting and Iteration",
+          "subject_description": "This subject teaches the iterative loop of building, testing and refining ideas, which studios consider the heart of a designer's job.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to build paper and digital prototypes, plan and run playtests, analyse qualitative and quantitative feedback, and iterate designs based on evidence. By the end, learners will be able to describe a complete iteration story from their own projects in interviews, explaining what they tested, what they learned and what they changed.",
+          "subject_pathway_json": "This subject covers the purpose of prototyping, paper and physical prototyping, digital prototyping and vertical slices, playtest planning, observation and interviewing techniques, game analytics and metrics, and turning feedback into design changes.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Prototype: Questions, Risks and Fidelity",
+              "learning_objective": "Learners will be able to define the question a prototype should answer and choose an appropriate fidelity.",
+              "description": "This topic explains prototyping to reduce risk, answering one question at a time, low versus high fidelity, throwaway prototypes, and the progression from concept to vertical slice. It covers 'find the fun' practices and timeboxing. Learners frame prototype questions for a concept and prepare to explain how prototyping informed decisions in their portfolio projects.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Paper and Physical Prototyping",
+              "learning_objective": "Learners will be able to create paper prototypes to test mechanics, systems and UI quickly.",
+              "description": "This topic covers building prototypes using cards, dice, tokens, sticky notes and printed screens, simulating game systems by hand, and paper UI tests. It explains why board game design skills transfer to digital games. Learners build a paper prototype of a mechanic and record how testing changed the rules, creating evidence for interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Digital Prototypes and Vertical Slices",
+              "learning_objective": "Learners will be able to plan digital prototypes and explain the purpose of vertical slices.",
+              "description": "This topic covers grey-box digital prototypes, placeholder assets, scope management, game jams as rapid prototyping, and the difference between prototype, vertical slice and minimum viable product. It discusses when to discard prototype code. Learners plan a one-week digital prototype and outline what success looks like.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Planning and Running Playtests",
+              "learning_objective": "Learners will be able to plan playtests with clear goals, appropriate participants and unbiased methods.",
+              "description": "This topic covers playtest goals, recruiting representative players, test scripts, think-aloud protocols, observing without leading, consent and privacy considerations, and remote playtesting. It explains internal, friends-and-family, and external tests. Learners write a playtest plan and practise describing a playtest they ran, a question nearly every design interviewer asks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing Feedback and Game Metrics",
+              "learning_objective": "Learners will be able to interpret qualitative feedback and basic game metrics to identify design problems.",
+              "description": "This topic covers surveys, interview notes, affinity mapping, separating symptoms from causes, and key metrics such as completion rates, retention, session length, funnel drop-off and heatmaps. It introduces A/B testing concepts. Learners analyse sample playtest data and identify the most important problem to solve first.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Iterating Designs Based on Evidence",
+              "learning_objective": "Learners will be able to prioritise and implement design changes based on playtest evidence.",
+              "description": "This topic covers prioritisation frameworks, impact versus effort, avoiding over-correction, validating fixes in follow-up tests, and documenting changes. It explains how to tell a compelling iteration story using the before, insight, change and result structure. Learners prepare one strong iteration story from their own work for interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Design Documentation and Communication",
+          "subject_description": "This subject develops the writing and communication skills designers use to align teams and that interviewers assess through design tests.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write clear game design documents, one-pagers and feature specifications, communicate visually with diagrams and flowcharts, and present ideas to cross-functional audiences. By the end, learners will be able to produce professional documentation for take-home tests and portfolio pieces, and explain how they collaborate with artists, engineers and producers.",
+          "subject_pathway_json": "This subject covers game design documents, one-page designs and concept documents, feature specifications, visual communication with diagrams, presenting design ideas, and cross-disciplinary collaboration and feedback.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Game Design Documents: Purpose and Structure",
+              "learning_objective": "Learners will be able to structure a game design document that is useful and maintainable.",
+              "description": "This topic explains the purpose of a GDD, living documents versus static bibles, typical sections such as overview, pillars, core loop, mechanics, controls, levels, narrative and UI, and how modern studios use wikis. It discusses writing for the reader and keeping documents concise. Learners outline a GDD for a concept and prepare to discuss documentation practices in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "One-Pagers and Concept Documents",
+              "learning_objective": "Learners will be able to write a one-page design that communicates a concept quickly and clearly.",
+              "description": "This topic covers Stone Librande's one-page design approach, concept documents, visual layouts, prioritising key information and using images to replace text. It explains why concise documents are valued by busy teams. Learners create a one-pager for an original concept, a strong portfolio piece and frequent take-home test format.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Feature Specifications and Acceptance Criteria",
+              "learning_objective": "Learners will be able to write a feature spec with goals, rules, edge cases and acceptance criteria.",
+              "description": "This topic covers feature specification structure including goals, user stories, detailed rules, states, edge cases, dependencies, tuning values, UI requirements, and acceptance criteria for QA. It explains how good specs reduce engineering rework. Learners write a spec for a small feature such as a daily reward system, mirroring typical design test tasks.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Visual Communication: Diagrams, Flowcharts and Mockups",
+              "learning_objective": "Learners will be able to communicate design ideas using diagrams, flowcharts, state charts and mockups.",
+              "description": "This topic covers flowcharts, state diagrams, loop diagrams, wireframes, annotated screenshots and tools such as Miro, Figma, draw.io and Lucidchart. It explains choosing the right visual for the message. Learners convert a text-heavy description into a clear diagram, improving the readability of their portfolio and test submissions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting and Defending Design Decisions",
+              "learning_objective": "Learners will be able to present design work clearly and respond professionally to challenges.",
+              "description": "This topic covers structuring a design presentation, tailoring to audience, using rationale tied to pillars and player goals, handling objections, distinguishing opinion from evidence, and conceding gracefully. It also covers presenting portfolio work during panel interviews. Learners rehearse presenting a design and defending it against probing questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collaborating Across Disciplines",
+              "learning_objective": "Learners will be able to describe effective collaboration with art, engineering, audio, production and QA.",
+              "description": "This topic covers each discipline's priorities and constraints, communicating requirements, negotiating scope, giving and receiving feedback, resolving creative disagreements, and building trust. It discusses remote collaboration and cultural differences in global teams. Learners prepare examples of teamwork from projects to answer collaboration-focused interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Game Production and Industry Awareness",
+          "subject_description": "This subject explains how games are made and sold, helping graduates speak knowledgeably about studios, pipelines and industry trends.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the game development lifecycle, production methodologies, studio structures and current industry trends. By the end, learners will be able to research a studio and its games before an interview, discuss realistic scope and schedules, and show awareness of professional, legal and wellbeing considerations such as intellectual property, NDAs and sustainable working practices.",
+          "subject_pathway_json": "This subject covers the game development lifecycle, Agile and Scrum in game teams, scope and risk management, studio types and structures, platforms and markets, current industry trends, and legal and professional considerations including intellectual property and NDAs.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Game Development Lifecycle",
+              "learning_objective": "Learners will be able to describe the phases of game development from concept to post-launch.",
+              "description": "This topic covers concept, pre-production, production, alpha, beta, gold, launch and live operations phases, along with milestones, greenlight gates, vertical slices and certification. It explains the designer's responsibilities in each phase. Learners map a project timeline and prepare to explain where their student projects fit within a real lifecycle.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Agile, Scrum and Production Practices",
+              "learning_objective": "Learners will be able to explain Agile and Scrum practices as used in game teams.",
+              "description": "This topic covers sprints, stand-ups, backlogs, user stories, estimation, retrospectives, Kanban, and hybrid production approaches common in games. It discusses the role of producers and how designers prioritise tasks. Learners describe how they managed tasks in team projects, which interviewers use to gauge readiness for studio workflows.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scope, Risk and Feature Prioritisation",
+              "learning_objective": "Learners will be able to evaluate scope and prioritise features using structured methods.",
+              "description": "This topic covers scope creep, MoSCoW prioritisation, cut lists, risk registers, technical debt, minimum viable features, and protecting the core experience. It explains why cutting features is a sign of design maturity. Learners practise answering 'You have half the time; what do you cut?', a frequent interview scenario.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Studio Types, Platforms and Markets",
+              "learning_objective": "Learners will be able to describe differences between AAA, AA, indie, mobile and service studios and their markets.",
+              "description": "This topic covers studio sizes and structures, publishers versus developers, outsourcing and co-development, platforms including PC, console, mobile, VR and cloud, distribution storefronts, and regional markets including the growing Indian and Asian gaming sectors. Learners research target studios and tailor their interview answers to each studio's games and audience.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Industry Trends and Emerging Technologies",
+              "learning_objective": "Learners will be able to discuss current industry trends and their implications for game design.",
+              "description": "This topic covers live-service games, cross-platform play, user-generated content platforms, esports, cloud gaming, AI-assisted tools in development, VR and AR, and changing player demographics. It encourages balanced views on hype versus impact. Learners prepare informed opinions on trends, as interviewers often ask 'What trend excites you and why?'",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Legal and Professional Considerations",
+              "learning_objective": "Learners will be able to explain intellectual property, NDAs and professional conduct relevant to junior designers.",
+              "description": "This topic covers copyright and intellectual property basics, ownership of work created during employment, non-disclosure agreements, using fan art or existing IP in portfolios, crediting collaborators, open-source licences, and age ratings. It also discusses crunch, sustainable work practices and workplace conduct. Content is general guidance, and learners are encouraged to seek qualified legal advice for specific contracts.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Monetization, Live Operations and Retention",
+          "subject_description": "This subject covers how modern games generate revenue and sustain players after launch, increasingly important for designers in mobile and live-service studios.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to compare business models, explain monetization and retention mechanics, interpret key live-game metrics, and design live events responsibly. By the end, learners will be able to answer interview questions about free-to-play design, discuss the balance between revenue and player trust, and propose ethical improvements to monetization systems.",
+          "subject_pathway_json": "This subject covers business models in games, free-to-play monetization design, retention and engagement systems, key performance indicators, live operations and events, and ethical and regulatory considerations in monetization.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Business Models in Games",
+              "learning_objective": "Learners will be able to compare premium, free-to-play, subscription, ad-supported and hybrid business models.",
+              "description": "This topic covers premium purchases, DLC and expansions, free-to-play, subscriptions, battle passes, advertising models including rewarded video, and hybrid approaches. It explains how the business model shapes design decisions from the start. Learners analyse business models of popular games and discuss how they would adapt a design for a different model.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Free-to-Play Monetization Design",
+              "learning_objective": "Learners will be able to describe common free-to-play monetization systems and how they integrate with game design.",
+              "description": "This topic covers virtual currencies, stores and offers, cosmetics, battle passes, gacha and loot boxes, energy systems, starter packs, and value perception. It discusses converting players without harming the experience. Learners critique a monetization system and propose player-friendly improvements, a common mobile studio interview task.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Retention and Engagement Systems",
+              "learning_objective": "Learners will be able to design systems that encourage players to return over days and weeks.",
+              "description": "This topic covers daily rewards, streaks, quests and challenges, social obligations, collections, seasonal content, notifications and long-term goals. It explains day-1, day-7 and day-30 retention and how systems target each. Learners design a retention feature and justify how it serves players rather than exploiting them.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Key Metrics for Live Games",
+              "learning_objective": "Learners will be able to interpret key performance indicators used to evaluate live games.",
+              "description": "This topic covers DAU, MAU, retention cohorts, session length, ARPU, ARPPU, conversion rate, lifetime value, churn, and funnel analysis. It explains how designers use dashboards and how to avoid optimising metrics at the expense of fun. Learners interpret a sample metrics table and suggest likely design causes, a growing component of design interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Live Operations and Events",
+              "learning_objective": "Learners will be able to plan live events and content updates for an ongoing game.",
+              "description": "This topic covers live ops calendars, limited-time events, seasons, content cadence, community management, patch notes, balancing updates and responding to player sentiment. It discusses sustainable content pipelines. Learners plan a two-week live event for a game and present how it supports engagement and the core experience.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Game Analysis and Critique",
+          "subject_description": "This subject trains learners to deconstruct and critique games analytically, a skill directly tested in almost every game design interview.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to perform structured game deconstructions, compare competing titles, critique design choices with evidence, and propose improvements. By the end, learners will be able to confidently answer questions such as 'What would you change about our game?' and 'Analyse a game you dislike', demonstrating critical thinking rather than personal taste.",
+          "subject_pathway_json": "This subject covers structured game deconstruction, competitive analysis, critiquing games constructively, analysing the hiring studio's games, and proposing design improvements.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Structured Game Deconstruction",
+              "learning_objective": "Learners will be able to deconstruct a game using a repeatable framework covering loops, systems, UX and monetization.",
+              "description": "This topic presents a deconstruction template covering target audience, pillars, core and meta loops, mechanics, progression, economy, level design, UX, narrative, monetization and retention. It explains how to play analytically and take notes. Learners produce a written deconstruction of a game, which is valuable both as a portfolio piece and as interview preparation.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Competitive and Market Analysis",
+              "learning_objective": "Learners will be able to compare a game with its competitors and identify differentiators.",
+              "description": "This topic covers identifying comparable titles, feature comparison matrices, positioning, unique selling points, gaps in the market, and reading store reviews and community feedback for insights. Learners build a competitor comparison for a genre and practise explaining why one title outperforms another.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Critiquing Games Constructively",
+              "learning_objective": "Learners will be able to critique games professionally, separating personal taste from design evaluation.",
+              "description": "This topic covers critique frameworks, praising before critiquing, evaluating against the game's own goals and audience, acknowledging constraints developers faced, and avoiding dismissive language about shipped games. It explains how to discuss a game you dislike respectfully. Learners practise critiques that interviewers perceive as thoughtful and professional.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing the Hiring Studio's Games",
+              "learning_objective": "Learners will be able to research and analyse a target studio's games to prepare tailored interview answers.",
+              "description": "This topic covers playing the studio's titles in depth, reading patch notes, developer talks and interviews, understanding the studio's audience and business model, and preparing specific, respectful improvement ideas. It explains how to show genuine interest without overstepping. Learners create a studio research brief before each interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Proposing Design Improvements",
+              "learning_objective": "Learners will be able to propose well-reasoned improvements to an existing game feature.",
+              "description": "This topic covers identifying the problem, stating the goal, proposing solutions, considering trade-offs and risks, estimating scope, and defining how to measure success. It applies this structure to features such as tutorials, stores or progression. Learners practise delivering a concise improvement proposal in under five minutes.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Building a Game Design Portfolio",
+          "subject_description": "This subject guides learners in assembling a portfolio that demonstrates design thinking, process and results to recruiters and hiring managers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to select, structure and present portfolio projects that showcase design thinking, creativity and iteration. By the end, learners will have a clear plan for a focused portfolio with case studies, playable builds and documentation, and will be able to walk interviewers through each project confidently, highlighting their specific contributions and lessons learned.",
+          "subject_pathway_json": "This subject covers what recruiters look for, choosing portfolio projects, writing design case studies, game jams and personal projects, mods and level editors, presenting the portfolio online, and walking through portfolio work in interviews.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Recruiters and Hiring Managers Look For",
+              "learning_objective": "Learners will be able to explain what studios evaluate in junior game designer portfolios and resumes.",
+              "description": "This topic covers quality over quantity, evidence of shipped or finished work, clear process, specific personal contributions, relevance to the role, communication quality, and passion demonstrated through projects. It covers resume structure for designers and applicant tracking systems. Learners audit their current materials against recruiter expectations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Selecting and Scoping Portfolio Projects",
+              "learning_objective": "Learners will be able to choose and scope portfolio projects that target a specific design role.",
+              "description": "This topic covers aligning projects with specialisations such as level, systems or narrative design, finishing small projects rather than abandoning large ones, team versus solo projects, and filling skill gaps strategically. Learners plan two to four targeted portfolio pieces with achievable scope.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Design Case Studies",
+              "learning_objective": "Learners will be able to write case studies that communicate problem, process, decisions and results.",
+              "description": "This topic covers case study structure including overview, role, goals, constraints, process, iterations, final result and lessons learned. It explains using visuals, gifs, diagrams and short text, and being honest about team contributions. Learners write one complete case study for a portfolio project.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Game Jams, Mods and Personal Projects",
+              "learning_objective": "Learners will be able to use game jams, mods and personal projects to build experience and evidence of skill.",
+              "description": "This topic covers participating in game jams such as Global Game Jam and Ludum Dare, creating mods or custom levels in tools like Unreal Editor for Fortnite, Roblox Studio or level editors, and tabletop prototypes. It explains how these demonstrate initiative and finished work. Learners plan their next jam or mod project.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting the Portfolio Online and In Person",
+              "learning_objective": "Learners will be able to present a polished portfolio website and deliver a confident portfolio walkthrough.",
+              "description": "This topic covers portfolio platforms such as personal websites, itch.io and ArtStation, navigation, load times, playable builds, video captures, and professional presence on LinkedIn. It also covers walking interviewers through work in a structured, time-boxed way. Learners rehearse a ten-minute portfolio presentation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Design Tests and Technical Interview Preparation",
+          "subject_description": "This subject prepares learners for the design-specific interview rounds, including live design challenges and take-home tests.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to approach common game design interview questions, live whiteboard challenges and take-home design tests with structured methods. By the end, learners will be able to clarify requirements, manage time, communicate thinking aloud, and deliver polished, well-reasoned responses that demonstrate creativity, analytical rigour and practical design judgment.",
+          "subject_pathway_json": "This subject covers the game designer interview process, common game design interview questions, live whiteboard design challenges, take-home design tests, scenario and problem-solving questions, and reviewing and learning from interview performance.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Game Designer Hiring Process",
+              "learning_objective": "Learners will be able to describe the typical stages of a game designer hiring process.",
+              "description": "This topic covers application screening, recruiter calls, hiring manager interviews, design tests, portfolio reviews, panel interviews, studio tours and offers. It explains what each stage assesses and typical timelines, including campus placements and internship pathways. Learners create a preparation plan aligned with each stage.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Game Design Interview Questions",
+              "learning_objective": "Learners will be able to answer frequently asked game design questions with structured, evidence-based responses.",
+              "description": "This topic covers questions such as 'What is your favourite game and why?', 'What makes a game fun?', 'Describe a design you are proud of', 'How do you balance a system?' and 'How would you improve our game?'. It explains answer structures using frameworks, examples and outcomes. Learners prepare and rehearse responses to a bank of common questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Live Whiteboard Design Challenges",
+              "learning_objective": "Learners will be able to complete live design challenges while thinking aloud and collaborating with interviewers.",
+              "description": "This topic covers clarifying constraints, identifying the audience and goal, generating options, choosing and developing one idea, sketching loops or layouts, and summarising trade-offs within time limits. It explains how interviewers evaluate communication as much as ideas. Learners practise timed challenges such as designing a game around a single mechanic or for a given audience.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Take-Home Design Tests",
+              "learning_objective": "Learners will be able to plan, execute and present take-home design tests to a professional standard.",
+              "description": "This topic covers reading the brief carefully, asking clarifying questions, managing time, choosing a format, producing clear documents with diagrams, stating assumptions, and proofreading. It also discusses reasonable test length and protecting your own ideas. Learners complete a mock take-home test and review it against an evaluation checklist.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scenario and Problem-Solving Questions",
+              "learning_objective": "Learners will be able to respond to design scenarios involving player complaints, balance issues or scope cuts.",
+              "description": "This topic covers scenarios such as 'Players say the game is too hard', 'Retention dropped after an update', 'A feature must ship in half the time' and 'An engineer says your design is impossible'. It explains diagnosing, gathering data, proposing options and communicating trade-offs. Learners practise structured responses to scenario questions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Behavioural and HR Interview Preparation",
+          "subject_description": "This subject prepares learners for behavioural, cultural fit and HR rounds, where studios assess teamwork, resilience and professionalism.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to answer behavioural questions using the STAR method, communicate their motivation for game design, demonstrate teamwork and adaptability, and handle HR topics professionally. By the end, learners will be able to ask insightful questions, understand offer basics, and recognise legally inappropriate questions while responding calmly and professionally.",
+          "subject_pathway_json": "This subject covers the STAR method, telling your story and motivation, teamwork and conflict questions, feedback and failure questions, culture fit and studio values, questions to ask interviewers, HR topics and offers, and legally appropriate interview conduct.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The STAR Method for Behavioural Questions",
+              "learning_objective": "Learners will be able to structure behavioural answers using Situation, Task, Action and Result.",
+              "description": "This topic explains the STAR method, choosing relevant examples from academic projects, jams, internships and clubs, quantifying results, and keeping answers concise. It covers common mistakes such as vague answers or focusing on the team without stating personal contribution. Learners prepare six to eight STAR stories covering common themes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Telling Your Story and Motivation",
+              "learning_objective": "Learners will be able to deliver a compelling 'tell me about yourself' answer and explain why they want to be a game designer.",
+              "description": "This topic covers crafting a short professional narrative linking education, projects and passion for games, explaining career goals, and answering 'Why this studio?' authentically. It discusses balancing passion with professionalism. Learners write and rehearse a ninety-second introduction tailored to a target studio.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Teamwork, Conflict and Collaboration Questions",
+              "learning_objective": "Learners will be able to answer questions about teamwork, disagreements and collaboration with mature examples.",
+              "description": "This topic covers questions such as 'Tell me about a disagreement with a teammate' and 'How did you handle a team member who was not contributing?'. It explains showing empathy, communication and compromise while focusing on outcomes. Learners prepare examples demonstrating professional collaboration across disciplines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Feedback, Failure and Pressure",
+              "learning_objective": "Learners will be able to discuss failures, criticism and pressure situations honestly and constructively.",
+              "description": "This topic covers questions about failed projects, harsh feedback, missed deadlines and changing requirements. It explains demonstrating growth mindset, learning and resilience, and discussing weaknesses honestly with improvement plans. Learners prepare authentic examples that show self-awareness, a trait game studios value given iterative, feedback-heavy workflows.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questions to Ask and Studio Culture",
+              "learning_objective": "Learners will be able to ask thoughtful questions that evaluate studio culture and role fit.",
+              "description": "This topic covers questions about team structure, mentorship, design process, project stage, success measures for juniors, work-life balance and growth opportunities. It explains reading studio values and judging fit both ways. Learners prepare a list of tailored questions for each interview stage.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "HR Rounds, Offers and Legal Awareness",
+              "learning_objective": "Learners will be able to handle HR discussions about expectations, offers and contracts professionally and recognise inappropriate questions.",
+              "description": "This topic covers notice periods, relocation, salary research and expectation-setting, reading offer letters, probation, bonds, IP and non-compete clauses, and background checks. It explains recognising questions about protected characteristics that may be inappropriate and responding politely. This is general guidance; learners should consult qualified professionals for specific contract or legal concerns.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Designer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "Creativity",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Game Designer"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

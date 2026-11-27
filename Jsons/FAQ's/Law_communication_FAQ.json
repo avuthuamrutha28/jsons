@@ -1,0 +1,1686 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Communication Interview Questions for Fresh Graduates in Legal Services",
+      "proficiency_pathway_description": "A structured interview-preparation pathway that equips fresh law graduates with the legal knowledge, ethical judgement, research and drafting ability, and oral and written communication skills that employers assess when recruiting Legal Associates in the Legal Services industry. It progresses from understanding the role, through core legal knowledge and practice skills, to behavioural questions, practical assessments and the logistics of the interview process.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, the learner will be able to prepare thoroughly and confidently for Legal Associate interviews in law firms, in-house legal teams and other legal service providers. The learner will be able to explain the associate role and the business of law, answer technical questions on foundational law accurately, and reason through ethical dilemmas with sound judgement. The learner will be able to describe and demonstrate legal research, writing and drafting skills, communicate clearly with interviewers, clients and colleagues, and analyse litigation and transactional scenarios. Finally, the learner will be able to answer behavioural and situational questions using structured, evidence-based examples, perform well in case studies, group exercises, negotiations and presentations, and manage application materials, interview etiquette, offers and follow-up professionally.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that learners first understand the Legal Associate role and the expectations of legal employers, then consolidate foundational legal knowledge and professional ethics, and then build the core practice skills of research, writing, oral communication and client communication. It then applies these skills to litigation, transactional and commercial contexts, develops everyday workplace skills, and finally prepares learners for behavioural questions, practical assessments and the end-to-end interview process. The subjects included, in learning order, are: 1. Legal Associate Role and the Legal Services Landscape; 2. Foundational Legal Knowledge for Interviews; 3. Professional Ethics and Professional Responsibility; 4. Legal Research Skills; 5. Legal Writing and Drafting; 6. Oral Communication and Legal Reasoning; 7. Client Communication and Relationship Management; 8. Litigation and Dispute Resolution Fundamentals; 9. Corporate and Transactional Practice Fundamentals; 10. Commercial Awareness and Legal Technology; 11. Workplace Skills, Teamwork and Upward Communication; 12. Behavioural and Situational Interview Questions; 13. Practical Assessments and Case Exercises; 14. Application Materials, Interview Logistics and Follow-Up.",
+      "no_of_subjects": "14",
+      "subjects": [
+        {
+          "subject_name": "Legal Associate Role and the Legal Services Landscape",
+          "subject_description": "Introduces the work of a legal associate across law firms, in-house legal teams and other legal employers, and explains how recruiters evaluate fresh law graduates.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to describe the main types of legal employers, explain what a junior associate does day to day, and identify the competencies interviewers assess. The learner will also be able to answer common opening questions such as why they chose law and why they want to join a particular organisation, using clear, specific and well-researched reasons rather than generic statements.",
+          "subject_pathway_json": "This subject covers legal employers and practice settings, junior associate responsibilities, firm structure and billing, practice areas, the competencies recruiters assess, interview formats, and motivation questions. The topics, in learning order, are: Types of Legal Employers and Practice Settings; Day-to-Day Responsibilities of a Junior Associate; Law Firm Structure, Hierarchy and Billing Models; Practice Areas and Choosing a Specialisation; Core Competencies Interviewers Look For; Interview Formats in Legal Recruitment; Answering 'Why Law' and 'Why This Organisation'.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Types of Legal Employers and Practice Settings",
+              "learning_objective": "Identify the main categories of legal employers and the kind of work each offers to a new associate.",
+              "description": "This topic surveys full-service and boutique law firms, in-house legal departments, litigation chambers, public sector legal services, legal process outsourcing companies and non-profit legal organisations. It explains how the type of employer shapes workload, client exposure, training, pace and career progression, and how interviewers expect candidates to show they understand the setting they are applying to.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Day-to-Day Responsibilities of a Junior Associate",
+              "learning_objective": "Explain the typical tasks a junior legal associate performs and how these tasks relate to interview questions.",
+              "description": "This topic describes common junior associate tasks, including legal research, drafting memos and first drafts of documents, reviewing contracts, preparing court filings, attending hearings or client calls, maintaining files and recording time. It links each task to the skills interviewers probe, such as accuracy, written clarity, reliability and the ability to take instructions, so learners can connect their experience to the real job.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Law Firm Structure, Hierarchy and Billing Models",
+              "learning_objective": "Understand how law firms are organised and how legal work is priced and recorded.",
+              "description": "This topic explains the roles of partners, counsel, senior and junior associates, paralegals and support staff, and how work is delegated and supervised. It introduces billable hours, fixed fees, retainers and time recording, and explains why efficiency, accurate time entries and awareness of cost to the client matter. Learners prepare to discuss these concepts confidently when interviewers test their understanding of the business of law.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Practice Areas and Choosing a Specialisation",
+              "learning_objective": "Describe major legal practice areas and articulate a reasoned interest in one or more of them.",
+              "description": "This topic outlines key practice areas such as dispute resolution, corporate and commercial, banking and finance, intellectual property, employment, real estate, tax, competition, regulatory and criminal practice. It explains the typical work and client base of each and helps learners explain their area of interest using evidence from coursework, internships, moot courts or research rather than vague enthusiasm.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Competencies Interviewers Look For",
+              "learning_objective": "Identify the knowledge, skills and attributes that legal recruiters assess in fresh graduates.",
+              "description": "This topic lists the competencies commonly assessed for entry-level legal roles: legal knowledge, analytical reasoning, written and oral communication, attention to detail, integrity, commercial awareness, teamwork, resilience and client focus. It explains how each competency is tested through question types and exercises, and helps learners map their own evidence against each competency to identify strengths and gaps before the interview.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interview Formats in Legal Recruitment",
+              "learning_objective": "Recall the different interview and assessment formats used by legal employers.",
+              "description": "This topic describes the formats a fresh graduate may encounter, including screening calls, one-to-one and panel interviews, partner interviews, technical law interviews, written tests, case studies, group exercises, presentations and virtual or recorded video interviews. It explains what each format is designed to measure and how candidates should adapt their communication style, preparation and timing for each stage.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering 'Why Law' and 'Why This Organisation'",
+              "learning_objective": "Apply research and self-reflection to give specific, credible answers to motivation questions.",
+              "description": "This topic teaches learners to build answers to why they chose law, why the associate role and why a particular firm or organisation. It covers researching practice strengths, notable matters, culture and training, and linking these to personal experiences. Learners practise avoiding generic praise, flattery and salary-focused answers, and instead give structured, sincere responses supported by concrete examples.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Foundational Legal Knowledge for Interviews",
+          "subject_description": "Reviews the core legal concepts that interviewers commonly test in fresh law graduates and teaches how to explain them concisely and accurately.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain the sources of law, court hierarchy and doctrine of precedent, and summarise the essentials of contract, tort, constitutional and criminal law. The learner will be able to discuss recent landmark judgments and answer technical law questions clearly, accurately and within a short time, while acknowledging the limits of their knowledge and the need to verify current law.",
+          "subject_pathway_json": "This subject covers sources of law, precedent and interpretation, contract law, tort law, constitutional and administrative law, criminal law and procedure, landmark judgments, and techniques for answering technical questions. The topics, in learning order, are: Sources of Law and the Hierarchy of Courts; Precedent, Stare Decisis and Statutory Interpretation; Contract Law Essentials; Tort Law Essentials; Constitutional and Administrative Law Basics; Criminal Law and Procedure Basics; Discussing Recent Landmark Judgments; Answering Technical Law Questions Concisely.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Sources of Law and the Hierarchy of Courts",
+              "learning_objective": "Recall the main sources of law and the structure of the court system in the learner's jurisdiction.",
+              "description": "This topic covers constitutions, legislation, delegated legislation, case law, custom and international law as sources of law. It explains the hierarchy of courts and tribunals, including appellate and original jurisdiction, using the learner's own jurisdiction, for example the Supreme Court, High Courts and subordinate courts in India. Learners practise explaining where a case would be filed and how appeals proceed.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Precedent, Stare Decisis and Statutory Interpretation",
+              "learning_objective": "Explain how precedent binds courts and how judges interpret statutes.",
+              "description": "This topic explains binding and persuasive precedent, ratio decidendi and obiter dicta, distinguishing and overruling. It introduces the literal, golden and mischief rules, the purposive approach and common aids to interpretation. Learners practise answering interview questions that ask them to identify the ratio of a case or to explain how an ambiguous statutory provision might be interpreted, using clear and structured reasoning.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Contract Law Essentials",
+              "learning_objective": "Explain the core principles of contract formation, validity, performance and remedies.",
+              "description": "This topic reviews offer, acceptance, consideration, intention to create legal relations, capacity and free consent, along with void, voidable and unenforceable agreements. It covers breach, frustration, damages, specific performance and limitation of liability, with reference to the governing statute in the learner's jurisdiction, such as the Indian Contract Act, 1872. Learners practise explaining these concepts in two-minute answers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tort Law Essentials",
+              "learning_objective": "Explain the key principles of negligence and other common torts.",
+              "description": "This topic covers duty of care, breach, causation, remoteness and damage in negligence, along with defences such as contributory negligence and volenti non fit injuria. It introduces strict and absolute liability, nuisance, defamation and vicarious liability. Learners practise applying these principles to short hypothetical facts posed by interviewers and explaining their reasoning step by step.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Constitutional and Administrative Law Basics",
+              "learning_objective": "Understand fundamental rights, separation of powers and judicial review of administrative action.",
+              "description": "This topic covers the structure of the constitution, fundamental rights and their reasonable restrictions, separation of powers, federalism and the basic structure doctrine where applicable. It introduces judicial review, natural justice, writ remedies and grounds for challenging administrative decisions such as illegality, irrationality and procedural impropriety. Learners practise explaining these concepts using well-known cases from their jurisdiction.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Criminal Law and Procedure Basics",
+              "learning_objective": "Understand the elements of offences and the main stages of criminal procedure.",
+              "description": "This topic covers actus reus, mens rea, general defences, inchoate offences and the burden and standard of proof in criminal matters. It outlines the stages of criminal procedure from complaint and investigation to bail, charge, trial and appeal. Learners should note current legislative changes in their jurisdiction, for example India's Bharatiya Nyaya Sanhita, 2023 and related codes that replaced older criminal statutes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Recent Landmark Judgments",
+              "learning_objective": "Analyse a recent significant judgment and explain its facts, holding, reasoning and impact.",
+              "description": "This topic teaches learners to select and prepare two or three recent landmark judgments relevant to their area of interest. It covers summarising facts, issues, holding and reasoning, identifying the practical impact on clients or businesses, and offering a balanced personal view. Learners practise handling follow-up questions and verifying that the judgment has not since been overruled, stayed or modified.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering Technical Law Questions Concisely",
+              "learning_objective": "Apply a clear structure to answer technical law questions accurately under time pressure.",
+              "description": "This topic provides a method for technical questions: restate the issue, state the governing rule, apply it to the facts and give a conclusion with any caveats. It covers how to handle questions outside one's knowledge honestly, how to reason from first principles, and how to avoid overconfident or inaccurate statements. Learners practise with timed mock questions across core subjects.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Professional Ethics and Professional Responsibility",
+          "subject_description": "Covers the ethical duties of lawyers and how candidates should approach ethics-based interview questions with sound judgement.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain a lawyer's duties to the court, the client and the profession, and describe confidentiality, privilege and conflicts of interest. The learner will be able to identify the relevant regulator and conduct rules, recognise ethical risks in realistic scenarios, and give reasoned, principled answers to ethical dilemma questions, including when to escalate concerns to a supervisor.",
+          "subject_pathway_json": "This subject covers duties of a lawyer, confidentiality and privilege, conflicts of interest, conduct rules and regulators, client due diligence, ethical dilemma questions and professional boundaries. The topics, in learning order, are: Duties to the Court, the Client and the Profession; Confidentiality and Legal Professional Privilege; Conflicts of Interest; Professional Conduct Rules and Regulatory Bodies; Client Due Diligence and Anti-Money Laundering Awareness; Handling Ethical Dilemma Interview Questions; Professional Boundaries in Everyday Communication.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Duties to the Court, the Client and the Profession",
+              "learning_objective": "Understand the competing duties a lawyer owes and how they are prioritised.",
+              "description": "This topic explains the duty of candour to the court, the duty not to mislead, the duty to act in the client's best interests within the law, and duties of competence, diligence and integrity owed to the profession. It covers how conflicts between these duties are resolved, with the duty to the court generally taking priority, and how interviewers test this understanding.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Confidentiality and Legal Professional Privilege",
+              "learning_objective": "Understand the difference between confidentiality and privilege and their practical implications.",
+              "description": "This topic distinguishes the broad duty of confidentiality from legal professional privilege, including legal advice and litigation privilege, and explains exceptions and waiver. It covers practical safeguards such as not discussing client matters in public, secure handling of documents and emails, and care on social media. Learners practise explaining these concepts and spotting confidentiality risks in interview scenarios.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Conflicts of Interest",
+              "learning_objective": "Analyse scenarios to identify actual or potential conflicts of interest and appropriate responses.",
+              "description": "This topic explains client-to-client conflicts, own-interest conflicts and conflicts arising from former clients, along with conflict checks, informed consent and when a firm must decline to act. Learners analyse short scenarios commonly used in interviews, identify the conflict, explain the risk and describe the appropriate steps, including escalating to a supervisor or the firm's risk and compliance team.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Conduct Rules and Regulatory Bodies",
+              "learning_objective": "Recall the regulator and key conduct rules that govern lawyers in the learner's jurisdiction.",
+              "description": "This topic introduces the regulatory framework for the legal profession, such as the Advocates Act, 1961 and Bar Council of India Rules in India, or equivalent codes elsewhere, for example the ABA Model Rules or the SRA Code of Conduct. It covers enrolment requirements, restrictions on advertising and solicitation, and disciplinary consequences, so learners can reference the correct framework accurately.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Client Due Diligence and Anti-Money Laundering Awareness",
+              "learning_objective": "Understand why legal service providers verify clients and watch for suspicious activity.",
+              "description": "This topic explains know-your-client checks, source-of-funds questions, sanctions screening and red flags of money laundering or fraud in legal transactions. It notes that reporting obligations differ by jurisdiction and by type of legal work, so associates must follow their organisation's policies and escalate concerns. Learners practise discussing these issues in a measured, compliance-aware manner.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Ethical Dilemma Interview Questions",
+              "learning_objective": "Evaluate ethical dilemmas and communicate a principled, well-reasoned course of action.",
+              "description": "This topic provides a framework for ethics questions: identify the issue, identify the applicable duties or rules, consider stakeholders and consequences, decide on a course of action and explain when to escalate. It covers common scenarios such as discovering an error by a senior colleague, a client asking to hide information, or pressure to inflate time records, and how to answer without moralising.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Boundaries in Everyday Communication",
+              "learning_objective": "Apply professional boundaries when communicating with friends, family, clients and the public.",
+              "description": "This topic covers the risks of giving informal legal advice, commenting on client matters online, discussing firm business on social media and accepting gifts or hospitality. It explains appropriate disclaimers and how to redirect enquiries professionally. Learners practise responding to interview questions about professional conduct outside the office and about protecting the firm's reputation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Research Skills",
+          "subject_description": "Builds the research skills expected of a junior associate and teaches candidates to describe their research method convincingly in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to plan a research task, identify relevant primary and secondary sources, use legal databases effectively, and confirm that authorities remain good law. The learner will be able to synthesise findings into a clear answer, use AI research tools responsibly with independent verification, and explain their research process to an interviewer using a real example.",
+          "subject_pathway_json": "This subject covers research planning, primary and secondary sources, database search techniques, verifying authorities, synthesis of findings, responsible use of AI and explaining research methods in interviews. The topics, in learning order, are: Research Planning and Issue Identification; Primary and Secondary Legal Sources; Using Legal Databases and Search Techniques; Verifying Authority and Checking Good Law; Synthesising and Presenting Research Findings; Responsible Use of AI Tools in Legal Research; Explaining Your Research Process in Interviews.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Research Planning and Issue Identification",
+              "learning_objective": "Apply a structured approach to plan a legal research task from an assignment brief.",
+              "description": "This topic covers clarifying the question, the jurisdiction, deadlines and expected output with the supervising lawyer, identifying legal issues and sub-issues, and listing search terms. It explains how to scope research proportionately to the time available and when to check in with the supervisor. Learners practise turning a vague instruction into a clear research plan.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Primary and Secondary Legal Sources",
+              "learning_objective": "Understand the role and relative authority of primary and secondary sources.",
+              "description": "This topic distinguishes primary sources such as statutes, rules, regulations and judgments from secondary sources such as commentaries, textbooks, law journals, practice guides and law firm publications. It explains how secondary sources help locate and understand primary law but are not binding, and how to weigh conflicting sources. Learners practise explaining which sources they would consult first and why.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Legal Databases and Search Techniques",
+              "learning_objective": "Apply effective search strategies on legal research databases.",
+              "description": "This topic covers commonly used legal databases, such as SCC Online, Manupatra, Westlaw, LexisNexis and free official sources, and techniques including keyword selection, Boolean operators, filters, citation searching and browsing by statute section. It explains how to track research steps and save sources. Learners practise describing their database experience accurately without overstating proficiency in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Verifying Authority and Checking Good Law",
+              "learning_objective": "Apply verification techniques to confirm that authorities are current and accurately cited.",
+              "description": "This topic explains how to check whether a judgment has been overruled, reversed, distinguished or followed, and whether a statute has been amended, repealed or brought into force. It covers using citator tools, official gazettes and court websites, and reading the full text rather than relying on headnotes. Learners understand why relying on outdated or fabricated authority is a serious professional risk.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Synthesising and Presenting Research Findings",
+              "learning_objective": "Analyse research results and present a clear, well-supported answer.",
+              "description": "This topic teaches learners to organise findings by issue, reconcile conflicting authorities, distinguish settled law from uncertain areas, and state a reasoned conclusion with appropriate caveats. It covers presenting the bottom line first, citing key authorities, and flagging gaps or assumptions. Learners practise converting research notes into a concise summary suitable for a busy supervisor.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responsible Use of AI Tools in Legal Research",
+              "learning_objective": "Evaluate the benefits and risks of generative AI tools in legal research.",
+              "description": "This topic discusses how AI tools can speed up drafting and research while posing risks such as fabricated citations, inaccurate summaries, outdated information and confidentiality breaches when client data is entered. It covers firm policies, independent verification of every authority and transparency with supervisors. Learners prepare a balanced answer to interview questions about their use of AI in legal work.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Your Research Process in Interviews",
+              "learning_objective": "Apply structured storytelling to describe a real research task convincingly.",
+              "description": "This topic helps learners prepare one or two research examples from internships, moot courts, seminar papers or clinics. It covers explaining the question, the sources consulted, obstacles encountered, how findings were verified and the outcome. Learners practise answering follow-up questions about their method, time management and what they would do differently, demonstrating rigour and honesty.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Writing and Drafting",
+          "subject_description": "Develops clear, accurate legal writing and drafting skills and prepares candidates for written tests and drafting exercises in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to write in clear, plain legal English, structure legal memoranda using IRAC or CREAC, and draft professional client emails and letters. The learner will be able to apply basic contract and pleading drafting conventions, cite and proofread accurately, and complete timed drafting exercises in interviews with well-organised, error-free output.",
+          "subject_pathway_json": "This subject covers plain-English writing, memorandum structure, client correspondence, contract drafting, pleadings, citation and proofreading, and timed drafting exercises. The topics, in learning order, are: Principles of Plain-English Legal Writing; Structuring a Legal Memorandum; Drafting Client Letters and Emails; Contract Drafting Fundamentals; Drafting Pleadings and Court Documents; Citation, Referencing and Proofreading; Completing Written Tests and Drafting Exercises.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Principles of Plain-English Legal Writing",
+              "learning_objective": "Understand the principles that make legal writing clear, precise and readable.",
+              "description": "This topic covers writing for the reader, short sentences, active voice, avoiding unnecessary legalese and archaic terms, consistent terminology, defined terms and logical paragraph structure. It explains why precision matters in legal documents and how ambiguity can create disputes. Learners compare unclear and clear versions of sample sentences and practise rewriting legal text in plain English.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structuring a Legal Memorandum",
+              "learning_objective": "Apply the IRAC or CREAC structure to write a well-organised legal memorandum.",
+              "description": "This topic explains the components of a legal memorandum: heading, question presented, brief answer, facts, analysis and conclusion. It teaches the IRAC and CREAC methods for organising analysis by issue, using headings and signposting, and stating conclusions and recommendations clearly. Learners practise drafting a short memo on a hypothetical problem within a set time.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Drafting Client Letters and Emails",
+              "learning_objective": "Apply professional tone and structure in client-facing correspondence.",
+              "description": "This topic covers writing advice letters and emails that lead with the answer, explain implications in plain language, set out next steps and include appropriate caveats. It addresses tone, formality, subject lines, attachments, confidentiality markings and checking recipients before sending. Learners practise converting a technical memo into a concise client email suitable for a non-lawyer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Contract Drafting Fundamentals",
+              "learning_objective": "Apply basic drafting conventions to prepare and review simple contractual clauses.",
+              "description": "This topic introduces the structure of a commercial contract, including parties, recitals, definitions, operative provisions, representations and warranties, boilerplate, and signature blocks. It covers drafting conventions such as 'shall' for obligations, consistent defined terms, cross-referencing and avoiding ambiguity. Learners practise reviewing and redrafting a short clause and explaining their changes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Drafting Pleadings and Court Documents",
+              "learning_objective": "Apply the basic format and conventions of common court documents.",
+              "description": "This topic introduces plaints or claims, written statements or defences, applications, affidavits, legal notices and written submissions. It covers cause title, statement of facts, grounds, prayer for relief, verification and compliance with court rules and limitation periods. Learners practise drafting a short legal notice or application and explain how they would confirm procedural requirements with a supervisor.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Citation, Referencing and Proofreading",
+              "learning_objective": "Apply consistent citation styles and systematic proofreading techniques.",
+              "description": "This topic covers citing judgments, statutes and secondary sources consistently using the style required by the firm or court, such as a recognised citation guide. It teaches proofreading methods including reading aloud, checking cross-references, verifying defined terms, numbers, dates and names, and using comparison tools. Learners understand why a single error can undermine credibility with clients and courts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Completing Written Tests and Drafting Exercises",
+              "learning_objective": "Create clear, well-structured written work under timed interview conditions.",
+              "description": "This topic prepares learners for written assessments such as summarising a judgment, drafting a client email, writing a short memo or redlining a contract. It covers reading the instructions carefully, allocating time for planning, writing and checking, and prioritising clarity over length. Learners complete timed practice exercises and review them against a marking checklist.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Oral Communication and Legal Reasoning",
+          "subject_description": "Strengthens spoken communication and reasoning so candidates can present legal analysis clearly and confidently in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to answer questions using structured speaking frameworks, listen actively and ask clarifying questions, and build persuasive oral legal arguments. The learner will be able to explain complex law to non-lawyers, address counterarguments respectfully, use confident non-verbal communication, and stay composed when facing unexpected or difficult questions.",
+          "subject_pathway_json": "This subject covers structured speaking, active listening, oral legal argument, explaining law to non-lawyers, handling counterarguments, non-verbal communication and thinking on one's feet. The topics, in learning order, are: Structured Speaking Frameworks; Active Listening and Clarifying Questions; Constructing Legal Arguments Orally; Explaining Complex Law to Non-Lawyers; Presenting Both Sides and Handling Counterarguments; Non-Verbal Communication and Professional Presence; Thinking on Your Feet Under Pressure.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Structured Speaking Frameworks",
+              "learning_objective": "Apply frameworks such as answer-first and point-reason-example-point to organise spoken answers.",
+              "description": "This topic teaches learners to lead with the key point, support it with reasons and examples, and close with a clear conclusion. It covers signposting phrases, keeping answers within two minutes, avoiding rambling and filler words, and checking whether the interviewer wants more detail. Learners practise structuring answers to both technical and personal interview questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Active Listening and Clarifying Questions",
+              "learning_objective": "Apply active listening techniques and ask appropriate clarifying questions.",
+              "description": "This topic explains how to listen fully before answering, note key facts in a hypothetical, paraphrase the question to confirm understanding and ask concise clarifying questions when instructions or facts are ambiguous. It shows that clarifying is a valued professional skill, not a weakness. Learners practise with scenario questions where important facts are deliberately left unclear.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Constructing Legal Arguments Orally",
+              "learning_objective": "Create persuasive, logically structured oral legal arguments.",
+              "description": "This topic covers framing the issue, presenting the strongest point first, supporting arguments with authority and facts, and anticipating weaknesses. It draws on moot court techniques such as roadmapping, addressing the bench respectfully and responding to judicial questions directly. Learners practise delivering a short oral argument on a hypothetical issue and receiving feedback on structure and persuasiveness.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Complex Law to Non-Lawyers",
+              "learning_objective": "Apply plain-language techniques to explain legal concepts to clients and lay audiences.",
+              "description": "This topic teaches learners to replace jargon with everyday language, use analogies and examples, focus on practical consequences and check understanding. It covers the common interview prompt of explaining a legal concept to a child, a business owner or a family member. Learners practise explaining concepts such as limitation periods or indemnities in under one minute.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting Both Sides and Handling Counterarguments",
+              "learning_objective": "Evaluate competing arguments and respond to challenges respectfully and persuasively.",
+              "description": "This topic covers acknowledging valid opposing points, distinguishing them, conceding where appropriate and reaffirming a reasoned position. It explains how interviewers sometimes challenge answers deliberately to test composure and reasoning. Learners practise responding to pushback without becoming defensive or abandoning a sound position too quickly, and changing their view gracefully when presented with a better argument.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Non-Verbal Communication and Professional Presence",
+              "learning_objective": "Apply effective body language, voice and presence in interviews.",
+              "description": "This topic covers eye contact, posture, gestures, facial expressions, pace, volume and tone of voice, in both in-person and video settings. It addresses managing nervous habits, using pauses effectively and projecting calm confidence. Learners record mock answers and review their non-verbal communication against a checklist, identifying specific improvements to practise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Thinking on Your Feet Under Pressure",
+              "learning_objective": "Apply techniques to stay composed and reason clearly when faced with unexpected questions.",
+              "description": "This topic covers buying thinking time politely, reasoning aloud from first principles, admitting uncertainty honestly and offering how one would find the answer. It includes managing anxiety through preparation and breathing techniques. Learners practise with rapid-fire and unexpected questions, such as unfamiliar hypotheticals or brainteasers, focusing on clear process rather than perfect answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Client Communication and Relationship Management",
+          "subject_description": "Prepares candidates to discuss and demonstrate effective, ethical communication with clients in interview scenarios.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to conduct a structured client interview, gather relevant facts, and manage client expectations realistically. The learner will be able to communicate difficult news with empathy, explain scope, fees and timelines transparently, adapt communication for diverse and vulnerable clients, and respond to client scenario questions with sound professional judgement.",
+          "subject_pathway_json": "This subject covers client interviewing and fact-gathering, expectation management, delivering difficult news, explaining scope and fees, sensitive and cross-cultural communication, and client scenario questions. The topics, in learning order, are: Client Interviewing and Fact-Gathering; Managing Client Expectations; Delivering Difficult News; Communicating Scope, Fees and Timelines; Communicating with Diverse and Vulnerable Clients; Responding to Client Scenario Questions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Client Interviewing and Fact-Gathering",
+              "learning_objective": "Apply a structured method to interview a client and gather relevant facts.",
+              "description": "This topic covers preparing for a client meeting, building rapport, using open and closed questions appropriately, establishing chronology, identifying documents and witnesses, and summarising understanding back to the client. It explains how to identify the client's real objectives and constraints. Learners practise a mock client interview and produce a short attendance note recording key facts and next steps.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Client Expectations",
+              "learning_objective": "Apply techniques to set realistic expectations about outcomes, costs and timelines.",
+              "description": "This topic explains why over-promising damages trust and how to communicate risks, uncertainties and likely ranges of outcome honestly. It covers giving regular updates, confirming instructions in writing and escalating when a client's expectations cannot be met. Learners practise responding to a client who demands a guaranteed result or an unrealistic deadline.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delivering Difficult News",
+              "learning_objective": "Apply empathetic and clear communication when delivering unfavourable information.",
+              "description": "This topic covers preparing for difficult conversations, delivering the key message early, acknowledging emotions, explaining reasons and options, and agreeing next steps. It explains when a junior associate should involve a supervising lawyer. Learners practise scenarios such as informing a client about an adverse judgment, a missed opportunity or increased costs, focusing on honesty and professionalism.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating Scope, Fees and Timelines",
+              "learning_objective": "Understand how legal service providers communicate scope of work, fees and timelines transparently.",
+              "description": "This topic explains engagement letters, scope of retainer, fee estimates, billing arrangements and changes in scope. It covers why transparency about costs is both a professional obligation and a client relationship priority, and why fee discussions are typically led by senior lawyers. Learners prepare to discuss these concepts accurately when interviewers test their awareness of client service.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating with Diverse and Vulnerable Clients",
+              "learning_objective": "Apply inclusive, culturally aware communication with diverse and vulnerable clients.",
+              "description": "This topic covers adapting language and style for clients from different cultural, linguistic and educational backgrounds, using interpreters appropriately, and recognising signs of vulnerability, distress or undue influence. It addresses accessibility needs and respectful, non-judgemental communication. Learners practise adapting an explanation of legal advice for different client profiles while maintaining accuracy.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responding to Client Scenario Questions",
+              "learning_objective": "Evaluate client scenarios and propose professional, client-focused responses.",
+              "description": "This topic prepares learners for interview scenarios such as an angry client complaining about delays, a client requesting advice outside the firm's expertise, or a client calling directly while the supervising lawyer is unavailable. Learners evaluate options, identify professional and ethical considerations, and propose a clear, client-focused response that includes appropriate escalation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Litigation and Dispute Resolution Fundamentals",
+          "subject_description": "Introduces the essentials of litigation and alternative dispute resolution that fresh graduates are expected to discuss in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain the lifecycle of a civil case, the role of pleadings and evidence, and the purpose of interim relief. The learner will be able to compare arbitration, mediation and negotiation, demonstrate courtroom etiquette, communicate professionally with opposing counsel and court staff, and analyse litigation scenario questions in a structured manner.",
+          "subject_pathway_json": "This subject covers the civil case lifecycle, pleadings and evidence, interim relief, alternative dispute resolution, court etiquette, communication with opposing counsel and litigation scenarios. The topics, in learning order, are: Lifecycle of a Civil Case; Pleadings, Evidence and Burden of Proof; Interim Relief and Urgent Applications; Alternative Dispute Resolution; Court Etiquette and Advocacy Basics; Communicating with Opposing Counsel and Court Staff; Analysing Litigation Scenario Questions.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Lifecycle of a Civil Case",
+              "learning_objective": "Understand the main stages of civil litigation from dispute to enforcement.",
+              "description": "This topic outlines pre-action steps and legal notices, filing a suit, service, written statements, framing of issues, disclosure, evidence, arguments, judgment, decree, appeal and execution. It references the governing procedural law in the learner's jurisdiction, such as the Code of Civil Procedure, 1908 in India, and explains the significance of limitation periods. Learners practise summarising the lifecycle concisely.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pleadings, Evidence and Burden of Proof",
+              "learning_objective": "Understand the function of pleadings and the basic rules of evidence and proof.",
+              "description": "This topic explains how pleadings define the dispute, the difference between material facts and evidence, and the burden and standard of proof in civil and criminal matters. It introduces documentary and oral evidence, admissibility, relevance, witness statements and electronic evidence, referencing the applicable evidence law, such as India's Bharatiya Sakshya Adhiniyam, 2023. Learners practise answering questions on proof.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interim Relief and Urgent Applications",
+              "learning_objective": "Understand the purpose and requirements of interim relief.",
+              "description": "This topic covers temporary injunctions, stay orders, attachment before judgment and other interim measures. It explains common tests such as a prima facie case, balance of convenience and irreparable harm, and the importance of acting promptly and with full disclosure. Learners practise explaining when a client might seek urgent relief and what a junior associate would prepare.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Alternative Dispute Resolution",
+              "learning_objective": "Understand the features, advantages and limitations of arbitration, mediation and negotiation.",
+              "description": "This topic compares arbitration, mediation, conciliation and negotiation in terms of formality, confidentiality, cost, speed, enforceability and party control. It introduces arbitration agreements, seat, institutional and ad hoc arbitration, and enforcement of awards, referencing applicable law such as India's Arbitration and Conciliation Act, 1996. Learners practise recommending a suitable dispute resolution method for a scenario.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Court Etiquette and Advocacy Basics",
+              "learning_objective": "Apply appropriate courtroom etiquette and basic advocacy conduct.",
+              "description": "This topic covers dress codes, forms of address, punctuality, court decorum, mentioning matters, taking notes for seniors and handling court documents. It explains the junior associate's role in assisting counsel, preparing case files and briefing seniors. Learners practise describing courtroom experience from internships and answering questions about conduct in court accurately.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating with Opposing Counsel and Court Staff",
+              "learning_objective": "Apply professional, courteous and careful communication with opposing parties and court registry.",
+              "description": "This topic covers maintaining civility with opposing counsel, putting important agreements in writing, using 'without prejudice' communications appropriately and avoiding admissions. It explains respectful interaction with registry and court staff, and the importance of accuracy in procedural communications. Learners practise drafting a short, professional email to opposing counsel requesting an adjournment.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing Litigation Scenario Questions",
+              "learning_objective": "Analyse litigation scenarios to identify issues, risks and next steps.",
+              "description": "This topic prepares learners for interview hypotheticals such as a client served with a summons, a missed limitation period or a breach of contract dispute. Learners practise identifying the legal issues, procedural considerations, evidence needed, possible remedies and practical next steps, and presenting their analysis in a clear, structured way while noting assumptions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Corporate and Transactional Practice Fundamentals",
+          "subject_description": "Introduces corporate and commercial concepts that transactional law firms commonly test in fresh graduate interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to describe common business entities and governance principles, explain the stages of a commercial transaction, and describe the due diligence process. The learner will be able to analyse key contract clauses, explain basic mergers, acquisitions and funding concepts, understand core compliance and data protection obligations, and analyse transactional scenarios.",
+          "subject_pathway_json": "This subject covers business entities and governance, transaction lifecycle, due diligence, key contract clauses, M&A and funding basics, regulatory compliance and data protection, and transactional scenarios. The topics, in learning order, are: Business Entities and Corporate Governance Basics; Lifecycle of a Commercial Transaction; Due Diligence Process and Reporting; Key Commercial Contract Clauses; Mergers, Acquisitions and Funding Basics; Regulatory Compliance and Data Protection Basics; Analysing Transactional Scenario Questions.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Business Entities and Corporate Governance Basics",
+              "learning_objective": "Understand common business structures and the principles of corporate governance.",
+              "description": "This topic compares sole proprietorships, partnerships, limited liability partnerships and private and public companies in terms of liability, ownership and compliance. It introduces directors' duties, shareholders' rights, board and general meetings, and constitutional documents, referencing applicable law such as India's Companies Act, 2013. Learners practise explaining which entity might suit a client in a given scenario.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Lifecycle of a Commercial Transaction",
+              "learning_objective": "Understand the stages of a typical commercial transaction and the associate's role in each.",
+              "description": "This topic outlines the stages of a transaction: term sheet, due diligence, drafting and negotiation of transaction documents, regulatory approvals, conditions precedent, signing, closing and post-closing actions. It explains the junior associate's typical tasks, such as maintaining checklists, preparing ancillary documents and coordinating signatures. Learners practise describing these stages clearly in interview answers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Due Diligence Process and Reporting",
+              "learning_objective": "Apply a structured approach to legal due diligence and reporting findings.",
+              "description": "This topic explains the purpose of legal due diligence, data rooms, request lists, review of corporate records, contracts, litigation, licences, employment and property documents, and red-flag reporting. It covers categorising risks by severity and recommending protections such as warranties, indemnities or conditions. Learners practise summarising due diligence findings in a short, clear report format.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Key Commercial Contract Clauses",
+              "learning_objective": "Analyse common commercial contract clauses and their practical effect.",
+              "description": "This topic examines representations and warranties, indemnities, limitation of liability, termination, force majeure, confidentiality, governing law, dispute resolution and assignment clauses. It explains how these clauses allocate risk between parties and how drafting choices favour one side. Learners practise reviewing a sample clause, identifying risks for their client and suggesting improvements.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mergers, Acquisitions and Funding Basics",
+              "learning_objective": "Understand basic concepts in mergers and acquisitions and corporate funding.",
+              "description": "This topic distinguishes share purchases from asset purchases, mergers and amalgamations, and introduces equity and debt funding, venture capital rounds, shareholders' agreements and common investor rights. It explains why regulatory approvals, such as competition or foreign investment clearances, may be needed. Learners practise explaining a recent publicly reported deal in simple terms during interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Regulatory Compliance and Data Protection Basics",
+              "learning_objective": "Understand core compliance obligations affecting businesses, including data protection.",
+              "description": "This topic introduces key compliance areas such as corporate filings, employment law, anti-bribery, competition law and data protection, referencing frameworks such as India's Digital Personal Data Protection Act, 2023 or the EU GDPR. It explains how lawyers help clients design compliance programmes and respond to regulatory enquiries, and why requirements must be checked for current status.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing Transactional Scenario Questions",
+              "learning_objective": "Analyse transactional scenarios to identify legal issues and recommend practical solutions.",
+              "description": "This topic prepares learners for interview scenarios such as a start-up seeking investment, a company acquiring a competitor, or a client discovering a problematic contract during due diligence. Learners practise identifying legal and commercial issues, outlining key documents and approvals, recommending risk protections and communicating their analysis in a structured, commercially aware way.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Commercial Awareness and Legal Technology",
+          "subject_description": "Develops the commercial awareness and technology understanding that modern legal employers expect from new associates.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain how client businesses operate, follow and interpret relevant legal and business news, and discuss a commercial issue in a structured way. The learner will understand the business pressures facing legal service providers, describe common legal technology tools, and evaluate the opportunities and risks of generative AI in legal practice.",
+          "subject_pathway_json": "This subject covers understanding client businesses, tracking news, discussing commercial issues, the business of law, legal technology tools, and generative AI in legal practice. The topics, in learning order, are: Understanding How Client Businesses Work; Tracking Legal and Business News; Discussing a Commercial Issue in an Interview; The Business of Law; Legal Technology and Practice Management Tools; Generative AI in Legal Practice: Opportunities and Risks.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding How Client Businesses Work",
+              "learning_objective": "Understand basic business concepts that shape clients' legal needs.",
+              "description": "This topic introduces revenue, costs, profit, cash flow, market share, competition, supply chains and risk appetite. It explains how economic cycles, interest rates, regulation and technological change affect clients and create demand for legal services. Learners practise linking a business development, such as a client expanding overseas, to the legal issues it may generate.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tracking Legal and Business News",
+              "learning_objective": "Apply a routine for following and interpreting relevant legal and business developments.",
+              "description": "This topic recommends reliable sources such as business newspapers, legal news websites, regulator announcements and law firm publications. It teaches learners to select a few stories in their area of interest, summarise them, identify the legal implications and form a balanced view. Learners create a short news log and practise discussing one story in detail.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing a Commercial Issue in an Interview",
+              "learning_objective": "Analyse a current commercial issue and discuss its legal and business implications.",
+              "description": "This topic provides a structure for commercial awareness questions: summarise the issue, identify affected stakeholders, explain the legal and commercial implications, consider risks and opportunities, and suggest how lawyers could help. Learners practise answering prompts such as 'tell us about a deal or development you have followed recently' with depth, accuracy and a reasoned personal view.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Business of Law",
+              "learning_objective": "Understand the economic and competitive pressures shaping legal service providers.",
+              "description": "This topic explains how law firms generate revenue, manage costs and compete for clients, including pricing pressure, alternative fee arrangements, client demands for efficiency, competition from alternative legal service providers and in-house teams, and globalisation. Learners practise explaining how these pressures affect the work and expectations of junior associates.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Legal Technology and Practice Management Tools",
+              "learning_objective": "Understand the purpose of common legal technology tools used by associates.",
+              "description": "This topic introduces document management systems, e-discovery and document review platforms, contract lifecycle management, e-filing portals, virtual data rooms, time recording and practice management software. It explains how these tools improve efficiency, accuracy and collaboration. Learners practise describing their familiarity with relevant tools honestly and their willingness to learn new systems.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Generative AI in Legal Practice: Opportunities and Risks",
+              "learning_objective": "Evaluate the opportunities and risks of using generative AI in legal work.",
+              "description": "This topic examines uses of generative AI for research, summarisation, drafting and review, alongside risks including inaccuracy, fabricated authorities, bias, confidentiality, data security and professional responsibility. It covers emerging court and regulator guidance and firm policies on AI use. Learners develop a balanced, informed answer to interview questions about AI's impact on the legal profession.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Workplace Skills, Teamwork and Upward Communication",
+          "subject_description": "Builds the everyday professional skills that supervisors value in junior associates and that interviewers probe through behavioural questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to take instructions accurately and clarify assignments, prioritise competing deadlines, and maintain attention to detail. The learner will be able to work effectively in teams and with support staff, receive and act on feedback constructively, and provide timely, concise status updates to supervisors, including escalating problems and mistakes promptly and honestly.",
+          "subject_pathway_json": "This subject covers taking instructions, time management and prioritisation, attention to detail, teamwork, receiving feedback, and upward communication and escalation. The topics, in learning order, are: Taking Instructions and Clarifying Assignments; Time Management, Prioritisation and Deadlines; Attention to Detail and Handling Errors; Working in Teams and with Support Staff; Receiving and Acting on Feedback; Upward Communication and Escalation.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Taking Instructions and Clarifying Assignments",
+              "learning_objective": "Apply techniques to receive instructions accurately and confirm expectations.",
+              "description": "This topic covers taking notes during briefings, confirming the question, deadline, format, budget and level of detail, and identifying who else is involved. It explains how to send a short confirmation email summarising instructions and how to ask follow-up questions efficiently. Learners practise receiving a mock assignment and producing a clear task summary.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Time Management, Prioritisation and Deadlines",
+              "learning_objective": "Apply prioritisation methods to manage multiple tasks and deadlines.",
+              "description": "This topic covers task lists, calendars, urgency and importance matrices, estimating time required and building in time for review. It explains how to communicate early when deadlines conflict and how to negotiate priorities with multiple supervisors. Learners prepare examples showing how they managed competing academic, internship or moot court deadlines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Attention to Detail and Handling Errors",
+              "learning_objective": "Apply checking techniques and respond appropriately when errors occur.",
+              "description": "This topic covers systematic checking, checklists, second reviews, comparing documents and verifying facts, figures and dates. It explains why prompt disclosure of mistakes to a supervisor is essential and how to propose a remedy. Learners practise answering interview questions such as 'tell us about a time you made a mistake' honestly and constructively.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Working in Teams and with Support Staff",
+              "learning_objective": "Apply collaborative behaviours when working with colleagues, seniors and support staff.",
+              "description": "This topic covers sharing information, dividing tasks fairly, respecting the expertise of paralegals, secretaries and IT staff, and resolving disagreements professionally. It explains how respect for all colleagues reflects professionalism. Learners prepare teamwork examples from moot courts, group projects, internships or extracurricular activities that demonstrate collaboration and contribution.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Receiving and Acting on Feedback",
+              "learning_objective": "Apply constructive approaches to receiving and implementing feedback.",
+              "description": "This topic covers listening without defensiveness, asking clarifying questions, thanking the reviewer, recording feedback and applying it to future work. It explains how to seek feedback proactively and how to learn from markups on drafts. Learners practise responding to critical feedback in role-play and prepare an example of how feedback improved their work.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Upward Communication and Escalation",
+              "learning_objective": "Apply concise status updates and appropriate escalation with supervisors.",
+              "description": "This topic covers giving brief progress updates, flagging risks early, presenting problems together with possible solutions, and knowing when to escalate to a senior lawyer. It explains how to communicate effectively with busy partners by leading with the key point. Learners practise writing a short status update email and explaining when they would escalate an issue.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Behavioural and Situational Interview Questions",
+          "subject_description": "Prepares candidates to answer competency-based, situational and motivational questions with structured, evidence-based answers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain how competency-based interviews work and answer behavioural questions using the STAR method. The learner will be able to build a story bank from internships, moots and clinics, answer strengths and weaknesses questions with self-awareness, evaluate situational judgement scenarios, and discuss resilience, motivation and career goals convincingly.",
+          "subject_pathway_json": "This subject covers competency-based interviewing, the STAR method, building a story bank, strengths and weaknesses, situational judgement, resilience questions, and motivation and fit questions. The topics, in learning order, are: Understanding Competency-Based Interviewing; Using the STAR Method in Legal Contexts; Building a Story Bank from Legal Experience; Strengths, Weaknesses and Self-Awareness Questions; Situational Judgement Questions; Resilience, Pressure and Failure Questions; Motivation, Career Goals and Fit Questions.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding Competency-Based Interviewing",
+              "learning_objective": "Understand how competency-based questions are designed and assessed.",
+              "description": "This topic explains how employers map questions to competencies such as teamwork, integrity, problem-solving and communication, and how interviewers score answers for relevance, specificity and outcome. It covers recognising which competency a question targets. Learners review common legal interview questions and identify the competency each is designed to assess.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using the STAR Method in Legal Contexts",
+              "learning_objective": "Apply the Situation, Task, Action, Result structure to answer behavioural questions.",
+              "description": "This topic teaches the STAR method and its variants, emphasising the learner's own actions, measurable results and reflections on learning. It shows how to keep answers to around two minutes, use 'I' rather than 'we' when describing personal contribution, and avoid confidential client details. Learners practise converting a loosely told story into a crisp STAR answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Story Bank from Legal Experience",
+              "learning_objective": "Create a bank of evidence-based examples covering key competencies.",
+              "description": "This topic guides learners to collect eight to ten examples from internships, moot courts, legal aid clinics, research papers, debates, leadership roles and part-time work. It covers mapping each story to multiple competencies and preparing short and long versions. Learners create a story bank table and test each example against common behavioural questions.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Strengths, Weaknesses and Self-Awareness Questions",
+              "learning_objective": "Apply honest, balanced and evidence-based answers to self-assessment questions.",
+              "description": "This topic covers selecting genuine strengths relevant to the associate role and supporting them with evidence, and choosing a real but manageable weakness with concrete improvement steps. It explains why clichéd answers damage credibility. Learners practise answering questions such as 'what would your previous supervisor say about you' with sincerity and specificity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Situational Judgement Questions",
+              "learning_objective": "Evaluate hypothetical workplace scenarios and justify a professional course of action.",
+              "description": "This topic prepares learners for questions such as receiving conflicting instructions from two partners, noticing a colleague's error just before a filing deadline, or being asked to work on a matter involving a friend. Learners practise evaluating options, considering ethical and practical implications, and explaining their chosen action with clear reasoning and appropriate escalation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resilience, Pressure and Failure Questions",
+              "learning_objective": "Apply reflective storytelling to answer questions about pressure, setbacks and failure.",
+              "description": "This topic covers answering questions about handling long hours, tight deadlines, criticism and failure. It explains how to show ownership, describe coping strategies and highlight lessons learned without oversharing. Learners prepare examples such as a lost moot or a difficult internship assignment and practise presenting them positively and honestly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Motivation, Career Goals and Fit Questions",
+              "learning_objective": "Apply research and reflection to answer questions about motivation, goals and cultural fit.",
+              "description": "This topic covers answering questions such as 'where do you see yourself in five years', 'why should we hire you' and 'what do you know about our culture'. It explains how to align personal goals with the organisation's opportunities without appearing to treat the role as a stepping stone. Learners prepare concise, authentic answers supported by research.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Practical Assessments and Case Exercises",
+          "subject_description": "Prepares candidates for case studies, written tests, group exercises, negotiations and presentations used in legal recruitment.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to approach case study interviews with a clear structure, complete written assessments within time limits, and contribute effectively in group exercises. The learner will be able to perform in negotiation role-plays, deliver concise presentations, and use mock interviews and self-review to evaluate and improve their performance systematically.",
+          "subject_pathway_json": "This subject covers case study interviews, timed written assessments, group exercises, negotiation role-plays, presentation assessments, and mock interview practice with self-review. The topics, in learning order, are: Case Study Interviews: Approach and Structure; Written Assessments Under Time Pressure; Group Exercises and Assessment Centres; Negotiation Role-Play Exercises; Presentation Assessments; Mock Interview Practice and Self-Review.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Case Study Interviews: Approach and Structure",
+              "learning_objective": "Analyse a legal or commercial case study and present structured recommendations.",
+              "description": "This topic teaches a method for case studies: read the materials actively, identify the client's objectives, spot legal and commercial issues, prioritise them, propose options and recommend a course of action with risks. It covers managing limited reading time and presenting findings to interviewers. Learners practise with sample case packs and receive structured feedback.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Written Assessments Under Time Pressure",
+              "learning_objective": "Apply time management and planning to complete written assessments effectively.",
+              "description": "This topic covers common written assessments such as summarising a document, drafting a client email, answering a problem question or proofreading a contract. It explains how to divide time between reading, planning, writing and checking, and how to prioritise the most important points. Learners complete timed exercises and review them for structure, accuracy and clarity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Group Exercises and Assessment Centres",
+              "learning_objective": "Apply collaborative communication to contribute effectively in group exercises.",
+              "description": "This topic explains what assessors observe in group exercises: contribution, listening, building on others' ideas, managing time, influencing without dominating and keeping the group focused on the task. It covers useful roles such as timekeeper or summariser. Learners practise a group discussion exercise and reflect on their contribution using an assessor checklist.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Negotiation Role-Play Exercises",
+              "learning_objective": "Apply negotiation principles in a simulated legal negotiation.",
+              "description": "This topic introduces interest-based negotiation, preparation of objectives, walk-away points and concessions, opening offers, questioning techniques and maintaining professional relationships. It covers acting within the client's instructions and confirming agreed terms. Learners practise a negotiation role-play on a commercial dispute or contract term and debrief on strategy and communication.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presentation Assessments",
+              "learning_objective": "Create and deliver a concise, well-structured presentation on a legal or commercial topic.",
+              "description": "This topic covers selecting and framing a topic, structuring an introduction, key points and conclusion, designing simple visual aids, timing and handling questions. It explains how to tailor content for a lawyer or client audience. Learners prepare and deliver a five-minute presentation on a recent legal development and respond to challenging follow-up questions.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mock Interview Practice and Self-Review",
+              "learning_objective": "Evaluate personal interview performance and plan targeted improvements.",
+              "description": "This topic covers organising mock interviews with peers, mentors or career services, recording practice sessions and reviewing them against criteria such as structure, content accuracy, clarity, confidence and body language. Learners identify recurring weaknesses, set improvement goals and track progress across multiple practice rounds before their real interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Application Materials, Interview Logistics and Follow-Up",
+          "subject_description": "Covers the documents, preparation, etiquette and follow-up that frame the interview process for legal roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to tailor a legal resume and cover letter, research the organisation and interviewers thoroughly, and follow appropriate etiquette for virtual and in-person interviews. The learner will be able to ask insightful questions, handle offers and compensation discussions professionally, send appropriate follow-up communication, and reflect constructively on outcomes, including rejection.",
+          "subject_pathway_json": "This subject covers legal resumes, cover letters, researching the employer, interview etiquette, questions for interviewers, offers and follow-up, and post-interview reflection. The topics, in learning order, are: Tailoring the Legal Resume; Writing a Cover Letter for Legal Roles; Researching the Organisation and Interviewers; Virtual and In-Person Interview Etiquette; Asking Insightful Questions to Interviewers; Handling Offers and Professional Follow-Up; Post-Interview Reflection and Handling Rejection.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Legal Associate Interview Preparation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Tailoring the Legal Resume",
+              "learning_objective": "Create a concise, accurate legal resume tailored to the target role.",
+              "description": "This topic covers the structure of a legal resume, including education, internships, moot courts, publications, legal aid work, achievements and skills. It explains how to write achievement-focused bullet points, tailor content to practice areas, avoid exaggeration and proofread meticulously. Learners prepare for interviewers questioning any item on the resume by reviewing details of every listed experience.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing a Cover Letter for Legal Roles",
+              "learning_objective": "Create a targeted cover letter that demonstrates motivation and fit.",
+              "description": "This topic covers structuring a cover letter with a clear opening, evidence of relevant skills and experience, specific reasons for choosing the organisation and a professional close. It emphasises error-free writing, appropriate tone and correct addressee details. Learners draft a one-page cover letter for a real or sample role and review it against a checklist.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Researching the Organisation and Interviewers",
+              "learning_objective": "Apply research techniques to prepare organisation-specific interview content.",
+              "description": "This topic covers researching the employer's practice areas, notable matters, clients, rankings, recent news, culture, training programmes and values, as well as interviewers' professional backgrounds from public profiles. It explains how to use this research naturally in answers and questions. Learners prepare a one-page research brief for a target organisation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Virtual and In-Person Interview Etiquette",
+              "learning_objective": "Apply professional etiquette for both virtual and in-person interviews.",
+              "description": "This topic covers professional attire, punctuality, greetings, documents to carry, and courteous interaction with all staff. For virtual interviews, it covers testing technology, lighting, background, camera position, audio quality and handling connectivity problems calmly. Learners complete a pre-interview checklist and a technical rehearsal for a video interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asking Insightful Questions to Interviewers",
+              "learning_objective": "Create thoughtful questions that demonstrate research and genuine interest.",
+              "description": "This topic explains why candidates should prepare questions about training, work allocation, team structure, feedback, practice growth and recent developments. It covers avoiding questions answered on the website and premature questions about leave or salary in early rounds. Learners prepare a tailored list of questions for different interviewers, such as associates, partners and HR.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Offers and Professional Follow-Up",
+              "learning_objective": "Apply professional communication when following up and responding to offers.",
+              "description": "This topic covers sending brief thank-you emails, following up politely on timelines, and responding to offers professionally. It explains how to review offer terms, ask clarifying questions about compensation, bond or notice clauses and start dates, and manage multiple offers honestly. Learners practise drafting a follow-up email and an offer acceptance or clarification email.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Post-Interview Reflection and Handling Rejection",
+              "learning_objective": "Evaluate interview performance and respond constructively to outcomes.",
+              "description": "This topic covers recording questions asked and answers given immediately after the interview, assessing what went well and what could improve, and requesting feedback politely after a rejection. It discusses maintaining professional relationships with recruiters and resilience during a job search. Learners complete a structured reflection template after each practice or real interview.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Legal Associate Interview Preparation"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+    "no_of_proficiency_pathways": "1",
+    "proficiency_pathways": [
+        {
+            "proficiency_pathway_name": "JavaScript Interview Prep Guide for Fresh Graduates in Information Technology",
+            "proficiency_pathway_description": "A structured interview-preparation pathway that takes fresh graduates from web fundamentals through JavaScript, front-end development with React, back-end development with Node.js and Express, databases, security, testing, data structures and algorithms, DevOps and system design, finishing with project, behavioural and HR interview readiness for Full Stack Developer roles in the Information Technology industry.",
+            "proficiency_pathway_course_category": "Interview Preparation",
+            "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+            "proficiency_pathway_year": "2026",
+            "proficiency_pathway_certification_name": "Interviews",
+            "proficiency_pathway_learning_objective": "On completing this pathway, learners will be able to explain how the web works and build semantic, accessible and responsive interfaces with HTML and CSS. They will be able to write correct, idiomatic JavaScript, reason about scope, closures, prototypes and asynchronous execution, and solve output-prediction and polyfill questions. They will be able to build React front ends and Node.js and Express back ends, design and query SQL and MongoDB databases, secure applications against common vulnerabilities, and test and debug code across the stack. They will also be able to solve data structures and algorithms problems in JavaScript, use Git and deployment tools, discuss entry-level system design, and present their projects and themselves confidently in technical, behavioural and HR interview rounds.",
+            "proficiency_pathway_pathway_json": "This pathway prepares fresh graduates to clear interviews for Full Stack Developer roles by sequencing subjects from foundational web and language knowledge, through front-end and back-end development, to engineering practices, problem solving, architecture and interview conduct. Each subject can be studied independently to achieve its own learning objective, yet the order reflects the dependencies between them. The exhaustive set of subjects, in learning order, is: (1) Web Fundamentals and How the Internet Works; (2) HTML5 Semantic Markup and Accessibility; (3) CSS3 Styling, Layout and Responsive Design; (4) JavaScript Core Fundamentals; (5) Functions, Scope, Closures and the this Keyword; (6) Objects, Prototypes and Object-Oriented JavaScript; (7) Asynchronous JavaScript and the Event Loop; (8) DOM Manipulation, Events and Browser APIs; (9) Modern JavaScript (ES6+), Modules and Tooling; (10) TypeScript Essentials for JavaScript Developers; (11) React Fundamentals; (12) Advanced React, State Management and Performance; (13) Node.js Fundamentals; (14) Express.js and RESTful API Development; (15) Databases: SQL, MongoDB and Data Modelling; (16) Authentication, Authorisation and Web Application Security; (17) Testing and Debugging Full Stack Applications; (18) Data Structures and Algorithms in JavaScript; (19) Version Control, DevOps and Deployment Basics; (20) System Design Fundamentals for Full Stack Developers; (21) Projects, Behavioural and HR Interview Preparation.",
+            "no_of_subjects": "21",
+            "subjects": [
+                {
+                    "subject_name": "Web Fundamentals and How the Internet Works",
+                    "subject_description": "This subject builds the foundational mental model of how browsers, servers, networks and protocols cooperate to deliver a web application, which interviewers expect every full stack fresher to explain clearly.",
+                    "course_pathway_course_category": "Interview Preparation",
+                    "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+                    "course_certification_name": "Interviews",
+                    "subject_learning_objective": "Learners will be able to explain the end-to-end journey of a web request, describe the roles of DNS, HTTP, HTTPS and TLS, distinguish client-side from server-side responsibilities, interpret HTTP methods, headers and status codes, and describe how browsers render pages. They will confidently answer common interview questions such as what happens when you type a URL into a browser.",
+                    "subject_pathway_json": "This subject establishes the networking and protocol knowledge on which every later front-end and back-end subject depends, and it is the usual opening area of a full stack interview. The subject is sequenced into the following topics, to be learned in order: (1) Client-Server Architecture and the Request-Response Cycle; (2) What Happens When You Type a URL; (3) DNS, IP Addresses, Domains and Hosting; (4) HTTP Methods, Status Codes and Headers; (5) HTTPS, TLS and Basic Web Security Concepts; (6) Cookies, Sessions and Web Storage; (7) Browser Rendering Pipeline and Critical Rendering Path; (8) Web Architecture Vocabulary: APIs, CDNs, Caching and Proxies.",
+                    "no_of_topics": "8",
+                    "tags": [
+                        "Interview Questions",
+                        "JavaScript"
+                    ],
+                    "indicator_status": "complete",
+                    "topics": [
+                        {
+                            "topic_name": "Client-Server Architecture and the Request-Response Cycle",
+                            "learning_objective": "Learners will be able to describe the client-server model and explain how a request travels from a browser to a server and back.",
+                            "description": "This topic explains clients, servers, and the request-response cycle. It covers the roles of browsers, web servers, application servers and databases, the difference between static and dynamic content, stateless communication, and how a typical three-tier web application is organised. Learners also review the distinction between front end, back end and full stack responsibilities, which interviewers frequently ask freshers to articulate.",
+                            "blooms_taxonomy": "Understand",
+                            "metadata": [
+                                {
+                                    "role": "Full Stack Developer",
+                                    "industry": "Information Technology",
+                                    "level": "Fresh Graduates",
+                                    "skill": "JavaScript",
+                                    "code_example_required": false
+                                }
+                            ]
+                        },
+                        {
+                            "topic_name": "What Happens When You Type a URL",
+                            "learning_objective": "Learners will be able to narrate, step by step, everything that happens from entering a URL to seeing a rendered page.",
+                            "description": "This topic walks through URL parsing, browser cache checks, DNS resolution, TCP handshake, TLS negotiation, sending the HTTP request, server processing, receiving the response, and browser rendering. Learners practise delivering a structured, layered answer to this classic interview question and learn which details to emphasise for a full stack role, including caching, CDNs, load balancers and redirects.",
+                            "blooms_taxonomy": "Analyse",
+                            "metadata": [
+                                {
+                                    "role": "Full Stack Developer",
+                                    "industry": "Information Technology",
+                                    "level": "Fresh Graduates",
+                                    "skill": "JavaScript",
+                                    "code_example_required": false
+                                }
+                            ]
+                        },
+                        {
+                            "topic_name": "DNS, IP Addresses, Domains and Hosting",
+                            "learning_objective": "Learners will be able to explain how domain names are resolved to IP addresses and how websites are hosted.",
+                            "description": "This topic covers IPv4 and IPv6 addresses, ports, domain names, DNS resolvers, root and authoritative name servers, common DNS record types such as A, AAAA, CNAME, MX and TXT, TTL and DNS caching. It also introduces shared hosting, virtual private servers, cloud hosting and platform services, giving learners vocabulary to discuss where and how applications are deployed.",
+                            "blooms_taxonomy": "Understand",
+                            "metadata": [
+                                {
+                                    "role": "Full Stack Developer",
+                                    "industry": "Information Technology",
+                                    "level": "Fresh Graduates",
+                                    "skill": "JavaScript",
+                                    "code_example_required": false
+                                }
+                            ]
+                        },
+                        {
+                            "topic_name": "HTTP Methods, Status Codes and Headers",
+                            "learning_objective": "Learners will be able to choose correct HTTP methods and status codes and explain the purpose of common request and response headers.",
+                            "description": "This topic covers GET, POST, PUT, PATCH, DELETE, OPTIONS and HEAD, along with safety and idempotency. It explains status code classes 1xx to 5xx and frequently asked codes such as 200, 201, 204, 301, 304, 400, 401, 403, 404, 409, 500 and 503. Learners study headers including Content-Type, Accept, Authorization, Cache-Control, ETag, Cookie and Set-Cookie, and the request and response message structure.",
+                            "blooms_taxonomy": "Apply",
+                            "metadata": [
+                                {
+                                    "role": "Full Stack Developer",
+                                    "industry": "Information Technology",
+                                    "level": "Fresh Graduates",
+                                    "skill": "JavaScript",
+                                    "code_example_required": false
+                                }
+                            ]
+                        },
+                        {
+                            "topic_name": "HTTPS, TLS and Basic Web Security Concepts",
+                            "learning_objective": "Learners will be able to explain why HTTPS is required and describe how TLS protects data in transit.",
+                            "description": "This topic explains encryption in transit, symmetric and asymmetric cryptography at a conceptual level, digital certificates, certificate authorities, and the TLS handshake. Learners also review mixed content, HSTS, and why sensitive data such as passwords and tokens must never travel over plain HTTP. The topic prepares learners to answer conceptual security questions without implementation detail.",
+                            "blooms_taxonomy": "Understand",
+                            "metadata": [
+                                {
+                                    "role": "Full Stack Developer",
+                                    "industry": "Information Technology",
+                                    "level": "Fresh Graduates",
+                                    "skill": "JavaScript",
+                                    "code_example_required": false
+                                }
+                            ]
+                        },
+                        {
+                            "topic_name": "Cookies, Sessions and Web Storage",
+                            "learning_objective": "Learners will be able to compare cookies, sessions, localStorage and sessionStorage and use the browser storage APIs correctly.",
+                            "description": "This topic covers how cookies are set and sent, cookie attributes such as HttpOnly, Secure, SameSite, Domain, Path and Expires, server-side sessions, and the localStorage, sessionStorage and IndexedDB browser APIs. Learners write snippets that read and write storage, serialise objects with JSON, and evaluate which storage suits authentication tokens, user preferences and offline data.",
+                            "blooms_taxonomy": "Apply",
+                            "metadata": [
+                                {
+                                    "role": "Full Stack Developer",
+                                    "industry": "Information Technology",
+                                    "level": "Fresh Graduates",
+                                    "skill": "JavaScript",
+                                    "code_example_required": true
+                                }
+                            ]
+                        },
+                        {
+                            "topic_name": "Browser Rendering Pipeline and Critical Rendering Path",
+                            "learning_objective": "Learners will be able to explain how a browser turns HTML, CSS and JavaScript into pixels and identify what blocks rendering.",
+                            "description": "This topic covers parsing HTML into the DOM, CSS into the CSSOM, building the render tree, layout or reflow, paint and compositing. It explains render-blocking resources, the effect of script placement, async and defer attributes, repaint versus reflow, and why minimising layout thrashing improves performance. Learners connect these ideas to common performance interview questions.",
+                            "blooms_taxonomy": "Understand",
+                            "metadata": [
+                                {
+                                    "role": "Full Stack Developer",
+                                    "industry": "Information Technology",
+                                    "level": "Fresh Graduates",
+                                    "skill": "JavaScript",
+                                    "code_example_required": false
+                                }
+                            ]
+                        },
+                        {
+                            "topic_name": "Web Architecture Vocabulary: APIs, CDNs, Caching and Proxies",
+                            "learning_objective": "Learners will be able to define and relate key web architecture terms used in full stack interviews.",
+                            "description": "This topic introduces APIs, REST and GraphQL at a high level, content delivery networks, browser, proxy and server caching, reverse proxies, load balancers, web sockets and server-sent events. Learners learn when each element appears in a typical production architecture and practise explaining them concisely, preparing them for later subjects on API design and system design.",
+                            "blooms_taxonomy": "Understand",
+                            "metadata": [
+                                {
+                                    "role": "Full Stack Developer",
+                                    "industry": "Information Technology",
+                                    "level": "Fresh Graduates",
+                                    "skill": "JavaScript",
+                                    "code_example_required": false
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

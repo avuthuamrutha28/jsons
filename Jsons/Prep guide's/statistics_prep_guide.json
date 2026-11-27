@@ -1,0 +1,2458 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Statistics Prep Guide for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for the statistics portion of Data Scientist interviews in the Information Technology industry. It progresses from descriptive statistics and Python statistical computing through probability, distributions, sampling, estimation, and hypothesis testing, and then to regression, statistical learning, model evaluation, resampling, experimentation, Bayesian methods, time series, and multivariate analysis. It concludes with interview problem solving, communication, and responsible practice, drawing on standard statistics textbooks, popular data science courses, university course materials, white papers, articles, and blogs.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "On completing this pathway, learners will be able to explain and apply the core statistical concepts that Data Scientist interviewers assess, including descriptive statistics, probability, random variables and distributions, sampling and the Central Limit Theorem, estimation, confidence intervals, and hypothesis testing. They will be able to select, justify, and run appropriate statistical tests, build and interpret linear and logistic regression models, reason about the bias-variance trade-off, validation, and regularisation, and choose evaluation metrics that reflect business goals. They will be able to design and analyse A/B tests, apply resampling and Bayesian methods, analyse time series and high-dimensional data, and handle missing values, outliers, and analytical biases. Finally, they will be able to write correct statistical code in Python, solve probability puzzles and case studies under time pressure, and communicate statistical findings clearly, accurately, and responsibly to both technical and non-technical interviewers.",
+      "proficiency_pathway_pathway_json": "This pathway is organised into 20 subjects containing 141 topics in total, sequenced so that each subject builds on the knowledge established by the subjects before it. Learners begin with data description and the Python tools used throughout, move through probability and inferential statistics, progress to modelling, evaluation, and experimentation, and finish with specialised methods and interview execution skills. The subjects, in the order they must be learned, are: (1) Descriptive Statistics and Data Summarisation; (2) Statistical Computing with Python; (3) Probability Fundamentals; (4) Random Variables and Probability Distributions; (5) Sampling, Sampling Distributions and the Central Limit Theorem; (6) Statistical Estimation and Confidence Intervals; (7) Hypothesis Testing Fundamentals; (8) Parametric and Non-Parametric Statistical Tests; (9) Correlation, Covariance and Association; (10) Data Quality, Outliers and Statistical Pitfalls; (11) Linear Regression Analysis; (12) Logistic Regression and Generalized Linear Models; (13) Statistical Learning Foundations; (14) Model Evaluation Metrics; (15) Resampling and Simulation Methods; (16) Experimental Design and A/B Testing; (17) Bayesian Statistics; (18) Time Series Statistics Fundamentals; (19) Multivariate Statistics and Dimensionality Reduction; (20) Statistics Interview Problem Solving and Communication. Together these subjects provide an exhaustive preparation for statistics questions in Data Scientist interviews for fresh graduates.",
+      "no_of_subjects": "20",
+      "subjects": [
+        {
+          "subject_name": "Descriptive Statistics and Data Summarisation",
+          "subject_description": "This subject covers the measures and visual techniques used to summarise and describe datasets, which form the opening questions of almost every Data Scientist statistics interview.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to classify data types and measurement scales, compute and interpret measures of central tendency, dispersion, position, and shape, and select summary statistics that remain reliable for skewed or outlier-prone data. They will be able to choose suitable charts for exploratory analysis, compute summaries in Python, and confidently answer interview questions that compare the mean and median, interpret standard deviation and interquartile range, and justify their choice of summary for a real business dataset.",
+          "subject_pathway_json": "The Descriptive Statistics and Data Summarisation subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Types of Data and Levels of Measurement; (2) Measures of Central Tendency; (3) Measures of Dispersion; (4) Percentiles, Quantiles and Standardised Scores; (5) Shape of Distributions: Skewness and Kurtosis; (6) Data Visualisation for Exploratory Analysis; (7) Computing Descriptive Statistics in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Types of Data and Levels of Measurement",
+              "learning_objective": "Identify and classify variables as qualitative or quantitative, discrete or continuous, and nominal, ordinal, interval, or ratio.",
+              "description": "This topic covers categorical versus numerical data, discrete versus continuous variables, and the four levels of measurement: nominal, ordinal, interval, and ratio. It explains why the measurement level determines which statistics and tests are valid, for example why averaging ordinal survey ratings can mislead. It also introduces population versus sample terminology, parameters versus statistics, and cross-sectional, time series, and panel data structures that interviewers commonly use in screening questions.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Measures of Central Tendency",
+              "learning_objective": "Explain how the mean, median, and mode behave and select the most appropriate measure of centre for a given distribution.",
+              "description": "This topic covers the arithmetic mean, median, mode, weighted mean, trimmed mean, geometric mean, and harmonic mean. It explains how skewness and outliers pull the mean away from the median, why median household income is reported instead of mean income, and when the geometric mean suits growth rates. Learners practise answering interview questions such as which measure to report for salaries, delivery times, or average order value.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Measures of Dispersion",
+              "learning_objective": "Calculate and interpret range, variance, standard deviation, interquartile range, and coefficient of variation for sample and population data.",
+              "description": "This topic covers range, variance, standard deviation, mean absolute deviation, median absolute deviation, interquartile range, and the coefficient of variation. It explains the difference between population and sample variance, the reason for dividing by n minus one through Bessel's correction, and why robust measures such as the IQR are preferred when outliers exist. Learners practise comparing variability between datasets measured on different scales.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Percentiles, Quantiles and Standardised Scores",
+              "learning_objective": "Compute percentiles, quartiles, and z-scores and use them to compare observations across different distributions.",
+              "description": "This topic covers percentiles, deciles, quartiles, the five-number summary, and percentile ranks. It explains how z-scores standardise values so that observations from different distributions can be compared, such as test scores from two exams. It also introduces the use of percentiles for service-level metrics such as p95 latency, a common example in technology company interviews, and the link between z-scores and the normal distribution.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Shape of Distributions: Skewness and Kurtosis",
+              "learning_objective": "Describe distribution shape using skewness and kurtosis and explain how shape affects the choice of summary statistics.",
+              "description": "This topic covers symmetric, positively skewed, and negatively skewed distributions, the ordering of mean, median, and mode under skew, and the meaning of kurtosis and heavy tails. It also covers unimodal, bimodal, and multimodal distributions, and how real-world data such as income, page views, and transaction values typically show right skew. Learners explain why heavy tails matter for risk, anomaly detection, and model assumptions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Visualisation for Exploratory Analysis",
+              "learning_objective": "Select and critique appropriate charts to explore distributions, relationships, and group comparisons during exploratory data analysis.",
+              "description": "This topic covers histograms, kernel density plots, box plots, violin plots, bar charts, scatter plots, and Q-Q plots. It explains how bin width changes a histogram's story, how to read a box plot's whiskers and outliers, and when to use a log scale. Learners also analyse misleading charts such as truncated axes and dual axes, and practise describing what a chart reveals, a frequent task in interview take-home reviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Computing Descriptive Statistics in Python",
+              "learning_objective": "Write Python code using pandas, NumPy, and SciPy to compute and visualise descriptive statistics for a dataset.",
+              "description": "This topic covers pandas describe, mean, median, std, quantile, value_counts, and groupby aggregations, along with NumPy functions and the ddof parameter that controls sample versus population variance. It includes scipy.stats skew and kurtosis, computing z-scores, and plotting histograms and box plots with Matplotlib and Seaborn. Learners write short snippets that summarise a dataset by group, a typical live coding warm-up question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Statistical Computing with Python",
+          "subject_description": "This subject builds the Python programming foundation that Data Scientists use to manipulate data, simulate experiments, run statistical tests, and fit models during interviews and on the job.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write correct, reproducible Python code with NumPy, pandas, SciPy, statsmodels, Matplotlib, and Seaborn to load and reshape data, generate random samples, compute probabilities and quantiles, run hypothesis tests, fit statistical models, and visualise results. They will also be able to recognise and fix common coding mistakes that silently produce wrong statistical answers, which is a frequent theme of live coding rounds for fresh graduates.",
+          "subject_pathway_json": "The Statistical Computing with Python subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) NumPy for Numerical and Vectorised Computation; (2) pandas for Data Manipulation and Aggregation; (3) Random Number Generation and Reproducibility; (4) SciPy Stats for Distributions and Tests; (5) statsmodels for Statistical Modelling; (6) Visualising Statistical Results with Matplotlib and Seaborn; (7) Common Coding Pitfalls in Statistical Computation. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "NumPy for Numerical and Vectorised Computation",
+              "learning_objective": "Write vectorised NumPy code to create arrays, perform element-wise operations, and compute aggregate statistics along axes.",
+              "description": "This topic covers creating arrays, data types, indexing, slicing, boolean masking, broadcasting, and vectorised arithmetic. It explains aggregation along axes with sum, mean, std, and percentile, and why vectorised operations are faster than Python loops. Learners write snippets that compute row and column statistics, standardise a matrix, and count values meeting a condition, which mirror common interview coding exercises.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "pandas for Data Manipulation and Aggregation",
+              "learning_objective": "Write pandas code to filter, group, merge, reshape, and summarise tabular data for statistical analysis.",
+              "description": "This topic covers Series and DataFrame objects, loc and iloc indexing, boolean filtering, sorting, groupby with agg, merge and join types, pivot_table, crosstab, apply, and handling missing values with isna, fillna, and dropna. It also covers working with dates and categorical columns. Learners practise interview-style tasks such as computing conversion rate by segment or the top category per group.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Random Number Generation and Reproducibility",
+              "learning_objective": "Use NumPy's random Generator to draw reproducible samples from distributions and datasets.",
+              "description": "This topic covers numpy.random.default_rng, setting seeds, drawing samples from uniform, normal, binomial, and Poisson distributions, sampling with and without replacement using choice, shuffling, and permutations. It explains why seeding matters for reproducible analysis and fair experiment comparison. Learners write code to randomly assign users to treatment and control groups and to draw bootstrap samples.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SciPy Stats for Distributions and Tests",
+              "learning_objective": "Use scipy.stats distribution objects and test functions to compute probabilities, quantiles, and test results.",
+              "description": "This topic covers the scipy.stats interface for distributions, including pdf, pmf, cdf, sf, ppf, and rvs methods for norm, t, binom, poisson, expon, and chi2. It also introduces calling test functions such as ttest_ind, ttest_rel, chi2_contingency, mannwhitneyu, and pearsonr, and reading their statistic and p-value outputs. Learners write snippets that answer probability questions numerically.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "statsmodels for Statistical Modelling",
+              "learning_objective": "Fit and interpret statistical models and tests using the statsmodels formula and stats APIs.",
+              "description": "This topic covers the statsmodels formula API for ols and logit, reading the summary table including coefficients, standard errors, p-values, confidence intervals, and R-squared, and adding categorical variables with C(). It also covers proportions_ztest, proportion_confint, and power analysis classes. Learners write code that fits a model and extracts the key numbers an interviewer would ask them to interpret.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Visualising Statistical Results with Matplotlib and Seaborn",
+              "learning_objective": "Write plotting code that clearly communicates distributions, relationships, and uncertainty.",
+              "description": "This topic covers Matplotlib figures and axes, labels, titles, and subplots, and Seaborn functions such as histplot, kdeplot, boxplot, scatterplot, regplot, heatmap, and pointplot with confidence intervals. It explains how to show uncertainty with error bars and how to plot residuals and Q-Q plots. Learners write code that produces interview-ready visuals for a short analysis.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Coding Pitfalls in Statistical Computation",
+              "learning_objective": "Identify and correct code that produces incorrect statistical results because of library defaults or data handling errors.",
+              "description": "This topic contrasts correct and incorrect code for frequent pitfalls: NumPy std defaulting to ddof zero while pandas defaults to one, NaN values propagating or being silently skipped, chained assignment warnings, floating-point equality comparisons, integer overflow, unseeded randomness, and fitting scalers on the full dataset before splitting. Learners debug short snippets and explain why the corrected version gives the right answer.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Probability Fundamentals",
+          "subject_description": "This subject builds the probability reasoning that interviewers test through rule-based questions, conditional probability problems, and classic puzzles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define sample spaces and events, apply the axioms of probability, use counting techniques, distinguish mutually exclusive from independent events, and apply conditional probability, the law of total probability, and Bayes' theorem. They will be able to solve classic interview puzzles such as the birthday problem and Monty Hall, explain their reasoning aloud step by step, and verify their answers using Monte Carlo simulation in Python.",
+          "subject_pathway_json": "The Probability Fundamentals subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Sample Spaces, Events and Probability Axioms; (2) Counting Techniques: Permutations and Combinations; (3) Addition and Multiplication Rules; (4) Conditional Probability and Independence; (5) Law of Total Probability and Bayes' Theorem; (6) Classic Probability Interview Puzzles; (7) Verifying Probability Results with Monte Carlo Simulation. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Sample Spaces, Events and Probability Axioms",
+              "learning_objective": "Define sample spaces and events and state the axioms and basic properties of probability.",
+              "description": "This topic covers experiments, outcomes, sample spaces, and events, set operations of union, intersection, and complement, and Venn diagrams. It explains the three Kolmogorov axioms and derived properties such as the complement rule and the probability of the empty set. It also contrasts classical, frequentist, and subjective interpretations of probability that interviewers sometimes ask fresh graduates to describe.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Counting Techniques: Permutations and Combinations",
+              "learning_objective": "Apply the multiplication principle, permutations, and combinations to count outcomes and compute probabilities.",
+              "description": "This topic covers the fundamental counting principle, factorials, permutations with and without repetition, combinations, arrangements with identical items, and the stars and bars idea. It shows how counting converts directly into probabilities, such as the chance of drawing two aces or forming a committee with given constraints. Learners practise distinguishing when order matters, which is the most common source of error in interview answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Addition and Multiplication Rules",
+              "learning_objective": "Apply the addition and multiplication rules and distinguish mutually exclusive events from independent events.",
+              "description": "This topic covers the general addition rule, the special case for mutually exclusive events, the multiplication rule for independent and dependent events, and the complement trick for 'at least one' problems. It highlights the frequent interview confusion between mutually exclusive and independent events and explains why non-empty mutually exclusive events cannot be independent. Learners solve problems such as the probability of at least one server failure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Conditional Probability and Independence",
+              "learning_objective": "Calculate conditional probabilities and test whether events are independent using data or contingency tables.",
+              "description": "This topic covers the definition of conditional probability, reading conditional probabilities from contingency tables, tree diagrams, independence and conditional independence, and the chain rule of probability. It explains why P(A given B) differs from P(B given A), a confusion known as the prosecutor's fallacy. Learners practise interview questions based on user segments, such as the probability of purchase given a visit from mobile.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Law of Total Probability and Bayes' Theorem",
+              "learning_objective": "Apply the law of total probability and Bayes' theorem to update probabilities given new evidence.",
+              "description": "This topic covers partitions of the sample space, the law of total probability, and the derivation and use of Bayes' theorem with priors, likelihoods, and posteriors. It works through the classic disease test problem, showing how low base rates produce many false positives, and similar spam filter and fraud alert scenarios. Learners explain the base rate fallacy in plain language, as interviewers frequently request.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Classic Probability Interview Puzzles",
+              "learning_objective": "Analyse and solve classic probability puzzles while clearly explaining each step of reasoning.",
+              "description": "This topic covers frequently asked puzzles including the birthday problem, Monty Hall, the expected number of coin tosses to get two heads in a row, rolling dice until a six appears, drawing coloured balls without replacement, and the gambler's ruin. It introduces useful strategies such as complements, symmetry, conditioning on the first step, and linearity of expectation. Learners practise structuring answers aloud under time pressure.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Verifying Probability Results with Monte Carlo Simulation",
+              "learning_objective": "Write Python simulations that estimate probabilities and confirm analytical answers to probability problems.",
+              "description": "This topic covers designing a simulation for a probability question, using NumPy random generators to repeat trials many times, estimating probabilities as proportions, and comparing results with exact answers. Learners implement simulations for the birthday problem, Monty Hall, and dice games, and discuss how the number of trials affects simulation error. Interviewers often ask candidates to code such a simulation to validate a puzzle answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Random Variables and Probability Distributions",
+          "subject_description": "This subject covers random variables, expectation and variance, and the probability distributions that underpin statistical inference and modelling in data science.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to distinguish discrete and continuous random variables, compute expectations and variances using their properties, and recognise, describe, and apply the Bernoulli, binomial, geometric, Poisson, uniform, exponential, normal, t, chi-square, F, and other common distributions. They will be able to match real-world scenarios to appropriate distributions, reason about joint and conditional distributions, and compute probabilities and quantiles with SciPy, as is frequently required in interviews.",
+          "subject_pathway_json": "The Random Variables and Probability Distributions subject prepares fresh graduates to answer Data Scientist interview questions in this area through 8 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Discrete and Continuous Random Variables; (2) Expectation, Variance and Their Properties; (3) Discrete Distributions: Bernoulli, Binomial, Geometric and Poisson; (4) Continuous Distributions: Uniform, Exponential and Normal; (5) Distributions Used in Inference: t, Chi-Square and F; (6) Other Useful Distributions: Log-Normal, Multinomial, Beta and Power Law; (7) Joint, Marginal and Conditional Distributions; (8) Working with Distributions in SciPy. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Discrete and Continuous Random Variables",
+              "learning_objective": "Explain random variables and describe them using probability mass, density, and cumulative distribution functions.",
+              "description": "This topic covers the definition of a random variable, discrete versus continuous variables, probability mass functions, probability density functions, and cumulative distribution functions. It explains why the probability of an exact value is zero for a continuous variable, how density differs from probability, and how to read probabilities from a CDF. Learners practise describing support, shape, and parameters of a distribution in interview answers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Expectation, Variance and Their Properties",
+              "learning_objective": "Apply linearity of expectation and the properties of variance and covariance to compute moments of random variables.",
+              "description": "This topic covers expected value, variance, and standard deviation of random variables, linearity of expectation even for dependent variables, variance of a linear transformation, variance of sums with the covariance term, and the law of the unconscious statistician. It also introduces the law of total expectation. Learners solve interview questions such as the expected number of distinct values when rolling dice or the variance of a portfolio of two assets.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discrete Distributions: Bernoulli, Binomial, Geometric and Poisson",
+              "learning_objective": "Identify scenarios for common discrete distributions and compute their probabilities, means, and variances.",
+              "description": "This topic covers the Bernoulli, binomial, geometric, negative binomial, hypergeometric, and Poisson distributions, including assumptions, parameters, means, and variances. It explains when to model clicks as binomial, waiting for a first success as geometric, sampling without replacement as hypergeometric, and event counts per interval as Poisson. It also covers the Poisson approximation to the binomial. Learners compute probabilities for typical product analytics scenarios.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Continuous Distributions: Uniform, Exponential and Normal",
+              "learning_objective": "Apply the uniform, exponential, and normal distributions to compute probabilities and interpret parameters.",
+              "description": "This topic covers the continuous uniform distribution, the exponential distribution and its memoryless property, and the normal distribution with its parameters, symmetry, and the 68-95-99.7 empirical rule. It explains standardisation to the standard normal, using z-tables, and the relationship between the exponential and Poisson distributions. Learners solve problems such as the probability that a server response exceeds a threshold.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Distributions Used in Inference: t, Chi-Square and F",
+              "learning_objective": "Explain how the t, chi-square, and F distributions arise and where they are used in statistical inference.",
+              "description": "This topic covers the Student's t distribution and its heavier tails and degrees of freedom, the chi-square distribution as a sum of squared standard normals, and the F distribution as a ratio of scaled chi-square variables. It explains their roles in t-tests, confidence intervals, chi-square tests, ANOVA, and regression F-tests. Learners explain why the t distribution approaches the normal as sample size grows.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Other Useful Distributions: Log-Normal, Multinomial, Beta and Power Law",
+              "learning_objective": "Describe additional distributions commonly met in data science and recognise data that follows them.",
+              "description": "This topic covers the log-normal distribution for positive skewed quantities such as income and session length, the multinomial distribution for categorical outcomes, the beta distribution for modelling proportions and rates, the gamma distribution, and power-law or long-tailed distributions seen in popularity and network data. Learners describe how each distribution's shape relates to real technology datasets and why log transformations are often applied.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Joint, Marginal and Conditional Distributions",
+              "learning_objective": "Explain joint, marginal, and conditional distributions and their relationship to independence and covariance.",
+              "description": "This topic covers joint probability tables and joint densities, deriving marginal distributions by summing or integrating, conditional distributions, independence of random variables, covariance and correlation of random variables, and the bivariate normal distribution. It also explains why zero covariance does not imply independence. Learners practise reading joint tables, a frequent format in written interview tests.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with Distributions in SciPy",
+              "learning_objective": "Write Python code with scipy.stats to compute probabilities, quantiles, and random samples from common distributions.",
+              "description": "This topic covers creating frozen distribution objects in scipy.stats, computing probabilities with pmf, pdf, cdf, and sf, finding critical values with ppf, drawing samples with rvs, and fitting distribution parameters to data with fit. Learners write snippets that answer questions such as the probability of more than ten failures in a day under a Poisson model, and plot theoretical densities against sample histograms.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Sampling, Sampling Distributions and the Central Limit Theorem",
+          "subject_description": "This subject explains how samples relate to populations, how sampling methods and biases affect conclusions, and why the Central Limit Theorem makes statistical inference possible.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to distinguish populations, samples, and sampling frames, compare probability and non-probability sampling methods, identify sampling and non-sampling biases, and explain sampling distributions and standard error. They will be able to state the Law of Large Numbers and the Central Limit Theorem with their conditions, explain their practical consequences in interviews, and demonstrate the Central Limit Theorem through Python simulation.",
+          "subject_pathway_json": "The Sampling, Sampling Distributions and the Central Limit Theorem subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Populations, Samples and Sampling Frames; (2) Probability and Non-Probability Sampling Methods; (3) Sampling Bias and Non-Sampling Errors; (4) Sampling Distribution and Standard Error; (5) The Law of Large Numbers; (6) The Central Limit Theorem and Its Conditions; (7) Demonstrating the CLT through Simulation. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Populations, Samples and Sampling Frames",
+              "learning_objective": "Define populations, samples, sampling frames, parameters, and statistics and explain why sampling is used.",
+              "description": "This topic covers the definitions of population, target population, sampling frame, sample, parameter, and statistic. It explains why organisations sample rather than measure entire populations, the distinction between census and sample, and how a mismatch between the target population and the sampling frame introduces coverage error. Learners practise identifying these elements in interview scenarios such as customer satisfaction surveys.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Probability and Non-Probability Sampling Methods",
+              "learning_objective": "Compare simple random, stratified, cluster, and systematic sampling with non-probability methods and choose a suitable method.",
+              "description": "This topic covers simple random sampling, stratified sampling with proportional and optimal allocation, cluster sampling, systematic sampling, and multistage sampling. It contrasts these with convenience, quota, snowball, and voluntary response sampling. It explains the trade-offs between cost, precision, and representativeness, and when stratification reduces variance. Learners recommend a sampling design for scenarios such as surveying users across regions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sampling Bias and Non-Sampling Errors",
+              "learning_objective": "Analyse study designs to identify sampling bias and non-sampling errors and propose mitigations.",
+              "description": "This topic covers selection bias, undercoverage, non-response bias, voluntary response bias, survivorship bias, and measurement and response bias. It explains why larger samples do not fix biased sampling, using historical polling failures as examples. Learners analyse interview scenarios, such as drawing conclusions from app store reviews or only from active users, and suggest corrections such as weighting or redesigning data collection.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sampling Distribution and Standard Error",
+              "learning_objective": "Explain the sampling distribution of a statistic and compute standard errors for means and proportions.",
+              "description": "This topic covers the concept of a sampling distribution, the distinction between standard deviation and standard error, standard error formulas for the sample mean and sample proportion, and how standard error shrinks with the square root of sample size. It also covers the finite population correction. Learners explain why quadrupling the sample size only halves the standard error, a frequently tested idea.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Law of Large Numbers",
+              "learning_objective": "Explain the Law of Large Numbers and distinguish it from the Central Limit Theorem and the gambler's fallacy.",
+              "description": "This topic covers the weak and strong Laws of Large Numbers, the convergence of sample averages to the expected value, and their role in justifying simulation and frequentist probability. It explains why the law does not imply that short-term outcomes balance out, addressing the gambler's fallacy. Learners clearly contrast the Law of Large Numbers, which concerns convergence of the average, with the Central Limit Theorem, which concerns its distribution.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Central Limit Theorem and Its Conditions",
+              "learning_objective": "Analyse when the Central Limit Theorem applies and explain its consequences for inference.",
+              "description": "This topic covers the statement of the Central Limit Theorem, its conditions of independence, identical distribution, and finite variance, the common rule of thumb of thirty observations and its limitations for heavily skewed data, and the normal approximation to the binomial. It explains why the theorem justifies z-tests, t-tests, and confidence intervals for means even when data are not normal, and when it fails, such as with heavy-tailed distributions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Demonstrating the CLT through Simulation",
+              "learning_objective": "Write Python code that simulates sampling distributions and demonstrates the Central Limit Theorem.",
+              "description": "This topic covers drawing repeated samples from skewed distributions such as the exponential, computing sample means, plotting their histogram against the theoretical normal curve, and observing how shape and spread change with sample size. It also compares the simulated standard deviation of means with the theoretical standard error. Learners write and explain this simulation, a popular interview request to test understanding.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Statistical Estimation and Confidence Intervals",
+          "subject_description": "This subject covers point estimation, estimator properties, maximum likelihood, and the construction and correct interpretation of confidence intervals.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe properties of good estimators, including bias, variance, consistency, and efficiency, derive simple maximum likelihood estimates, and construct confidence intervals for means, proportions, and differences. They will be able to interpret confidence intervals correctly, avoid common misinterpretations, determine sample sizes for a desired margin of error, and compute intervals in Python, all of which are frequently assessed in Data Scientist interviews.",
+          "subject_pathway_json": "The Statistical Estimation and Confidence Intervals subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Point Estimators and Their Properties; (2) Method of Moments and Maximum Likelihood Estimation; (3) Confidence Intervals for a Mean; (4) Confidence Intervals for Proportions and Differences; (5) Correct Interpretation of Confidence Intervals; (6) Sample Size Determination for Estimation; (7) Computing Confidence Intervals in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Point Estimators and Their Properties",
+              "learning_objective": "Explain the properties of estimators and evaluate estimators using bias, variance, and mean squared error.",
+              "description": "This topic covers point estimators and estimates, unbiasedness, consistency, efficiency, and sufficiency at an introductory level. It explains the decomposition of mean squared error into squared bias plus variance, why the sample variance divides by n minus one, and why a slightly biased estimator can sometimes be preferred. This topic links directly to the bias-variance trade-off discussed in machine learning interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Method of Moments and Maximum Likelihood Estimation",
+              "learning_objective": "Apply the method of moments and maximum likelihood to derive estimators for common distributions.",
+              "description": "This topic covers the method of moments, the likelihood function, log-likelihood, and deriving maximum likelihood estimates for the Bernoulli, Poisson, exponential, and normal distributions by setting derivatives to zero. It explains why the log is taken, the properties of maximum likelihood estimators, and how maximum likelihood connects to loss functions such as mean squared error and log loss. Interviewers frequently ask candidates to derive the MLE of a coin's bias.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Confidence Intervals for a Mean",
+              "learning_objective": "Construct confidence intervals for a population mean using z and t methods and explain the margin of error.",
+              "description": "This topic covers the general form of a confidence interval, the z-interval when the population standard deviation is known, the t-interval when it is estimated, critical values, degrees of freedom, and margin of error. It explains how confidence level, variability, and sample size affect interval width. Learners compute intervals by hand for interview scenarios such as average session duration.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Confidence Intervals for Proportions and Differences",
+              "learning_objective": "Construct confidence intervals for proportions, differences in proportions, and differences in means.",
+              "description": "This topic covers the Wald interval for a proportion and its weaknesses near zero or one, the Wilson score interval, intervals for differences in two proportions, and intervals for differences in independent and paired means. It explains the conditions for normal approximation and how to interpret an interval that contains zero. Learners compute an interval for the difference in conversion rates between two groups.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Correct Interpretation of Confidence Intervals",
+              "learning_objective": "Evaluate statements about confidence intervals and identify correct and incorrect interpretations.",
+              "description": "This topic covers the frequentist meaning of a confidence level as long-run coverage of the procedure, why a specific computed interval either contains the parameter or does not, and the common incorrect claim that there is a 95 percent probability the parameter lies in the interval. It also covers overlapping intervals and why overlap does not prove no significant difference. Learners practise giving precise, interview-ready explanations.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sample Size Determination for Estimation",
+              "learning_objective": "Calculate the sample size required to estimate a mean or proportion within a desired margin of error.",
+              "description": "This topic covers sample size formulas for estimating means and proportions, using a conservative proportion of 0.5 when no prior estimate exists, the effect of confidence level and margin of error on required sample size, and practical constraints such as budget and response rates. Learners compute sample sizes for scenarios such as estimating the percentage of users who would use a new feature.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Computing Confidence Intervals in Python",
+              "learning_objective": "Write Python code to compute confidence intervals for means, proportions, and differences.",
+              "description": "This topic covers computing t-intervals with scipy.stats.t.interval and the standard error from scipy.stats.sem, proportion intervals with statsmodels proportion_confint using Wald and Wilson methods, and intervals for differences in means. It also previews bootstrap intervals. Learners write functions that return an estimate with its interval and verify coverage by simulating many intervals and counting how often they capture the true parameter.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Hypothesis Testing Fundamentals",
+          "subject_description": "This subject explains the logic of hypothesis testing, including p-values, error types, power, and multiple testing, which are among the most heavily tested statistics topics in Data Scientist interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to formulate null and alternative hypotheses, explain test statistics, significance levels, and p-values correctly, and distinguish Type I and Type II errors. They will be able to reason about statistical power, effect size, and sample size, choose one-tailed or two-tailed tests, control error rates under multiple testing, and distinguish statistical from practical significance while avoiding common misconceptions in interviews.",
+          "subject_pathway_json": "The Hypothesis Testing Fundamentals subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Null and Alternative Hypotheses; (2) Test Statistics, Significance Level and p-values; (3) Type I and Type II Errors; (4) Statistical Power and Effect Size; (5) One-Tailed versus Two-Tailed Tests and the Link to Confidence Intervals; (6) Multiple Testing and False Discovery Rate; (7) Statistical versus Practical Significance and p-value Misconceptions. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Null and Alternative Hypotheses",
+              "learning_objective": "Formulate null and alternative hypotheses correctly for business and research questions.",
+              "description": "This topic covers the purpose of the null and alternative hypotheses, the burden of proof resting on the alternative, writing hypotheses about parameters rather than sample statistics, and one-sided versus two-sided alternatives. It explains why we fail to reject rather than accept the null. Learners translate interview questions, such as whether a new checkout flow improves conversion, into formal hypotheses.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Statistics, Significance Level and p-values",
+              "learning_objective": "Explain how test statistics, significance levels, critical regions, and p-values lead to a testing decision.",
+              "description": "This topic covers the general structure of a test statistic as signal divided by noise, the null distribution, critical values and rejection regions, the significance level alpha, and the definition of a p-value as the probability of results at least as extreme as observed if the null is true. Learners practise explaining p-values precisely and simply, one of the most common interview questions for fresh graduates.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Type I and Type II Errors",
+              "learning_objective": "Analyse the consequences of Type I and Type II errors in practical scenarios and how they trade off.",
+              "description": "This topic covers false positives and false negatives in hypothesis testing, their probabilities alpha and beta, the trade-off between them for a fixed sample size, and how business costs determine which error matters more. Examples include fraud detection, medical screening, and product launches. Learners also connect these errors to the confusion matrix used in classification, a link that interviewers often explore.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Statistical Power and Effect Size",
+              "learning_objective": "Analyse how effect size, sample size, variability, and significance level determine statistical power.",
+              "description": "This topic covers the definition of power as one minus beta, the factors that increase power, standardised effect sizes such as Cohen's d and Cohen's h, and the minimum detectable effect. It explains why underpowered studies miss real effects and exaggerate estimated effects when significant. Learners reason through interview questions about why a test showed no significant result and what to change.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "One-Tailed versus Two-Tailed Tests and the Link to Confidence Intervals",
+              "learning_objective": "Explain when to use one-tailed or two-tailed tests and how tests relate to confidence intervals.",
+              "description": "This topic covers the definitions and critical regions of one-tailed and two-tailed tests, the risks of choosing a one-tailed test after seeing the data, and how a two-sided test at level alpha corresponds to checking whether a confidence interval at level one minus alpha contains the null value. Learners practise justifying the choice of tails for experiment scenarios in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multiple Testing and False Discovery Rate",
+              "learning_objective": "Evaluate the problem of multiple comparisons and select appropriate correction methods.",
+              "description": "This topic covers why testing many hypotheses inflates the chance of false positives, the family-wise error rate, the Bonferroni and Holm corrections, the false discovery rate and the Benjamini-Hochberg procedure, and the dangers of p-hacking and data dredging. Learners evaluate scenarios such as testing twenty metrics in one experiment and explain which correction to apply and its trade-off in power.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Statistical versus Practical Significance and p-value Misconceptions",
+              "learning_objective": "Evaluate test results by distinguishing statistical significance from practical importance and rejecting common p-value misinterpretations.",
+              "description": "This topic covers how very large samples make trivial effects statistically significant, the importance of reporting effect sizes and confidence intervals, and common misconceptions such as treating the p-value as the probability the null is true or as the size of an effect. It also discusses the American Statistical Association's statement on p-values. Learners critique example conclusions as an interviewer would.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Parametric and Non-Parametric Statistical Tests",
+          "subject_description": "This subject covers the specific statistical tests Data Scientists use, their assumptions, and how to choose and run the right test for a given question and dataset.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply z-tests, one-sample, independent, Welch, and paired t-tests, chi-square tests, ANOVA with post-hoc comparisons, and non-parametric alternatives such as the Mann-Whitney U, Wilcoxon signed-rank, Kruskal-Wallis, and Fisher's exact tests. They will be able to check test assumptions, select the correct test from the data type and study design, and run and interpret these tests in Python during interview exercises.",
+          "subject_pathway_json": "The Parametric and Non-Parametric Statistical Tests subject prepares fresh graduates to answer Data Scientist interview questions in this area through 8 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Z-Tests for Means and Proportions; (2) One-Sample, Independent and Paired t-Tests; (3) Checking Test Assumptions; (4) Chi-Square Tests for Goodness of Fit and Independence; (5) Analysis of Variance and Post-Hoc Tests; (6) Non-Parametric Alternatives; (7) Choosing the Right Statistical Test; (8) Running Statistical Tests in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Z-Tests for Means and Proportions",
+              "learning_objective": "Apply one-sample and two-sample z-tests for means and proportions and interpret the results.",
+              "description": "This topic covers the conditions for z-tests, the one-sample z-test for a mean with known variance, one-proportion and two-proportion z-tests, pooled standard error under the null, and computing p-values from the standard normal. Learners work through an interview-style calculation comparing click-through rates between two versions of a page and state the conclusion in business language.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "One-Sample, Independent and Paired t-Tests",
+              "learning_objective": "Apply the appropriate t-test for one-sample, two-independent-sample, and paired designs.",
+              "description": "This topic covers the one-sample t-test, the pooled two-sample t-test, Welch's t-test for unequal variances and why it is a safer default, and the paired t-test for before-and-after or matched data. It explains degrees of freedom and why pairing increases power. Learners identify the correct t-test in scenarios such as comparing user spend before and after a redesign.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Checking Test Assumptions",
+              "learning_objective": "Analyse whether data meet the assumptions of parametric tests using plots and formal tests.",
+              "description": "This topic covers the assumptions of independence, normality, and equal variances, checking normality with histograms, Q-Q plots, and the Shapiro-Wilk test, and checking equal variances with Levene's test. It explains why formal normality tests reject trivially with large samples, how the Central Limit Theorem relaxes normality for means, and what to do when assumptions fail, including transformations and non-parametric tests.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Chi-Square Tests for Goodness of Fit and Independence",
+              "learning_objective": "Apply chi-square tests to categorical data to test fit to a distribution or association between variables.",
+              "description": "This topic covers the chi-square goodness-of-fit test, the chi-square test of independence on contingency tables, computing expected counts, degrees of freedom, and the minimum expected count condition. It also introduces standardised residuals to locate where association occurs. Learners test whether device type and subscription plan are associated, a typical interview example.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysis of Variance and Post-Hoc Tests",
+              "learning_objective": "Apply one-way ANOVA to compare several group means and use post-hoc tests to locate differences.",
+              "description": "This topic covers why multiple t-tests inflate error rates, the logic of one-way ANOVA as comparing between-group and within-group variance, the F statistic, ANOVA assumptions, and post-hoc tests such as Tukey's HSD. It also introduces two-way ANOVA and interaction effects. Learners interpret an ANOVA table for a scenario comparing average order values across three marketing channels.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Non-Parametric Alternatives",
+              "learning_objective": "Apply non-parametric tests when parametric assumptions are not met and explain their trade-offs.",
+              "description": "This topic covers the Mann-Whitney U test, the Wilcoxon signed-rank test, the Kruskal-Wallis test, the sign test, and Fisher's exact test for small contingency tables. It explains what these rank-based tests actually compare, why they are robust to outliers, and the trade-off of reduced power when parametric assumptions hold. Learners choose non-parametric tests for skewed revenue data and small samples.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing the Right Statistical Test",
+              "learning_objective": "Evaluate a research question and dataset and justify the most appropriate statistical test.",
+              "description": "This topic covers a decision framework based on the number of groups, paired or independent design, outcome variable type, distribution shape, and sample size. It maps common scenarios to tests, including proportions, means, medians, counts, and associations. Learners practise the interview question of which test they would use and why, giving a clear justification and mentioning assumptions and alternatives.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Running Statistical Tests in Python",
+              "learning_objective": "Write Python code to run, interpret, and report z-tests, t-tests, chi-square tests, ANOVA, and non-parametric tests.",
+              "description": "This topic covers scipy.stats functions ttest_1samp, ttest_ind with equal_var set to False, ttest_rel, chi2_contingency, f_oneway, mannwhitneyu, wilcoxon, kruskal, shapiro, and levene, along with statsmodels proportions_ztest and pairwise_tukeyhsd. Learners write code that prepares data, runs the test, extracts the statistic and p-value, and prints a clear conclusion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Correlation, Covariance and Association",
+          "subject_description": "This subject covers how to measure and test relationships between variables and how to reason carefully about correlation and causation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to compute and interpret covariance, Pearson, Spearman, and Kendall correlations, and measures of association for categorical variables such as Cramér's V, odds ratios, and relative risk. They will be able to test correlations for significance, explain why correlation does not imply causation, identify confounding and spurious relationships, and use Python to build correlation matrices and detect multicollinearity, which are recurring interview themes.",
+          "subject_pathway_json": "The Correlation, Covariance and Association subject prepares fresh graduates to answer Data Scientist interview questions in this area through 6 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Covariance and Pearson Correlation; (2) Rank Correlations: Spearman and Kendall; (3) Association for Categorical Variables; (4) Testing the Significance of Correlation; (5) Correlation versus Causation and Confounding; (6) Correlation Matrices and Multicollinearity Detection in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Covariance and Pearson Correlation",
+              "learning_objective": "Explain covariance and Pearson correlation and interpret their sign, magnitude, and limitations.",
+              "description": "This topic covers the formulas and meaning of covariance and Pearson correlation, why correlation is scale-free and bounded between minus one and one, and how correlation captures only linear relationships. It explains sensitivity to outliers and why datasets with identical correlations, such as Anscombe's quartet, can look entirely different. Learners interpret correlation values in interview scenarios.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Rank Correlations: Spearman and Kendall",
+              "learning_objective": "Explain Spearman and Kendall rank correlations and when they are preferred over Pearson correlation.",
+              "description": "This topic covers Spearman's rank correlation, Kendall's tau, how they measure monotonic rather than linear relationships, their robustness to outliers, and their suitability for ordinal data. It compares the three correlation measures on example datasets. Learners explain which correlation to use for scenarios such as ranking satisfaction scores against delivery times.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Association for Categorical Variables",
+              "learning_objective": "Explain and calculate measures of association for categorical and mixed variable types.",
+              "description": "This topic covers contingency tables, Cramér's V, the phi coefficient, odds ratios, relative risk, and the point-biserial correlation between a binary and a continuous variable. It explains the difference between odds ratios and relative risk and when each is reported. Learners compute and interpret an odds ratio for churn among users with and without a feature.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Testing the Significance of Correlation",
+              "learning_objective": "Apply hypothesis tests and confidence intervals to determine whether an observed correlation is significant.",
+              "description": "This topic covers the t-test for a Pearson correlation coefficient, confidence intervals using Fisher's z-transformation, the effect of sample size on significance, and why a small correlation can be significant in large datasets yet have little predictive value. It also discusses the coefficient of determination as the square of correlation. Learners interpret correlation test results in context.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Correlation versus Causation and Confounding",
+              "learning_objective": "Evaluate claims of causation from observational data by identifying confounders, reverse causation, and spurious correlation.",
+              "description": "This topic covers confounding variables, reverse causation, coincidental and spurious correlations, mediators and colliders at an introductory level, and the role of randomised controlled trials in establishing causation. It introduces observational methods such as matching and difference-in-differences. Learners critique claims such as 'users who use feature X spend more, so feature X increases spend', a very common interview prompt.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Correlation Matrices and Multicollinearity Detection in Python",
+              "learning_objective": "Write Python code to compute correlation matrices, visualise them, and detect multicollinearity with variance inflation factors.",
+              "description": "This topic covers pandas DataFrame.corr with Pearson, Spearman, and Kendall methods, scipy.stats pearsonr and spearmanr for p-values, plotting heatmaps with Seaborn, and computing variance inflation factors with statsmodels. Learners write code that flags highly correlated feature pairs and features with high VIF, and explain how they would act on the results before modelling.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Quality, Outliers and Statistical Pitfalls",
+          "subject_description": "This subject covers how missing data, outliers, transformations, and analytical biases affect statistical conclusions, and how Data Scientists handle them responsibly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to classify missing data mechanisms, choose and justify appropriate imputation strategies, detect and treat outliers, and apply transformations and scaling. They will be able to recognise Simpson's paradox, regression to the mean, data leakage, and other analytical biases that lead to wrong conclusions, and implement data quality handling in Python. These skills prepare learners for interview case questions about messy real-world data.",
+          "subject_pathway_json": "The Data Quality, Outliers and Statistical Pitfalls subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Types of Missing Data: MCAR, MAR and MNAR; (2) Handling Missing Data; (3) Detecting and Treating Outliers; (4) Data Transformations and Scaling; (5) Simpson's Paradox and Aggregation Pitfalls; (6) Common Biases in Data Analysis; (7) Implementing Missing Value and Outlier Handling in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Types of Missing Data: MCAR, MAR and MNAR",
+              "learning_objective": "Explain the missing completely at random, missing at random, and missing not at random mechanisms and their implications.",
+              "description": "This topic covers the three missing data mechanisms with practical examples, such as sensor failures, optional survey fields, and high earners declining to report income. It explains why the mechanism determines whether deleting or imputing data introduces bias, and how exploratory analysis of missingness patterns can suggest the likely mechanism. Learners classify mechanisms in interview scenarios.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Missing Data",
+              "learning_objective": "Evaluate strategies for handling missing data and justify a suitable approach for a given scenario.",
+              "description": "This topic covers listwise and pairwise deletion, mean, median, and mode imputation and their effect of shrinking variance, forward fill for time series, regression and K-nearest neighbour imputation, multiple imputation, and adding missingness indicator features. It explains the trade-offs between simplicity, bias, and uncertainty. Learners justify how they would handle a column with thirty percent missing values in an interview.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Detecting and Treating Outliers",
+              "learning_objective": "Analyse data to detect outliers and decide whether to keep, transform, cap, or remove them.",
+              "description": "This topic covers detecting outliers with the IQR rule, z-scores, modified z-scores based on the median absolute deviation, and visual methods such as box plots and scatter plots. It explains distinguishing data errors from genuine extreme values, and treatments including winsorising, capping, transformations, and robust statistics. Learners discuss why removing outliers without domain justification can be misleading.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Transformations and Scaling",
+              "learning_objective": "Apply log, square root, Box-Cox, standardisation, and min-max transformations and explain their effects.",
+              "description": "This topic covers why transformations are used to reduce skew, stabilise variance, and linearise relationships, including log, square root, reciprocal, Box-Cox, and Yeo-Johnson transformations. It also covers standardisation and min-max scaling, which algorithms need scaling, and how transformations change coefficient interpretation. Learners choose transformations for skewed revenue data in interview scenarios.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Simpson's Paradox and Aggregation Pitfalls",
+              "learning_objective": "Analyse datasets where aggregated and segmented results disagree and explain the cause.",
+              "description": "This topic covers Simpson's paradox with classic examples such as university admissions and treatment success rates, the role of a lurking variable and unequal group sizes, and the related ecological fallacy. It explains how to detect the paradox by segmenting data and how to decide which view answers the business question. Interviewers often present such a dataset and ask candidates to explain the contradiction.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Biases in Data Analysis",
+              "learning_objective": "Evaluate analyses for selection bias, survivorship bias, regression to the mean, look-ahead bias, and confirmation bias.",
+              "description": "This topic covers biases that frequently invalidate conclusions: selection bias, survivorship bias, regression to the mean, look-ahead bias, data leakage, confirmation bias, the novelty effect, and the base rate fallacy. Each is illustrated with technology industry examples, such as analysing only retained users. Learners evaluate flawed analyses and propose more rigorous designs, as interview case questions require.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing Missing Value and Outlier Handling in Python",
+              "learning_objective": "Write Python code to profile missing values, impute them, and detect and cap outliers.",
+              "description": "This topic covers profiling missingness with pandas isna and sum, imputing with fillna and scikit-learn SimpleImputer and KNNImputer, adding missing indicators, detecting outliers with IQR and z-score rules, and capping values with clip. It emphasises fitting imputers on training data only to avoid leakage. Learners write a reusable cleaning function and explain each step.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Linear Regression Analysis",
+          "subject_description": "This subject covers linear regression from a statistical perspective, including estimation, assumptions, diagnostics, inference, and interpretation, which interviewers use to test depth of understanding.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain ordinary least squares, fit and interpret simple and multiple linear regression models, including categorical and interaction terms, and state and check the assumptions of linear regression. They will be able to diagnose problems using residual analysis, evaluate model fit with R-squared, adjusted R-squared, and error metrics, perform inference on coefficients, handle multicollinearity, and build and interpret regression models in Python.",
+          "subject_pathway_json": "The Linear Regression Analysis subject prepares fresh graduates to answer Data Scientist interview questions in this area through 8 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Simple Linear Regression and Ordinary Least Squares; (2) Multiple Linear Regression and Coefficient Interpretation; (3) Assumptions of Linear Regression; (4) Residual Analysis and Regression Diagnostics; (5) Goodness of Fit: R-squared, Adjusted R-squared and Error Metrics; (6) Inference on Regression Coefficients; (7) Multicollinearity, Feature Transformations and Polynomial Terms; (8) Building and Interpreting a Regression Model in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Simple Linear Regression and Ordinary Least Squares",
+              "learning_objective": "Explain how simple linear regression estimates a line using ordinary least squares and interpret the slope and intercept.",
+              "description": "This topic covers the simple linear regression model, the error term, the least squares criterion, the closed-form formulas for the slope and intercept, and the relationship between the slope and correlation. It explains fitted values, residuals, and why squared errors are minimised. Learners interpret the slope in plain business language, such as the expected change in sales per additional unit of advertising spend.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multiple Linear Regression and Coefficient Interpretation",
+              "learning_objective": "Apply multiple linear regression and interpret coefficients, categorical variables, and interaction terms.",
+              "description": "This topic covers the multiple regression model, interpreting coefficients as effects holding other variables constant, encoding categorical variables with dummy variables, the dummy variable trap, reference categories, and interaction terms. It also introduces the matrix form of the normal equations. Learners interpret coefficients for a model predicting salary from experience, education, and location.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Assumptions of Linear Regression",
+              "learning_objective": "Analyse the assumptions of linear regression and explain the consequences when each is violated.",
+              "description": "This topic covers linearity, independence of errors, homoscedasticity, normality of residuals, and absence of perfect multicollinearity, along with exogeneity. It explains which assumptions affect unbiasedness of coefficients and which affect standard errors and inference, and why normality matters less with large samples. Learners answer the classic interview question listing the assumptions and how to check each.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Residual Analysis and Regression Diagnostics",
+              "learning_objective": "Analyse residual plots and diagnostic statistics to detect model problems and influential observations.",
+              "description": "This topic covers residuals versus fitted plots, Q-Q plots of residuals, scale-location plots, leverage, Cook's distance, studentised residuals, the Breusch-Pagan test for heteroscedasticity, and the Durbin-Watson test for autocorrelation. It also covers remedies such as transformations and robust standard errors. Learners diagnose patterns in residual plots presented in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Goodness of Fit: R-squared, Adjusted R-squared and Error Metrics",
+              "learning_objective": "Evaluate regression model fit using R-squared, adjusted R-squared, RMSE, MAE, and information criteria.",
+              "description": "This topic covers the decomposition of total variance into explained and residual sums of squares, R-squared and its limitations, why R-squared never decreases when variables are added, adjusted R-squared, RMSE, MAE, and AIC and BIC for model comparison. Learners explain whether a low R-squared means a model is useless and how to compare competing models fairly.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Inference on Regression Coefficients",
+              "learning_objective": "Analyse regression output to test coefficient significance and construct confidence intervals for coefficients.",
+              "description": "This topic covers standard errors of coefficients, t-tests for individual coefficients, confidence intervals, the overall F-test, and reading a full regression summary table. It explains the difference between confidence intervals for the mean response and prediction intervals for new observations. Learners interpret an example regression summary, identifying significant predictors and explaining what each number means.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multicollinearity, Feature Transformations and Polynomial Terms",
+              "learning_objective": "Analyse the effects of multicollinearity and non-linear relationships and choose suitable remedies.",
+              "description": "This topic covers how multicollinearity inflates coefficient variance and makes signs unstable, detection with correlation matrices and variance inflation factors, and remedies such as removing or combining variables and regularisation. It also covers log transformations of predictors and outcomes with their interpretation, polynomial terms, and splines at an introductory level. Learners interpret log-log coefficients as elasticities.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building and Interpreting a Regression Model in Python",
+              "learning_objective": "Write Python code to fit, diagnose, and interpret a linear regression model.",
+              "description": "This topic covers fitting models with statsmodels ols using formulas including categorical and interaction terms, reading the summary output, plotting residual diagnostics, computing variance inflation factors, and generating predictions with confidence and prediction intervals. It also contrasts the statsmodels approach with scikit-learn LinearRegression. Learners write an end-to-end regression analysis on a small dataset.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Logistic Regression and Generalized Linear Models",
+          "subject_description": "This subject covers logistic regression and the broader family of generalized linear models used to model binary and count outcomes.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why linear regression is unsuitable for binary outcomes, describe the logistic function, odds, and log-odds, and explain how logistic regression is estimated with maximum likelihood. They will be able to interpret coefficients as odds ratios, choose decision thresholds, address class imbalance, describe Poisson regression and link functions, and fit and interpret logistic regression models in Python as expected in interviews.",
+          "subject_pathway_json": "The Logistic Regression and Generalized Linear Models subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Why Linear Regression Fails for Binary Outcomes; (2) Logistic Function, Odds and Log-Odds; (3) Estimating Logistic Regression with Maximum Likelihood; (4) Interpreting Logistic Regression Coefficients and Odds Ratios; (5) Decision Thresholds and Class Imbalance; (6) Generalized Linear Models: Poisson Regression and Link Functions; (7) Fitting Logistic Regression in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Linear Regression Fails for Binary Outcomes",
+              "learning_objective": "Explain the problems of using linear regression for binary outcomes and the motivation for logistic regression.",
+              "description": "This topic covers the linear probability model, its predictions outside the zero to one range, heteroscedastic errors, and non-normal residuals for binary outcomes. It motivates modelling the probability through a link function instead. Learners explain these problems clearly, as interviewers commonly ask why logistic regression is used instead of linear regression for classification.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Logistic Function, Odds and Log-Odds",
+              "learning_objective": "Explain the logistic function and the relationship between probability, odds, and log-odds.",
+              "description": "This topic covers the sigmoid function and its properties, converting between probability, odds, and log-odds, and the logit link that makes log-odds linear in the predictors. It explains why logistic regression is a linear model for the log-odds and produces a linear decision boundary. Learners convert probabilities to odds and back in quick interview calculations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Estimating Logistic Regression with Maximum Likelihood",
+              "learning_objective": "Explain how logistic regression coefficients are estimated using maximum likelihood and log loss.",
+              "description": "This topic covers the Bernoulli likelihood for logistic regression, the log-likelihood and its equivalence to binary cross-entropy loss, the absence of a closed-form solution, and iterative optimisation using gradient descent or Newton-Raphson. It also explains perfect separation and why it causes coefficients to diverge. Learners explain why mean squared error is not used as the loss for logistic regression.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interpreting Logistic Regression Coefficients and Odds Ratios",
+              "learning_objective": "Apply coefficient interpretation to logistic regression output using log-odds and odds ratios.",
+              "description": "This topic covers interpreting coefficients as changes in log-odds, exponentiating coefficients to obtain odds ratios, interpreting categorical predictors relative to a reference level, significance tests and confidence intervals for coefficients, and the difference between odds ratios and changes in probability. Learners interpret an example output for a churn model in plain language.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Decision Thresholds and Class Imbalance",
+              "learning_objective": "Evaluate the choice of classification threshold and strategies for handling imbalanced classes.",
+              "description": "This topic covers converting predicted probabilities to classes, why 0.5 is not always the right threshold, choosing thresholds based on business costs and precision-recall trade-offs, and handling class imbalance with class weights, resampling, and appropriate metrics. It explains why accuracy misleads on imbalanced data such as fraud. Learners justify threshold choices for interview scenarios.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Generalized Linear Models: Poisson Regression and Link Functions",
+              "learning_objective": "Explain the structure of generalized linear models and when to use Poisson and other GLMs.",
+              "description": "This topic covers the three components of a generalized linear model: the random component, linear predictor, and link function. It covers Poisson regression for count data, interpreting coefficients as rate ratios, overdispersion and negative binomial regression, and exposure offsets. Learners explain how linear and logistic regression fit within the GLM framework and choose a model for counts such as support tickets per day.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Fitting Logistic Regression in Python",
+              "learning_objective": "Write Python code to fit, interpret, and evaluate logistic regression models with statsmodels and scikit-learn.",
+              "description": "This topic covers fitting logistic regression with statsmodels logit for inference and scikit-learn LogisticRegression for prediction, noting that scikit-learn applies L2 regularisation by default. It includes extracting odds ratios, predicting probabilities with predict_proba, applying custom thresholds, and setting class_weight for imbalance. Learners write code for an end-to-end churn classification example.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Statistical Learning Foundations",
+          "subject_description": "This subject connects statistics to machine learning by covering prediction, generalisation, the bias-variance trade-off, validation, regularisation, and data leakage.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the statistical view of supervised and unsupervised learning, analyse the bias-variance trade-off, recognise overfitting and underfitting, and design train, validation, and test splits. They will be able to apply cross-validation methods suited to the data, explain ridge, lasso, and elastic net regularisation, identify data leakage, and implement cross-validation and regularised models in Python, which are core topics in Data Scientist interviews.",
+          "subject_pathway_json": "The Statistical Learning Foundations subject prepares fresh graduates to answer Data Scientist interview questions in this area through 8 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Supervised and Unsupervised Learning from a Statistical View; (2) Bias-Variance Trade-off; (3) Overfitting and Underfitting; (4) Train, Validation and Test Splits; (5) Cross-Validation Techniques; (6) Regularisation: Ridge, Lasso and Elastic Net; (7) Data Leakage and Its Statistical Consequences; (8) Implementing Cross-Validation and Regularisation in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Supervised and Unsupervised Learning from a Statistical View",
+              "learning_objective": "Explain supervised and unsupervised learning, prediction versus inference, and parametric versus non-parametric models.",
+              "description": "This topic covers the statistical learning framework of estimating a function relating inputs to outputs, the difference between prediction and inference goals, regression versus classification, supervised versus unsupervised learning, and parametric versus non-parametric approaches. It also introduces reducible and irreducible error. Learners explain when interpretability matters more than predictive accuracy.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bias-Variance Trade-off",
+              "learning_objective": "Analyse how model complexity affects bias, variance, and expected prediction error.",
+              "description": "This topic covers the decomposition of expected prediction error into squared bias, variance, and irreducible error, how model flexibility affects each component, and the U-shaped test error curve. It explains examples such as k-nearest neighbours with different k and polynomial degree. Learners explain the trade-off clearly with an example, a near-certain interview question for Data Scientist roles.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Overfitting and Underfitting",
+              "learning_objective": "Analyse learning curves and error patterns to diagnose overfitting and underfitting and propose remedies.",
+              "description": "This topic covers the symptoms of overfitting and underfitting, comparing training and validation error, learning curves, and validation curves. It covers remedies including more data, simpler models, regularisation, feature selection, early stopping, and ensembling for overfitting, and richer features or more flexible models for underfitting. Learners diagnose scenarios described by interviewers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Train, Validation and Test Splits",
+              "learning_objective": "Apply appropriate data splitting strategies to tune and evaluate models without optimistic bias.",
+              "description": "This topic covers the separate roles of training, validation, and test sets, typical split ratios, stratified splits for imbalanced classes, time-based splits for temporal data, and group-based splits when observations are related. It explains why repeatedly evaluating on the test set leads to overly optimistic estimates. Learners design splitting strategies for interview scenarios such as user-level data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cross-Validation Techniques",
+              "learning_objective": "Apply k-fold, stratified, leave-one-out, group, and time series cross-validation and choose among them.",
+              "description": "This topic covers k-fold cross-validation, choosing k, stratified k-fold, leave-one-out cross-validation and its variance, group k-fold, time series rolling-origin validation, and nested cross-validation for hyperparameter tuning. It explains how cross-validation estimates generalisation error and its standard deviation. Learners justify the right method for different dataset structures.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Regularisation: Ridge, Lasso and Elastic Net",
+              "learning_objective": "Analyse how L1 and L2 regularisation control model complexity and affect coefficient estimates.",
+              "description": "This topic covers adding penalty terms to the loss function, ridge regression with L2 shrinkage, lasso with L1 shrinkage and variable selection, elastic net, the role of the regularisation strength, and the need to standardise features. It explains geometrically why lasso produces zero coefficients and the Bayesian interpretation of penalties as priors. Learners compare ridge and lasso in interview answers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Leakage and Its Statistical Consequences",
+              "learning_objective": "Evaluate modelling workflows for data leakage and explain how leakage inflates performance estimates.",
+              "description": "This topic covers target leakage, train-test contamination, preprocessing on the full dataset before splitting, using future information in time series, and duplicate or related records across splits. It explains how leakage creates unrealistically high validation scores that collapse in production, and how pipelines prevent it. Learners identify leakage in described workflows, a frequent interview case question.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing Cross-Validation and Regularisation in Python",
+              "learning_objective": "Write scikit-learn code to perform cross-validation, tune regularisation strength, and avoid leakage with pipelines.",
+              "description": "This topic covers train_test_split with stratification, KFold, StratifiedKFold, TimeSeriesSplit, cross_val_score, Pipeline with StandardScaler, Ridge, Lasso, and ElasticNet, and GridSearchCV for tuning alpha. Learners write code comparing models by cross-validated error, inspect coefficients shrinking to zero under lasso, and contrast leaky and correct preprocessing code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Model Evaluation Metrics",
+          "subject_description": "This subject covers the statistical metrics used to evaluate classification and regression models and how to choose metrics that match business goals.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to construct and interpret confusion matrices, compute accuracy, precision, recall, specificity, and F-scores, and analyse precision-recall trade-offs. They will be able to interpret ROC curves, AUC, precision-recall curves, log loss, and calibration, evaluate regression metrics such as MAE, RMSE, and MAPE, select metrics aligned with business costs, and compute these metrics in Python as required in Data Scientist interviews.",
+          "subject_pathway_json": "The Model Evaluation Metrics subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Confusion Matrix and Classification Metrics; (2) Precision-Recall Trade-off and F-Scores; (3) ROC Curve and AUC; (4) Regression Metrics: MAE, MSE, RMSE and MAPE; (5) Probability Calibration and Log Loss; (6) Choosing Metrics for Business Problems; (7) Computing Evaluation Metrics in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Confusion Matrix and Classification Metrics",
+              "learning_objective": "Apply the confusion matrix to compute accuracy, precision, recall, specificity, and false positive rate.",
+              "description": "This topic covers true positives, false positives, true negatives, and false negatives, and the metrics derived from them: accuracy, precision, recall or sensitivity, specificity, false positive rate, and negative predictive value. It explains the accuracy paradox for imbalanced data and multi-class confusion matrices. Learners compute metrics by hand from a confusion matrix given in an interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Precision-Recall Trade-off and F-Scores",
+              "learning_objective": "Analyse the trade-off between precision and recall and select an appropriate F-score.",
+              "description": "This topic covers how changing the threshold moves precision and recall in opposite directions, precision-recall curves, average precision, the F1 score as the harmonic mean, and F-beta scores that weight recall or precision more. It also covers macro, micro, and weighted averaging for multi-class problems. Learners decide whether precision or recall matters more for spam filtering, fraud detection, and disease screening.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "ROC Curve and AUC",
+              "learning_objective": "Explain how ROC curves are constructed and interpret the area under the curve.",
+              "description": "This topic covers plotting the true positive rate against the false positive rate across thresholds, the diagonal line representing random guessing, interpreting AUC as the probability that a random positive is ranked above a random negative, and why AUC is threshold-independent. It explains when precision-recall curves are more informative than ROC curves for heavily imbalanced data. Learners explain AUC simply.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Regression Metrics: MAE, MSE, RMSE and MAPE",
+              "learning_objective": "Evaluate regression models using MAE, MSE, RMSE, MAPE, and R-squared and choose suitable metrics.",
+              "description": "This topic covers mean absolute error, mean squared error, root mean squared error, mean absolute percentage error, symmetric MAPE, median absolute error, and R-squared. It explains sensitivity to outliers, scale dependence, the problem of MAPE with values near zero, and how the choice of loss relates to predicting the mean or median. Learners choose metrics for forecasting demand or estimating delivery time.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Probability Calibration and Log Loss",
+              "learning_objective": "Explain probability calibration, log loss, and the Brier score for evaluating predicted probabilities.",
+              "description": "This topic covers why well-ranked predictions may still have poorly calibrated probabilities, reliability diagrams, the Brier score, log loss and its heavy penalty on confident wrong predictions, and calibration methods such as Platt scaling and isotonic regression. Learners explain when calibrated probabilities matter, such as in pricing, risk scoring, and expected value calculations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing Metrics for Business Problems",
+              "learning_objective": "Evaluate business scenarios and select evaluation metrics that reflect the real costs of errors.",
+              "description": "This topic covers translating business objectives into evaluation metrics, using cost matrices and expected value to weigh false positives and false negatives, distinguishing offline model metrics from online business metrics, and recognising when a single metric is insufficient. Learners justify metric choices for scenarios such as loan default prediction, product recommendations, and customer churn.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Computing Evaluation Metrics in Python",
+              "learning_objective": "Write Python code to compute classification and regression metrics and plot ROC and precision-recall curves.",
+              "description": "This topic covers scikit-learn functions including confusion_matrix, classification_report, precision_score, recall_score, f1_score, roc_auc_score, roc_curve, precision_recall_curve, log_loss, brier_score_loss, mean_absolute_error, mean_squared_error, and r2_score. Learners write code that evaluates a model at several thresholds, plots curves, and also implement precision and recall from scratch as interviewers sometimes request.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Resampling and Simulation Methods",
+          "subject_description": "This subject covers computational approaches to inference, including the bootstrap, permutation tests, the jackknife, and Monte Carlo simulation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the principles of bootstrap resampling, construct bootstrap confidence intervals, perform permutation tests, and describe the jackknife and Monte Carlo methods. They will be able to judge when resampling methods are preferable to formula-based inference, recognise their limitations, and implement bootstrap and permutation tests in Python, which interviewers use to test practical statistical thinking.",
+          "subject_pathway_json": "The Resampling and Simulation Methods subject prepares fresh graduates to answer Data Scientist interview questions in this area through 6 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Bootstrap Principles; (2) Bootstrap Confidence Intervals; (3) Permutation Tests; (4) Monte Carlo Simulation Concepts; (5) Jackknife Resampling; (6) Implementing Bootstrap and Permutation Tests in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Bootstrap Principles",
+              "learning_objective": "Explain how bootstrap resampling estimates the sampling distribution of a statistic.",
+              "description": "This topic covers the plug-in principle, resampling with replacement from the observed sample, building a bootstrap distribution, estimating standard errors and bias, and the assumption that the sample represents the population. It explains why the bootstrap is useful for statistics without simple formulas, such as the median or a ratio of means, and its limitations with small samples and extreme quantiles.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bootstrap Confidence Intervals",
+              "learning_objective": "Apply percentile, basic, and bias-corrected methods to construct bootstrap confidence intervals.",
+              "description": "This topic covers the percentile method, the basic bootstrap interval, the bias-corrected and accelerated interval, choosing the number of bootstrap resamples, and interpreting bootstrap intervals for medians, differences, and model metrics. It also covers resampling at the correct unit, such as users rather than sessions. Learners construct an interval for the difference in median spend between two groups.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Permutation Tests",
+              "learning_objective": "Apply permutation tests to compare groups without relying on distributional assumptions.",
+              "description": "This topic covers the logic of exchangeability under the null hypothesis, shuffling group labels to build a null distribution, computing exact or Monte Carlo p-values, and choosing any test statistic such as a difference in means or medians. It compares permutation tests with t-tests and explains their assumptions. Learners describe how to run a permutation test for an A/B experiment.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Monte Carlo Simulation Concepts",
+              "learning_objective": "Explain how Monte Carlo simulation estimates quantities and how simulation error depends on the number of runs.",
+              "description": "This topic covers using repeated random sampling to estimate probabilities, expectations, and integrals, the role of the Law of Large Numbers, simulation standard error decreasing with the square root of iterations, and applications such as estimating pi, risk analysis, power analysis, and queue modelling. Learners explain when simulation is preferable to analytical solutions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Jackknife Resampling",
+              "learning_objective": "Explain the jackknife method and compare it with the bootstrap.",
+              "description": "This topic covers leave-one-out resampling, jackknife estimates of bias and standard error, its relationship to leave-one-out cross-validation, and its weaknesses for non-smooth statistics such as the median. It compares the computational cost and accuracy of the jackknife and the bootstrap. Learners explain at an interview level when each method is used.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing Bootstrap and Permutation Tests in Python",
+              "learning_objective": "Write Python code to implement bootstrap confidence intervals and permutation tests from scratch and with SciPy.",
+              "description": "This topic covers implementing bootstrap resampling with NumPy random choice and vectorised operations, computing percentile intervals, implementing a permutation test by shuffling labels, and using scipy.stats.bootstrap and scipy.stats.permutation_test. Learners compare simulated results with t-test results on the same data and discuss runtime and reproducibility with seeds.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Experimental Design and A/B Testing",
+          "subject_description": "This subject covers how Data Scientists design, run, analyse, and interpret controlled experiments, one of the most important applied statistics areas in technology company interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply principles of randomisation, control, and replication, define hypotheses, primary and guardrail metrics, and the unit of randomisation, and calculate the sample size and duration needed for adequate power. They will be able to analyse A/B test results, identify pitfalls such as peeking, sample ratio mismatch, novelty effects, and interference, describe advanced methods such as sequential testing and CUPED, and analyse an experiment end to end in Python.",
+          "subject_pathway_json": "The Experimental Design and A/B Testing subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Principles of Experimental Design; (2) Defining Hypotheses and Metrics for A/B Tests; (3) Sample Size and Power Calculation for Experiments; (4) Analysing A/B Test Results; (5) Common A/B Testing Pitfalls; (6) Beyond Simple A/B Tests; (7) Analysing an A/B Test End to End in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Principles of Experimental Design",
+              "learning_objective": "Explain randomisation, control groups, replication, and blocking and why they enable causal conclusions.",
+              "description": "This topic covers the purpose of controlled experiments, random assignment to balance confounders, control and treatment groups, replication, blocking and stratified randomisation, and between-subject versus within-subject designs. It also introduces factorial designs. Learners explain why randomised experiments allow causal claims that observational analyses cannot, a foundational interview topic.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defining Hypotheses and Metrics for A/B Tests",
+              "learning_objective": "Apply a structured approach to define hypotheses, success metrics, guardrail metrics, and the randomisation unit.",
+              "description": "This topic covers translating a product change into a testable hypothesis, choosing a primary metric or overall evaluation criterion, guardrail metrics such as latency and unsubscribes, metric sensitivity, ratio metrics, and choosing the randomisation unit such as user, session, or page view. Learners design an experiment for a new recommendation widget in interview format.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sample Size and Power Calculation for Experiments",
+              "learning_objective": "Calculate the required sample size and experiment duration from baseline rate, minimum detectable effect, significance level, and power.",
+              "description": "This topic covers the inputs to power analysis, the sample size formula for comparing two proportions and two means, the relationship between minimum detectable effect and sample size, translating sample size into experiment duration from traffic, and accounting for weekly seasonality. Learners compute an approximate sample size in an interview using the rule of thumb of sixteen times variance divided by effect squared.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing A/B Test Results",
+              "learning_objective": "Analyse experiment data to estimate treatment effects, test significance, and make a launch recommendation.",
+              "description": "This topic covers computing absolute and relative lift, two-proportion z-tests and Welch's t-tests, confidence intervals for the difference and for relative lift, the delta method for ratio metrics, segment analysis and its multiple testing risk, and translating results into a launch decision. Learners interpret a results table and recommend whether to ship, iterate, or stop.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common A/B Testing Pitfalls",
+              "learning_objective": "Evaluate experiments for pitfalls that invalidate results and recommend corrective actions.",
+              "description": "This topic covers peeking and early stopping, sample ratio mismatch, novelty and primacy effects, network effects and interference between users, Simpson's paradox across segments, testing many metrics without correction, seasonality, and inconsistent assignment. It explains how each pitfall biases results and how to detect it. Learners diagnose flawed experiments described in interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Beyond Simple A/B Tests",
+              "learning_objective": "Explain advanced experimentation methods and when they are used instead of a standard A/B test.",
+              "description": "This topic covers A/B/n and multivariate tests, sequential testing with alpha spending, multi-armed bandits and the exploration-exploitation trade-off, variance reduction with CUPED, switchback and cluster-randomised designs for marketplaces, and quasi-experimental methods such as difference-in-differences and regression discontinuity when randomisation is not possible. Learners describe which method suits a given constraint.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing an A/B Test End to End in Python",
+              "learning_objective": "Write Python code to plan, check, analyse, and report an A/B test.",
+              "description": "This topic covers computing sample size with statsmodels power classes, checking sample ratio mismatch with a chi-square test, computing conversion rates by group in pandas, running proportions_ztest and Welch's t-test, computing confidence intervals for lift, and visualising results. Learners write a complete analysis script and summarise findings in a short recommendation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Bayesian Statistics",
+          "subject_description": "This subject introduces Bayesian reasoning, contrasting it with frequentist inference and applying it to estimation, A/B testing, and classification.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to compare frequentist and Bayesian interpretations of probability, explain priors, likelihoods, and posteriors, apply conjugate Beta-Binomial updating, and distinguish credible intervals from confidence intervals. They will be able to describe Bayesian A/B testing and its decision quantities, explain the Naive Bayes classifier as an application of Bayes' theorem, and implement Bayesian updating in Python, as asked in data science interviews.",
+          "subject_pathway_json": "The Bayesian Statistics subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Frequentist versus Bayesian Interpretation of Probability; (2) Priors, Likelihoods and Posteriors; (3) Conjugate Priors: Beta-Binomial Model; (4) Credible Intervals versus Confidence Intervals; (5) Bayesian A/B Testing; (6) Naive Bayes Classifier as Applied Bayes' Theorem; (7) Bayesian Updating in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Frequentist versus Bayesian Interpretation of Probability",
+              "learning_objective": "Explain the differences between frequentist and Bayesian approaches to probability and inference.",
+              "description": "This topic covers probability as long-run frequency versus degree of belief, fixed versus random parameters, how each approach expresses uncertainty, and the practical strengths and criticisms of each, including the subjectivity of priors and the misinterpretation of p-values. Learners give a balanced interview answer to the question of when they would use a Bayesian approach.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Priors, Likelihoods and Posteriors",
+              "learning_objective": "Explain how prior beliefs and observed data combine through Bayes' theorem to form a posterior distribution.",
+              "description": "This topic covers the components of Bayesian inference, informative, weakly informative, and non-informative priors, the posterior as proportional to likelihood times prior, the influence of the prior diminishing as data grows, posterior summaries such as the mean, median, and mode, and the posterior predictive distribution. It also introduces Markov chain Monte Carlo at a conceptual level.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Conjugate Priors: Beta-Binomial Model",
+              "learning_objective": "Apply the Beta-Binomial conjugate model to update beliefs about a conversion rate.",
+              "description": "This topic covers conjugacy, the Beta distribution as a prior for a probability, updating Beta parameters with observed successes and failures, interpreting prior parameters as pseudo-counts, and the Gamma-Poisson and Normal-Normal conjugate pairs. Learners compute a posterior by hand for a click-through rate, a common interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Credible Intervals versus Confidence Intervals",
+              "learning_objective": "Analyse the difference in meaning and computation between Bayesian credible intervals and frequentist confidence intervals.",
+              "description": "This topic covers equal-tailed and highest posterior density credible intervals, the direct probability statement a credible interval allows, how this differs from the coverage interpretation of a confidence interval, and why the two can numerically coincide under flat priors. Learners explain the distinction precisely when interviewers probe confidence interval understanding.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bayesian A/B Testing",
+              "learning_objective": "Apply Bayesian methods to estimate the probability that a variant is better and its expected loss.",
+              "description": "This topic covers modelling each variant's conversion rate with a Beta posterior, computing the probability that treatment beats control, expected uplift and credible intervals for lift, expected loss as a decision criterion, and the claimed advantages and caveats of Bayesian testing regarding peeking. Learners compare Bayesian and frequentist reporting of the same experiment.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Naive Bayes Classifier as Applied Bayes' Theorem",
+              "learning_objective": "Apply Bayes' theorem through the Naive Bayes classifier and explain its independence assumption.",
+              "description": "This topic covers deriving the Naive Bayes classifier from Bayes' theorem, the conditional independence assumption, Gaussian, multinomial, and Bernoulli variants, Laplace smoothing for zero counts, and why it works well for text classification despite its naive assumption. Learners compute a spam probability by hand for a small example, a typical interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bayesian Updating in Python",
+              "learning_objective": "Write Python code to perform Beta-Binomial updating and Bayesian A/B test analysis.",
+              "description": "This topic covers using scipy.stats.beta to represent priors and posteriors, updating parameters with data, plotting prior and posterior densities, computing credible intervals with ppf, and estimating the probability that one variant beats another through Monte Carlo sampling from posteriors. Learners write a function that returns posterior summaries and expected loss for two variants.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Time Series Statistics Fundamentals",
+          "subject_description": "This subject covers the statistical properties of time-ordered data and the foundational methods used to analyse and forecast it.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to decompose time series into trend, seasonality, and residual components, explain and test for stationarity, and interpret autocorrelation and partial autocorrelation functions. They will be able to apply moving averages and exponential smoothing, describe ARIMA and seasonal ARIMA models, validate forecasts without leakage, and perform basic time series analysis in Python, which commonly arises in Data Scientist interviews involving metrics and forecasting.",
+          "subject_pathway_json": "The Time Series Statistics Fundamentals subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Components of a Time Series; (2) Stationarity and Unit Root Testing; (3) Autocorrelation and Partial Autocorrelation; (4) Smoothing and Moving Averages; (5) ARIMA Models; (6) Time Series Validation and Forecast Evaluation; (7) Time Series Analysis in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Components of a Time Series",
+              "learning_objective": "Explain trend, seasonality, cyclical patterns, and noise and decompose a series into its components.",
+              "description": "This topic covers time series characteristics such as trend, seasonality, cycles, and irregular noise, additive versus multiplicative decomposition, classical and STL decomposition, and how components appear in metrics like daily active users and sales. It also covers calendar effects such as holidays and day-of-week patterns. Learners describe a plotted series in interview terms.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stationarity and Unit Root Testing",
+              "learning_objective": "Analyse whether a series is stationary and apply transformations to achieve stationarity.",
+              "description": "This topic covers strict and weak stationarity, why many models require it, visual checks, the Augmented Dickey-Fuller and KPSS tests and their opposite null hypotheses, differencing, seasonal differencing, and log transformations to stabilise variance. It also explains spurious regression between non-stationary series. Learners interpret test outputs and decide on transformations.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Autocorrelation and Partial Autocorrelation",
+              "learning_objective": "Analyse ACF and PACF plots to identify dependence structure and candidate model orders.",
+              "description": "This topic covers autocovariance, autocorrelation at different lags, the partial autocorrelation function, confidence bands on correlograms, white noise, and the Ljung-Box test. It explains the characteristic ACF and PACF patterns of autoregressive and moving average processes and why autocorrelation violates the independence assumption of standard tests. Learners read correlograms presented in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Smoothing and Moving Averages",
+              "learning_objective": "Apply moving averages and exponential smoothing methods to smooth and forecast series.",
+              "description": "This topic covers simple and centred moving averages, weighted moving averages, simple exponential smoothing and its smoothing parameter, Holt's linear trend method, and Holt-Winters seasonal methods. It explains the lag introduced by smoothing and how to choose window lengths. Learners apply smoothing to identify a trend in a noisy weekly metric.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "ARIMA Models",
+              "learning_objective": "Explain the components of ARIMA and seasonal ARIMA models and how model orders are chosen.",
+              "description": "This topic covers autoregressive, integrated, and moving average components, the meaning of p, d, and q, seasonal ARIMA notation, model identification using ACF and PACF, selection with AIC, and residual diagnostics. It also briefly introduces alternatives such as Prophet and machine learning approaches with lag features. Learners explain ARIMA in plain language for interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Time Series Validation and Forecast Evaluation",
+              "learning_objective": "Evaluate forecasting models using time-aware validation and appropriate error metrics.",
+              "description": "This topic covers why random train-test splits leak future information, holdout periods, rolling-origin and expanding-window validation, naive and seasonal naive baselines, forecast error metrics such as MAE, RMSE, MAPE, and MASE, and prediction intervals. Learners evaluate whether a forecasting approach described in an interview has been validated correctly.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Time Series Analysis in Python",
+              "learning_objective": "Write Python code to resample, decompose, test, and model time series data.",
+              "description": "This topic covers pandas datetime indexing, resample, rolling and shift operations, creating lag features, statsmodels seasonal_decompose and STL, adfuller and kpss tests, plot_acf and plot_pacf, ExponentialSmoothing, and ARIMA fitting and forecasting. Learners write code that analyses a daily metric, produces a forecast, and evaluates it on a holdout period.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Multivariate Statistics and Dimensionality Reduction",
+          "subject_description": "This subject covers statistical methods for data with many variables, including covariance structure, dimensionality reduction, distance measures, clustering statistics, and statistical feature selection.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain covariance matrices and their role in multivariate analysis, describe the curse of dimensionality, and analyse principal component analysis, including eigenvectors, explained variance, and scaling. They will be able to compare distance measures, explain clustering evaluation statistics, apply statistical feature selection techniques, and implement PCA in Python, preparing them for interview questions on high-dimensional data.",
+          "subject_pathway_json": "The Multivariate Statistics and Dimensionality Reduction subject prepares fresh graduates to answer Data Scientist interview questions in this area through 6 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Vectors, Matrices and Covariance Matrices for Statistics; (2) Curse of Dimensionality; (3) Principal Component Analysis; (4) Distance Measures and Clustering Statistics; (5) Feature Selection Using Statistical Methods; (6) Implementing PCA in Python. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Vectors, Matrices and Covariance Matrices for Statistics",
+              "learning_objective": "Explain the linear algebra concepts that underpin multivariate statistics, including covariance matrices and eigen decomposition.",
+              "description": "This topic covers vectors, matrices, dot products, matrix multiplication, transpose, inverse, rank, the covariance and correlation matrices, positive semi-definiteness, and eigenvalues and eigenvectors at an intuitive level. It explains how these concepts appear in regression normal equations and principal component analysis. Learners explain what the diagonal and off-diagonal elements of a covariance matrix represent.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Curse of Dimensionality",
+              "learning_objective": "Explain how high dimensionality affects distances, data sparsity, and model performance.",
+              "description": "This topic covers how data become sparse as dimensions grow, how distances concentrate so that nearest and farthest neighbours become similar, the increasing data required for reliable estimation, and the effects on k-nearest neighbours, clustering, and overfitting. Learners explain why dimensionality reduction and feature selection are used, a common interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Principal Component Analysis",
+              "learning_objective": "Analyse how PCA finds directions of maximum variance and interpret components and explained variance.",
+              "description": "This topic covers the goal of PCA, standardising features before PCA, principal components as eigenvectors of the covariance matrix, eigenvalues as explained variance, scree plots and cumulative explained variance for choosing components, loadings interpretation, and limitations such as linearity and reduced interpretability. It briefly contrasts PCA with factor analysis and t-SNE. Learners explain PCA intuitively and technically.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Distance Measures and Clustering Statistics",
+              "learning_objective": "Explain common distance measures and the statistics used to evaluate clustering results.",
+              "description": "This topic covers Euclidean, Manhattan, cosine, and Mahalanobis distances and when each suits the data, the importance of scaling, k-means objectives as within-cluster variance, hierarchical clustering linkages, and evaluation statistics including the elbow method, silhouette score, and Davies-Bouldin index. Learners explain how they would choose the number of customer segments.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Feature Selection Using Statistical Methods",
+              "learning_objective": "Apply statistical filter methods and model-based approaches to select informative features.",
+              "description": "This topic covers variance thresholds, correlation filtering, chi-square tests for categorical features, ANOVA F-tests, mutual information, recursive feature elimination, and lasso-based selection. It explains the risk of selection bias when feature selection is performed outside cross-validation. Learners justify a feature selection strategy for a dataset with hundreds of features.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing PCA in Python",
+              "learning_objective": "Write Python code to standardise data, apply PCA, and interpret explained variance and loadings.",
+              "description": "This topic covers scaling with StandardScaler, fitting scikit-learn PCA, reading explained_variance_ratio_ and components_, plotting scree and cumulative variance charts, projecting data onto principal components, and placing PCA in a Pipeline. It also covers implementing PCA from scratch with NumPy eigen decomposition to show the underlying computation. Learners write and explain both implementations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Statistics Interview Problem Solving and Communication",
+          "subject_description": "This subject prepares learners to apply all statistics knowledge under interview conditions, including case questions, live coding, estimation, communication, and responsible practice.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the structure of Data Scientist statistics interviews, explain technical concepts clearly to non-technical audiences, and structure answers to product and metric case studies. They will be able to solve estimation questions, write statistics code from scratch during live coding rounds, present academic projects convincingly, and discuss ethical and responsible use of statistics, enabling them to perform confidently across all interview stages.",
+          "subject_pathway_json": "The Statistics Interview Problem Solving and Communication subject prepares fresh graduates to answer Data Scientist interview questions in this area through 7 topics sequenced from foundational concepts to applied practice. The topics, in the order they must be learned, are: (1) Structure of Data Science Statistics Interviews; (2) Explaining Statistical Concepts to Non-Technical Stakeholders; (3) Solving Statistics Case Studies and Product Questions; (4) Estimation and Back-of-the-Envelope Questions; (5) Whiteboard and Live Coding Statistics Problems; (6) Discussing Statistical Projects and Portfolio Work; (7) Professional Ethics and Responsible Statistics. Learners should complete each topic before moving to the next, because later topics build directly on the concepts, terminology, and skills introduced earlier.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Structure of Data Science Statistics Interviews",
+              "learning_objective": "Describe the stages and question formats of Data Scientist interviews and how statistics is assessed in each.",
+              "description": "This topic covers typical interview stages for fresh graduates, including online assessments, technical screens, statistics and probability rounds, SQL and Python coding rounds, take-home assignments, case interviews, and behavioural rounds. It explains what interviewers look for in each round and how to prepare a revision plan from this pathway. Learners map topics to rounds.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Statistical Concepts to Non-Technical Stakeholders",
+              "learning_objective": "Create clear, accurate, jargon-free explanations of statistical concepts and results for business audiences.",
+              "description": "This topic covers techniques for simplifying p-values, confidence intervals, statistical significance, regression coefficients, and uncertainty without losing accuracy, using analogies, visuals, and the structure of conclusion first and then evidence. Learners create short explanations, such as explaining a p-value to a product manager, a very common interview request.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Solving Statistics Case Studies and Product Questions",
+              "learning_objective": "Analyse open-ended product and metric case questions using a structured statistical approach.",
+              "description": "This topic covers frameworks for investigating a sudden metric drop, defining success metrics for a new feature, evaluating a launch without an experiment, and sizing the impact of a change. It covers clarifying questions, segmenting by platform, region, and time, checking data pipeline issues, forming hypotheses, and proposing analyses. Learners practise structured answers to realistic prompts.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Estimation and Back-of-the-Envelope Questions",
+              "learning_objective": "Apply structured reasoning to produce quick quantitative estimates with stated assumptions.",
+              "description": "This topic covers decomposing estimation questions into factors, making and stating reasonable assumptions, using ranges and sanity checks, and quickly computing expected values, rates, and sample sizes mentally. Examples include estimating daily rides in a city or required experiment duration. Learners practise communicating reasoning transparently, which interviewers value more than exact answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Whiteboard and Live Coding Statistics Problems",
+              "learning_objective": "Write Python code from scratch to solve common statistics coding questions under interview conditions.",
+              "description": "This topic covers implementing mean, median, variance, standard deviation, and correlation without libraries, computing a moving average, sampling from a weighted distribution, reservoir sampling from a stream, simulating a random walk, implementing a two-sample t-statistic, and coding a simple linear regression with least squares. Learners practise thinking aloud, handling edge cases such as empty inputs, and testing their code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Statistical Projects and Portfolio Work",
+              "learning_objective": "Create compelling, honest narratives of academic and personal projects that demonstrate statistical rigour.",
+              "description": "This topic covers structuring project stories using situation, task, action, and result, explaining data sources, assumptions, methods, validation, and limitations, quantifying impact, and preparing for follow-up questions about why a method was chosen. It also covers presenting take-home assignment results. Learners create concise project explanations that highlight sound statistical decisions.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Ethics and Responsible Statistics",
+              "learning_objective": "Evaluate statistical work for ethical, privacy, and fairness concerns and describe responsible practices.",
+              "description": "This topic covers honest reporting and avoiding p-hacking and cherry-picking, reproducibility, communicating uncertainty, privacy principles and awareness of data protection regulations such as India's Digital Personal Data Protection Act and the GDPR, anonymisation limitations, informed consent in experiments, and algorithmic bias and fairness metrics. Learners evaluate scenarios and explain how they would act responsibly when interviewers raise ethical questions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Statistics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Statistics"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

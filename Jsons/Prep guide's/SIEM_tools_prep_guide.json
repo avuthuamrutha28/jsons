@@ -1,0 +1,1853 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "SIEM Tools Interview Prep Guide for Fresh Graduates in Cybersecurity",
+      "proficiency_pathway_description": "A complete, sequenced interview preparation pathway that equips fresh graduates to clear Security Analyst (SOC) interviews with a focus on SIEM tools. It progresses from security, networking and operating system foundations through log management, SIEM architecture, parsing, query languages, detection engineering, alert triage, threat intelligence, incident response, leading SIEM platforms, reporting and compliance, and threat hunting, and ends with hands-on practice and behavioural interview preparation.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "On completing this pathway, the learner will be able to explain core cybersecurity and SOC concepts and interpret network, Windows, Linux and cloud logs as they appear in a SIEM. The learner will describe SIEM architecture and data pipelines, parse logs with regular expressions, and write effective queries in Splunk SPL, Microsoft KQL, Elastic query languages and QRadar AQL. The learner will design and tune detections mapped to MITRE ATT&CK, write Sigma rules, triage and investigate alerts methodically, use threat intelligence, and support incident response in a legally sound way. The learner will compare leading SIEM platforms, build dashboards and compliance reports, perform basic threat hunts, demonstrate skills through home labs and portfolios, and answer technical, scenario-based and behavioural interview questions with confidence.",
+      "proficiency_pathway_pathway_json": "This pathway prepares fresh graduates for Security Analyst (SOC) interviews centred on SIEM tools, and it is sequenced so that each subject builds on the previous one. The exhaustive set of subjects is: (1) Cybersecurity and SOC Fundamentals; (2) Networking and Operating System Foundations for SOC Analysts; (3) Log Sources and Log Management; (4) SIEM Architecture and Core Concepts; (5) Log Parsing, Field Extraction and Regular Expressions; (6) SIEM Query Languages and Searching; (7) Detection Engineering, Correlation Rules and MITRE ATT&CK; (8) Alert Triage and Investigation Workflow; (9) Threat Intelligence Integration with SIEM; (10) Incident Response and Containment with SIEM; (11) Popular SIEM Platforms; (12) Dashboards, Reporting, Metrics and Compliance; (13) Threat Hunting Fundamentals with SIEM; (14) Hands-On Labs, Portfolio and Scenario-Based Interview Practice; and (15) Behavioural, HR and Communication Interview Preparation.",
+      "no_of_subjects": "15",
+      "subjects": [
+        {
+          "subject_name": "Cybersecurity and SOC Fundamentals",
+          "subject_description": "Builds the foundational vocabulary of information security and explains how a Security Operations Center is organised, staffed and measured, which interviewers test first with fresh graduates.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain the CIA triad, core security terminology and the purpose of a Security Operations Center. The learner will describe SOC tiers, roles and shift workflows, distinguish events, alerts and incidents, and articulate where SIEM tools fit within the SOC technology stack. The learner will confidently answer the opening conceptual questions that interviewers use to assess baseline security awareness.",
+          "subject_pathway_json": "This subject establishes security fundamentals for SOC interviews. It covers the CIA triad and security principles, threats, vulnerabilities and risk, common attack types, the structure and tiers of a SOC, the difference between events, alerts and incidents, the SOC technology stack, and key SOC performance metrics.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "CIA Triad and Core Security Principles",
+              "learning_objective": "Explain confidentiality, integrity and availability and related principles such as least privilege, defence in depth and non-repudiation with practical SOC examples.",
+              "description": "This topic covers the CIA triad with real-world examples of each property being violated. It explains authentication, authorisation and accounting, least privilege, separation of duties, defence in depth, zero trust and non-repudiation. Learners practise answering interview questions such as which CIA property ransomware or a DDoS attack primarily affects.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Threats, Vulnerabilities, Risks and Exploits",
+              "learning_objective": "Differentiate threat, vulnerability, exploit, risk and asset, and explain how risk is calculated and prioritised.",
+              "description": "This topic distinguishes threats, threat actors, vulnerabilities, exploits, risks and assets. It introduces CVE identifiers, CVSS scoring, zero-day vulnerabilities and the basic risk equation of likelihood multiplied by impact. Learners practise classic interview questions asking them to define and contrast these terms using a single coherent example.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Attack Types and Malware Families",
+              "learning_objective": "Describe common attacks including phishing, brute force, malware, ransomware, DDoS, SQL injection and man-in-the-middle, and the indicators each leaves in logs.",
+              "description": "This topic surveys phishing and spear phishing, password spraying and brute force, credential stuffing, ransomware, trojans, worms, rootkits, DDoS, SQL injection, cross-site scripting and man-in-the-middle attacks. For each attack, learners identify typical log evidence a SOC analyst would see, preparing them for questions linking attacks to detection opportunities.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SOC Purpose, Models and Tiered Structure",
+              "learning_objective": "Explain the purpose of a SOC, compare in-house, outsourced MSSP and hybrid models, and describe L1, L2 and L3 analyst responsibilities.",
+              "description": "This topic explains why organisations run a SOC and compares in-house, MSSP, MDR and hybrid models. It details Tier 1 triage, Tier 2 investigation and Tier 3 threat hunting responsibilities, plus SOC manager, detection engineer and incident responder roles. Learners prepare to explain what a fresher in an L1 role does during a typical shift.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Events, Alerts, Incidents and Breaches",
+              "learning_objective": "Distinguish between a security event, an alert, an incident and a breach and explain how escalation flows between them.",
+              "description": "This topic defines events, alerts, incidents and breaches and explains how a SIEM converts raw events into alerts. It covers true positives, false positives, true negatives and false negatives, severity versus priority, and escalation criteria. Learners practise the frequently asked interview question explaining the difference between an event and an incident.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The SOC Technology Stack",
+              "learning_objective": "Describe how SIEM, EDR, XDR, SOAR, IDS/IPS, firewalls, threat intelligence platforms and ticketing systems work together in a SOC.",
+              "description": "This topic maps the SOC toolset, including SIEM, EDR, XDR, NDR, SOAR, IDS and IPS, next-generation firewalls, proxies, email gateways, vulnerability scanners, threat intelligence platforms and ticketing tools. It explains data flow from sensors into the SIEM and onward to case management, helping learners answer questions on how SIEM differs from EDR, XDR and SOAR.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SOC Metrics and Service Levels",
+              "learning_objective": "Explain SOC metrics such as MTTD, MTTR, alert volume, false positive rate and SLA adherence and how analysts influence them.",
+              "description": "This topic covers mean time to detect, mean time to respond, mean time to acknowledge, dwell time, alert volume, false positive rate, escalation rate and SLA compliance. It explains alert fatigue and how tuning improves metrics. Learners prepare to discuss how they would contribute to improving SOC efficiency as a new analyst.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Networking and Operating System Foundations for SOC Analysts",
+          "subject_description": "Covers the networking, Windows and Linux knowledge that SOC analysts need to interpret SIEM data correctly, including protocols, ports, event IDs and system logs.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to interpret network traffic and operating system activity as it appears in SIEM logs. The learner will explain the OSI and TCP/IP models, common ports and protocols, DNS and HTTP behaviour, Windows Security event IDs, Active Directory authentication and Linux logging. The learner will answer technical interview questions that test whether they can read raw logs and recognise suspicious activity.",
+          "subject_pathway_json": "This subject provides technical foundations for log analysis. It covers the OSI and TCP/IP models, ports and protocols, TCP handshakes, DNS, HTTP and TLS, IP addressing and NAT, Windows event logs and key event IDs, Active Directory and Kerberos, Linux logs and command-line triage, and Sysmon telemetry.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "OSI and TCP/IP Models",
+              "learning_objective": "Explain each layer of the OSI and TCP/IP models and map common security devices and attacks to the layer at which they operate.",
+              "description": "This topic explains the seven OSI layers and four TCP/IP layers, the protocols at each layer and the security devices that operate there. It maps attacks such as ARP spoofing, SYN floods and application-layer attacks to layers. Learners practise the common interview question asking at which layer a firewall, router or WAF operates.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Ports, Protocols and the TCP Handshake",
+              "learning_objective": "Recall well-known ports and protocols and explain the TCP three-way handshake, TCP flags and the differences between TCP and UDP.",
+              "description": "This topic covers well-known ports such as 22, 23, 25, 53, 80, 443, 445, 3389 and 3306, and the protocols behind them. It explains the TCP three-way handshake, TCP flags, connection teardown and TCP versus UDP. Learners link unusual port usage and scanning patterns to suspicious activity visible in firewall logs.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IP Addressing, Subnetting, NAT and VLANs",
+              "learning_objective": "Explain public and private IP ranges, CIDR notation, NAT and network segmentation and how they affect SIEM investigations.",
+              "description": "This topic covers IPv4 classes, RFC 1918 private ranges, CIDR notation, basic subnetting, NAT and PAT, VLANs, DMZ design and IPv6 basics. It explains why NAT complicates attribution in SIEM logs and how analysts correlate internal and external addresses. Learners practise quick subnetting and identification of internal versus external traffic.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DNS, HTTP and TLS for Analysts",
+              "learning_objective": "Describe how DNS resolution, HTTP requests and TLS handshakes work and recognise abuse such as DNS tunnelling and suspicious user agents.",
+              "description": "This topic explains DNS record types and resolution, HTTP methods, status codes and headers, and the TLS handshake and certificates. It covers abuse patterns including DNS tunnelling, domain generation algorithms, newly registered domains, suspicious user agents and C2 beaconing over HTTPS. Learners interpret proxy and DNS logs during interview scenarios.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Windows Event Logs and Key Security Event IDs",
+              "learning_objective": "Identify the most important Windows Security event IDs and explain what each reveals during an investigation.",
+              "description": "This topic covers Windows log channels and key event IDs, including 4624 and 4625 logons, 4634 logoff, 4672 special privileges, 4688 process creation, 4720 account creation, 4728 and 4732 group changes, 4740 lockout, 1102 log clearing and 7045 service installation. It also explains logon types. Learners prepare for interview questions asking them to name and interpret these event IDs.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Active Directory, Kerberos and NTLM Authentication",
+              "learning_objective": "Explain Active Directory structure and the Kerberos and NTLM authentication flows, and recognise attacks such as Kerberoasting and pass-the-hash.",
+              "description": "This topic covers domains, domain controllers, organisational units, groups and Group Policy. It explains Kerberos tickets, TGT and TGS exchanges, event IDs 4768, 4769 and 4776, and NTLM authentication. Learners recognise attacks including Kerberoasting, pass-the-hash, pass-the-ticket, golden tickets and DCSync, and the log evidence each produces.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Linux Logs and Command-Line Log Triage",
+              "learning_objective": "Locate key Linux log files and use command-line tools such as grep, awk, cut, sort and uniq to triage logs quickly.",
+              "description": "This topic covers syslog, auth.log, secure, messages, journald and auditd on Linux systems. Learners use grep, awk, cut, sort, uniq, head, tail and journalctl to extract failed SSH logins, sudo usage and top source IP addresses. Interviewers often ask freshers to write a one-line command to count failed logins per IP address.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sysmon and Endpoint Telemetry",
+              "learning_objective": "Explain what Sysmon provides beyond native Windows logging and interpret key Sysmon event IDs used in SIEM detections.",
+              "description": "This topic introduces Sysmon installation and configuration concepts and key event IDs, including 1 process creation, 3 network connection, 7 image loaded, 8 CreateRemoteThread, 10 process access, 11 file create, 13 registry value set and 22 DNS query. It explains parent-child process analysis and how Sysmon data enriches SIEM visibility for endpoint investigations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Log Sources and Log Management",
+          "subject_description": "Explains which log sources feed a SIEM, how logs are collected, transported, stored and retained, and the formats analysts must recognise.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to identify the critical log sources a SIEM should ingest and explain how each supports detection. The learner will describe log collection methods, transport protocols, common log formats, time synchronisation, and retention and storage strategies. The learner will answer interview questions about prioritising log sources, handling missing logs and balancing visibility against licensing costs.",
+          "subject_pathway_json": "This subject covers log management end to end. It includes the log lifecycle, network and security device logs, endpoint and server logs, cloud and SaaS logs, application and identity logs, log formats such as Syslog, CEF, LEEF and JSON, collection agents and forwarders, time synchronisation and log retention and compliance requirements.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Log Management Lifecycle",
+              "learning_objective": "Describe the stages of log management from generation through collection, transport, storage, analysis, retention and disposal.",
+              "description": "This topic walks through log generation, collection, transport, parsing, storage, analysis, archival and disposal. It explains the difference between log management and SIEM, and introduces hot, warm and cold storage tiers. Learners prepare to answer why centralised log management is essential for incident investigation and compliance.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Network and Perimeter Security Device Logs",
+              "learning_objective": "Explain what firewall, IDS/IPS, proxy, VPN, WAF and NetFlow logs contain and which threats each helps detect.",
+              "description": "This topic covers firewall allow and deny logs, IDS and IPS signature alerts, web proxy logs, VPN connection logs, WAF logs, DNS server logs and NetFlow records. Learners map each source to detections such as port scans, data exfiltration, impossible VPN logins and web application attacks, preparing for questions about log source value.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Endpoint, Server and Identity Logs",
+              "learning_objective": "Explain the detection value of Windows, Linux, EDR, antivirus, Active Directory and identity provider logs.",
+              "description": "This topic covers Windows Security, System and PowerShell logs, Linux audit logs, EDR and antivirus telemetry, Active Directory domain controller logs, and identity provider logs from Okta or Entra ID. Learners identify which source answers which investigative question, such as who logged in, what executed and which account changed.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cloud and SaaS Log Sources",
+              "learning_objective": "Describe AWS CloudTrail, Azure Activity and Sign-in logs, Google Cloud audit logs and Microsoft 365 audit logs and their security use cases.",
+              "description": "This topic introduces cloud audit logging, including AWS CloudTrail, VPC Flow Logs and GuardDuty, Azure Activity, Entra ID sign-in and audit logs, Google Cloud audit logs and Microsoft 365 unified audit logs. It covers the shared responsibility model and detections such as root account usage, disabled logging and suspicious mailbox rules.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Log Formats: Syslog, CEF, LEEF, JSON and Windows XML",
+              "learning_objective": "Recognise common log formats and identify fields within Syslog, CEF, LEEF, JSON and Windows XML event records.",
+              "description": "This topic explains Syslog structure, facility and severity levels, RFC 3164 and RFC 5424, ArcSight CEF, IBM LEEF, key-value pairs, JSON and Windows EVTX XML. Learners practise reading a sample record in each format and naming its timestamp, source, destination, action and user fields, which interviewers frequently test with screenshots.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Log Collection Methods: Agents, Forwarders and APIs",
+              "learning_objective": "Compare agent-based, agentless, syslog forwarding and API-based collection and explain their trade-offs.",
+              "description": "This topic covers agent-based collection with Splunk Universal Forwarder, Elastic Agent, Winlogbeat and the Azure Monitor Agent, agentless collection through WEF and WMI, syslog over UDP and TCP with TLS, and API polling for cloud sources. Learners discuss reliability, encryption, bandwidth and troubleshooting when a log source stops sending data.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Time Synchronisation and Timestamp Handling",
+              "learning_objective": "Explain why NTP, time zones and consistent timestamps are critical for correlation and investigation timelines.",
+              "description": "This topic explains NTP synchronisation, UTC normalisation, time zone conversion, event time versus ingestion time and clock drift. It shows how incorrect timestamps break correlation rules and incident timelines. Learners prepare for scenario questions where events appear out of order and must identify timestamp issues as the root cause.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Log Retention, Storage and Compliance Requirements",
+              "learning_objective": "Explain how retention periods, storage tiers and licensing models are set according to regulatory and business requirements.",
+              "description": "This topic covers retention requirements under PCI DSS, HIPAA, GDPR, SOX, ISO 27001 and India's CERT-In directions, which require 180-day log retention. It explains hot and cold storage, archiving, log integrity through hashing and immutability, and ingestion-based versus workload-based licensing. Learners discuss balancing visibility with cost.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SIEM Architecture and Core Concepts",
+          "subject_description": "Explains what a SIEM is, how it evolved, its architectural components and the core functions of collection, normalisation, correlation, alerting and reporting.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to define SIEM and explain its evolution from SIM and SEM. The learner will describe SIEM architectural components, the data pipeline from ingestion to alert, deployment models, use case development, and the role of UEBA and SOAR integrations. The learner will answer core interview questions such as what a SIEM is, how it works and what its limitations are.",
+          "subject_pathway_json": "This subject explains SIEM from first principles. It covers SIEM definition and history, architecture components, the data ingestion pipeline, normalisation and enrichment, correlation concepts, deployment models, sizing with EPS, UEBA, SOAR integration, SIEM use cases and SIEM limitations.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Is a SIEM and How It Evolved",
+              "learning_objective": "Define SIEM, explain its evolution from SIM and SEM, and describe the business problems it solves.",
+              "description": "This topic defines Security Information and Event Management, explains the merger of security information management and security event management, and traces the evolution to next-generation and cloud-native SIEM. It covers centralised visibility, threat detection, investigation and compliance as core value. Learners practise a clear two-minute answer to the question of what a SIEM is.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SIEM Architecture Components",
+              "learning_objective": "Describe the collectors, forwarders, indexers, search heads, correlation engines, storage and console components of a SIEM.",
+              "description": "This topic explains SIEM components, including collectors and forwarders, parsers, indexers or data nodes, correlation engines, storage layers, search heads, dashboards and case management. It maps these to vendor terms such as Splunk indexers, QRadar event processors and Sentinel Log Analytics workspaces. Learners sketch and explain a basic architecture diagram.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The SIEM Data Pipeline: Ingestion to Alert",
+              "learning_objective": "Trace a single log event through collection, parsing, normalisation, enrichment, storage, correlation and alert generation.",
+              "description": "This topic follows one failed-login event from a Windows host through agent collection, transport, parsing, field extraction, normalisation into a common schema, enrichment with asset and identity context, indexing and correlation, ending as an alert in the analyst queue. Learners practise narrating this pipeline, a frequent interview question.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Normalisation, Enrichment and Common Data Models",
+              "learning_objective": "Explain why normalisation and enrichment are needed and describe common schemas such as Splunk CIM, Elastic ECS and Microsoft ASIM.",
+              "description": "This topic explains normalising vendor-specific fields into consistent names, and enrichment with GeoIP, asset inventory, user identity, threat intelligence and vulnerability data. It introduces Splunk Common Information Model, Elastic Common Schema, Microsoft ASIM and OCSF. Learners explain how normalisation lets a single rule work across multiple firewall vendors.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Deployment Models, Sizing and EPS",
+              "learning_objective": "Compare on-premises, cloud-native, hybrid and SaaS SIEM deployments and explain sizing using events per second and daily ingestion volume.",
+              "description": "This topic compares on-premises, cloud-hosted, cloud-native SaaS and hybrid SIEM models, and covers high availability, scalability and data sovereignty concerns. It explains events per second, GB per day ingestion, peak versus average load, and how these drive licensing and storage. Learners perform a simple EPS-to-daily-volume estimation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SIEM Use Cases and the Use Case Lifecycle",
+              "learning_objective": "Explain what a SIEM use case is and describe how use cases are identified, built, tested, tuned and retired.",
+              "description": "This topic defines SIEM use cases and categorises them into threat detection, compliance and operational monitoring. It covers the use case lifecycle of requirement, data source validation, logic design, testing, deployment, tuning and review, along with frameworks such as the use case pyramid. Learners name five common use cases confidently.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "UEBA and Behavioural Analytics",
+              "learning_objective": "Explain how user and entity behaviour analytics builds baselines and detects anomalies that rule-based correlation misses.",
+              "description": "This topic explains UEBA concepts, including baselining, peer group analysis, risk scoring, anomaly detection and machine learning models. It covers insider threats, compromised accounts and impossible travel as UEBA use cases, and the trade-offs between rule-based and behaviour-based detection. Learners compare signature, rule and anomaly detection approaches.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SOAR Integration and Automation",
+              "learning_objective": "Describe how SOAR platforms integrate with SIEM to automate enrichment, triage and response through playbooks.",
+              "description": "This topic explains Security Orchestration, Automation and Response, playbooks, connectors, case management and automated actions such as IP blocking, account disabling and email quarantine. It covers Splunk SOAR, Microsoft Sentinel playbooks with Logic Apps, Cortex XSOAR and Shuffle. Learners explain how automation reduces analyst workload and MTTR.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SIEM Limitations and Common Challenges",
+              "learning_objective": "Analyse SIEM challenges including alert fatigue, cost, data quality, blind spots and skills gaps, and propose mitigations.",
+              "description": "This topic examines alert fatigue, high false positive rates, licensing cost, poor log quality, parsing failures, missing log sources, encrypted traffic blind spots, rule maintenance and analyst skills gaps. Learners propose mitigations such as tuning, prioritisation, data onboarding standards and automation, preparing for questions about SIEM weaknesses.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Log Parsing, Field Extraction and Regular Expressions",
+          "subject_description": "Teaches how SIEMs parse raw logs into fields and how analysts use regular expressions to extract, validate and search data.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain search-time and index-time parsing, write regular expressions to extract IP addresses, usernames and URLs, and troubleshoot parsing failures. The learner will apply regex within SIEM queries and Grok patterns and recognise regex performance pitfalls. The learner will confidently handle practical interview tasks that ask them to extract a field from a sample log line.",
+          "subject_pathway_json": "This subject builds practical parsing skills. It covers parsing concepts, regular expression fundamentals, regex for common security fields, regex in SIEM queries, Grok patterns for Elastic and Logstash, custom field extraction and troubleshooting parsing failures.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Parsing Concepts: Index-Time versus Search-Time",
+              "learning_objective": "Explain how SIEMs parse raw events and compare index-time and search-time field extraction.",
+              "description": "This topic explains raw events, field extraction, parsers, DSMs, sourcetypes and data connectors. It compares schema-on-write and schema-on-read, index-time and search-time extraction, and their impact on performance and flexibility. Learners discuss why the same log may show different field names across tools.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Regular Expression Fundamentals",
+              "learning_objective": "Write basic regular expressions using literals, character classes, quantifiers, anchors, groups and alternation.",
+              "description": "This topic teaches regex syntax, including literals, metacharacters, character classes, shorthand classes such as \\d, \\w and \\s, quantifiers, greedy versus lazy matching, anchors, capture groups, named groups and alternation. Learners write and test patterns against sample log lines using an online tester, a common practical interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Regex for Common Security Fields",
+              "learning_objective": "Write regular expressions that extract IPv4 addresses, email addresses, URLs, domains, hashes and usernames from log lines.",
+              "description": "This topic builds patterns for IPv4 addresses, email addresses, URLs, domains, MD5, SHA1 and SHA256 hashes, Windows usernames and timestamps. It contrasts loose and strict patterns and explains false matches. Learners extract the source IP and username from a failed SSH login line, a frequently set interview task.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Regex Inside SIEM Queries",
+              "learning_objective": "Use regex functions such as Splunk rex and regex, KQL extract and parse, and Elastic regexp queries to extract and filter fields.",
+              "description": "This topic applies regex within SIEM query languages, including Splunk rex with named groups and the regex command, KQL extract, parse and matches regex operators, and Elasticsearch regexp queries. Learners write queries that extract a field on the fly from raw text and then aggregate on it, comparing syntax across platforms.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Grok Patterns and Logstash Parsing",
+              "learning_objective": "Write Grok patterns using built-in pattern libraries to parse unstructured logs in the Elastic Stack.",
+              "description": "This topic introduces Grok syntax, predefined patterns such as IP, NUMBER, WORD, TIMESTAMP_ISO8601 and COMBINEDAPACHELOG, custom patterns, and the Logstash and ingest pipeline grok processors. Learners write a Grok pattern for an Apache access log and a custom application log, then validate it using the Kibana Grok Debugger.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting Parsing and Ingestion Failures",
+              "learning_objective": "Diagnose common parsing problems such as wrong timestamps, truncated events, line-breaking errors and unmapped fields.",
+              "description": "This topic covers diagnosing incorrect timestamps, multiline events broken apart, truncated events, unrecognised sourcetypes, unparsed payloads and character encoding issues. It explains checking ingestion health dashboards and internal SIEM logs. Learners walk through a structured approach to the interview scenario where a new log source shows no usable fields.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SIEM Query Languages and Searching",
+          "subject_description": "Develops hands-on query skills in Splunk SPL, Microsoft Sentinel KQL, Elastic query languages and QRadar AQL to search, filter, aggregate and investigate security data.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to write SIEM queries that filter, aggregate, correlate and visualise security events. The learner will use Splunk SPL, Microsoft KQL, Elastic KQL, Lucene and ES|QL, and QRadar AQL to hunt for brute force attacks, suspicious processes and anomalous network activity. The learner will be ready for live query-writing tasks that are common in SOC technical interviews.",
+          "subject_pathway_json": "This subject builds query fluency across leading SIEMs. It covers search fundamentals and Boolean logic, Splunk SPL basics, SPL statistics and transforming commands, KQL for Microsoft Sentinel, Elastic KQL, Lucene and ES|QL, QRadar AQL, joins and lookups, time-based analysis and query performance best practices.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Search Fundamentals and Boolean Logic",
+              "learning_objective": "Apply Boolean operators, wildcards, field-value pairs and time ranges to construct effective SIEM searches.",
+              "description": "This topic covers search terms, field-value filtering, AND, OR and NOT operators, wildcards, quoted phrases, comparison operators, case sensitivity and time range selection. It emphasises filtering early and narrowing time windows. Learners translate plain-English questions, such as failed logins for admin accounts yesterday, into search syntax.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Splunk SPL Basics",
+              "learning_objective": "Write Splunk SPL searches using index, sourcetype, search, where, table, fields, sort, dedup and eval commands.",
+              "description": "This topic introduces the SPL pipeline model and commands, including index, sourcetype, search, where, fields, table, rename, sort, dedup, head, eval and if and case functions. Learners write searches that list failed Windows logons with EventCode 4625, display relevant fields and remove duplicates, mirroring common interview tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Splunk SPL Statistics and Transforming Commands",
+              "learning_objective": "Use stats, chart, timechart, top, rare, eventstats, streamstats and transaction to aggregate and analyse events in Splunk.",
+              "description": "This topic covers stats with count, dc, values, earliest and latest, by-clauses, chart, timechart, top and rare, eventstats, streamstats, bin and transaction. Learners write a brute force detection that counts failed logins per source IP over five minutes with a threshold, and a query detecting a success following multiple failures.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "KQL for Microsoft Sentinel",
+              "learning_objective": "Write Kusto Query Language queries using where, project, extend, summarize, join, bin and render against Sentinel tables.",
+              "description": "This topic covers KQL structure and operators, including where, project, extend, summarize, count, dcount, bin, top, sort, join, union, let statements and render. Learners query SecurityEvent, SigninLogs and DeviceProcessEvents tables to detect failed sign-ins, impossible travel and suspicious PowerShell execution with encoded commands.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Elastic Query Languages: KQL, Lucene and ES|QL",
+              "learning_objective": "Write searches in Kibana Query Language, Lucene syntax and ES|QL to investigate events in the Elastic Stack.",
+              "description": "This topic explains Kibana Query Language for Discover filtering, Lucene syntax for range and regex queries, EQL for event sequences and ES|QL piped queries with STATS and WHERE. Learners use ECS field names to find failed authentication events and suspicious process trees, and compare syntax with SPL and Microsoft KQL.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "QRadar AQL Basics",
+              "learning_objective": "Write Ariel Query Language statements to search events and flows in IBM QRadar.",
+              "description": "This topic introduces AQL SELECT, FROM events or flows, WHERE, GROUP BY, ORDER BY, LAST time clauses and functions such as LOGSOURCENAME, QIDNAME and CATEGORYNAME. Learners write queries that list top source IPs by failed authentication count and filter offenses by category, preparing for interviews at QRadar-based SOCs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Lookups, Joins and Data Enrichment in Queries",
+              "learning_objective": "Use lookups, joins and subsearches to enrich events with threat intelligence, asset and identity context.",
+              "description": "This topic covers Splunk lookup and inputlookup, subsearches and join, KQL join kinds, lookup and externaldata, and Elastic enrich policies. Learners match firewall logs against an IOC list of malicious IPs and enrich alerts with asset owner details, while understanding join performance limits and alternatives.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Time-Based Analysis and Baselining in Queries",
+              "learning_objective": "Build queries that compare current activity against historical baselines and detect spikes, rare events and first-seen behaviour.",
+              "description": "This topic covers time bucketing, rolling windows, comparing time periods, first-seen and last-seen analysis, rare value detection, standard deviation thresholds and percentiles. Learners write queries detecting a user logging in from a country never seen before and outbound traffic volume far exceeding the baseline.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Query Performance and Best Practices",
+              "learning_objective": "Optimise SIEM queries by filtering early, limiting time ranges, using indexed fields and avoiding expensive operations.",
+              "description": "This topic contrasts efficient and inefficient queries, such as leading wildcards, unbounded time ranges, late filtering and costly joins. It covers using indexed fields, summary indexes, data models and accelerated searches. Learners rewrite a slow query into an optimised version and explain why it performs better, which interviewers use to test depth.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Detection Engineering, Correlation Rules and MITRE ATT&CK",
+          "subject_description": "Teaches how detections are designed, written, mapped to MITRE ATT&CK, tested and tuned, including vendor-neutral Sigma rules.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to design correlation rules for common attacks, map detections to MITRE ATT&CK tactics and techniques, and write vendor-neutral Sigma rules. The learner will explain the Cyber Kill Chain and Pyramid of Pain, set thresholds, test detections with attack simulations and tune rules to reduce false positives. The learner will answer interview questions that ask them to design a detection on the spot.",
+          "subject_pathway_json": "This subject covers the detection engineering discipline. It includes the Cyber Kill Chain and Pyramid of Pain, MITRE ATT&CK, correlation rule types, writing brute force, lateral movement and exfiltration detections, Sigma rules, detection testing with Atomic Red Team, rule tuning and allowlisting, and detection-as-code practices.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Cyber Kill Chain and Pyramid of Pain",
+              "learning_objective": "Explain the Lockheed Martin Cyber Kill Chain stages and the Pyramid of Pain and use them to prioritise detections.",
+              "description": "This topic covers the seven Cyber Kill Chain stages from reconnaissance to actions on objectives, the Unified Kill Chain and David Bianco's Pyramid of Pain from hash values to TTPs. Learners explain why behaviour-based detections are harder for attackers to evade than IOC-based ones, a popular conceptual interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "MITRE ATT&CK Framework",
+              "learning_objective": "Navigate MITRE ATT&CK tactics, techniques and sub-techniques and map alerts and detections to them.",
+              "description": "This topic explains ATT&CK matrices for Enterprise, Cloud and Mobile, the fourteen Enterprise tactics, techniques, sub-techniques, procedures, data sources and mitigations. It introduces ATT&CK Navigator for coverage mapping. Learners map scenarios such as credential dumping with Mimikatz to T1003 and phishing to T1566 under interview conditions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Correlation Rule Types and Logic",
+              "learning_objective": "Distinguish single-event, threshold, sequence, aggregation, anomaly and risk-based correlation rules and choose the right type for a scenario.",
+              "description": "This topic covers single-event matching, threshold and count rules, time-window sequence rules, cross-source correlation, absence-of-event rules, anomaly rules and risk-based alerting. It compares Splunk correlation searches, Sentinel analytics rules and QRadar rules and building blocks. Learners select an appropriate rule type for given attack scenarios.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Detections for Common Attacks",
+              "learning_objective": "Write SIEM detection queries for brute force, password spraying, privilege escalation, lateral movement and data exfiltration.",
+              "description": "This topic guides learners in writing detection queries for brute force followed by success, password spraying across many accounts, new local admin creation, PsExec and RDP lateral movement, suspicious encoded PowerShell, log clearing and large outbound transfers. Each detection includes logic, threshold rationale and expected false positives, matching common interview whiteboard tasks.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sigma Rules: Vendor-Neutral Detection",
+              "learning_objective": "Write Sigma rules in YAML and convert them to SPL, KQL or Elastic queries using pySigma or sigma-cli.",
+              "description": "This topic explains Sigma rule structure, including title, id, status, logsource, detection with selections and conditions, falsepositives, level and ATT&CK tags. Learners write a Sigma rule for suspicious encoded PowerShell, then convert it with sigma-cli backends for Splunk and Microsoft Sentinel, demonstrating portable detection skills valued by employers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Testing Detections with Attack Simulation",
+              "learning_objective": "Validate detection rules using attack simulation tools and sample datasets to confirm they fire correctly.",
+              "description": "This topic covers testing detections with Atomic Red Team, MITRE Caldera, sample datasets such as Splunk Attack Data and the Mordor or Security Datasets project, and purple teaming. It explains unit-testing detections, measuring coverage and documenting results. Learners describe a test plan proving a lateral movement rule works.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Rule Tuning, Allowlisting and False Positive Reduction",
+              "learning_objective": "Tune noisy detections using thresholds, exclusions, allowlists and context while avoiding the creation of blind spots.",
+              "description": "This topic contrasts poorly tuned and well-tuned rules, covering threshold adjustment, scoped exclusions, allowlists for service accounts and scanners, suppression windows, risk scoring and asset criticality. It warns against overly broad exclusions that hide real attacks. Learners rewrite a noisy rule with a precise exclusion and justify the change.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Detection-as-Code and Rule Documentation",
+              "learning_objective": "Explain detection-as-code practices including version control, peer review, CI testing and standard rule documentation.",
+              "description": "This topic introduces storing detections in Git, peer review through pull requests, automated testing pipelines, deployment through APIs, and documentation frameworks such as Palantir's Alerting and Detection Strategy. Learners understand how mature SOCs manage hundreds of rules and describe what good rule documentation must contain.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Alert Triage and Investigation Workflow",
+          "subject_description": "Develops the core day-to-day L1 analyst skill of triaging SIEM alerts, investigating them methodically, documenting findings and escalating correctly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to triage SIEM alerts using a repeatable methodology, validate whether an alert is a true or false positive, pivot across data sources to build a timeline, and document and escalate findings clearly. The learner will investigate phishing, malware, brute force and suspicious login alerts, and will articulate their triage approach clearly in scenario-based interview questions.",
+          "subject_pathway_json": "This subject focuses on practical analyst workflow. It covers alert triage methodology, prioritisation and severity, true and false positive determination, pivoting and timeline building, investigating phishing, malware, authentication and network alerts, open-source enrichment tools, case documentation and ticketing, and escalation and handover communication.",
+          "no_of_topics": "10",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Alert Triage Methodology",
+              "learning_objective": "Apply a structured triage process of reviewing, validating, enriching, scoping and deciding on every SIEM alert.",
+              "description": "This topic presents a repeatable triage method of reading the rule logic, reviewing raw events, identifying the who, what, when, where and how, enriching entities, checking historical activity, determining scope and deciding to close or escalate. Learners practise answering the interview question asking how they would handle an alert received at the start of a shift.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Alert Prioritisation and Severity Assessment",
+              "learning_objective": "Prioritise alerts using severity, asset criticality, user sensitivity, confidence and potential business impact.",
+              "description": "This topic covers severity versus priority, asset criticality tiers, privileged and VIP users, detection confidence, threat intelligence context and business impact. It explains queue management when many alerts arrive at once. Learners rank a set of sample alerts and justify their ordering, a common scenario interview exercise.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "True Positive, False Positive and Benign Determination",
+              "learning_objective": "Determine whether an alert is a true positive, false positive or benign true positive using evidence and context.",
+              "description": "This topic distinguishes true positives, false positives, benign true positives and false negatives with examples such as a vulnerability scanner triggering port scan alerts or an administrator running PowerShell legitimately. It covers gathering evidence, confirming with asset owners and recording rationale. Learners classify sample alerts and defend their decisions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pivoting and Building Investigation Timelines",
+              "learning_objective": "Pivot across users, hosts, IP addresses, processes and hashes to reconstruct an attack timeline from SIEM data.",
+              "description": "This topic teaches entity-based pivoting from an alert to related users, hosts, IP addresses, domains, processes and file hashes across multiple log sources. Learners build a chronological timeline from initial access through execution and lateral movement, using SIEM queries to expand scope and identify patient zero during an investigation.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Investigating Phishing and Email Alerts",
+              "learning_objective": "Analyse suspicious emails using headers, SPF, DKIM and DMARC results, URLs and attachments, and determine user impact.",
+              "description": "This topic covers email header analysis, SPF, DKIM and DMARC verification, sender spoofing, lookalike domains, URL and attachment analysis in sandboxes, and querying mail gateway and proxy logs to find all recipients and clickers. Learners walk through a full phishing investigation, one of the most common SOC interview scenarios.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Investigating Malware and Endpoint Alerts",
+              "learning_objective": "Investigate malware alerts by analysing process trees, command lines, file hashes, persistence and network connections.",
+              "description": "This topic covers EDR and antivirus alert review, parent-child process analysis, suspicious command-line arguments, living-off-the-land binaries, hash reputation checks, persistence mechanisms such as run keys, scheduled tasks and services, and identifying C2 connections. Learners decide when to isolate a host and escalate.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Investigating Authentication and Account Alerts",
+              "learning_objective": "Investigate brute force, password spraying, impossible travel, MFA fatigue and suspicious account changes.",
+              "description": "This topic covers analysing failed and successful logon patterns, logon types, source geography, impossible travel, MFA push fatigue, legacy authentication, new account creation and privileged group changes. Learners determine whether an account is compromised and recommend containment such as password resets and session revocation.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Investigating Network and Web Alerts",
+              "learning_objective": "Investigate IDS, firewall, proxy and WAF alerts involving scanning, beaconing, exfiltration and web application attacks.",
+              "description": "This topic covers interpreting IDS signatures, port and host scans, periodic beaconing patterns, DNS anomalies, large outbound transfers, connections to suspicious geographies, and WAF alerts for SQL injection and cross-site scripting. Learners determine whether web attacks succeeded by checking HTTP response codes and server logs.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Open-Source Enrichment and Analysis Tools",
+              "learning_objective": "Use tools such as VirusTotal, AbuseIPDB, URLScan, Any.Run, CyberChef and WHOIS to enrich and analyse indicators.",
+              "description": "This topic covers VirusTotal, AbuseIPDB, URLScan.io, Any.Run, Hybrid Analysis, AlienVault OTX, WHOIS, Talos Intelligence, Shodan and CyberChef for decoding Base64 and other encodings. It stresses operational security, such as not uploading sensitive files to public sandboxes. Learners enrich an indicator set and summarise findings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case Documentation, Ticketing and Escalation",
+              "learning_objective": "Write clear case notes, use ticketing systems and escalate incidents with concise, evidence-based handover communication.",
+              "description": "This topic covers case documentation standards, including summary, timeline, evidence, analysis, conclusion and recommended actions. It explains using ServiceNow, Jira or TheHive, escalation matrices, shift handovers and communicating with non-technical stakeholders. Learners write a short escalation note, as interviewers often evaluate written communication clarity.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Threat Intelligence Integration with SIEM",
+          "subject_description": "Explains threat intelligence types, indicators and formats and how threat intelligence feeds are integrated into a SIEM to enrich alerts and drive detections.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain strategic, tactical, operational and technical threat intelligence, distinguish IOCs from IOAs, and describe how STIX, TAXII and threat intelligence platforms deliver feeds into a SIEM. The learner will use threat intelligence to enrich alerts and conduct IOC sweeps, and will evaluate feed quality and false positives during interviews.",
+          "subject_pathway_json": "This subject connects threat intelligence to SIEM operations. It covers threat intelligence types and lifecycle, IOCs versus IOAs, STIX, TAXII and MISP, integrating feeds into SIEM, IOC sweeping and retro-hunting, and evaluating intelligence quality.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Threat Intelligence Types and Lifecycle",
+              "learning_objective": "Explain strategic, tactical, operational and technical threat intelligence and the intelligence lifecycle.",
+              "description": "This topic explains the four intelligence types and their audiences, and the lifecycle of planning, collection, processing, analysis, dissemination and feedback. It introduces threat actor profiling, APT groups and the Diamond Model of intrusion analysis. Learners explain how intelligence makes SOC detection more proactive.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Indicators of Compromise versus Indicators of Attack",
+              "learning_objective": "Distinguish IOCs from IOAs and evaluate the shelf life and reliability of different indicator types.",
+              "description": "This topic contrasts atomic, computed and behavioural indicators, IOCs such as IPs, domains and hashes versus IOAs that describe attacker behaviour. It covers indicator decay, shared hosting and CDN false positives, and confidence scoring. Learners answer the frequent interview question comparing IOCs and IOAs with examples.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "STIX, TAXII, MISP and Threat Intelligence Platforms",
+              "learning_objective": "Describe STIX and TAXII standards and explain how MISP, OpenCTI and commercial platforms share intelligence.",
+              "description": "This topic explains the STIX data model and object types, TAXII collections and servers, MISP events and attributes, OpenCTI, and commercial platforms such as Recorded Future and Anomali. It covers ISACs, CERT-In advisories and community sharing. Learners describe how a feed travels from a sharing community into a SIEM.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Integrating Threat Feeds into the SIEM",
+              "learning_objective": "Explain how SIEMs ingest threat intelligence feeds and use them for automatic matching and alert enrichment.",
+              "description": "This topic covers Splunk Enterprise Security threat intelligence framework, Microsoft Sentinel threat intelligence connectors and TI map analytics, QRadar reference sets and Elastic threat intel integrations. It explains feed refresh, expiry and deduplication. Learners describe how a matched IOC automatically raises severity on an existing alert.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IOC Sweeping and Retro-Hunting",
+              "learning_objective": "Write SIEM queries that sweep historical logs for newly published indicators of compromise.",
+              "description": "This topic teaches searching historical data for new IOCs from an advisory, covering lists of IPs, domains and hashes across firewall, proxy, DNS and EDR logs. Learners write SPL and KQL queries using lookups or dynamic arrays to match IOC lists, then interpret hits and decide on escalation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Incident Response and Containment with SIEM",
+          "subject_description": "Covers incident response frameworks and how SOC analysts use SIEM and connected tools to support detection, containment, eradication, recovery and lessons learned.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain the NIST SP 800-61 and SANS incident response lifecycles, classify incidents by type and severity, and describe the SOC analyst's role at each phase. The learner will apply playbooks for common incidents, explain containment options, preserve evidence correctly and contribute to post-incident reviews, preparing them for incident-handling interview scenarios.",
+          "subject_pathway_json": "This subject covers incident response in a SIEM-driven SOC. It includes NIST and SANS lifecycles, incident classification and severity, response playbooks for ransomware, phishing and account compromise, containment and eradication actions, evidence preservation and chain of custody, and post-incident reviews and reporting obligations.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "NIST and SANS Incident Response Lifecycles",
+              "learning_objective": "Explain the phases of NIST SP 800-61 and the SANS PICERL model and compare them.",
+              "description": "This topic covers NIST SP 800-61 phases of preparation, detection and analysis, containment, eradication and recovery, and post-incident activity, alongside the SANS six-step PICERL model. It explains the 2025 Revision 3 alignment with the NIST Cybersecurity Framework 2.0. Learners map SOC analyst activities to each phase.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Incident Classification and Severity Levels",
+              "learning_objective": "Classify incidents by category and assign severity using impact, urgency and scope criteria.",
+              "description": "This topic covers incident categories such as malware, unauthorised access, denial of service, data breach, insider threat and policy violation. It explains severity matrices, impact and urgency, P1 to P4 priorities and escalation thresholds. Learners classify sample incidents and justify severity, a common interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Incident Response Playbooks",
+              "learning_objective": "Apply step-by-step playbooks for ransomware, phishing, compromised accounts and malware outbreaks.",
+              "description": "This topic walks through playbooks for ransomware, business email compromise, phishing campaigns, compromised user accounts and malware outbreaks. Each playbook covers detection triggers, triage questions, SIEM queries, containment steps, communication and closure criteria. Learners narrate how they would respond to a ransomware alert in their first hour.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Containment, Eradication and Recovery Actions",
+              "learning_objective": "Describe containment options such as host isolation, account disabling and IP blocking and evaluate their business impact.",
+              "description": "This topic covers short-term and long-term containment, network isolation through EDR, disabling accounts, revoking sessions, blocking IPs and domains, quarantining email, eradication of malware and persistence, patching, and recovery with monitoring. Learners evaluate trade-offs between fast containment and evidence preservation or business disruption.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Evidence Preservation and Chain of Custody",
+              "learning_objective": "Explain legally sound evidence handling, chain of custody and the order of volatility for digital evidence.",
+              "description": "This topic covers the order of volatility, preserving SIEM logs and exports, hashing evidence for integrity, chain of custody documentation, legal hold, and the legal risks of mishandled evidence. It explains why analysts must not alter source systems unnecessarily. Learners explain how they would preserve log evidence for potential legal proceedings.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Post-Incident Review and Reporting Obligations",
+              "learning_objective": "Describe lessons-learned reviews and regulatory incident reporting obligations, including CERT-In and GDPR timelines.",
+              "description": "This topic covers root cause analysis, lessons-learned meetings, detection gap analysis, improving rules after incidents, and incident reports for management. It explains reporting obligations such as CERT-In's six-hour reporting requirement, GDPR's seventy-two-hour breach notification and India's DPDP Act. Learners understand why timely, accurate reporting matters legally.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Popular SIEM Platforms",
+          "subject_description": "Provides practical working knowledge of the SIEM platforms most often named in job descriptions: Splunk, Microsoft Sentinel, IBM QRadar, Elastic Security and Wazuh.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to describe the architecture, terminology and key features of Splunk Enterprise Security, Microsoft Sentinel, IBM QRadar, Elastic Security and Wazuh. The learner will navigate each platform's investigation workflow, compare platforms objectively, and confidently answer tool-specific interview questions while showing transferable SIEM skills that apply regardless of which product an employer uses.",
+          "subject_pathway_json": "This subject builds tool familiarity across leading SIEMs. It covers Splunk Enterprise and Enterprise Security, Microsoft Sentinel, IBM QRadar, Elastic Security, Wazuh and open-source options, other notable SIEMs such as Google SecOps and Sumo Logic, and an objective comparison of platforms.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Splunk Enterprise and Splunk Enterprise Security",
+              "learning_objective": "Describe Splunk components and terminology and the key features of Splunk Enterprise Security for SOC operations.",
+              "description": "This topic covers Splunk forwarders, indexers, search heads, indexes, sourcetypes, apps and add-ons, and the Common Information Model. It explains Enterprise Security notable events, Incident Review, correlation searches, risk-based alerting, asset and identity framework and the Security Posture dashboard. Learners prepare for Splunk-specific interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Microsoft Sentinel",
+              "learning_objective": "Describe Microsoft Sentinel architecture including Log Analytics workspaces, data connectors, analytics rules, incidents, workbooks and playbooks.",
+              "description": "This topic covers Sentinel as a cloud-native SIEM and SOAR, Log Analytics workspaces, data connectors, Content Hub solutions, scheduled and near-real-time analytics rules, incidents and the investigation graph, workbooks, hunting queries, watchlists and Logic Apps playbooks. It also covers integration with Microsoft Defender XDR and the unified security operations portal.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IBM QRadar",
+              "learning_objective": "Describe QRadar components and concepts such as DSMs, offenses, rules, building blocks and reference sets.",
+              "description": "This topic covers QRadar event and flow collectors and processors, the console, Device Support Modules, log source management, offenses and offense chaining, custom rules and building blocks, reference sets, QIDs, magnitude and the Log Activity and Network Activity tabs. Learners describe how an analyst investigates an offense end to end.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Elastic Security",
+              "learning_objective": "Describe the Elastic Stack and Elastic Security features including detection rules, timelines, cases and Elastic Agent.",
+              "description": "This topic covers Elasticsearch, Logstash, Kibana and Beats, Elastic Agent and Fleet, Elastic Common Schema, Elastic Security detection rules and prebuilt rules mapped to ATT&CK, Timeline investigations, Cases, and endpoint protection. Learners explain how an alert in Kibana Security is investigated using Timeline.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wazuh and Open-Source SIEM Options",
+              "learning_objective": "Describe Wazuh capabilities and how open-source SIEMs can be used to build a home lab for interview preparation.",
+              "description": "This topic covers Wazuh agents, manager and indexer, rules and decoders, file integrity monitoring, vulnerability detection and compliance dashboards. It also introduces Security Onion and Graylog. Learners understand how to build a free home lab that demonstrates SIEM skills on a resume and in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Other Notable SIEMs and Market Trends",
+              "learning_objective": "Recognise other SIEM platforms and current trends such as cloud-native SIEM, data lakes and AI-assisted analysis.",
+              "description": "This topic introduces Google Security Operations, Sumo Logic, Exabeam, Securonix, LogRhythm, CrowdStrike Falcon Next-Gen SIEM and Palo Alto Cortex XSIAM. It discusses trends including cloud-native SIEM, security data lakes, XDR convergence, decoupled storage and AI copilots for analysts. Learners discuss trends credibly when interviewers ask about the industry.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Comparing SIEM Platforms Objectively",
+              "learning_objective": "Compare SIEM platforms on architecture, query language, licensing, scalability, integrations and suitability for different organisations.",
+              "description": "This topic compares Splunk, Sentinel, QRadar, Elastic and Wazuh across deployment model, query language, licensing approach, scalability, ecosystem integrations, ease of use and cost. Learners practise answering which SIEM they prefer and why, emphasising transferable concepts rather than brand loyalty.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Dashboards, Reporting, Metrics and Compliance",
+          "subject_description": "Explains how SOC analysts build dashboards and reports in a SIEM and how SIEM supports regulatory compliance and audit requirements.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to design SIEM dashboards for operational and executive audiences, build scheduled reports, and explain how SIEM supports compliance with standards such as PCI DSS, ISO 27001, HIPAA, GDPR and Indian regulations. The learner will discuss SOC metrics and data privacy obligations accurately, answering interview questions on reporting and compliance with confidence.",
+          "subject_pathway_json": "This subject covers SIEM reporting and governance. It includes dashboard design principles, building dashboards and visualisations, scheduled reports and alerts, compliance frameworks and SIEM reporting, and privacy and legal considerations when handling log data.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Dashboard Design Principles",
+              "learning_objective": "Design SIEM dashboards for different audiences such as analysts, SOC managers and executives.",
+              "description": "This topic covers dashboard purposes, audience-based design, choosing chart types, avoiding clutter, drill-down navigation and refresh intervals. It contrasts operational dashboards showing alert queues and log source health with executive dashboards showing risk trends. Learners sketch a SOC overview dashboard and justify each panel.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Dashboards and Visualisations",
+              "learning_objective": "Write queries that power dashboard panels such as top attackers, failed logins over time and geographic login maps.",
+              "description": "This topic teaches building dashboard panels with Splunk timechart and geostats, KQL summarize with render, and Kibana Lens visualisations. Learners write queries for failed logins over time, top source countries, top alerting rules and log source ingestion health, then combine them into a working dashboard.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Scheduled Reports and Alert Delivery",
+              "learning_objective": "Configure scheduled searches and reports and choose suitable alert delivery channels.",
+              "description": "This topic covers scheduled searches, report scheduling, cron expressions, alert throttling, delivery through email, ticketing, chat tools and webhooks, and report distribution controls. Learners explain how to avoid alert storms with throttling and how to set up a weekly failed-login report for management.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Compliance Frameworks and SIEM Reporting",
+              "learning_objective": "Explain how SIEM supports compliance with PCI DSS, ISO 27001, HIPAA, SOX, GDPR, RBI guidelines and CERT-In directions.",
+              "description": "This topic maps SIEM capabilities to PCI DSS Requirement 10 logging and monitoring, ISO 27001 Annex A logging controls, HIPAA audit controls, SOX IT controls, GDPR accountability, RBI cyber security frameworks for banks and CERT-In directions. Learners explain how SIEM evidence supports audits and which reports auditors request.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Privacy, Legal and Ethical Considerations in Log Monitoring",
+              "learning_objective": "Explain privacy, legal and ethical obligations when collecting, accessing and sharing log data containing personal information.",
+              "description": "This topic covers personal data in logs, data minimisation, masking and pseudonymisation, role-based access to the SIEM, acceptable use and employee monitoring policies, India's DPDP Act 2023, GDPR principles and data residency. It stresses analyst ethics, need-to-know access and confidentiality. Learners answer questions on handling sensitive data responsibly.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Threat Hunting Fundamentals with SIEM",
+          "subject_description": "Introduces proactive threat hunting using SIEM data, hypothesis-driven methods and common hunting techniques expected at an entry level.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain how threat hunting differs from alert-driven monitoring, form hunting hypotheses based on ATT&CK and threat intelligence, and use SIEM queries to hunt for persistence, lateral movement, beaconing and living-off-the-land activity. The learner will document hunt findings and convert them into detections, demonstrating growth potential beyond L1 in interviews.",
+          "subject_pathway_json": "This subject introduces proactive hunting. It covers hunting concepts and maturity models, hypothesis-driven hunting, hunting for persistence and suspicious processes, hunting for beaconing and anomalous network activity, and converting hunt findings into detections.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Threat Hunting Concepts and Maturity",
+              "learning_objective": "Explain threat hunting, how it differs from monitoring, and the hunting maturity model.",
+              "description": "This topic defines threat hunting as proactive, human-led searching for undetected threats. It covers the Hunting Maturity Model levels HM0 to HM4, the hunting loop, structured, unstructured and situational hunting, and the PEAK framework. Learners explain why hunting complements, rather than replaces, automated detection.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hypothesis-Driven Hunting",
+              "learning_objective": "Formulate testable hunting hypotheses from threat intelligence, ATT&CK techniques and environmental knowledge.",
+              "description": "This topic teaches building hypotheses from intelligence reports, ATT&CK techniques, crown jewel analysis and recent incidents. It covers defining data requirements, scope and success criteria. Learners write three hunting hypotheses, such as attackers using scheduled tasks for persistence on servers, and plan how to test them.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hunting for Persistence and Suspicious Processes",
+              "learning_objective": "Write SIEM queries to hunt for persistence mechanisms, LOLBins and anomalous parent-child process relationships.",
+              "description": "This topic covers hunting queries for new services, scheduled tasks, registry run keys, WMI subscriptions, Office spawning command shells, rundll32, regsvr32, certutil and mshta abuse, and stack counting of rare processes. Learners write SPL or KQL queries for each technique and interpret results to separate administration from attack.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Hunting for Beaconing and Network Anomalies",
+              "learning_objective": "Write queries that identify C2 beaconing, DNS anomalies and unusual outbound connections.",
+              "description": "This topic covers detecting periodic beaconing through connection interval analysis, long-duration connections, rare destination domains, high-entropy DNS queries, excessive DNS TXT requests and unusual ports. Learners write queries using time bucketing and standard deviation to flag regular intervals that suggest C2 communication.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Converting Hunt Findings into Detections",
+              "learning_objective": "Turn successful hunting queries into tuned, documented SIEM detection rules.",
+              "description": "This topic explains documenting hunts, measuring hunt outcomes, deciding which findings warrant permanent detections, tuning hunting queries into low-noise rules, mapping them to ATT&CK and sharing results with the SOC. Learners describe how a hunt improved detection coverage, a strong talking point in interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Hands-On Labs, Portfolio and Scenario-Based Interview Practice",
+          "subject_description": "Prepares learners to demonstrate SIEM skills practically through home labs, training platforms, portfolios, certifications and mock technical scenarios.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to build a basic SIEM home lab, complete practical exercises on established training platforms, present a portfolio of investigations and detections, and choose suitable entry-level certifications. The learner will confidently handle scenario-based and live technical interview questions by thinking aloud, structuring answers and explaining trade-offs clearly.",
+          "subject_pathway_json": "This subject converts knowledge into demonstrable skill. It covers building a SIEM home lab, practice platforms such as TryHackMe, LetsDefend, Blue Team Labs Online and Splunk Boss of the SOC, building a portfolio, entry-level certifications, scenario-based technical questions and live query or log analysis tasks.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Building a SIEM Home Lab",
+              "learning_objective": "Plan and build a home lab with a SIEM, Windows and Linux endpoints, Sysmon and an attack simulation machine.",
+              "description": "This topic guides building a lab using VirtualBox or cloud free tiers, deploying Splunk Free, Elastic or Wazuh, onboarding Windows with Sysmon and Linux syslog, and generating attacks with Kali Linux and Atomic Red Team. Learners document setup and findings to discuss in interviews as evidence of practical experience.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Practice Platforms and Capture-the-Flag Exercises",
+              "learning_objective": "Use blue team training platforms to practise SIEM investigations under realistic conditions.",
+              "description": "This topic reviews TryHackMe SOC Level 1 paths, LetsDefend SOC analyst simulations, Blue Team Labs Online, CyberDefenders, Splunk Boss of the SOC datasets and free vendor training such as Splunk and Microsoft Learn modules. Learners plan a structured practice schedule and track completed exercises as proof of skill.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Portfolio and Resume for SOC Roles",
+              "learning_objective": "Create a portfolio and resume that showcase SIEM projects, investigations, detections and write-ups.",
+              "description": "This topic covers writing investigation reports, publishing detection rules and lab write-ups on GitHub or a blog, quantifying achievements, tailoring resumes to SOC job descriptions, highlighting relevant tools and keywords, and optimising LinkedIn profiles. Learners draft a project section describing their home lab using clear, results-focused statements.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Entry-Level Certifications for SOC Analysts",
+              "learning_objective": "Evaluate entry-level certifications and vendor credentials relevant to SOC and SIEM roles.",
+              "description": "This topic compares CompTIA Security+, CompTIA CySA+, ISC2 Certified in Cybersecurity, Splunk Core Certified User and Power User, Microsoft SC-200, Blue Team Level 1, EC-Council CSA and Google Cybersecurity Certificate. Learners evaluate cost, recognition and relevance to choose an appropriate certification path and discuss it in interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scenario-Based Technical Interview Questions",
+              "learning_objective": "Answer scenario questions such as investigating a suspicious login, responding to ransomware or handling a flood of alerts using structured reasoning.",
+              "description": "This topic presents common scenarios, including a user reporting a phishing email, a server beaconing to an unknown IP, a spike in failed logins, a ransomware alert at night and a log source going silent. Learners use a structured answer framework covering clarification, investigation steps, tools, containment and communication.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Live Query and Log Analysis Tasks",
+              "learning_objective": "Complete timed practical tasks that require reading raw logs and writing SIEM queries in front of an interviewer.",
+              "description": "This topic simulates live technical rounds where learners analyse sample Windows, firewall and web server logs, identify malicious entries, and write SPL or KQL queries for brute force, top talkers and suspicious processes. It covers thinking aloud, handling syntax uncertainty honestly and validating results under time pressure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Behavioural, HR and Communication Interview Preparation",
+          "subject_description": "Prepares fresh graduates for behavioural, HR and communication rounds specific to SOC roles, including shift work, pressure handling, ethics and career motivation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to answer behavioural questions using the STAR method, explain their motivation for a SOC career, discuss shift work and pressure handling realistically, and demonstrate ethical judgement and confidentiality awareness. The learner will communicate technical findings to non-technical audiences and ask thoughtful questions of interviewers, completing their preparation for every stage of the SOC hiring process.",
+          "subject_pathway_json": "This subject covers non-technical interview stages. It includes the STAR method, career motivation and self-introduction, shift work and working under pressure, ethics and confidentiality, communicating technical findings simply, teamwork and continuous learning, and questions to ask interviewers.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SIEM Tools"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "STAR Method for Behavioural Questions",
+              "learning_objective": "Structure behavioural answers using Situation, Task, Action and Result with examples from academics, projects and internships.",
+              "description": "This topic explains the STAR method and adapts it for fresh graduates using college projects, internships, hackathons, CTF competitions and home labs as examples. Learners prepare stories for problem-solving, failure, conflict, learning a new tool quickly and meeting a deadline, avoiding vague or overly long answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Introduction and Career Motivation",
+              "learning_objective": "Deliver a concise self-introduction and explain genuine motivation for a SOC analyst career.",
+              "description": "This topic covers structuring a ninety-second self-introduction, connecting education and projects to SOC work, answering why cybersecurity and why this company, and describing a realistic three-to-five-year career path from L1 analyst to incident responder, threat hunter or detection engineer. Learners rehearse authentic, specific answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Shift Work, Pressure and Alert Fatigue",
+              "learning_objective": "Discuss rotational shifts, high-pressure incidents and repetitive triage work honestly and constructively.",
+              "description": "This topic prepares learners for questions on 24x7 rotational shifts, night shifts, weekend coverage, handling multiple critical alerts simultaneously, staying focused during repetitive work and preventing burnout. Learners give honest, mature answers that show resilience, prioritisation and willingness to follow escalation procedures.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ethics, Confidentiality and Professional Conduct",
+              "learning_objective": "Demonstrate ethical judgement and confidentiality awareness when answering scenario questions about sensitive data and misconduct.",
+              "description": "This topic covers ethical dilemmas, such as discovering a colleague's policy violation, accessing data beyond need-to-know, discovering executive misconduct in logs or being asked to delete evidence. It explains confidentiality, non-disclosure agreements, legal authorisation for monitoring and codes of ethics from ISC2 and EC-Council. Learners answer with integrity and correct escalation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating Technical Findings to Non-Technical Audiences",
+              "learning_objective": "Explain security incidents and SIEM findings clearly to managers, users and business stakeholders.",
+              "description": "This topic covers translating technical findings into business impact, avoiding jargon, writing concise summaries, using analogies, and tailoring communication for users, managers and executives. Learners practise explaining a phishing incident or what a SIEM does to a non-technical interviewer, a common HR-round test.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Teamwork, Continuous Learning and Questions for Interviewers",
+              "learning_objective": "Demonstrate collaboration and a learning mindset and ask insightful questions at the end of an interview.",
+              "description": "This topic covers collaborating across shifts and teams, accepting feedback, staying current through blogs, podcasts, threat reports and communities, and handling questions you cannot answer honestly. Learners prepare thoughtful questions about SOC tooling, training, shift structure, career progression and team culture to ask interviewers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "SIEM Tools",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "SIEM Tools"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

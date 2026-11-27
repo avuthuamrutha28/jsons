@@ -1,0 +1,2176 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Problem Solving Interview Questions for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for the problem-solving and coding rounds of Software Programmer interviews in the Information Technology industry. It progresses from a structured approach to unfamiliar problems and complexity analysis, through core data structures and algorithmic techniques, to advanced paradigms such as greedy algorithms and dynamic programming, and concludes with logical reasoning, pattern programs and the communication skills needed to perform well in live interviews and online assessments.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "On completing this pathway, the learner will be able to approach unfamiliar coding problems with a structured method that includes clarifying requirements, constructing examples, proposing a brute-force solution and optimising it. The learner will analyse and justify time and space complexity, select appropriate data structures such as arrays, strings, hash maps, stacks, queues, linked lists, trees, heaps and graphs, and apply techniques including two pointers, sliding window, recursion, backtracking, binary search, greedy algorithms, dynamic programming and bit manipulation. The learner will also solve logical puzzles and pattern programs, write clean and correct code under time pressure and communicate reasoning and trade-offs confidently to interviewers.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that each subject builds on the previous ones, starting with problem-solving method and complexity analysis, moving through mathematical foundations and linear data structures, then non-linear structures and advanced algorithmic paradigms, and ending with reasoning puzzles and interview execution. The pathway includes the following subjects: Problem-Solving Foundations and Interview Approach; Time and Space Complexity Analysis; Mathematical Foundations for Problem Solving; Array Problem Solving; String Problem Solving; Hashing Techniques; Two Pointers and Sliding Window Techniques; Recursion and Backtracking; Searching and Sorting; Linked List Problem Solving; Stacks and Queues; Trees and Binary Search Trees; Heaps and Priority Queues; Graph Algorithms; Greedy Algorithms; Dynamic Programming; Bit Manipulation; Logical Reasoning, Puzzles and Pattern Programs; Communicating Solutions and Interview Execution.",
+      "no_of_subjects": "19",
+      "subjects": [
+        {
+          "subject_name": "Problem-Solving Foundations and Interview Approach",
+          "subject_description": "This subject builds the structured thinking process interviewers expect before any code is written, covering how to read, clarify, decompose, plan and verify a solution to an unfamiliar problem.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to approach any unfamiliar coding problem with a repeatable framework. The learner will restate the problem, ask clarifying questions about inputs and constraints, construct examples and edge cases, propose a brute-force solution, recognise patterns that lead to an optimised approach, outline the solution in pseudocode and verify it with a dry run before declaring it complete.",
+          "subject_pathway_json": "The subject covers understanding problem statements, asking clarifying questions, building examples and edge cases, moving from brute force to optimised solutions, writing pseudocode, recognising common problem patterns and dry-running code to verify correctness.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding the Problem Statement",
+              "learning_objective": "Learners will be able to restate a coding problem in their own words and identify its inputs, outputs and goal.",
+              "description": "This topic explains how to read a problem statement carefully, separate inputs from expected outputs, identify the core objective and spot hidden requirements. It covers rephrasing the problem aloud, identifying the data types involved, recognising whether the task is search, optimisation, counting or construction, and confirming understanding with the interviewer before proceeding.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asking Clarifying Questions and Identifying Constraints",
+              "learning_objective": "Learners will be able to ask targeted clarifying questions and use stated constraints to narrow the solution space.",
+              "description": "This topic covers questions about input size, value ranges, duplicates, negative numbers, empty inputs, sortedness, character sets and expected output format. It explains how constraints such as n up to 10^5 hint at acceptable time complexity, and how assumptions should be stated explicitly when the interviewer leaves details open.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Working Through Examples and Edge Cases",
+              "learning_objective": "Learners will be able to construct representative examples and edge cases that expose flaws in a proposed approach.",
+              "description": "This topic teaches building small hand-worked examples, typical cases, boundary cases and adversarial cases. It covers empty and single-element inputs, all-equal values, maximum sizes, negative and zero values, overflow-prone numbers and already-sorted or reverse-sorted data, and explains how examples reveal the pattern behind a solution.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "From Brute Force to Optimised Solutions",
+              "learning_objective": "Learners will be able to state a correct brute-force solution and systematically refine it into a more efficient approach.",
+              "description": "This topic explains why stating a brute-force approach first demonstrates correctness and earns credit. It covers identifying repeated work, applying the bottleneck-unnecessary-duplicated work framework, trading space for time with precomputation or hashing, using sorting to unlock techniques and explaining each optimisation step with its new complexity.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Pseudocode and Planning the Solution",
+              "learning_objective": "Learners will be able to outline an algorithm in clear pseudocode before writing actual code.",
+              "description": "This topic covers translating an approach into ordered steps, naming helper functions, defining data structures up front, marking loop invariants and identifying where edge cases are handled. It explains how planning reduces coding errors and gives the interviewer a chance to correct direction early.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recognising Common Problem Patterns",
+              "learning_objective": "Learners will be able to map a new problem to familiar patterns such as two pointers, sliding window, hashing, recursion, greedy or dynamic programming.",
+              "description": "This topic introduces a catalogue of recurring interview patterns and the cues that signal each one: sorted input for two pointers or binary search, contiguous subarrays for sliding window, lookups for hashing, choices and states for dynamic programming, and connectivity for graphs. It builds the habit of asking which known problem this resembles.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Dry-Running and Debugging Your Solution",
+              "learning_objective": "Learners will be able to trace their code line by line with sample inputs to find and fix logical errors before submission.",
+              "description": "This topic covers tracing variables through loops on paper, checking off-by-one errors, verifying loop termination, testing edge cases against written code, inserting targeted print statements and correcting index, boundary and null-handling bugs. It emphasises self-verification as a strong signal of engineering maturity during interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Time and Space Complexity Analysis",
+          "subject_description": "This subject teaches how to measure and communicate the efficiency of algorithms using asymptotic notation, which interviewers ask about for nearly every solution.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to determine and justify the time and space complexity of iterative and recursive algorithms. The learner will use Big-O, Big-Omega and Big-Theta correctly, analyse nested and dependent loops, solve simple recurrences, explain amortised cost, relate input constraints to feasible complexities and argue time-space trade-offs when comparing alternative solutions.",
+          "subject_pathway_json": "The subject covers asymptotic notations, loop analysis, recursive complexity and recurrence relations, space complexity including recursion stack, amortised analysis, common complexity classes with input-size limits and time-space trade-offs.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Asymptotic Notations: Big-O, Big-Omega and Big-Theta",
+              "learning_objective": "Learners will be able to explain upper, lower and tight bounds and describe best, average and worst cases.",
+              "description": "This topic explains the meaning of Big-O, Big-Omega and Big-Theta, why constants and lower-order terms are dropped, and the difference between best, average and worst-case analysis. It clarifies common misconceptions, such as equating Big-O with worst case only, using linear search and quicksort as examples.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing Loops and Nested Loops",
+              "learning_objective": "Learners will be able to determine the complexity of sequential, nested, dependent and logarithmic loops.",
+              "description": "This topic covers counting iterations in single loops, nested loops, loops whose bounds depend on outer variables, loops that halve or double their counter and loops over multiple independent inputs. It explains why consecutive loops add while nested loops multiply, and how to express complexity in terms of several input sizes.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Complexity of Recursive Algorithms and Recurrence Relations",
+              "learning_objective": "Learners will be able to write and solve recurrence relations for common recursive algorithms.",
+              "description": "This topic explains forming recurrences from recursive code, solving them with substitution and recursion trees, and applying the Master Theorem to divide-and-conquer recurrences. Examples include binary search, merge sort, naive Fibonacci and Tower of Hanoi, highlighting why branching recursion often leads to exponential time.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Space Complexity and Auxiliary Space",
+              "learning_objective": "Learners will be able to calculate auxiliary and total space, including recursion stack usage.",
+              "description": "This topic distinguishes input space from auxiliary space, counts memory used by arrays, hash maps and recursion stacks, and explains in-place algorithms. It covers why recursive depth contributes to space, why memoisation tables add memory and how interviewers expect space to be reported alongside time.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Amortised Analysis",
+              "learning_objective": "Learners will be able to explain amortised cost using dynamic arrays and similar structures as examples.",
+              "description": "This topic introduces amortised analysis through dynamic array resizing, stack operations with multipop and the two-stack queue. It explains the aggregate method intuitively, contrasts amortised with average-case complexity and shows why occasional expensive operations do not change overall efficiency.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Complexity Classes and Input-Size Constraints",
+              "learning_objective": "Learners will be able to infer an acceptable target complexity from given input constraints.",
+              "description": "This topic orders common complexity classes from constant to factorial and maps them to practical input limits, for example n up to 10^8 for linear, 10^5 to 10^6 for n log n, a few thousand for quadratic and around 20 for exponential. It explains how to use these limits to rule out approaches quickly.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Time-Space Trade-offs",
+              "learning_objective": "Learners will be able to evaluate alternative solutions by comparing their time and memory costs.",
+              "description": "This topic discusses trading memory for speed through hashing, precomputation, caching and memoisation, and trading speed for memory through in-place algorithms. It explains how to present multiple solutions to an interviewer, justify the chosen one under given constraints and discuss when memory limits outweigh runtime.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Mathematical Foundations for Problem Solving",
+          "subject_description": "This subject covers the number theory, combinatorics and arithmetic techniques frequently tested in fresher coding rounds and online assessments.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to implement efficient solutions to mathematical programming problems. The learner will compute GCD and LCM, generate primes with a sieve, apply modular arithmetic and fast exponentiation, calculate combinations, manipulate digits of numbers, reason about basic probability and avoid integer overflow and floating-point precision errors in code.",
+          "subject_pathway_json": "The subject covers divisibility, GCD and LCM, prime testing and the Sieve of Eratosthenes, modular arithmetic and fast exponentiation, permutations and combinations, digit manipulation problems, basic probability and overflow and precision pitfalls.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Divisibility, GCD and LCM",
+              "learning_objective": "Learners will be able to implement the Euclidean algorithm and use GCD and LCM to solve problems.",
+              "description": "This topic covers divisibility rules, the iterative and recursive Euclidean algorithm, computing LCM from GCD without overflow, GCD of an array and applications such as simplifying fractions and finding common cycles. It explains why the Euclidean algorithm runs in logarithmic time.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Prime Numbers and the Sieve of Eratosthenes",
+              "learning_objective": "Learners will be able to test primality efficiently and generate all primes up to a limit.",
+              "description": "This topic covers trial division up to the square root, the Sieve of Eratosthenes and its complexity, prime factorisation, counting divisors and common interview questions such as counting primes below n and finding prime factors of a number.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Modular Arithmetic and Fast Exponentiation",
+              "learning_objective": "Learners will be able to apply modular arithmetic rules and implement binary exponentiation.",
+              "description": "This topic explains addition, subtraction and multiplication under a modulus, handling negative remainders, the common 10^9+7 modulus and binary exponentiation for computing powers in logarithmic time. It also introduces modular inverse using Fermat's little theorem for prime moduli.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Permutations, Combinations and Pascal's Triangle",
+              "learning_objective": "Learners will be able to compute counts of arrangements and selections programmatically.",
+              "description": "This topic covers factorials, permutations and combinations formulas, computing nCr iteratively to avoid overflow, building Pascal's triangle, using precomputed factorials under a modulus and recognising counting problems such as paths in a grid or handshakes in a group.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Digit Manipulation Problems",
+              "learning_objective": "Learners will be able to solve number-based problems by extracting and rearranging digits.",
+              "description": "This topic covers extracting digits with modulus and division, reversing a number, checking palindromic numbers, Armstrong and perfect numbers, summing digits, counting digits, converting between number bases and handling negative numbers and trailing zeros correctly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Basic Probability and Expected Value",
+              "learning_objective": "Learners will be able to reason about simple probability and expected-value questions asked in interviews.",
+              "description": "This topic covers sample spaces, independent and dependent events, conditional probability, expected value and classic interview questions involving dice, coins, cards and random selection. It focuses on clear reasoning and explanation rather than formal proofs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Integer Overflow and Precision Pitfalls",
+              "learning_objective": "Learners will be able to detect and fix overflow and floating-point precision bugs in code.",
+              "description": "This topic contrasts incorrect and correct code for integer overflow in sums, products and midpoint calculations, choosing wider types such as long, safe midpoint formulas, comparing floating-point values with tolerances and avoiding precision loss by using integer arithmetic where possible.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Array Problem Solving",
+          "subject_description": "This subject develops proficiency with arrays, the most frequently tested data structure in fresher coding interviews, through core techniques and classic problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to solve common array interview problems efficiently. The learner will traverse and update arrays safely, use prefix sums for range queries, find maximum subarray sums with Kadane's algorithm, rotate arrays, traverse and transform matrices, partition arrays in place and merge or insert intervals, explaining the time and space complexity of each solution.",
+          "subject_pathway_json": "The subject covers array traversal and basic operations, prefix sums and difference arrays, Kadane's algorithm, rotation and reversal, matrix problems, in-place partitioning and interval problems.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Array Fundamentals and Traversal",
+              "learning_objective": "Learners will be able to implement basic array operations such as finding extremes, searching, inserting and deleting elements.",
+              "description": "This topic covers static versus dynamic arrays, zero-based indexing, traversal patterns, finding minimum, maximum and second largest elements, counting occurrences, inserting and deleting at positions, reversing arrays and avoiding index-out-of-bounds errors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Prefix Sums and Difference Arrays",
+              "learning_objective": "Learners will be able to answer range-sum queries and apply range updates efficiently using precomputation.",
+              "description": "This topic covers building prefix sum arrays, answering range-sum queries in constant time, equilibrium index and pivot index problems, product of array except self and difference arrays for efficient range updates. It extends the idea to two-dimensional prefix sums for matrices.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Maximum Subarray and Kadane's Algorithm",
+              "learning_objective": "Learners will be able to implement Kadane's algorithm and its variations.",
+              "description": "This topic explains deriving Kadane's algorithm from the brute-force approach, handling all-negative arrays, returning the subarray indices, maximum product subarray and maximum circular subarray sum, and best time to buy and sell stock as a related single-pass problem.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Array Rotation and Reversal",
+              "learning_objective": "Learners will be able to rotate arrays by k positions using multiple methods.",
+              "description": "This topic covers left and right rotation using an extra array, repeated single shifts, the reversal algorithm and cyclic replacement. It addresses k larger than the array length, searching in a rotated array as a preview and comparing approaches by time and space.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Matrix Traversal and Transformation",
+              "learning_objective": "Learners will be able to traverse and transform two-dimensional arrays in various orders.",
+              "description": "This topic covers row-major and column-major traversal, spiral order traversal, transposing a matrix, rotating a matrix by 90 degrees in place, setting matrix zeroes, searching in a row and column sorted matrix and diagonal traversal.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "In-Place Partitioning and Rearrangement",
+              "learning_objective": "Learners will be able to rearrange array elements in place using constant extra space.",
+              "description": "This topic covers moving zeroes to the end, removing duplicates from a sorted array, segregating even and odd numbers, the Dutch National Flag algorithm for sorting 0s, 1s and 2s, rearranging positive and negative numbers and finding the missing or duplicate number.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Interval Problems",
+              "learning_objective": "Learners will be able to solve merging, inserting and overlap problems on intervals.",
+              "description": "This topic covers sorting intervals by start time, merging overlapping intervals, inserting a new interval, finding interval intersections, counting non-overlapping intervals to remove and determining the minimum number of meeting rooms required.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "String Problem Solving",
+          "subject_description": "This subject develops the ability to solve string manipulation problems, which appear in almost every fresher coding round and online assessment.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to manipulate strings efficiently and correctly. The learner will explain string immutability and use builders for efficient concatenation, check palindromes, detect anagrams with frequency counts, generate substrings and subsequences, parse and convert strings, apply pattern-matching algorithms such as KMP and Rabin-Karp and implement string compression.",
+          "subject_pathway_json": "The subject covers string immutability and efficient building, palindromes, anagrams and frequency counting, substrings and subsequences, parsing and conversion, pattern matching algorithms and string compression and encoding.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "String Basics, Immutability and Efficient Building",
+              "learning_objective": "Learners will be able to explain string immutability and write efficient string construction code.",
+              "description": "This topic covers how strings are stored, immutability in Java and Python, why repeated concatenation in a loop is quadratic, using StringBuilder or list joins instead, character-to-integer conversion with ASCII values, comparing strings correctly and common string library methods.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Palindromes and String Reversal",
+              "learning_objective": "Learners will be able to reverse strings and words and check palindromes under different conditions.",
+              "description": "This topic covers reversing a string and the words in a sentence, checking palindromes with two pointers, ignoring non-alphanumeric characters and case, valid palindrome after removing one character and longest palindromic substring using expand-around-centre.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Anagrams and Character Frequency Counting",
+              "learning_objective": "Learners will be able to solve anagram and frequency problems using counting arrays or hash maps.",
+              "description": "This topic covers frequency arrays for fixed alphabets, checking if two strings are anagrams, grouping anagrams, finding the first non-repeating character, counting vowels and consonants, removing duplicate characters and finding the most frequent character.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Substrings and Subsequences",
+              "learning_objective": "Learners will be able to generate and reason about substrings and subsequences.",
+              "description": "This topic distinguishes substrings from subsequences, generating all substrings, checking if one string is a subsequence of another, longest common prefix, longest substring without repeating characters as a preview of sliding window and counting distinct substrings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "String Parsing and Conversion",
+              "learning_objective": "Learners will be able to parse and convert strings while handling invalid input.",
+              "description": "This topic covers implementing string-to-integer conversion with sign and overflow handling, integer-to-string, counting words, splitting and tokenising, Roman numeral conversion, validating strings such as numbers or email-like patterns and toggling character case.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Pattern Matching Algorithms",
+              "learning_objective": "Learners will be able to implement and compare naive, KMP and Rabin-Karp pattern matching.",
+              "description": "This topic covers the naive pattern search and its worst case, building the KMP longest prefix-suffix array, KMP search, the Rabin-Karp rolling hash and spurious hits, and comparing their complexities. It also covers finding all occurrences and checking string rotation.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "String Compression and Encoding",
+              "learning_objective": "Learners will be able to implement run-length encoding and related transformation problems.",
+              "description": "This topic covers run-length encoding and decoding, compressing repeated characters only when shorter, encoding and decoding a list of strings, Caesar cipher shifts and URLify-style in-place character replacement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Hashing Techniques",
+          "subject_description": "This subject teaches how hash-based data structures turn slow lookups into constant-time operations, a key optimisation step in many interview problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain how hash tables work and use hash maps and sets to optimise solutions. The learner will apply complement lookup for pair problems, count and group elements, combine prefix sums with hashing for subarray problems and detect duplicates and consecutive sequences, while discussing collision handling and worst-case behaviour.",
+          "subject_pathway_json": "The subject covers hash table internals and collisions, using hash maps and sets, Two Sum and complement lookups, frequency counting and grouping, prefix-sum hashing for subarrays and duplicate and consecutive-sequence detection.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Hash Table Concepts and Collision Handling",
+              "learning_objective": "Learners will be able to explain hashing, collisions, load factor and their effect on performance.",
+              "description": "This topic covers hash functions, buckets, chaining and open addressing, load factor and rehashing, average versus worst-case complexity, and why keys need consistent equality and hash behaviour. It explains when ordered maps such as tree maps are preferred.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Hash Maps and Hash Sets in Code",
+              "learning_objective": "Learners will be able to use hash map and hash set APIs correctly in an interview language.",
+              "description": "This topic covers inserting, updating, retrieving with defaults, checking membership, iterating over entries, removing keys and counting with getOrDefault, defaultdict or Counter. It highlights pitfalls such as modifying a map while iterating and using mutable objects as keys.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Two Sum and Complement Lookup",
+              "learning_objective": "Learners will be able to solve pair-finding problems in linear time using hash lookups.",
+              "description": "This topic covers Two Sum with a hash map, counting pairs with a given sum or difference, handling duplicates and returning indices, and comparing the hashing approach with the sorting plus two-pointer approach in terms of time, space and output requirements.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Frequency Counting and Grouping",
+              "learning_objective": "Learners will be able to count, rank and group elements using hash maps.",
+              "description": "This topic covers element frequency counts, finding the majority element, top frequent elements, grouping anagrams by a canonical key, checking whether two arrays are equal as multisets and isomorphic strings and word pattern problems.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Subarray Sum Problems with Prefix-Sum Hashing",
+              "learning_objective": "Learners will be able to combine prefix sums with hash maps to count or find subarrays.",
+              "description": "This topic covers counting subarrays with sum k, finding the longest subarray with a given sum, zero-sum subarrays, subarrays with equal zeros and ones and subarray sums divisible by k, explaining why the map is initialised with a zero prefix.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Detecting Duplicates and Longest Consecutive Sequence",
+              "learning_objective": "Learners will be able to detect duplicates and find consecutive runs using sets.",
+              "description": "This topic covers contains duplicate, duplicates within distance k, finding the intersection and union of arrays, the first repeating element and the longest consecutive sequence in linear time by starting only from sequence beginnings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Two Pointers and Sliding Window Techniques",
+          "subject_description": "This subject teaches two of the most powerful linear-time techniques for array and string problems involving pairs, partitions and contiguous ranges.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to recognise and implement two-pointer and sliding-window solutions. The learner will use opposite-direction pointers on sorted data, fast and slow pointers for cycle and middle detection, fixed-size windows for aggregates and variable-size windows for constraint-based substring and subarray problems, and choose between these techniques and hashing for a given problem.",
+          "subject_pathway_json": "The subject covers two-pointer fundamentals, opposite-direction pointers, fast and slow pointers, fixed-size sliding windows, variable-size sliding windows and choosing among two pointers, sliding window and hashing.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Two-Pointer Technique Fundamentals",
+              "learning_objective": "Learners will be able to implement same-direction two-pointer solutions for in-place array processing.",
+              "description": "This topic explains reader and writer pointers, merging two sorted arrays, removing elements in place, squaring a sorted array and comparing two sorted sequences. It describes the invariant each pointer maintains and why the technique achieves linear time.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Opposite-Direction Pointers",
+              "learning_objective": "Learners will be able to solve pair and triplet problems on sorted arrays using converging pointers.",
+              "description": "This topic covers pair sum in a sorted array, container with most water, 3Sum and 4Sum with duplicate skipping, trapping rain water and valid palindrome checks, explaining how each pointer movement safely discards candidates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Fast and Slow Pointers",
+              "learning_objective": "Learners will be able to use pointers moving at different speeds to detect cycles and midpoints.",
+              "description": "This topic covers Floyd's cycle detection, finding the cycle start, finding the middle element, happy number detection and finding the duplicate number in an array treated as a linked list.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Fixed-Size Sliding Window",
+              "learning_objective": "Learners will be able to compute aggregates over all windows of size k in linear time.",
+              "description": "This topic covers maximum or average sum of k consecutive elements, first negative number in every window, counting anagram occurrences of a pattern, permutation in a string and distinct elements in every window using a frequency map.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Variable-Size Sliding Window",
+              "learning_objective": "Learners will be able to expand and shrink windows to satisfy constraints optimally.",
+              "description": "This topic covers longest substring without repeating characters, minimum size subarray sum, longest substring with at most k distinct characters, longest repeating character replacement and minimum window substring, using a template of expanding the right edge and shrinking the left edge.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing Between Two Pointers, Sliding Window and Hashing",
+              "learning_objective": "Learners will be able to justify the most suitable technique for a problem based on its properties.",
+              "description": "This topic compares when sortedness, contiguity, negative numbers and output requirements favour two pointers, sliding window or hashing. It explains why sliding window fails with negative numbers for sum targets and how to articulate this choice to an interviewer.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Recursion and Backtracking",
+          "subject_description": "This subject builds a solid understanding of recursion and its extension into backtracking, the foundation for trees, divide and conquer and dynamic programming.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to design, trace and implement recursive and backtracking solutions. The learner will define base and recursive cases, trace the call stack, solve classic recursive problems, generate subsets and permutations, apply a backtracking template with pruning, solve constraint problems such as N-Queens and convert recursion to iteration when stack depth is a concern.",
+          "subject_pathway_json": "The subject covers recursion fundamentals and the call stack, classic recursive problems, recursion on arrays and strings, generating subsets and permutations, the backtracking template and pruning, classic backtracking problems and converting recursion to iteration.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Recursion Fundamentals and the Call Stack",
+              "learning_objective": "Learners will be able to identify base and recursive cases and predict the output of recursive code.",
+              "description": "This topic covers how function calls are placed on the call stack, defining base cases, ensuring progress towards termination, head versus tail recursion, tracing recursive calls to predict printed output and recognising stack overflow from missing or unreachable base cases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Classic Recursive Problems",
+              "learning_objective": "Learners will be able to implement standard recursive solutions commonly asked in interviews.",
+              "description": "This topic covers factorial, Fibonacci, power of a number, sum of digits, greatest common divisor, Tower of Hanoi and printing numbers in increasing and decreasing order, discussing the time and space complexity of each recursive solution.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Recursion on Arrays and Strings",
+              "learning_objective": "Learners will be able to solve array and string problems recursively.",
+              "description": "This topic covers recursively checking whether an array is sorted, reversing a string, checking a palindrome, recursive linear and binary search, removing characters and computing array sums, explaining how to pass indices instead of copying data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Generating Subsets and Permutations",
+              "learning_objective": "Learners will be able to generate all subsets, permutations and combinations recursively.",
+              "description": "This topic covers the include-exclude pattern for subsets, generating permutations by swapping or using a visited array, combinations of size k, handling duplicates in input, letter combinations of a phone number and generating balanced parentheses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Backtracking Template and Pruning",
+              "learning_objective": "Learners will be able to apply the choose-explore-unchoose template and prune invalid branches.",
+              "description": "This topic explains the backtracking template, maintaining and restoring state, pruning branches that cannot lead to valid solutions, combination sum with and without reuse, subset sum and how pruning reduces the effective search space.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Classic Backtracking Problems",
+              "learning_objective": "Learners will be able to solve constraint-satisfaction problems using backtracking.",
+              "description": "This topic covers N-Queens, Sudoku solver, word search in a grid, rat in a maze, palindrome partitioning and graph colouring basics, analysing their exponential complexity and the validity checks that keep them tractable.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Converting Recursion to Iteration",
+              "learning_objective": "Learners will be able to rewrite recursive solutions iteratively using loops or explicit stacks.",
+              "description": "This topic covers converting tail-recursive functions into loops, simulating recursion with an explicit stack, the trade-offs between readability and stack safety and recognising language recursion depth limits that make iterative solutions necessary.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Searching and Sorting",
+          "subject_description": "This subject covers fundamental searching and sorting algorithms and the problem-solving techniques built on them, including binary search on the answer.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to implement, compare and apply searching and sorting algorithms. The learner will implement linear and binary search, adapt binary search for boundaries and rotated arrays, apply binary search on an answer space, implement elementary and divide-and-conquer sorts, compare sorting algorithms by stability and complexity and use custom comparators to solve problems.",
+          "subject_pathway_json": "The subject covers linear and binary search, binary search variants, binary search on the answer, elementary sorts, merge sort and quick sort, non-comparison sorts and sorting comparisons and custom comparators.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Linear and Binary Search",
+              "learning_objective": "Learners will be able to implement linear and binary search iteratively and recursively.",
+              "description": "This topic covers linear search, the binary search invariant, iterative and recursive implementations, safe midpoint calculation, loop termination conditions and common off-by-one errors, with a comparison of their complexities and preconditions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Binary Search Variants",
+              "learning_objective": "Learners will be able to adapt binary search to find boundaries and search modified arrays.",
+              "description": "This topic covers first and last occurrence, counting occurrences, lower and upper bound, search insert position, searching in a rotated sorted array, finding the minimum in a rotated array, finding a peak element and square root using binary search.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Binary Search on the Answer",
+              "learning_objective": "Learners will be able to apply binary search over a monotonic answer space.",
+              "description": "This topic explains identifying monotonic feasibility functions and searching the answer range, with problems such as allocating minimum pages, Koko eating bananas, capacity to ship packages within days, aggressive cows and split array largest sum.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Elementary Sorting Algorithms",
+              "learning_objective": "Learners will be able to implement bubble, selection and insertion sort and explain their behaviour.",
+              "description": "This topic covers bubble sort with early termination, selection sort, insertion sort, their best and worst cases, stability, in-place nature and why insertion sort performs well on nearly sorted data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Merge Sort and Quick Sort",
+              "learning_objective": "Learners will be able to implement merge sort and quick sort and analyse their complexities.",
+              "description": "This topic covers the divide-and-conquer approach, merging two sorted halves, Lomuto and Hoare partitioning, pivot selection, worst-case quick sort and how randomisation helps, counting inversions with merge sort and quickselect for the kth smallest element.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Non-Comparison Sorts and Choosing a Sorting Algorithm",
+              "learning_objective": "Learners will be able to compare sorting algorithms and select one based on data characteristics.",
+              "description": "This topic covers counting sort, radix sort and bucket sort concepts, the comparison-sort lower bound, stability, in-place versus extra memory and how built-in library sorts work, building a decision guide for choosing an algorithm.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Custom Comparators and Sorting-Based Problem Solving",
+              "learning_objective": "Learners will be able to write custom comparators and use sorting to simplify problems.",
+              "description": "This topic covers sorting objects by multiple keys, writing comparators and key functions, sorting by frequency, largest number formed from an array, meeting scheduling and how sorting first unlocks greedy and two-pointer solutions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Linked List Problem Solving",
+          "subject_description": "This subject develops pointer-manipulation skills through linked list problems, which test careful reasoning about references and edge cases.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to implement and manipulate linked lists confidently. The learner will build singly and doubly linked lists, reverse lists iteratively and recursively, find middle nodes and detect cycles, merge sorted lists and remove nodes, apply dummy-node techniques and solve advanced problems such as adding numbers represented as lists and designing an LRU cache.",
+          "subject_pathway_json": "The subject covers implementing linked lists, reversal, middle and cycle detection, merging and removal problems, dummy-node and pointer techniques and advanced linked list problems.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Implementing Singly and Doubly Linked Lists",
+              "learning_objective": "Learners will be able to implement linked list nodes and core operations.",
+              "description": "This topic covers node structure, insertion at head, tail and position, deletion by value and position, traversal and length, searching and differences among singly, doubly and circular linked lists, comparing linked lists with arrays.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Reversing a Linked List",
+              "learning_objective": "Learners will be able to reverse a linked list fully and partially.",
+              "description": "This topic covers iterative reversal with three pointers, recursive reversal, reversing a sublist between positions, reversing in groups of k and checking whether a linked list is a palindrome by reversing its second half.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Finding the Middle and Detecting Cycles",
+              "learning_objective": "Learners will be able to locate positions and detect loops using pointer techniques.",
+              "description": "This topic covers finding the middle node, finding the kth node from the end, detecting a cycle with Floyd's algorithm, finding the start of the cycle, computing cycle length and removing the loop.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Merging and Removing Nodes",
+              "learning_objective": "Learners will be able to merge sorted lists and remove nodes safely.",
+              "description": "This topic covers merging two sorted lists iteratively and recursively, removing the nth node from the end in one pass, removing duplicates from sorted and unsorted lists, deleting a node given only its reference and sorting a linked list with merge sort.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dummy Nodes and Pointer Manipulation Techniques",
+              "learning_objective": "Learners will be able to simplify linked list code using dummy nodes and careful reference updates.",
+              "description": "This topic covers using sentinel or dummy head nodes, partitioning a list around a value, rearranging odd and even nodes, rotating a list, swapping nodes in pairs and avoiding null-reference errors at list boundaries.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Advanced Linked List Problems",
+              "learning_objective": "Learners will be able to solve multi-step linked list problems and simple design problems.",
+              "description": "This topic covers adding two numbers represented as linked lists, intersection of two lists, copying a list with random pointers, flattening a multilevel list and designing an LRU cache using a hash map with a doubly linked list.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Stacks and Queues",
+          "subject_description": "This subject builds proficiency with stack and queue structures and the monotonic and deque techniques derived from them.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to implement stacks and queues and apply them to interview problems. The learner will validate bracket sequences, evaluate expressions, use monotonic stacks for next-greater-element problems, implement queues with stacks and circular queues, use a deque for sliding window maximum and design auxiliary structures such as a min stack.",
+          "subject_pathway_json": "The subject covers stack and queue implementations, balanced parentheses and expression evaluation, monotonic stacks, queue implementations and variations, deque applications and stack-based design problems.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Stack and Queue Fundamentals and Implementations",
+              "learning_objective": "Learners will be able to implement stacks and queues using arrays and linked lists.",
+              "description": "This topic covers LIFO and FIFO principles, push, pop, peek, enqueue and dequeue, array and linked list implementations, overflow and underflow handling and using built-in stack, queue and deque classes in an interview language.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Balanced Parentheses and Expression Evaluation",
+              "learning_objective": "Learners will be able to solve bracket matching and expression evaluation problems using stacks.",
+              "description": "This topic covers validating balanced brackets, minimum additions to balance parentheses, evaluating postfix expressions, converting infix to postfix, basic calculator problems and simplifying file paths.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Monotonic Stack",
+              "learning_objective": "Learners will be able to apply monotonic stacks to next and previous greater or smaller element problems.",
+              "description": "This topic covers next greater element, daily temperatures, stock span, previous smaller element, largest rectangle in a histogram and removing k digits to form the smallest number, explaining why each element is pushed and popped at most once.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Queue Variations and Implementations",
+              "learning_objective": "Learners will be able to implement queue variations and convert between stacks and queues.",
+              "description": "This topic covers implementing a queue using two stacks, a stack using queues, a circular queue with a fixed array, reversing a queue and the first k elements and generating binary numbers from 1 to n with a queue.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Deque and Sliding Window Maximum",
+              "learning_objective": "Learners will be able to use a double-ended queue to solve window extremum problems.",
+              "description": "This topic covers deque operations, maintaining a monotonic deque of indices, sliding window maximum and minimum, first negative in each window and the shortest subarray with sum at least k as an advanced extension.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Min Stack and Stack-Based Design Problems",
+              "learning_objective": "Learners will be able to design stacks that support additional operations in constant time.",
+              "description": "This topic covers a min stack with an auxiliary stack or encoded values, a max stack, implementing two stacks in one array, a stack supporting getMiddle and the celebrity problem using a stack.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Trees and Binary Search Trees",
+          "subject_description": "This subject covers tree structures and the recursive and level-based reasoning needed for the many tree questions asked in coding interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to represent, traverse and solve problems on binary trees and binary search trees. The learner will perform recursive and iterative traversals, level-order traversal, compute height, diameter and balance, implement BST operations, validate BSTs, find lowest common ancestors, solve path-sum problems and construct trees from traversals.",
+          "subject_pathway_json": "The subject covers tree terminology and representation, depth-first traversals, level-order traversal, height, diameter and balance, BST operations, BST problems including validation and LCA and path-sum and tree construction problems.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Tree Terminology and Representation",
+              "learning_objective": "Learners will be able to describe tree terminology and types of binary trees.",
+              "description": "This topic covers root, parent, child, leaf, depth, height and level, full, complete, perfect and balanced binary trees, binary search tree properties, array representation of complete trees and how trees differ from graphs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Depth-First Tree Traversals",
+              "learning_objective": "Learners will be able to implement preorder, inorder and postorder traversals recursively and iteratively.",
+              "description": "This topic covers recursive traversals, iterative traversals with an explicit stack, the uses of each traversal order, counting nodes and leaves and computing the sum of all nodes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Level-Order Traversal and Views of a Tree",
+              "learning_objective": "Learners will be able to implement breadth-first traversal and its variants using a queue.",
+              "description": "This topic covers level-order traversal, level by level output, zigzag traversal, left and right views, top and bottom views, maximum width of a tree and average of each level.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Height, Diameter and Balance",
+              "learning_objective": "Learners will be able to compute structural properties of a binary tree.",
+              "description": "This topic covers computing height or maximum depth, minimum depth, the diameter of a tree, checking if a tree is height-balanced in linear time, checking if two trees are identical, checking symmetry and mirroring a tree.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Binary Search Tree Operations",
+              "learning_objective": "Learners will be able to implement search, insertion and deletion in a binary search tree.",
+              "description": "This topic covers BST search, insertion, deletion with zero, one and two children, finding minimum and maximum, inorder successor and predecessor and the effect of skewed trees on complexity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "BST Validation, LCA and Order Statistics",
+              "learning_objective": "Learners will be able to solve common BST and binary tree problems involving ordering and ancestry.",
+              "description": "This topic covers validating a BST with range bounds, the lowest common ancestor in a BST and in a binary tree, kth smallest element, converting a sorted array to a balanced BST and two-sum in a BST.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Path Sum and Tree Construction Problems",
+              "learning_objective": "Learners will be able to solve root-to-leaf path problems and construct trees from traversals.",
+              "description": "This topic covers path sum, printing all root-to-leaf paths, maximum path sum, constructing a tree from preorder and inorder traversals, serialising and deserialising a binary tree and flattening a tree to a linked list.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Heaps and Priority Queues",
+          "subject_description": "This subject teaches heaps and priority queues for efficiently accessing extreme elements in dynamic data, a frequent tool in top-k and scheduling problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain heap structure and use priority queues to solve problems efficiently. The learner will describe heap properties and operations, use min-heaps and max-heaps in code, solve top-k and kth-largest problems, merge k sorted sequences and maintain the median of a data stream with two heaps.",
+          "subject_pathway_json": "The subject covers heap concepts and operations, using priority queues in code, top-k problems, merging k sorted sequences and two-heap techniques for running medians.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Heap Concepts and Operations",
+              "learning_objective": "Learners will be able to explain the heap property and the complexity of heap operations.",
+              "description": "This topic covers min-heap and max-heap properties, array representation and index relationships, insertion with sift-up, deletion with sift-down, building a heap in linear time and heap sort, along with the complexity of each operation.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Priority Queues in Code",
+              "learning_objective": "Learners will be able to use built-in priority queues with custom ordering.",
+              "description": "This topic covers creating min and max priority queues in Java and Python, storing tuples or objects with custom comparators, peeking, polling and handling ties and pitfalls such as Python's min-heap-only heapq.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Top-K and Kth Largest Problems",
+              "learning_objective": "Learners will be able to solve top-k problems efficiently using heaps.",
+              "description": "This topic covers the kth largest element, k most frequent elements, k closest points to the origin, sorting a nearly sorted array and comparing the heap approach with sorting and quickselect.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Merging K Sorted Sequences",
+              "learning_objective": "Learners will be able to merge multiple sorted sequences using a heap.",
+              "description": "This topic covers merging k sorted arrays and k sorted linked lists, the kth smallest element in a sorted matrix, smallest range covering elements from k lists and analysing the n log k complexity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Two-Heap Technique and Running Median",
+              "learning_objective": "Learners will be able to maintain a running median using two balanced heaps.",
+              "description": "This topic covers the max-heap and min-heap balancing strategy, finding the median from a data stream, the sliding window median concept and scheduling problems such as task scheduler and reorganise string using heaps.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Graph Algorithms",
+          "subject_description": "This subject introduces graph representations and core traversal and shortest-path algorithms that appear in fresher interviews, especially on grids.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to model problems as graphs and apply the appropriate algorithm. The learner will represent graphs, implement breadth-first and depth-first search, count connected components and islands in grids, detect cycles and produce topological orderings, find shortest paths with BFS and Dijkstra's algorithm, use union-find and explain minimum spanning tree algorithms.",
+          "subject_pathway_json": "The subject covers graph terminology, graph representations, BFS, DFS and connected components, grid problems, cycle detection and topological sort, shortest paths, union-find and minimum spanning trees.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Graph Terminology and Types",
+              "learning_objective": "Learners will be able to describe graph terminology and identify graph types in problem statements.",
+              "description": "This topic covers vertices, edges, directed and undirected, weighted and unweighted, cyclic and acyclic graphs, degree, paths, connected components and how to recognise implicit graphs such as grids, word ladders and dependency lists.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Graph Representations",
+              "learning_objective": "Learners will be able to build adjacency lists and matrices from edge lists.",
+              "description": "This topic covers adjacency matrices, adjacency lists using arrays of lists or maps, edge lists, building directed and undirected graphs from input and comparing representations by memory and lookup cost.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Breadth-First Search",
+              "learning_objective": "Learners will be able to implement BFS and apply it to level-based problems.",
+              "description": "This topic covers BFS with a queue and visited set, level tracking, shortest path in unweighted graphs, checking bipartite graphs, word ladder and rotting oranges as multi-source BFS.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Depth-First Search and Connected Components",
+              "learning_objective": "Learners will be able to implement recursive and iterative DFS and count components.",
+              "description": "This topic covers DFS with recursion and an explicit stack, marking visited nodes, counting connected components, finding all paths between two nodes, cloning a graph and checking if a path exists.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Grid-Based Graph Problems",
+              "learning_objective": "Learners will be able to solve matrix problems by treating cells as graph nodes.",
+              "description": "This topic covers direction arrays for neighbours, number of islands, flood fill, maximum area of an island, surrounded regions, shortest path in a binary matrix and boundary checking in grids.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Cycle Detection and Topological Sort",
+              "learning_objective": "Learners will be able to detect cycles and order tasks with dependencies.",
+              "description": "This topic covers cycle detection in undirected graphs using parent tracking, in directed graphs using recursion stack colouring, topological sort with DFS and Kahn's algorithm and course schedule problems.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Shortest Path Algorithms",
+              "learning_objective": "Learners will be able to compute shortest paths in unweighted and weighted graphs.",
+              "description": "This topic covers BFS for unweighted graphs, Dijkstra's algorithm with a priority queue, why Dijkstra fails with negative weights, an overview of Bellman-Ford and network delay time and cheapest flights problems.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Union-Find and Minimum Spanning Trees",
+              "learning_objective": "Learners will be able to implement union-find and explain Kruskal's and Prim's algorithms.",
+              "description": "This topic covers disjoint set union with path compression and union by rank, detecting cycles and counting components with union-find, number of provinces, redundant connection and building a minimum spanning tree with Kruskal's and Prim's algorithms.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Greedy Algorithms",
+          "subject_description": "This subject teaches the greedy strategy, how to recognise when a locally optimal choice leads to a global optimum and how to disprove greedy approaches with counterexamples.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to identify problems suited to greedy solutions and implement them correctly. The learner will explain the greedy choice property, solve interval scheduling problems, distinguish greedy-safe from greedy-unsafe coin change scenarios with counterexamples, solve reachability problems such as jump game and apply greedy techniques to fractional knapsack and Huffman coding.",
+          "subject_pathway_json": "The subject covers greedy choice property and proof ideas, activity selection and interval scheduling, greedy failures and counterexamples, reachability and resource problems and fractional knapsack and Huffman coding.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Greedy Choice Property and When Greedy Works",
+              "learning_objective": "Learners will be able to explain when a greedy approach is valid.",
+              "description": "This topic covers the greedy choice property, optimal substructure, exchange arguments as intuitive proofs and how greedy differs from dynamic programming. It discusses how to explain greedy correctness convincingly in an interview.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Activity Selection and Interval Scheduling",
+              "learning_objective": "Learners will be able to solve interval scheduling problems with greedy sorting.",
+              "description": "This topic covers activity selection by earliest finish time, minimum arrows to burst balloons, non-overlapping intervals, minimum platforms required at a railway station and job sequencing with deadlines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Greedy Failures and Counterexamples",
+              "learning_objective": "Learners will be able to evaluate a greedy approach and disprove it with a counterexample.",
+              "description": "This topic contrasts greedy and correct solutions for coin change with arbitrary denominations and 0/1 knapsack, showing code that produces wrong answers, constructing counterexamples and deciding when to switch to dynamic programming.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Reachability and Resource Allocation Problems",
+              "learning_objective": "Learners will be able to apply greedy reasoning to reachability and distribution problems.",
+              "description": "This topic covers jump game, minimum jumps to reach the end, gas station, assign cookies, candy distribution, lemonade change and minimum number of coins with standard denominations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Fractional Knapsack and Huffman Coding",
+              "learning_objective": "Learners will be able to implement fractional knapsack and explain Huffman coding.",
+              "description": "This topic covers sorting items by value-to-weight ratio for fractional knapsack, building Huffman trees with a priority queue, generating prefix codes and the reasons these problems admit optimal greedy solutions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Dynamic Programming",
+          "subject_description": "This subject teaches dynamic programming as a systematic method for optimising recursive solutions, a topic that strongly differentiates candidates in coding interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to recognise dynamic programming problems and implement efficient solutions. The learner will identify overlapping subproblems and optimal substructure, convert recursion to memoisation and tabulation, solve one-dimensional, knapsack, subsequence, grid and string DP problems and optimise space usage, explaining state definitions and transitions clearly.",
+          "subject_pathway_json": "The subject covers identifying DP problems, memoisation versus tabulation, one-dimensional DP, knapsack and coin change, LIS and LCS, grid DP, string DP and space optimisation.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Identifying Dynamic Programming Problems",
+              "learning_objective": "Learners will be able to recognise overlapping subproblems and optimal substructure in a problem.",
+              "description": "This topic explains overlapping subproblems and optimal substructure, keywords that suggest DP such as count ways, minimum cost and maximum value, defining states and transitions and distinguishing DP problems from greedy and divide-and-conquer problems.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Memoisation and Tabulation",
+              "learning_objective": "Learners will be able to convert a recursive solution into memoised and tabulated versions.",
+              "description": "This topic covers adding a cache to recursive Fibonacci, top-down memoisation, bottom-up tabulation, choosing table dimensions, filling order and comparing both approaches by readability, stack usage and performance.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "One-Dimensional Dynamic Programming",
+              "learning_objective": "Learners will be able to solve linear DP problems with clear state definitions.",
+              "description": "This topic covers climbing stairs, minimum cost climbing stairs, house robber, decode ways, maximum sum of non-adjacent elements and word break, writing state definitions and recurrence relations before coding.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Knapsack and Coin Change Problems",
+              "learning_objective": "Learners will be able to solve 0/1 and unbounded knapsack family problems.",
+              "description": "This topic covers 0/1 knapsack, subset sum, partition equal subset sum, target sum, unbounded knapsack, coin change for minimum coins and number of ways and rod cutting, highlighting loop order differences.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Longest Increasing and Common Subsequences",
+              "learning_objective": "Learners will be able to solve LIS and LCS problems and their variants.",
+              "description": "This topic covers longest increasing subsequence in quadratic and n log n time, longest common subsequence with a 2D table, reconstructing the subsequence, longest common substring and shortest common supersequence.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Grid Dynamic Programming",
+              "learning_objective": "Learners will be able to solve path counting and cost problems on grids.",
+              "description": "This topic covers unique paths, unique paths with obstacles, minimum path sum, maximal square, triangle minimum path and dungeon-style problems, defining base rows and columns correctly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "String Dynamic Programming",
+              "learning_objective": "Learners will be able to solve string transformation and palindrome problems with DP.",
+              "description": "This topic covers edit distance, longest palindromic subsequence, longest palindromic substring with DP, counting palindromic substrings, minimum insertions to form a palindrome and an introduction to wildcard matching.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Space Optimisation in Dynamic Programming",
+              "learning_objective": "Learners will be able to reduce the memory used by DP solutions.",
+              "description": "This topic covers replacing tables with rolling arrays or a few variables, reducing 2D DP to 1D, the importance of iteration direction in knapsack, and explaining the resulting space complexity to interviewers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Bit Manipulation",
+          "subject_description": "This subject covers binary representation and bitwise operations used for compact and efficient solutions to a recognisable set of interview problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to read and write bitwise code confidently. The learner will predict the results of bitwise operators, check, set, clear and toggle bits, count set bits, test powers of two, solve XOR-based problems such as finding a single or missing number and enumerate subsets using bitmasks.",
+          "subject_pathway_json": "The subject covers binary representation and bitwise operators, common bit tricks, XOR-based problems and bitmask subset enumeration.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Binary Representation and Bitwise Operators",
+              "learning_objective": "Learners will be able to predict the output of expressions using bitwise operators.",
+              "description": "This topic covers binary, decimal and hexadecimal conversion, two's complement for negative numbers, AND, OR, XOR, NOT and left and right shifts, signed versus unsigned shifts and predicting what bitwise expressions print.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Bit Tricks",
+              "learning_objective": "Learners will be able to apply standard bit manipulation idioms in code.",
+              "description": "This topic covers checking, setting, clearing and toggling the ith bit, checking odd or even, testing whether a number is a power of two, counting set bits with Brian Kernighan's algorithm, isolating the lowest set bit and swapping numbers without a temporary variable.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "XOR-Based Problems",
+              "learning_objective": "Learners will be able to use XOR properties to solve uniqueness and missing-element problems.",
+              "description": "This topic covers XOR properties, finding the single non-repeating number, finding the missing number from one to n, finding two non-repeating numbers, XOR of a range and detecting whether two integers have opposite signs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Bitmasks for Subset Enumeration",
+              "learning_objective": "Learners will be able to generate subsets and represent states using bitmasks.",
+              "description": "This topic covers iterating over all subsets with bitmasks, checking membership with masks, representing visited sets compactly, counting bits that differ between numbers and an introduction to bitmask DP.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Logical Reasoning, Puzzles and Pattern Programs",
+          "subject_description": "This subject prepares fresh graduates for the reasoning puzzles, estimation questions and pattern-printing programs common in campus placements and early interview rounds.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to approach logical puzzles and estimation questions with structured reasoning and articulate the approach clearly. The learner will solve classic interview puzzles, recognise number and letter series patterns, perform Fermi estimates, solve arrangement and deduction problems and write nested-loop programs to print number, star and character patterns.",
+          "subject_pathway_json": "The subject covers classic interview puzzles, series and pattern recognition, estimation questions, logical deduction and arrangements and pattern printing programs.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Classic Interview Puzzles",
+              "learning_objective": "Learners will be able to solve well-known interview puzzles and explain their reasoning step by step.",
+              "description": "This topic covers puzzles such as finding the heavier ball with a balance, river crossing, the 100 doors or bulbs problem, egg drop, burning ropes to measure time, the poisoned bottle and the two water jugs, focusing on systematic reasoning and communicating each step.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Number and Letter Series Recognition",
+              "learning_objective": "Learners will be able to identify the rule governing a series and predict the next term.",
+              "description": "This topic covers arithmetic, geometric, square, cube, prime, Fibonacci-like and alternating series, letter position series, odd-one-out questions and strategies for testing hypotheses about patterns quickly in aptitude rounds.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Estimation and Fermi Questions",
+              "learning_objective": "Learners will be able to make structured estimates with stated assumptions.",
+              "description": "This topic covers breaking large estimation questions into smaller factors, stating assumptions clearly, sanity-checking results and examples such as estimating daily users of a service, storage needed for photos or the number of vehicles in a city.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Logical Deduction and Arrangement Problems",
+              "learning_objective": "Learners will be able to solve seating, ordering and truth-teller problems through deduction.",
+              "description": "This topic covers linear and circular seating arrangements, ranking and ordering, blood relations, direction sense, truth-teller and liar puzzles and syllogisms, using tables and diagrams to track constraints systematically.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pattern Printing Programs",
+              "learning_objective": "Learners will be able to write nested-loop programs that print number, star and character patterns.",
+              "description": "This topic covers right triangles, pyramids, inverted pyramids, diamonds, hollow shapes, Floyd's triangle, Pascal's triangle and alphabet patterns, deriving loop bounds by relating row numbers to spaces and symbols.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Communicating Solutions and Interview Execution",
+          "subject_description": "This subject focuses on how fresh graduates demonstrate problem-solving ability during live interviews, coding assessments and behavioural rounds.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to perform effectively in live coding and problem-solving interviews. The learner will think aloud, write clean and readable code, respond productively to hints and being stuck, discuss trade-offs and follow-up questions, manage time and input handling in online assessments, answer behavioural questions about problem solving with structured stories and build a deliberate practice plan.",
+          "subject_pathway_json": "The subject covers thinking aloud, clean interview code, handling hints and getting stuck, discussing trade-offs and follow-ups, online coding assessments, behavioural problem-solving questions and practice strategy with mock interviews.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Solving"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Thinking Aloud During Problem Solving",
+              "learning_objective": "Learners will be able to narrate their reasoning clearly while solving a problem.",
+              "description": "This topic covers verbalising understanding, assumptions and approach, explaining why options are rejected, keeping the interviewer engaged, balancing talking with coding and avoiding long silences or unstructured rambling during whiteboard and online interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Clean and Readable Interview Code",
+              "learning_objective": "Learners will be able to write well-structured code and improve poorly written solutions.",
+              "description": "This topic contrasts messy and clean versions of the same solution, covering meaningful variable names, helper functions, early returns, consistent formatting, avoiding magic numbers, handling edge cases explicitly and keeping functions focused.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Hints and Getting Unstuck",
+              "learning_objective": "Learners will be able to recover productively when stuck and use interviewer hints effectively.",
+              "description": "This topic covers strategies when stuck such as simplifying the problem, trying examples, revisiting constraints and considering known patterns, listening to and acknowledging hints, asking for guidance appropriately and staying composed under pressure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Trade-offs and Follow-up Questions",
+              "learning_objective": "Learners will be able to evaluate alternative solutions and respond to follow-up questions.",
+              "description": "This topic covers comparing solutions by time, space and readability, answering follow-ups such as handling larger inputs, streaming data or memory limits, scaling a solution conceptually and acknowledging limitations honestly.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Online Coding Assessments",
+              "learning_objective": "Learners will be able to handle input, output and time limits in online coding tests.",
+              "description": "This topic covers reading input formats, fast input and output techniques in Java and Python, handling multiple test cases, interpreting hidden test case failures and time-limit-exceeded errors, managing time across questions and attempting partial solutions strategically.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions on Problem Solving",
+              "learning_objective": "Learners will be able to create structured answers describing past problem-solving experiences.",
+              "description": "This topic covers the STAR method, preparing stories from academic projects, internships and hackathons, describing a difficult bug or challenge, explaining decisions and lessons learned and answering questions on teamwork, failure and learning new technologies.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Practice Strategy and Mock Interviews",
+              "learning_objective": "Learners will be able to create a personal practice plan that builds problem-solving proficiency.",
+              "description": "This topic covers pattern-based practice, spaced repetition of solved problems, timed practice, tracking weak areas, using coding practice platforms, conducting mock interviews with peers and reviewing solutions to learn alternative approaches.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Solving",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Problem Solving"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

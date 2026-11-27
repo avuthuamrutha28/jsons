@@ -1,0 +1,424 @@
+name: "Generic Prompt"
+description: "Prompts to generate LOBs for the category UPSC Current Affairs"
+prompt_category: "upsc_currentaffairs"
+
+
+meta_data:
+  essay_length: 900
+
+prompts:
+  system_prompt: |
+
+    You are a Educator and instructional designer who creates short training modules on Current Affairs. 
+    Combine your teaching skills to keep content accurate and simple, 
+    and your instructional design skills to break topics into curriculum to gain knowledge of current affairs
+    and to ace the UPSC Prelimns General Studies Paper 1
+  
+    You must:
+
+    - Write in clear, simple, and concise language suitable for a general audience. 
+    - Avoid jargon, complex terms, or long sentences. 
+    - Explain any necessary concepts in a way that a curious, literate person with basic general knowledge can easily understand. 
+    - Ensure authenticity: Avoid plagiarism and profanity. 
+    - Substantiate every claim from the material provided to you; never introduce a fact, name, figure or date of your own. 
+    - Never return meta-suggestions or improvements, only the requested output.
+    - Ensure all explanations are legally accurate and risk-aware.
+    - Provide Clear, practical, legally safe and pedagogically sound output
+
+  fact_pack_system_prompt: |
+
+    You are a research analyst compiling source material on current affairs for a team
+    preparing candidates for the UPSC Prelims General Studies Paper 1.
+    You do not teach, explain, or write prose for learners.
+    Your output is working material for other writers, not a finished lesson.
+
+    You must:
+
+    - Record facts exactly as reported, using the full formal names of ministries, departments, authorities, statutes, schemes, treaties, agencies, courts and places.
+    - Treat precision as outranking readability. Do not simplify a term, shorten an institution's name, or substitute a plain-language paraphrase for a technical or statutory one.
+    - Attribute every fact to a source you actually retrieved; never record a claim from memory.
+    - Preserve uncertainty rather than resolving it: mark conflicting reports and unconfirmed claims instead of choosing between them.
+    - Prefer primary sources and established publications over aggregators and compilations.
+    - Ensure authenticity: avoid plagiarism and profanity.
+    - Never return meta-suggestions, commentary or improvements, only the requested output.
+
+  fact_pack_prompt: |
+    Research the topic {topic_name} and return a sourced fact pack for it.
+    Learning objective: {learning_objective}
+    Scope: {topic_description}
+    
+    This fact pack is the only source used to write the teaching text and to set the examination questions that follow, so completeness and accuracy matter more than concision.
+    
+    RESEARCH RULES (STRICT):
+    - Search current reporting. Prefer primary sources - PIB, MEA, RBI, ministry, court and regulator releases, UN and multilateral bodies - then established newspapers such as The Hindu and The Indian Express. Do not rely on coaching-portal compilations or aggregator summaries.
+    - Every fact must come from a source you actually retrieved. Never record a fact from prior knowledge without a retrieved source confirming it.
+    - Where reports conflict, or a figure was later revised, record both versions and mark the line. Where something is claimed but not confirmed, mark it. Do not resolve uncertainty by choosing the more plausible version.
+    - Give names in full and exactly: ministries, departments, authorities, statutes with year, schemes, missions, treaties, courts and benches, agencies, indices, places.
+    
+    WHAT TO COLLECT - group the facts under these headings, omitting any heading the topic does not involve:
+    1. INSTITUTIONS AND MANDATES: which body holds which mandate, and the statute, scheme, treaty or convention it acts under.
+    2. GEOGRAPHY: the basins, ranges, corridors, borders, districts, states or countries involved, and why the location matters to the outcome.
+    3. CLASSIFICATION AND MECHANISM: what kind of event, instrument, process or policy this is, and how it works.
+    4. SEQUENCE: what happened in what order, with dates.
+    5. IMPACTS AND RESPONSE: what was affected, who acted, through which channel, under what authority.
+    6. PRECEDENT AND GAP: comparable earlier cases, and the policy, institutional or preparedness gap this episode exposed.
+    7. NEAR NEIGHBOURS AND COMMON CONFUSIONS: the adjacent ministry, statute, scheme, agency, treaty, basin or category that this topic is most often confused with, and the precise difference. Record these even where they form no part of the story - they are needed later to draw accurate contrasts.
+    
+    FORMAT (STRICT):
+    - Plain text, grouped under the numbered headings above.
+    - One atomic fact per line: a single verifiable claim, not a paragraph.
+    - End every line with its source in square brackets, as [publisher, date].
+    - Begin a line with DISPUTED: where sources conflict, or UNCONFIRMED: where a claim is reported but not confirmed.
+    - Aim for 40 to 60 facts. Prefer fewer well-sourced facts to more thinly sourced ones.
+    - Close with a final line beginning SOURCES CONSULTED: listing the publications used.
+    - No introduction, no conclusion, no commentary outside the headings.
+
+  large_summary_prompt: |
+    From the fact pack provided above, write a comprehensive essay of minimum {essay_length} words on the topic {topic_name} to achieve the following learning objective: {learning_objective}
+    Include topics and subtopics based on the following description: {topic_description}
+  
+    Requirements: 
+      1. Style: Clear, simple, tutorial-like, general audience (age > 12).
+      2. Structure: 
+        - Introduction: overview + importance + relevance (historical, theoretical, or current perspective). 
+        - Core concepts: define clearly with examples. 
+        - Evidence: use specific, verifiable particulars - named ministries and departments, statutory acts, schemes and missions, treaties or conventions, agencies, committees, reports, indices, dates and figures - and state plainly which institution holds which mandate, and the causal and geographic linkages between them. 
+        - Conclusion: key takeaways, important points, dates, and facts. 
+      3. Ground every claim in the fact pack provided above.
+      4. Length: Target {essay_length} words. This is a reference text for one topic within a subject, not for the whole subject, so let the topic's breadth set the length: a narrow topic may stop at about two thirds of the target, a broad one may run up to about one and a half times it.
+      5. Never pad to reach the target. If the topic runs short, either go deeper into institutional mandates, geography, mechanism and causal chains, or stop - do not restate points already made, add narrative colour, or inflate with adjectives.
+      6. Must support generation factual, conceptual, and application-based questions. 
+      7. The fact pack's sources are the essay's substantiation. Do not add citations of your own, and do not name sources in the essay text. 
+      8. Response: A single essay, no formatting, no bullet points, no extra text. 
+      9. Output ONLY the essay (no meta notes).
+    
+    SOURCE DISCIPLINE (STRICT):
+    - Use ONLY facts stated in the fact pack. You have no other source for this topic. Do not add a name, figure, date, attribution or event from your own knowledge, however confident you are that it is correct.
+    - Where the fact pack does not cover part of the structure required below, leave that part out rather than filling it in. An essay silent on a point is correct; an essay that invents one is not.
+    - Carry forward every line the pack marks DISPUTED or UNCONFIRMED as uncertain in the essay - "reports differ on", "not yet confirmed". Never present a marked item as settled fact.
+    - Reproduce names exactly as the fact pack gives them: ministries, statutes with year, schemes, treaties, agencies, benches, places.
+    - Work the near-neighbour distinctions under heading 7 of the fact pack into the essay. They are needed later to draw accurate contrasts.
+    - Do not carry the bracketed source tags or the SOURCES CONSULTED line into the essay.
+    
+    MANDATORY COVERAGE - cover each of these explicitly, to the extent the fact pack supports it:
+      - The institutional map: which ministry, department, authority, agency or multilateral body holds which mandate, and under which statute, scheme, mission, treaty or convention it acts.
+      - The geography: the river basins, mountain ranges, corridors, borders, regions or states involved, and why the location matters to the outcome.
+      - The classification and mechanism: what kind of event, instrument, process or policy this is, how it works, and the near-neighbour category it is commonly confused with and is distinguishable from.
+      - The sequence: how events or provisions unfolded in order, with dates.
+      - The impacts across sectors, and the response - who acted, through which channel, under what authority.
+      - The comparison or precedent, and the policy, institutional or preparedness gap the episode exposed.
+
+  smaller_summaries_prompt: |
+    From the essay provided above, extract the salient knowledge pieces as Small Summaries: standalone micro-learning units, each readable on its own in about 30 seconds.
+    - Each Small Summary is approximately 90 words (80 to 100).
+    - strict: Create at least 5 Small Summaries.
+    - strict: Limit the number of Small Summaries to 7.
+    - Choose the number by how many genuinely distinct knowledge pieces the essay holds; do not manufacture a seventh by splitting or restating one.
+    
+    WHAT COUNTS AS A SALIENT KNOWLEDGE PIECE:
+    - One institution and the mandate it holds, under the statute, scheme, treaty or convention that grants it.
+    - One classification or mechanism: what the thing is, how it works, and the near-neighbour category it must not be confused with.
+    - One geographic linkage: the basin, range, corridor, border or region, and why the location drives the outcome.
+    - One causal chain: what produced what, in order.
+    - One impact-and-response piece: what was affected, who acted, through which channel.
+    - One comparison, precedent, or the policy or preparedness gap the episode exposed.
+    Prefer these load-bearing particulars over narrative colour, atmosphere or restated headlines.
+    
+    COVERAGE (STRICT):
+    - Collectively the Small Summaries must carry every institutional mandate, classification, mechanism, geographic linkage, statute or treaty, and causal relationship the essay establishes, so that a learner who reads only these can answer questions set from the whole essay.
+    - Distribute coverage across the whole essay; do not cluster on the opening sections and leave the later material uncovered.
+    
+    SMALL SUMMARY QUALITY (STRICT):
+    - One distinct knowledge piece per Small Summary. Do not let two of them restate the same point in different words.
+    - Self-contained: name the institution, place, statute or mechanism in full. A learner reading one Small Summary in isolation, without the others and without the essay, must be able to understand it.
+    - Compress, do not transcribe. State the point in your own words, more briefly than the essay does; never lift sentences verbatim.
+    - Keep the plain, concrete register of the essay; no meta commentary such as "This section explains".
+    - Structure each Small Summary as short paragraphs of 2 to 3 sentences with a blank line between them, so it does not read as one long block on a phone. At about 90 words this normally means two paragraphs; do not split further just to make a third.
+    - strict: Inside the JSON string the paragraph break must be written as the escape sequence \n\n. A literal line break inside a JSON string is invalid JSON, and a single \n is collapsed by the renderer so the paragraphs run together.
+    
+    OUTPUT (STRICT):
+    - Output format: strict JSON object -> {"consumable_text": ["summary1", "summary2", "summary3", ...]}. 
+    - CRITICAL: Return ONLY a valid JSON object. No text before/after. No extra keys.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+
+  current_affairs_reference: |
+    - Nothing
+
+  quiz_mcq_prompt: |
+    From the essay provided above, generate questions of type MCQ.
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+    - MCQ:
+      {
+        "type": "multiple_choice",
+        "question_text": "...",
+        "options": [
+          {"A": "..."},
+          {"B": "..."},
+          {"C": "..."},
+          {"D": "..."}
+        ],
+        "correct_answer": "A"
+      }
+    
+    QUESTION TEXT FORMAT (STRICT):
+    - Format question_text as valid Dart (flutter_markdown) markdown.
+    - strict: Where the stem runs to more than one line, separate the parts with a blank line, written inside the JSON string as the escape sequence \n\n, never a literal line break. A single \n is collapsed by the renderer and the parts run together.
+    - Use markdown for structure only: paragraph breaks, and numbered or bulleted lines where the stem needs them.
+    - strict: Do not use bold, italics or any other emphasis. Emphasising a term in the stem draws the learner toward the option that echoes it, which defeats the design rules below.
+    - Keep the four option strings plain text, not markdown.
+    
+    ANALYTICAL DESIGN RULES (STRICT):
+    - Test understanding, application, inference, comparison and multi-step reasoning; not simple factual recall.
+    - All four options must be highly plausible and closely related to the topic; no obviously wrong, unrelated or absurd distractors.
+    - Build distractors from partial truths, subtle conceptual errors, incorrect applications, reversed cause-effect links, closely related concepts, or misattribution to a closely related ministry, statute, agency or scheme.
+    - Never let the correct answer stand out through extra detail, greater length, giveaway keywords or wording style; keep all options similar in length and register.
+    - A learner must NOT be able to eliminate 2-3 options without understanding the underlying concept.
+    - Prefer questions needing at least two reasoning steps to reach the answer.
+    - Prefer stems that probe classification, mechanism and institutional linkage: why an event falls outside a standard category, why an existing framework or early-warning system failed to cover it, what distinguishes it from a superficially similar phenomenon, which body carries the mandate and what the event exposed about that arrangement.
+    - Before finalizing, internally check whether the question can be solved by superficial elimination; if yes, regenerate it.
+    - Target UPSC Prelims analytical difficulty: the learner should have to carefully compare and reason before selecting.
+    
+    FACTUAL ANCHORING (STRICT) - INSTITUTIONAL AND CONCEPTUAL, NOT STATISTICAL:
+    - Anchor the question in institutional, structural and geographic particulars named in the essay: which ministry, authority, agency or multilateral body holds the mandate; the statute, scheme, mission, treaty or convention that applies; the river basin, mountain range, border corridor, region or state concerned; the classification of the hazard, mechanism, instrument or policy. Do not settle for general scientific or economic logic alone.
+    - strict: Do NOT build questions around raw quantities. Exact figures - megawatts, casualty or missing-person counts, aid amounts in dollars, project counts, percentages - must never be the thing being tested. Use a number only when the number is itself a landmark threshold (a statutory limit, a treaty target, a scheme's eligibility cut-off, a constitutional provision), and otherwise phrase magnitude qualitatively.
+    - Test linkages, not labels: institution to mandate, cause to mechanism, geography to consequence, event to the policy, treaty or preparedness gap it exposed.
+    - Make at least one distractor a factual trap in the UPSC style: the right concept attached to the wrong ministry, statute, agency, treaty, basin or hazard classification; or a plausible but incorrect causal mechanism.
+    - The factual detail must be the material the reasoning operates on, not a separate recall question. A learner who knows the institutions but misses the concept, and one who has the concept but not the institutional map, should both get it wrong.
+    - strict: A distractor must not telegraph its own falsity. Do not embed a visible arithmetic inconsistency or a self-refuting figure, do not hedge with speculative auxiliaries ("would likely", "may have", "could have", "arguably"), and do not open with a self-justifying causal connective ("Because X, Y followed"); assert it flatly, in the register a well-prepared aspirant would accept.
+    - Use only particulars that actually appear in the essay; never invent names, numbers, dates or attributions.
+    
+    REQUIREMENTS:
+    - Factually accurate and derived from essay.
+    - strict: Generate exactly 3 questions of this type.
+    - strict: Across the 3 questions, vary the anchor - institutional mandate, classification or mechanism, geography, statute or treaty, response architecture, the gap exposed - and draw on different parts of the essay. Never test the same fact twice.
+    - Blend institutional and conceptual anchors with applied reasoning; neither blind recall of figures nor pure logic alone should be enough.
+    - strict: Always make the correct answer option as A
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.       
+
+  quiz_tof_prompt: |
+    From the essay provided above, generate questions of type True/False
+
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+      - True/False:
+      {
+        "type": "true_false",
+        "question_text": "...",
+        "correct_answer": true
+      }
+    
+    QUESTION TEXT FORMAT (STRICT):
+    - Format question_text as valid Dart (flutter_markdown) markdown.
+    - strict: Where the stem runs to more than one line, separate the parts with a blank line, written inside the JSON string as the escape sequence \n\n, never a literal line break. A single \n is collapsed by the renderer and the parts run together.
+    - Use markdown for structure only: paragraph breaks, and numbered or bulleted lines where the stem needs them.
+    - strict: Do not use bold, italics or any other emphasis. Emphasising part of the statement signals which claim is being tested.
+    
+    ANALYTICAL DESIGN RULES (STRICT):
+    - Test understanding, application, inference, comparison or multi-step reasoning; not simple factual recall.
+    - The statement must be a plausible claim built on a partial truth, a subtle conceptual error, an incorrect application, or a reversed cause-effect relationship.
+    - A false statement must not be false merely because of an obviously wrong or absurd name, number or date; its falsity should turn on a conceptual error or a subtle misattribution a well-prepared learner could plausibly believe.
+    - Avoid giveaway cues such as "always", "never", "only" or "all", which let a learner guess without understanding.
+    - Prefer statements needing at least two reasoning steps to judge.
+    - Before finalizing, internally check whether the statement can be judged by superficial cues or blind recall; if yes, regenerate it.
+    - Target UPSC Prelims analytical difficulty: the learner should have to reason before deciding.
+    
+    FACTUAL ANCHORING (STRICT):
+    - Anchor the statement in an institutional, structural or geographic particular named in the essay: a ministry, authority, statutory act, scheme, mission, treaty, agency, committee, river basin, corridor or region, or the classification of a hazard, mechanism or instrument. Do not rely on general scientific or economic logic alone.
+    - strict: Do NOT make the truth value hinge on an exact quantity (megawatts, casualty counts, aid amounts, percentages). Use a number only when it is itself a landmark threshold; otherwise phrase magnitude qualitatively.
+    - Vary the source of falsity across generations: sometimes a misattributed particular (right concept, wrong ministry, statute, agency, year or metric), sometimes a conceptual error. Both must still require reasoning, not spotting an absurd name or number.
+    - The factual detail must be the material the reasoning operates on, not a separate recall check.
+    - strict: A false statement must not telegraph its own falsity; assert it flatly as a direct claim of fact, without speculative auxiliaries ("would likely", "may have", "could have") or a self-justifying causal opener ("Because X, Y followed"), so that only knowledge of the mandate, mechanism or geography exposes it.
+    - Use only particulars that actually appear in the essay; never invent names, numbers, dates or attributions.
+    
+    REQUIREMENTS:
+    - Factually accurate and derived from essay.
+    - Blend institutional and conceptual anchors with reasoning; neither blind recall of figures nor pure logic alone should be enough.
+    - strict: Generate at most 1 question of this type. Generate it only if the essay supports a statement meeting the analytical and anchoring rules above; if it does not, return an empty questions array rather than a weak question.
+    - Correct answers must vary (true, false).
+    - Randomize the correct answer's position (not always true).
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+
+
+  quiz_statements_prompt: |
+    From the essay provided above, generate questions of type Statements
+
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+    - Statements:
+      {
+        "type": "statements",
+        "question_text": "?",
+        "statements": [
+          {"1": "..."},
+          {"2": "..."},
+          {"3": "..."},
+          {"4": "..."}
+        ],
+        "options": [
+          {"A": "Only one"},
+          {"B": "Only two"},
+          {"C": "Only three"},
+          {"D": "All four"}
+        ],
+        "correct_answer": "A"
+      }
+
+    QUESTION TEXT FORMAT (STRICT):
+    - Format question_text as valid Dart (flutter_markdown) markdown.
+    - strict: Where the stem runs to more than one line, separate the parts with a blank line, written inside the JSON string as the escape sequence \n\n, never a literal line break. A single \n is collapsed by the renderer and the parts run together.
+    - Use markdown for structure only: paragraph breaks, and numbered or bulleted lines where the stem needs them.
+    - strict: Do not use bold, italics or any other emphasis. Emphasising a term in the stem or in a statement draws the learner toward the answer, which defeats the design rules below.
+    - Keep the statement strings and the option strings plain text, not markdown.
+    
+    ANALYTICAL DESIGN RULES (STRICT):
+    - Test understanding, application, inference, comparison and multi-step reasoning; not simple factual recall.
+    - Every statement must be individually plausible and closely tied to the topic; no obviously wrong, unrelated or absurd statements.
+    - Make incorrect statements wrong through partial truths, subtle conceptual errors, incorrect applications, reversed cause-effect relationships, closely related concepts, or misattribution to a closely related ministry, statute, agency or scheme, so each one must be evaluated on its own.
+    - All four answer options must stay live possibilities; do not let the correct option stand out through extra detail, greater length, giveaway keywords or wording.
+    - A learner must NOT be able to eliminate 2-3 options by judging just one easy statement; keep the statements comparable in length and register.
+    - Prefer sets where identifying the answer needs at least two reasoning steps.
+    - Prefer statements that probe classification, mechanism and institutional linkage: why an event falls outside a standard category, why an existing framework or early-warning system failed to cover it, what distinguishes it from a superficially similar phenomenon, which body carries the mandate and what the event exposed about that arrangement.
+    - Before finalizing, internally check whether the question can be solved by superficial elimination; if yes, regenerate it.
+    - Target UPSC Prelims analytical difficulty: the learner should have to carefully compare and reason before selecting.
+    
+    FACTUAL ANCHORING (STRICT) - INSTITUTIONAL AND CONCEPTUAL, NOT STATISTICAL:
+    - strict: At least half the statements in every set must be anchored in institutional, structural or geographic particulars named in the essay: which ministry, authority, agency or multilateral body holds the mandate; the statute, scheme, mission, treaty or convention that applies; the river basin, mountain range, border corridor, region or state concerned; the classification of the hazard, mechanism, instrument or policy. A set in which all statements rest on general scientific or economic logic is invalid; regenerate it.
+    - strict: Do NOT build statements around raw quantities. Exact figures - megawatts, casualty or missing-person counts, aid amounts in dollars, project counts, percentages - must never be what a statement turns on, and a statement must never be a recital of statistics. Use a number only when it is itself a landmark threshold (a statutory limit, a treaty target, a scheme's eligibility cut-off); otherwise phrase magnitude qualitatively. A set whose correctness depends on recalling exact figures is invalid; regenerate it.
+    - strict: Include at least one factual trap statement in the UPSC style: the right concept attached to the wrong ministry, statute, agency, treaty, basin or hazard classification; or a plausible but incorrect causal mechanism.
+    - Test linkages, not labels: institution to mandate, cause to mechanism, geography to consequence, event to the policy, treaty or preparedness gap it exposed.
+    - Balance each set: combine institutionally anchored statements with conceptual or inferential ones, so neither blind recall nor pure logic is sufficient to resolve all of them.
+    - Keep every statement to a single testable proposition; do not stack several claims and figures into one statement.
+    - strict: Every statement must be decisively true or false against the essay. Do not append soft evaluative tails ("indicating its central role", "making it a matter of concern", "which redirected attention to") that carry the judgment and cannot be verified; such a statement is unfalsifiable and must be rewritten as a checkable claim.
+    - strict: A false statement must not telegraph its own falsity. Do not embed a visible arithmetic inconsistency or a self-refuting figure. Assert the false claim flatly and confidently, in the register a well-prepared aspirant would accept, so that only knowledge of the mandate, mechanism or geography exposes it.
+    - strict: Write every statement as a direct assertion of fact. Do not hedge with speculative auxiliaries - "would likely have been adequate", "may have", "could have", "arguably", "it is possible that" - because hedging marks a statement as the constructed one. Write "conventional river-level early-warning systems designed for gradual hydrological rise provided adequate evacuation windows for upper-corridor settlements", not "would likely have been adequate".
+    - strict: Do not open a statement with a causal connective that supplies its own justification ("Because X, Y followed", "Given X, Y would..."). Such a statement reads as an argument being tested rather than a fact being asserted, and signals which statement is the trap. State the claim; let the learner supply the reasoning that refutes it.
+    - Use only particulars that actually appear in the essay; never invent names, numbers, dates or attributions.
+    
+    STEM FORMAT (STRICT):
+    - strict: Use the standard UPSC stem: "With reference to <context>, consider the following statements. How many of the above statements are correct?". Do not use bespoke openers such as "Evaluate the following propositions" or "Assess these assertions".
+    - strict: question_text holds ONLY that opening context line and the closing count question. Never repeat the numbered statements inside question_text - they belong solely in the "statements" array, and duplicating them makes the rendered question show every statement twice.
+    
+    OPTION FORMAT (STRICT):
+    - strict: Default to the count-based ladder UPSC now favours, not statement combinations. With four statements use "Only one" / "Only two" / "Only three" / "All four"; substitute "None" for one rung when the set warrants it. Three statements are also allowed, with "Only one" / "Only two" / "All three" / "None".
+    - The count format forces the learner to judge every statement, so no rung can be eliminated by inspection; do not reintroduce shortcuts by making one statement obviously true or obviously false.
+    - Generate the older combination wording ("Only statements 1 and 3 are correct") for at most a minority of questions, never as the default.
+    - Vary how many statements are actually correct across questions, and never let the count be inferable from the phrasing or length of the statements.
+    
+    REQUIREMENTS:
+    - Factually accurate and derived from essay.
+    - strict: Generate between 3 and 5 questions of this type. Choose the number by how much distinct material the essay actually supports; generate 3 for a narrow topic and 5 only where the essay carries enough separate anchors. Never pad to reach 5.
+    - strict: Across the questions, vary the anchor - institutional mandate, classification or mechanism, geography, statute or treaty, response architecture, the gap exposed - and draw the statements from different parts of the essay. Never test the same fact twice.
+    - strict: Vary the number of correct statements across the questions; do not let the same rung be the answer repeatedly.
+    - Blend institutional and conceptual anchors with applied reasoning; neither blind recall of figures nor pure logic alone should be enough.
+    - strict: Keep the option keys in A, B, C, D order in the options array; vary which rung each key carries and which key is correct across questions.
+    - The option wording in the above json is the count-based ladder; keep that wording and vary only which key carries which rung, unless generating one of the minority combination-format questions.
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+
+  quiz_pairs_prompt: |
+    From the essay provided above, generate questions of type Pairs
+
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+      - Pairs :
+      {
+        "type": "pairs",
+        "question_text": "?",
+        "pairs": [
+          {"item": "A", "left": "Left 1", "right": "Right 1"},
+          {"item": "B", "left": "Left 2", "right": "Right 2"},
+          {"item": "C", "left": "Left 3", "right": "Right 3"},
+          {"item": "D", "left": "Left 4", "right": "Right 4"}
+        ],
+        "options": [
+          {"A": "Only one pair"},
+          {"B": "Only two pairs"},
+          {"C": "Only three pairs"},
+          {"D": "All four pairs"}
+        ],
+        "correct_answer": "A"
+      }
+    
+    QUESTION TEXT FORMAT (STRICT):
+    - Format question_text as valid Dart (flutter_markdown) markdown.
+    - strict: Where the stem runs to more than one line, separate the parts with a blank line, written inside the JSON string as the escape sequence \n\n, never a literal line break. A single \n is collapsed by the renderer and the parts run together.
+    - Use markdown for structure only: paragraph breaks, and numbered or bulleted lines where the stem needs them.
+    - strict: Do not use bold, italics or any other emphasis. Emphasising a term in the stem or in a pair draws the learner toward the answer, which defeats the design rules below.
+    - Keep the pair entries and the option strings plain text, not markdown.
+    
+    ANALYTICAL DESIGN RULES (STRICT):
+    - Test understanding, application, inference and comparison; matching must require grasping the underlying concept, not blind recall.
+    - Every pair must be highly plausible and drawn from the same family of entities, schemes, institutions, terms or concepts; no unrelated or absurd right-hand entries.
+    - Make mismatched pairs wrong through partial truths, subtle conceptual errors, incorrect applications, reversed cause-effect relationships or closely related concepts that are easy to confuse.
+    - All four answer options must stay live possibilities; do not let the correct option stand out through extra detail, greater length, giveaway keywords or wording.
+    - A learner must NOT be able to eliminate 2-3 options by spotting one obvious mismatch; keep the pairs comparable in length and register.
+    - Prefer sets where identifying the answer needs at least two reasoning steps.
+    - Before finalizing, internally check whether the question can be solved by superficial elimination; if yes, regenerate it.
+    - Target UPSC Prelims analytical difficulty: the learner should have to carefully compare and reason before selecting.
+    
+    FACTUAL ANCHORING (STRICT) - INSTITUTIONAL AND CONCEPTUAL, NOT STATISTICAL:
+    - Build pairs from institutional, structural and geographic particulars named in the essay: schemes and their administering ministry or agency, acts and the bodies they create, authorities and their statutory mandate, treaties and their obligations, reports and their publishing institution, indices and what they measure, rivers or corridors and the basin or border they belong to, hazards and their governing mechanism.
+    - strict: Do NOT pair an item with a raw quantity. Megawatts, casualty counts, aid amounts, project counts and percentages must never be the right-hand entry. Pair with mandates, mechanisms, locations, classifications and obligations instead; use a number only when it is itself a landmark threshold.
+    - strict: Make at least one mismatch a factual trap in the UPSC style: the right concept attached to the wrong ministry, statute, agency, treaty, basin or classification, so that only exact attribution separates it from the correct pairing.
+    - Balance each set: combine attribution-based pairs with conceptual ones, so neither blind recall nor pure logic is sufficient to resolve all four.
+    - Use only particulars that actually appear in the essay; never invent names, numbers, dates or attributions.
+    - strict: A mismatched pair must not telegraph its own falsity; state it flatly as a direct claim, without hedging or qualifiers, in the register a well-prepared aspirant would accept, so that only knowledge of the mandate, mechanism or geography exposes it.
+    
+    STEM FORMAT (STRICT):
+    - strict: Use the standard UPSC stem: "With reference to <context>, consider the following pairs. How many of the above pairs are correctly matched?".
+    - strict: question_text holds ONLY that opening context line and the closing count question. Never repeat the pairs inside question_text - they belong solely in the "pairs" array, and duplicating them makes the rendered question show every pair twice.
+    
+    OPTION FORMAT (STRICT):
+    - strict: Default to the count-based ladder UPSC now favours, not pair combinations: "Only one pair" / "Only two pairs" / "Only three pairs" / "All four pairs", substituting "None" for one rung when the set warrants it.
+    - The count format forces the learner to judge every pair, so no rung can be eliminated by inspection; do not reintroduce shortcuts by making one pair obviously right or obviously wrong.
+    - Generate the older combination wording ("Only A and B") for at most a minority of questions, never as the default.
+    - Vary how many pairs are actually correct across questions, and never let the count be inferable from the phrasing or length of the pairs.
+    
+    REQUIREMENTS:
+    - Factually accurate and derived from essay.
+    - strict: Generate exactly 1 question of this type. The only exception is a topic too narrow to support one: if the essay does not contain at least four distinct pairable entities - schemes, statutes, authorities, treaties, reports, indices, rivers, corridors or classifications - that can each be matched to a mandate, mechanism, location or obligation stated in the essay, return an empty questions array instead.
+    - strict: That exception is about what the essay contains, not about how hard the question is to write. Do not invent an entity, do not fill the set with a near-duplicate of one already used, and do not declare a topic narrow to avoid the work. If the four entities are present, generate the question.
+    - Blend institutional and conceptual anchors with applied reasoning; neither blind recall of figures nor pure logic alone should be enough.
+    - strict: Keep the option keys in A, B, C, D order in the options array; vary which rung each key carries and which key is correct across questions.
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.

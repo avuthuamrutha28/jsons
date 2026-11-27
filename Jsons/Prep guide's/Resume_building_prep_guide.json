@@ -1,0 +1,1658 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Resume Building Interview Prep Guide for fresh Graduates in Cross-Industry",
+      "proficiency_pathway_description": "A complete, sequenced interview preparation pathway for fresh graduates of any role and industry, covering career targeting, resume building, cover letters and profiles, job search, assessments, group discussions, HR, behavioural and resume-based interview questions, communication, virtual interviews, candidate rights, and offers.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, fresh graduates will be able to identify suitable entry-level roles and employers based on an honest assessment of their strengths and skills. They will build a concise, accurate, achievement-focused and applicant-tracking-system-friendly resume, tailor it for each application, and support it with cover letters, a professional profile and a portfolio. They will run a structured job search, prepare for aptitude tests and group discussions, and answer HR, behavioural, situational and resume-based interview questions with clear, evidence-based stories. They will communicate confidently in person, on video and on the phone, understand their rights and ethical obligations as candidates, and handle follow-up, rejection, offers and negotiation professionally.",
+      "proficiency_pathway_pathway_json": "This proficiency pathway prepares fresh graduates from any discipline to secure and succeed in job interviews across industries. It begins with self-assessment and role targeting, builds a strong, honest and ATS-ready resume with supporting documents, moves through job search strategy and the screening rounds that precede interviews, and then develops the answers, communication and legal awareness needed in HR, behavioural, resume-based and virtual interviews, before closing with offers and joining. The subjects, sequenced in learning order, are: (1) Career Self-Assessment and Role Targeting; (2) Resume Fundamentals; (3) Writing High-Impact Resume Content; (4) Tailoring Resumes and Applicant Tracking Systems; (5) Cover Letters, Professional Profiles and Portfolios; (6) Job Search Strategy and Applications; (7) Understanding the Interview Process; (8) Aptitude Tests, Assessments and Group Discussions; (9) Self-Introduction and Common HR Interview Questions; (10) Behavioural and Situational Interview Questions; (11) Resume-Based and Domain Fundamentals Questions; (12) Communication, Body Language and Confidence; (13) Virtual and Telephone Interviews; (14) Candidate Rights, Legal Awareness and Interview Ethics; (15) Closing the Interview, Offers and Joining.",
+      "no_of_subjects": "15",
+      "subjects": [
+        {
+          "subject_name": "Career Self-Assessment and Role Targeting",
+          "subject_description": "Builds the self-knowledge and market awareness a fresh graduate needs before writing a resume or facing an interview, so that every later application targets suitable roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will assess their own strengths, interests, values and skills, connect them to roles available to fresh graduates across industries, and read job descriptions critically. By the end of the subject they will be able to shortlist realistic target roles and employers and express a clear personal value proposition that guides their resume, applications and interview answers.",
+          "subject_pathway_json": "This subject starts the pathway by helping graduates understand themselves and the entry-level job market before they apply. The topics are sequenced in learning order as follows: (1) Understanding the Fresh Graduate Hiring Landscape; (2) Identifying Strengths, Interests and Values; (3) Mapping Transferable Skills from Academics and Activities; (4) Reading and Decoding Job Descriptions; (5) Researching Target Industries and Employers; (6) Defining a Personal Value Proposition. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding the Fresh Graduate Hiring Landscape",
+              "learning_objective": "Learners will explain how employers hire fresh graduates and describe the main entry-level hiring routes across industries.",
+              "description": "This topic explains how organisations recruit fresh graduates through campus placements, graduate trainee programmes, internships that convert to offers, off-campus drives and direct applications. It describes common entry-level role families such as operations, sales, analytics, engineering, finance, human resources and customer success. Learners also examine hiring seasons, typical selection timelines, and how employer expectations differ between start-ups, mid-sized companies, multinationals and public sector organisations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Identifying Strengths, Interests and Values",
+              "learning_objective": "Learners will analyse their personal strengths, interests and work values using structured self-assessment tools.",
+              "description": "This topic guides learners through structured self-assessment using reflection exercises, feedback from mentors and peers, and widely used tools such as strengths inventories and career interest models. Learners distinguish between strengths, interests and values, and identify which work environments, tasks and team cultures suit them. They record evidence for each strength from academics, projects, jobs and activities, which later becomes material for resume bullet points and interview stories.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mapping Transferable Skills from Academics and Activities",
+              "learning_objective": "Learners will apply a skills-mapping method to translate college experiences into skills employers value.",
+              "description": "This topic introduces transferable skills such as communication, teamwork, problem-solving, time management, research, data handling and leadership. Learners map coursework, assignments, projects, internships, part-time jobs, clubs, sports and volunteering to these skills using a simple experience-to-skill matrix. They practise describing each skill with a concrete example, and identify gaps that can be closed through short courses, certifications or projects before applying.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading and Decoding Job Descriptions",
+              "learning_objective": "Learners will analyse job descriptions to separate essential requirements from preferred ones and identify the employer's priorities.",
+              "description": "This topic teaches learners to break a job description into its parts: job title, responsibilities, required qualifications, preferred qualifications, skills, tools and behavioural expectations. Learners identify repeated keywords, implied competencies and signals about team culture and growth. They decide whether to apply when they meet most but not all criteria, and record findings in a fit analysis that guides resume tailoring and interview preparation.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Researching Target Industries and Employers",
+              "learning_objective": "Learners will apply research techniques to build a shortlist of target industries and employers.",
+              "description": "This topic covers practical research methods using company websites, annual reports, press releases, professional networking platforms, employee review sites, alumni conversations and industry news. Learners compare employers on business model, products, culture, training programmes, growth opportunities and location. They build a target employer list with notes on each organisation, which later supports answers to questions such as why they want to join the company.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defining a Personal Value Proposition",
+              "learning_objective": "Learners will create a concise personal value proposition that summarises what they offer an employer.",
+              "description": "This topic helps learners combine their strengths, skills, experiences and career goals into a short, credible personal value proposition. Learners draft one-line and thirty-second versions, align them to their target roles, and test them with peers for clarity. The value proposition becomes the common thread for the resume summary, professional profile headline, networking messages and the answer to the question asking them to introduce themselves.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Resume Fundamentals",
+          "subject_description": "Covers the purpose, structure, sections and formatting standards of a fresh graduate resume, including what must and must not be included.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will understand how recruiters screen resumes and choose a suitable format and structure for a fresh graduate. They will be able to organise the essential sections, apply clean layout and length conventions, include safe and appropriate personal information, and recognise the common mistakes that cause resumes to be rejected at the first screening stage.",
+          "subject_pathway_json": "This subject lays the foundation of resume building by explaining what a resume is for and how it should be structured. The topics are sequenced in learning order as follows: (1) Purpose of a Resume and How Recruiters Screen It; (2) Resume Formats: Chronological, Functional and Hybrid; (3) Essential Resume Sections for Fresh Graduates; (4) Layout, Typography and Length Guidelines; (5) Contact Details, Professional Email and Online Links; (6) Privacy-Safe and Legally Appropriate Personal Information; (7) Common Resume Mistakes and Red Flags. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Purpose of a Resume and How Recruiters Screen It",
+              "learning_objective": "Learners will explain the purpose of a resume and describe how recruiters screen resumes in the first few seconds.",
+              "description": "This topic explains that a resume is a targeted marketing document designed to win an interview, not a complete life history. Learners explore how recruiters and hiring managers skim resumes quickly, which sections draw attention first, and how screening differs for high-volume campus hiring and specialised roles. The difference between a resume and a curriculum vitae, and regional naming conventions, are also clarified.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resume Formats: Chronological, Functional and Hybrid",
+              "learning_objective": "Learners will compare resume formats and select the most suitable one for their profile.",
+              "description": "This topic compares reverse-chronological, functional and hybrid resume formats, describing the structure, advantages and drawbacks of each. Learners understand why recruiters generally prefer reverse-chronological or hybrid formats, why purely functional formats can raise suspicion, and when a skills-first hybrid layout helps a fresh graduate with limited work experience. Learners choose a format based on their background and target role.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Essential Resume Sections for Fresh Graduates",
+              "learning_objective": "Learners will recall the essential and optional sections of a fresh graduate resume and their recommended order.",
+              "description": "This topic lists the core sections of a graduate resume: header with contact details, summary or objective, education, skills, projects, internships or work experience, certifications, and achievements or activities. Optional sections such as publications, languages, volunteering and hobbies are also covered. Learners understand how to order sections so that their strongest evidence appears near the top, and when to merge or drop sections.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Layout, Typography and Length Guidelines",
+              "learning_objective": "Learners will apply layout, font, spacing and length conventions to produce a clean, readable resume.",
+              "description": "This topic covers practical design rules: a one-page length for most fresh graduates, readable fonts and sizes, consistent headings, margins, white space, alignment and bullet styles. Learners understand date formatting, consistent tense, and the risks of heavy graphics, tables, columns, icons and photographs. They also learn how to save and name the file professionally, and how to check that the document prints and displays correctly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Contact Details, Professional Email and Online Links",
+              "learning_objective": "Learners will apply best practice when presenting contact details and professional links on a resume.",
+              "description": "This topic explains which contact details belong on a resume: full name, phone number, professional email address, city and region, and relevant links such as a professional networking profile, portfolio or code repository. Learners create a professional email address if needed, customise profile URLs, verify that every link works, and ensure that linked profiles are consistent with the resume and safe for an employer to view.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Privacy-Safe and Legally Appropriate Personal Information",
+              "learning_objective": "Learners will explain which personal details to leave out of a resume to protect privacy and reduce the risk of bias.",
+              "description": "This topic explains why details such as age, date of birth, marital status, religion, caste, photograph, full home address, identity numbers and health information are usually unnecessary on a resume and may expose candidates to bias or identity theft. Learners understand that conventions vary by country and employer, and that some public sector or regional applications request specific details. They learn to share sensitive documents only through verified, official channels.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Resume Mistakes and Red Flags",
+              "learning_objective": "Learners will evaluate sample resumes to identify common mistakes and red flags that lead to rejection.",
+              "description": "This topic reviews frequent resume errors: spelling and grammar mistakes, vague duty-based bullets, inconsistent formatting, unexplained gaps, irrelevant details, long paragraphs, overused buzzwords, exaggerated skill ratings, outdated objectives and broken links. Learners examine sample resumes, identify red flags from a recruiter's point of view, and propose corrections. They create a personal checklist to review every resume version before submission.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Writing High-Impact Resume Content",
+          "subject_description": "Teaches graduates how to write each resume section with specific, honest and achievement-focused content that proves their capability.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will write a compelling summary, present education and projects effectively, and describe internships, jobs and activities with action-oriented, quantified bullet points. They will showcase skills and certifications credibly and evaluate every claim for honesty, so that the resume gives interviewers accurate, specific material to discuss.",
+          "subject_pathway_json": "This subject moves from structure to substance, showing learners how to write the content of each resume section. The topics are sequenced in learning order as follows: (1) Writing a Resume Summary or Career Objective; (2) Presenting Education, Academic Projects and Coursework; (3) Describing Internships, Part-Time Jobs and Volunteering; (4) Using Action Verbs and Achievement-Oriented Bullet Points; (5) Quantifying Impact with Metrics; (6) Showcasing Skills, Certifications and Tools; (7) Presenting Extracurriculars, Leadership and Awards; (8) Honesty and Accuracy in Resume Claims. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Writing a Resume Summary or Career Objective",
+              "learning_objective": "Learners will create a targeted resume summary or career objective of two to three lines for a chosen role.",
+              "description": "This topic contrasts generic career objectives with targeted professional summaries. Learners write two to three lines that state their degree or specialisation, key skills, standout achievement and the type of role they seek. They practise removing clichés, aligning the summary to the job description, and adapting it for different applications. Examples of weak and strong summaries across functions such as marketing, finance, engineering and operations are reviewed.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting Education, Academic Projects and Coursework",
+              "learning_objective": "Learners will apply best practice to present their education, relevant coursework and academic projects.",
+              "description": "This topic explains how to list degree, institution, graduation date, and grades where they are strong or requested. Learners select relevant coursework, academic honours, thesis or capstone work, and describe academic projects using the problem, approach, tools and outcome. They also learn how to present ongoing studies, multiple degrees, exchange programmes and school-level results only when relevant to the employer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Describing Internships, Part-Time Jobs and Volunteering",
+              "learning_objective": "Learners will apply an achievement-focused approach to describe internships, part-time jobs and volunteer work.",
+              "description": "This topic shows how to present internships, part-time jobs, freelance assignments, apprenticeships and volunteering as genuine experience. Learners record organisation, role, dates and location, then write bullets that describe responsibilities, actions and results rather than duties alone. They learn how to make customer-facing, retail or hospitality jobs relevant to professional roles by highlighting transferable skills such as reliability, communication and problem resolution.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Action Verbs and Achievement-Oriented Bullet Points",
+              "learning_objective": "Learners will apply an action-verb and result-focused formula to rewrite weak resume bullet points.",
+              "description": "This topic introduces bullet point formulas such as action, task and result, and the accomplished-measured-by-doing structure. Learners use strong action verbs grouped by skill area, avoid passive phrases such as responsible for, and keep bullets concise. They rewrite weak, duty-based bullets into specific achievement statements, and learn how many bullets to include per experience based on relevance.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Quantifying Impact with Metrics",
+              "learning_objective": "Learners will apply quantification techniques to add credible numbers to their achievements.",
+              "description": "This topic explains how numbers make achievements concrete. Learners identify measurable outcomes such as time saved, accuracy improved, people reached, money raised, items processed, rankings achieved and team size. They learn to estimate honestly when exact figures are unavailable, use ranges or approximations responsibly, and avoid disclosing confidential employer data. Practice exercises convert qualitative statements into quantified, verifiable results.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Showcasing Skills, Certifications and Tools",
+              "learning_objective": "Learners will apply a structured approach to list technical skills, soft skills, tools and certifications credibly.",
+              "description": "This topic covers how to group skills into categories such as technical, tools and software, languages and interpersonal skills. Learners understand why self-rated skill bars are discouraged, how to prove skills through projects and experience, and how to list certifications with issuing body and date. They prioritise skills that match the job description and remove outdated or trivial entries.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting Extracurriculars, Leadership and Awards",
+              "learning_objective": "Learners will apply selection criteria to present extracurricular activities, leadership roles and awards that strengthen their candidacy.",
+              "description": "This topic helps learners choose which clubs, societies, sports, competitions, hackathons, cultural events, student government roles and awards to include. Learners describe leadership roles with scope and results, present competition outcomes with context, and decide when hobbies add value. They avoid long lists of minor participation certificates and focus on activities that demonstrate initiative, teamwork, commitment and achievement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Honesty and Accuracy in Resume Claims",
+              "learning_objective": "Learners will evaluate resume content for honesty and accuracy and understand the consequences of misrepresentation.",
+              "description": "This topic explains the professional and legal risks of falsifying degrees, grades, dates, job titles, skills or certifications, including withdrawn offers, termination and reputational damage after background verification. Learners distinguish confident framing from exaggeration, learn how to describe team contributions accurately, and ensure every claim can be explained and evidenced in an interview. They audit their own resume line by line.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Tailoring Resumes and Applicant Tracking Systems",
+          "subject_description": "Explains how applicant tracking systems process resumes and how to tailor and quality-check a resume for each application.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will understand how applicant tracking systems parse and rank resumes, extract keywords from job descriptions, and tailor their resume honestly for each role. They will apply formatting rules that keep the resume machine-readable and evaluate final versions through proofreading, peer review and version control before submission.",
+          "subject_pathway_json": "This subject teaches learners to adapt one master resume into targeted versions that pass both automated and human screening. The topics are sequenced in learning order as follows: (1) How Applicant Tracking Systems Parse Resumes; (2) Keyword Research from Job Descriptions; (3) Tailoring a Resume for Each Application; (4) ATS-Friendly Formatting and File Types; (5) Proofreading, Peer Review and Version Control. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "How Applicant Tracking Systems Parse Resumes",
+              "learning_objective": "Learners will explain how applicant tracking systems read, store and filter resumes.",
+              "description": "This topic explains the role of applicant tracking systems in modern recruitment. Learners understand how these systems extract text into structured fields, match keywords and qualifications, apply knockout questions and support recruiter searches. Common myths, such as the idea that software automatically rejects most resumes, are examined against how recruiters actually use these tools. Learners also understand where human review fits in the process.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Keyword Research from Job Descriptions",
+              "learning_objective": "Learners will analyse job descriptions to extract relevant keywords and phrases for their resume.",
+              "description": "This topic teaches a method for identifying hard skills, tools, qualifications, job titles and behavioural keywords in a job description. Learners compare several descriptions for the same role to find recurring terms, note acronyms and their full forms, and prioritise keywords by frequency and importance. They build a keyword bank for each target role while avoiding keyword stuffing and claiming skills they do not have.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tailoring a Resume for Each Application",
+              "learning_objective": "Learners will apply a tailoring workflow to adapt a master resume for a specific job posting.",
+              "description": "This topic introduces the master resume concept, a complete record from which targeted versions are created. Learners adjust the summary, reorder skills, select the most relevant projects and experiences, and rephrase bullets to reflect the employer's language honestly. They practise tailoring a resume to two different job descriptions and compare the results, learning to balance customisation effort against the number of applications.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "ATS-Friendly Formatting and File Types",
+              "learning_objective": "Learners will apply formatting and file-type rules that keep resumes readable by applicant tracking systems.",
+              "description": "This topic covers formatting choices that affect machine readability: standard section headings, simple single-column layouts, standard fonts, avoiding text inside images, headers, footers, text boxes and complex tables. Learners understand when to submit PDF or word-processor formats based on employer instructions, how to test readability by copying text into a plain editor, and how to complete online application forms consistently with the resume.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Proofreading, Peer Review and Version Control",
+              "learning_objective": "Learners will evaluate their resume using proofreading techniques, structured peer review and version tracking.",
+              "description": "This topic provides a final quality process: reading aloud, checking spelling, grammar, dates and consistency, and verifying links and contact details. Learners request feedback from career services, mentors and peers using a review checklist, and decide which feedback to accept. They also adopt clear file naming and version control so they always know which tailored resume was sent to which employer.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Cover Letters, Professional Profiles and Portfolios",
+          "subject_description": "Extends the resume with cover letters, online professional profiles, portfolios and references that strengthen a graduate's application.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will understand the structure of an effective cover letter and create tailored letters for specific roles. They will build a consistent professional networking profile and a simple portfolio of work samples, evaluate and clean up their digital footprint, and request references and recommendations professionally.",
+          "subject_pathway_json": "This subject builds the supporting documents and online presence that accompany a resume. The topics are sequenced in learning order as follows: (1) Structure of an Effective Cover Letter; (2) Writing a Tailored Cover Letter; (3) Building a Professional Networking Profile; (4) Creating a Portfolio or Work Samples; (5) Managing Online Presence and Digital Footprint; (6) Requesting References and Recommendations. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Structure of an Effective Cover Letter",
+              "learning_objective": "Learners will explain the purpose and standard structure of a cover letter for an entry-level role.",
+              "description": "This topic explains when cover letters are required, optional or unnecessary, and what recruiters look for in them. Learners study the standard structure: a header, a personalised greeting, an opening that names the role and hook, one or two body paragraphs linking experience to employer needs, and a confident closing with a call to action. Length, tone and formatting conventions are also covered.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing a Tailored Cover Letter",
+              "learning_objective": "Learners will create a tailored cover letter that connects their experience to a specific employer and role.",
+              "description": "This topic guides learners through writing a cover letter for a real job posting. Learners research the employer, choose two or three relevant achievements, and explain motivation for the role and organisation without repeating the resume. They avoid generic templates, clichés and excessive self-praise, and adapt the letter for email applications, online forms and internal referrals. Peer review is used to refine clarity and tone.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Professional Networking Profile",
+              "learning_objective": "Learners will create a complete professional networking profile that aligns with their resume and target roles.",
+              "description": "This topic covers building an effective online professional profile: a professional photograph, keyword-rich headline, an about section based on the personal value proposition, education, experience, projects, skills, certifications and recommendations. Learners set a custom profile address, signal openness to opportunities appropriately, follow target companies, and share or comment on relevant content to build visibility with recruiters.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating a Portfolio or Work Samples",
+              "learning_objective": "Learners will create a simple portfolio that presents evidence of their skills for their target role.",
+              "description": "This topic explains how portfolios help graduates in fields such as design, writing, marketing, data analysis, engineering and research. Learners select two to five strong samples, describe the problem, their role, process and outcome for each, and host them on a personal website, document link or professional platform. They learn to remove confidential information and seek permission before sharing work done for others.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Online Presence and Digital Footprint",
+              "learning_objective": "Learners will evaluate their online presence and take steps to present a professional digital footprint.",
+              "description": "This topic explains that employers may review publicly available information during hiring. Learners search for their own name, review social media privacy settings, remove or restrict unprofessional content, and ensure consistency between their resume and online profiles. They understand responsible posting about current or former employers, confidentiality, and how to build a positive professional presence through relevant contributions and learning updates.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Requesting References and Recommendations",
+              "learning_objective": "Learners will apply professional etiquette when requesting references and written recommendations.",
+              "description": "This topic covers choosing suitable referees such as professors, project guides, internship supervisors and employers. Learners request permission before listing anyone, share their resume and target roles with referees, and prepare a reference list when requested rather than placing it on the resume. They also learn to request online recommendations, thank referees and keep them informed about outcomes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Job Search Strategy and Applications",
+          "subject_description": "Covers the channels, networking practices and tracking habits that turn a strong resume into interview invitations, while avoiding recruitment fraud.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will understand the main job search channels for fresh graduates and apply networking and outreach techniques to discover opportunities. They will manage applications systematically, follow up professionally, and evaluate job offers and recruiters to recognise and avoid recruitment scams.",
+          "subject_pathway_json": "This subject helps learners use their resume and profile to secure interview invitations. The topics are sequenced in learning order as follows: (1) Job Search Channels for Fresh Graduates; (2) Networking and Informational Interviews; (3) Writing Outreach Emails and Referral Requests; (4) Tracking Applications and Following Up; (5) Recognising Job Scams and Fraudulent Offers. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Job Search Channels for Fresh Graduates",
+              "learning_objective": "Learners will explain the strengths and limitations of the main job search channels available to fresh graduates.",
+              "description": "This topic surveys job search channels: campus placement cells, career fairs, company career pages, job portals, professional networking platforms, graduate programmes, government recruitment portals, staffing agencies, referrals and start-up job boards. Learners compare response rates and effort for each channel, set up job alerts, and design a balanced weekly search plan that combines several channels rather than relying on mass applications alone.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Networking and Informational Interviews",
+              "learning_objective": "Learners will apply networking techniques to build professional relationships and conduct informational interviews.",
+              "description": "This topic explains networking as relationship building rather than asking for jobs. Learners identify contacts among alumni, faculty, internship colleagues, family networks and industry events, and request short informational conversations. They prepare thoughtful questions about roles, career paths and company culture, take notes, send thank-you messages and maintain contact over time. Etiquette for virtual and in-person events is included.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Outreach Emails and Referral Requests",
+              "learning_objective": "Learners will create concise outreach messages and referral requests to recruiters, alumni and hiring managers.",
+              "description": "This topic teaches learners to write short, personalised outreach emails and networking messages with a clear subject, brief introduction, reason for contact, specific request and polite close. Learners request referrals responsibly by sharing the job link, resume and fit summary, and respect a contact's decision. Follow-up timing, tone and the difference between cold, warm and referral outreach are also covered.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tracking Applications and Following Up",
+              "learning_objective": "Learners will apply a tracking system to manage applications, deadlines and follow-ups.",
+              "description": "This topic shows learners how to maintain an application tracker that records company, role, date applied, resume version, contact person, status, deadlines and next steps. Learners set reminders for follow-ups, respond promptly to recruiter emails and calls, and monitor email folders for assessment links. They review tracker data periodically to improve their conversion from applications to interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recognising Job Scams and Fraudulent Offers",
+              "learning_objective": "Learners will evaluate job postings and offers to identify warning signs of recruitment fraud.",
+              "description": "This topic describes common recruitment scams targeting fresh graduates, including requests for registration or training fees, offers without interviews, unofficial email domains, pressure to share bank or identity documents, fake work-from-home tasks and impersonation of well-known companies. Learners verify employers through official websites and contacts, protect personal data, and know where to report suspected fraud to the relevant authorities and platforms.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Understanding the Interview Process",
+          "subject_description": "Explains the stages, formats and evaluation criteria of graduate interviews and how to prepare research, logistics and etiquette in advance.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will understand the typical stages of fresh graduate selection, the different interview formats, and what interviewers evaluate. They will apply structured company research, prepare an interview kit and logistics plan, and follow professional etiquette and dress norms appropriate to the employer.",
+          "subject_pathway_json": "This subject transitions learners from applications to interviews by explaining how selection processes work. The topics are sequenced in learning order as follows: (1) Stages of the Fresh Graduate Selection Process; (2) Interview Types and Formats; (3) What Interviewers Evaluate in Fresh Graduates; (4) Researching the Company and Role Before the Interview; (5) Preparing an Interview Kit and Logistics; (6) Interview Etiquette and Professional Dress. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Stages of the Fresh Graduate Selection Process",
+              "learning_objective": "Learners will explain the common stages of fresh graduate selection from application to offer.",
+              "description": "This topic describes the typical selection funnel: application screening, online assessments, group discussions, recruiter screening calls, technical or functional interviews, managerial interviews, HR interviews, assessment centres, background verification and offer. Learners understand how stages vary by industry and company size, what each stage aims to test, and how to plan preparation time for each stage of a recruitment drive.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interview Types and Formats",
+              "learning_objective": "Learners will explain the purpose and format of screening, technical, behavioural, HR, panel, case and stress interviews.",
+              "description": "This topic explains the main interview types fresh graduates encounter: recruiter screening, functional or technical, behavioural or competency-based, HR, panel, case, stress, walk-in and assessment centre interviews. Learners understand the typical interviewer, duration, question style and success criteria for each. They also understand structured and unstructured interviews and why many employers use standardised question sets for fairness.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "What Interviewers Evaluate in Fresh Graduates",
+              "learning_objective": "Learners will explain the competencies and attributes interviewers assess in entry-level candidates.",
+              "description": "This topic outlines what employers evaluate in graduates who lack long work histories: foundational knowledge, learning ability, problem-solving, communication, attitude, teamwork, integrity, motivation for the role and cultural fit. Learners understand how interviewers use rating scales and evidence, and how first impressions, preparation and consistency with the resume influence decisions. They map each competency to evidence from their own experience.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Researching the Company and Role Before the Interview",
+              "learning_objective": "Learners will apply a structured research plan to prepare company and role knowledge before an interview.",
+              "description": "This topic provides a research checklist covering the company's mission, products and services, customers, competitors, recent news, financial performance where available, culture, values and the specific team or role. Learners also research interviewers through public professional profiles where appropriate. They convert research into talking points, questions for the interviewer and reasons for wanting to join the organisation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparing an Interview Kit and Logistics",
+              "learning_objective": "Learners will apply a preparation checklist to organise documents, travel and timing for an interview.",
+              "description": "This topic covers practical preparation: confirming date, time, venue and interviewer names, planning travel with buffer time, and carrying copies of the resume, identity proof, mark sheets, certificates, photographs and a notepad. Learners organise documents in a folder, keep digital copies ready, review their resume and story bank the night before, and plan rest, meals and arrival time to perform at their best.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interview Etiquette and Professional Dress",
+              "learning_objective": "Learners will apply professional etiquette and dress norms suited to different employers and interview settings.",
+              "description": "This topic explains professional behaviour from arrival to exit: punctuality, courteous interactions with reception and security staff, greetings, handshakes where culturally appropriate, seating, phone silence and thanking the panel. Learners choose attire based on industry and company culture, ranging from formal to business casual, with attention to grooming and comfort. Cultural and regional variations in etiquette are discussed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Aptitude Tests, Assessments and Group Discussions",
+          "subject_description": "Prepares graduates for the screening rounds that often precede interviews, including aptitude tests, psychometric assessments, group discussions and written rounds.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will apply preparation strategies for quantitative aptitude, logical reasoning and verbal ability tests, and understand the purpose of psychometric assessments. They will understand group discussion formats and evaluation criteria, contribute effectively in discussions, and write clear responses in essay and email-writing rounds.",
+          "subject_pathway_json": "This subject prepares learners for the assessment rounds that commonly filter candidates before personal interviews. The topics are sequenced in learning order as follows: (1) Quantitative Aptitude Test Preparation; (2) Logical Reasoning and Verbal Ability; (3) Psychometric and Personality Assessments; (4) Group Discussion Formats and Evaluation Criteria; (5) Contributing Effectively in Group Discussions; (6) Written Communication and Essay Rounds. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Quantitative Aptitude Test Preparation",
+              "learning_objective": "Learners will apply problem-solving strategies to quantitative aptitude questions under time limits.",
+              "description": "This topic covers common quantitative aptitude areas: percentages, ratios, averages, profit and loss, time and work, time and distance, simple and compound interest, number systems, permutations, probability and data interpretation. Learners practise shortcut methods, estimation and elimination techniques, and time management strategies for online tests. They use timed mock tests to identify weak areas and track improvement over several weeks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Logical Reasoning and Verbal Ability",
+              "learning_objective": "Learners will apply reasoning and language techniques to solve logical and verbal ability questions.",
+              "description": "This topic covers logical reasoning question types such as series, coding-decoding, blood relations, seating arrangements, syllogisms, puzzles and critical reasoning. Verbal ability covers reading comprehension, grammar, sentence correction, vocabulary, para-jumbles and fill-in-the-blanks. Learners practise systematic approaches, diagramming methods and reading strategies, and learn to manage negative marking and section-wise time limits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Psychometric and Personality Assessments",
+              "learning_objective": "Learners will explain the purpose of psychometric and personality assessments and how to approach them honestly.",
+              "description": "This topic explains psychometric tools used in graduate hiring, including personality questionnaires, situational judgement tests, cognitive ability tests and game-based assessments. Learners understand what these tools measure, why consistent and honest answers matter, and why attempting to guess the ideal profile often backfires. Practical advice covers reading instructions carefully, managing time and taking tests in a distraction-free environment.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Group Discussion Formats and Evaluation Criteria",
+              "learning_objective": "Learners will explain group discussion formats and the criteria evaluators use to assess participants.",
+              "description": "This topic describes group discussion formats such as topic-based, abstract, case-based and role-play discussions. Learners understand evaluation criteria including content knowledge, clarity, logical structure, listening, leadership, teamwork, initiative and conduct. They examine common topic categories such as current affairs, business, technology, social issues and abstract themes, and build a preparation routine of reading and note-making.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Contributing Effectively in Group Discussions",
+              "learning_objective": "Learners will apply techniques to initiate, contribute to and summarise a group discussion constructively.",
+              "description": "This topic teaches practical group discussion skills: opening with a definition or framework, presenting points with facts and examples, building on others' ideas, disagreeing respectfully, bringing quieter members in and steering the group back to the topic. Learners practise summarising the discussion and avoid behaviours such as interrupting, dominating, shouting or staying silent. Mock discussions with feedback are used to build confidence.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Written Communication and Essay Rounds",
+              "learning_objective": "Learners will apply structured writing techniques in essay, email-writing and written analysis rounds.",
+              "description": "This topic prepares learners for written assessments including essays, email drafting, summary writing and short case write-ups. Learners plan before writing, use a clear introduction, body and conclusion structure, and write concise, grammatically correct and audience-appropriate content within time limits. Professional email conventions such as subject lines, greetings, tone and calls to action are practised with feedback.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Self-Introduction and Common HR Interview Questions",
+          "subject_description": "Prepares graduates to answer the most frequently asked HR and personal interview questions with structured, authentic and role-relevant answers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will create a confident self-introduction and apply structured approaches to answer common HR questions about motivation, strengths, weaknesses, career goals and fit. They will evaluate how to explain gaps, grades or career changes honestly and respond to questions on relocation, shifts and service agreements with clarity and professionalism.",
+          "subject_pathway_json": "This subject focuses on the personal and HR questions that appear in almost every fresh graduate interview. The topics are sequenced in learning order as follows: (1) Answering 'Tell Me About Yourself'; (2) Answering 'Why This Company' and 'Why This Role'; (3) Discussing Strengths and Weaknesses; (4) Career Goals and Long-Term Plans; (5) Explaining Gaps, Grades and Changes in Direction; (6) Questions on Relocation, Shifts, Bonds and Availability; (7) Answering 'Why Should We Hire You'. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Answering 'Tell Me About Yourself'",
+              "learning_objective": "Learners will create a structured self-introduction of sixty to ninety seconds tailored to the target role.",
+              "description": "This topic teaches learners to structure a self-introduction using a present, past and future or education, experience and aspiration framework. Learners highlight their degree, key projects or internships, standout strengths and reasons for applying, while avoiding reciting the resume or sharing unnecessary personal details. They draft, time and rehearse versions for different roles, and adapt delivery for HR, technical and managerial interviewers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering 'Why This Company' and 'Why This Role'",
+              "learning_objective": "Learners will apply company research to give specific, credible answers about their motivation for the company and role.",
+              "description": "This topic shows learners how to connect their research findings, career goals and skills to the employer's mission, products, culture and the specific role. Learners avoid generic answers about brand name or salary, and instead cite concrete reasons such as training programmes, industry focus or team work. They practise answers for several target employers and adapt them for questions about why they chose their field of study.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Strengths and Weaknesses",
+              "learning_objective": "Learners will apply an evidence-based approach to discuss strengths and weaknesses honestly and constructively.",
+              "description": "This topic guides learners to select two or three strengths relevant to the role and support each with a short example. For weaknesses, learners choose a genuine, non-critical area for development, explain its impact and describe concrete steps they are taking to improve. They avoid disguised strengths such as perfectionism used as clichés, and prepare answers for related questions about feedback received from others.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Career Goals and Long-Term Plans",
+              "learning_objective": "Learners will apply goal-setting principles to answer questions about short-term and long-term career plans.",
+              "description": "This topic prepares learners for questions such as where they see themselves in five years. Learners express realistic goals focused on learning, contribution and growth within the organisation, and connect them to the role's career path. They avoid answers that suggest leaving soon for higher studies or another field, while handling questions about further education plans honestly and tactfully.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Gaps, Grades and Changes in Direction",
+              "learning_objective": "Learners will evaluate their background and prepare honest, positive explanations for gaps, low grades, backlogs or changes in field.",
+              "description": "This topic helps learners address potentially sensitive parts of their background, such as gap years, academic backlogs, lower grades, repeated attempts at competitive exams or switching fields. Learners prepare brief, truthful explanations that acknowledge the situation, describe what they learned or did during that time and redirect to current readiness. They avoid blaming others and share only information they are comfortable disclosing.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questions on Relocation, Shifts, Bonds and Availability",
+              "learning_objective": "Learners will evaluate employment conditions and respond clearly to questions on relocation, shift work, service agreements and joining dates.",
+              "description": "This topic covers questions about willingness to relocate, travel, work in shifts or on weekends, sign service agreements or bonds, and join by a given date. Learners understand what these conditions mean, read terms carefully, and ask clarifying questions about duration, penalties and flexibility. They answer honestly and avoid agreeing to conditions they cannot meet, while expressing flexibility where it is genuine.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering 'Why Should We Hire You'",
+              "learning_objective": "Learners will create a persuasive closing answer that summarises their fit for the role.",
+              "description": "This topic teaches learners to answer questions such as why the employer should hire them or what makes them different from other candidates. Learners combine role requirements, their strongest evidence and their motivation into a concise answer of three key points. They avoid comparing themselves negatively with others, and practise adapting the answer to the competencies emphasised during the interview.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Behavioural and Situational Interview Questions",
+          "subject_description": "Teaches graduates to answer competency-based, behavioural and situational questions using structured storytelling drawn from college, internship and personal experiences.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will understand competency-based interviewing and apply the STAR method to structure answers. They will create a story bank from their experiences, answer questions on teamwork, conflict, leadership, failure and ethics, and evaluate hypothetical situations to give reasoned, professional responses.",
+          "subject_pathway_json": "This subject develops the storytelling skills needed for behavioural and situational questions, which test how candidates act in real situations. The topics are sequenced in learning order as follows: (1) Competency-Based Interviewing Explained; (2) The STAR Method; (3) Building a Story Bank from College Experiences; (4) Teamwork and Conflict Questions; (5) Leadership, Initiative and Ownership Questions; (6) Failure, Mistakes and Learning Questions; (7) Situational and Hypothetical Questions; (8) Ethical Dilemma and Integrity Questions. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Competency-Based Interviewing Explained",
+              "learning_objective": "Learners will explain the principles of competency-based interviewing and how answers are scored.",
+              "description": "This topic explains that behavioural interviews rest on the principle that past behaviour predicts future performance. Learners understand how employers define competencies, write questions starting with phrases such as tell me about a time, and score answers against behavioural indicators. They learn to recognise which competency a question targets and why specific, first-person examples score higher than general statements.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The STAR Method",
+              "learning_objective": "Learners will apply the Situation, Task, Action and Result method to structure behavioural answers.",
+              "description": "This topic teaches the STAR structure: describing the situation briefly, defining the task or challenge, explaining the actions personally taken, and stating measurable or observable results. Learners also explore variations such as adding reflection or learning at the end. They practise balancing time across each part, focusing most on actions, using first-person language, and keeping answers to about two minutes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Story Bank from College Experiences",
+              "learning_objective": "Learners will create a story bank of eight to ten experiences mapped to common competencies.",
+              "description": "This topic guides learners to collect experiences from projects, internships, part-time jobs, clubs, sports, events, volunteering and personal challenges. Learners write each story in STAR format, tag it with the competencies it demonstrates, and identify stories that can be adapted for multiple questions. They review the bank to ensure variety, recency and relevance to their target roles.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Teamwork and Conflict Questions",
+              "learning_objective": "Learners will apply the STAR method to answer questions about teamwork, collaboration and conflict resolution.",
+              "description": "This topic prepares learners for questions about working in teams, dealing with a difficult team member, disagreeing with a teammate or professor, and handling uneven workload in group projects. Learners show listening, empathy, constructive communication and focus on shared goals, while avoiding blaming others. They practise answers that demonstrate both their individual contribution and their support for the team.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Leadership, Initiative and Ownership Questions",
+              "learning_objective": "Learners will apply structured storytelling to demonstrate leadership, initiative and ownership.",
+              "description": "This topic covers questions about leading a team, taking initiative without being asked, motivating others, organising an event or improving a process. Learners understand that leadership can be shown without a formal title, through ownership of outcomes, influencing peers and solving problems proactively. They prepare examples that show decision making, delegation, accountability and results.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Failure, Mistakes and Learning Questions",
+              "learning_objective": "Learners will analyse past failures and mistakes to present genuine learning and growth.",
+              "description": "This topic prepares learners for questions about a time they failed, made a mistake, missed a deadline or received critical feedback. Learners select genuine but recoverable examples, take responsibility, analyse the cause, explain corrective actions and describe what they now do differently. They avoid trivial examples and show self-awareness, resilience and a growth mindset.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Situational and Hypothetical Questions",
+              "learning_objective": "Learners will evaluate hypothetical workplace scenarios and give reasoned, structured responses.",
+              "description": "This topic covers what-would-you-do questions about competing deadlines, unclear instructions, difficult customers, a manager's absence or a mistake discovered late. Learners use a structure that clarifies the situation, identifies priorities and stakeholders, considers options and explains the chosen action with reasoning. They practise thinking aloud, asking clarifying questions and linking answers to the employer's values.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ethical Dilemma and Integrity Questions",
+              "learning_objective": "Learners will evaluate ethical dilemmas and respond with principled, practical answers.",
+              "description": "This topic prepares learners for questions about witnessing misconduct, being asked to bend rules, discovering a colleague's error, handling confidential information or facing conflicts of interest. Learners apply simple ethical reasoning that considers rules, stakeholders, consequences and escalation channels. They give answers that show integrity, respect for policy and good judgement, without appearing naive or rigid.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Resume-Based and Domain Fundamentals Questions",
+          "subject_description": "Prepares graduates to defend their resume, explain projects and internships in depth, and answer foundational questions from their field of study.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will evaluate their resume from an interviewer's perspective and explain every listed item confidently. They will describe projects and internships in depth, revise core concepts from their field, handle unknown questions honestly, and analyse open-ended problem-solving and estimation questions using structured reasoning.",
+          "subject_pathway_json": "This subject connects the resume to the interview, since most interviewers build their questions around what the candidate has written. The topics are sequenced in learning order as follows: (1) Defending Every Line on Your Resume; (2) Explaining Academic and Final-Year Projects; (3) Discussing Internship Experience and Learnings; (4) Revising Core Subject and Domain Fundamentals; (5) Handling Questions You Cannot Answer; (6) Problem-Solving and Estimation Questions. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Defending Every Line on Your Resume",
+              "learning_objective": "Learners will evaluate each resume entry and prepare to explain and evidence it in depth.",
+              "description": "This topic teaches learners to review their resume as an interviewer would, anticipating questions on every skill, project, internship, certification and achievement. Learners prepare explanations of what they did, how and why, and the results, and remove items they cannot discuss confidently. They practise follow-up questions that probe depth, such as what challenges they faced and what they would improve.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Academic and Final-Year Projects",
+              "learning_objective": "Learners will apply a structured framework to explain academic and final-year projects clearly to technical and non-technical interviewers.",
+              "description": "This topic gives learners a framework for presenting projects: problem statement, objectives, their personal role, approach and methods, tools used, challenges, results and learnings. Learners prepare a two-minute overview and a deeper explanation, adapt the level of detail for different interviewers, and prepare for questions on alternatives considered, limitations and real-world application of their work.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Internship Experience and Learnings",
+              "learning_objective": "Learners will apply storytelling techniques to present internship experience and learnings convincingly.",
+              "description": "This topic helps learners describe internships in terms of the organisation, team, responsibilities, key contributions and measurable outcomes. Learners explain what they learned about professional work, tools and workplace culture, and how it influenced their career choice. They respect confidentiality obligations while sharing enough detail to be credible, and answer questions about why they did or did not receive a pre-placement offer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Revising Core Subject and Domain Fundamentals",
+              "learning_objective": "Learners will apply a revision plan to answer foundational questions from their field of study and target role.",
+              "description": "This topic guides learners to identify the core subjects and concepts interviewers commonly test for their discipline and target role, such as accounting principles, marketing fundamentals, engineering basics, statistics or human resource concepts. Learners create a revision plan from course notes, standard textbooks and job descriptions, practise explaining concepts in simple language with examples, and stay updated on recent developments in their industry.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Questions You Cannot Answer",
+              "learning_objective": "Learners will apply strategies to respond professionally when they do not know an answer.",
+              "description": "This topic teaches learners how to respond when they are unsure or do not know the answer. Learners ask clarifying questions, think aloud to show reasoning, share related knowledge honestly, and admit gaps without bluffing. They learn to express willingness to learn, recover composure quickly, and avoid letting one difficult question affect the rest of the interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Problem-Solving and Estimation Questions",
+              "learning_objective": "Learners will analyse open-ended problem-solving and estimation questions using structured reasoning.",
+              "description": "This topic introduces estimation questions, puzzles and simple business case questions used to test structured thinking. Learners practise breaking problems into components, stating assumptions clearly, performing simple calculations, sanity-checking results and communicating their approach step by step. Frameworks for structuring business problems and examples from consulting, operations, marketing and analytics interviews are discussed.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Communication, Body Language and Confidence",
+          "subject_description": "Develops the verbal and non-verbal communication skills and composure that shape how interview answers are received.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will apply techniques to speak with clarity, structure and appropriate pace, use positive body language, and listen actively. They will manage interview anxiety with practical techniques and evaluate their own performance through mock interviews and structured feedback, improving their delivery over successive practice sessions.",
+          "subject_pathway_json": "This subject improves how learners deliver their answers, since communication and presence strongly influence interview outcomes. The topics are sequenced in learning order as follows: (1) Verbal Communication: Clarity, Structure and Pace; (2) Non-Verbal Communication and Body Language; (3) Active Listening and Clarifying Questions; (4) Managing Interview Anxiety; (5) Mock Interviews and Feedback Loops. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Verbal Communication: Clarity, Structure and Pace",
+              "learning_objective": "Learners will apply techniques to deliver clear, structured and well-paced verbal answers.",
+              "description": "This topic covers answer structures such as point, reason, example and point, signposting, and concise summaries. Learners work on pace, pauses, volume, pronunciation, reducing filler words and avoiding jargon or slang. They practise adapting language for technical and non-technical interviewers, and learn how to keep answers focused and appropriately long rather than overly brief or rambling.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Non-Verbal Communication and Body Language",
+              "learning_objective": "Learners will apply positive non-verbal behaviours that convey confidence and engagement.",
+              "description": "This topic covers posture, eye contact, facial expressions, hand gestures, nodding and seating position during in-person and panel interviews. Learners recognise nervous habits such as fidgeting, crossed arms or avoiding eye contact, and practise replacing them with open, calm behaviours. Cultural differences in body language and the importance of authenticity over rehearsed gestures are discussed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Active Listening and Clarifying Questions",
+              "learning_objective": "Learners will apply active listening techniques to understand questions fully before answering.",
+              "description": "This topic teaches learners to listen to the complete question, notice key words, pause before answering and ask clarifying questions when a question is ambiguous. Learners practise paraphrasing multi-part questions, answering each part in order, and responding to interviewer cues such as interruptions or requests for brevity. Active listening during panel interviews with multiple questioners is also covered.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Interview Anxiety",
+              "learning_objective": "Learners will apply evidence-informed techniques to manage nervousness before and during interviews.",
+              "description": "This topic explains why interview nerves are normal and how preparation reduces anxiety. Learners practise breathing techniques, positive self-talk, visualisation, pre-interview routines and reframing nervousness as readiness. They learn strategies to recover from a stumble, handle silence and stay composed in stress interviews. Healthy habits such as adequate sleep, nutrition and seeking support when needed are encouraged.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mock Interviews and Feedback Loops",
+              "learning_objective": "Learners will evaluate their interview performance through mock interviews, recordings and structured feedback.",
+              "description": "This topic shows learners how to organise mock interviews with peers, mentors, career services or practice platforms. Learners record practice sessions, assess themselves against a rubric covering content, structure, delivery and body language, and collect specific feedback. They prioritise two or three improvement areas per round, track progress over time and refine their story bank and answers accordingly.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Virtual and Telephone Interviews",
+          "subject_description": "Prepares graduates for remote interview formats, including video calls, telephone screenings and recorded one-way video interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will apply best practices to prepare their technology, environment and on-camera presence for virtual interviews. They will handle telephone screening calls and recorded one-way video interviews confidently, and respond calmly and professionally to technical problems that occur during remote interviews.",
+          "subject_pathway_json": "This subject addresses remote interview formats, which are now common in early screening and often in final rounds. The topics are sequenced in learning order as follows: (1) Preparing Technology and Environment; (2) On-Camera Presence and Etiquette; (3) Telephone Screening Calls; (4) One-Way Recorded Video Interviews; (5) Handling Technical Glitches. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Preparing Technology and Environment",
+              "learning_objective": "Learners will apply a checklist to prepare devices, software, connectivity and surroundings for a video interview.",
+              "description": "This topic provides a setup checklist: testing the video platform in advance, updating software, checking camera, microphone and headphones, ensuring a stable internet connection and charged devices, and keeping a backup device or phone hotspot ready. Learners arrange a quiet, well-lit space with a neutral background, inform household members, silence notifications and keep their resume and notes available for reference.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "On-Camera Presence and Etiquette",
+              "learning_objective": "Learners will apply on-camera communication techniques and virtual etiquette during video interviews.",
+              "description": "This topic covers positioning the camera at eye level, framing, looking at the camera when speaking, natural gestures, and dressing as for an in-person interview. Learners understand virtual etiquette such as joining a few minutes early, using a professional display name, muting when appropriate, handling waiting rooms and avoiding reading from screens. Practice through recorded video calls is encouraged.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Telephone Screening Calls",
+              "learning_objective": "Learners will apply techniques to perform well in recruiter and hiring manager telephone screenings.",
+              "description": "This topic prepares learners for phone screenings that check basic fit, interest, availability and salary expectations. Learners answer unknown calls professionally during job search periods, request a reschedule if the timing is poor, use a quiet location, keep notes nearby and rely on vocal tone and clarity since body language is not visible. They confirm next steps and send a short follow-up email.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "One-Way Recorded Video Interviews",
+              "learning_objective": "Learners will apply preparation and delivery strategies for asynchronous recorded video interviews.",
+              "description": "This topic explains one-way video interviews, where candidates record answers to on-screen questions within set preparation and response times. Learners understand typical platform rules, practice attempts, time limits and retake options. They structure answers concisely, maintain energy without live interviewer feedback, and understand how employers review recordings, including any use of automated tools, and their rights to information about such processing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Technical Glitches",
+              "learning_objective": "Learners will apply contingency plans to handle connection drops, audio failures and other technical problems calmly.",
+              "description": "This topic prepares learners for technical issues such as frozen video, poor audio, dropped calls or platform errors. Learners keep the recruiter's contact details ready, inform the interviewer promptly, switch to backup options such as phone audio, and rejoin calmly. They learn polite phrases to request repetition and how to follow up by email if an interview is interrupted.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Candidate Rights, Legal Awareness and Interview Ethics",
+          "subject_description": "Builds awareness of fair hiring principles, candidate rights, inappropriate questions, verification processes and ethical conduct during applications and assessments.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will understand general anti-discrimination principles and candidate rights in hiring, recognise inappropriate interview questions and respond professionally. They will understand background verification and consent, evaluate the ethical use of AI tools and others' help in applications and assessments, and know how to request reasonable accommodations. Learners will also recognise that laws vary by country and know where to seek authoritative guidance.",
+          "subject_pathway_json": "This subject equips learners to handle the legal and ethical aspects of recruitment safely and confidently. The topics are sequenced in learning order as follows: (1) Fair Hiring and Anti-Discrimination Principles; (2) Recognising and Responding to Inappropriate Questions; (3) Background Verification, Documents and Consent; (4) Ethical Use of AI Tools and Assistance in Applications; (5) Requesting Reasonable Accommodations. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Fair Hiring and Anti-Discrimination Principles",
+              "learning_objective": "Learners will explain general fair-hiring principles and the types of characteristics commonly protected from discrimination.",
+              "description": "This topic introduces the principle that hiring decisions should be based on job-related criteria. Learners understand characteristics commonly protected under employment laws in many countries, such as gender, religion, caste, race, disability, age, marital status and pregnancy, while recognising that protections differ by jurisdiction. They learn where to find authoritative information, such as government labour departments and equality bodies, rather than relying on informal advice.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recognising and Responding to Inappropriate Questions",
+              "learning_objective": "Learners will evaluate interview questions to recognise inappropriate ones and choose a professional response.",
+              "description": "This topic helps learners recognise questions that may be inappropriate or irrelevant to the job, such as those about marriage plans, pregnancy, religion, caste, family background or health. Learners consider response options: answering if comfortable, redirecting to job-related abilities, or politely declining. They understand how to document concerning experiences and raise them with the employer's HR team, placement cell or relevant authority.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Background Verification, Documents and Consent",
+              "learning_objective": "Learners will explain how background verification works and what consent and data protection mean for candidates.",
+              "description": "This topic explains common pre-employment checks, including education, employment, identity, address, reference and, where legally permitted, criminal record checks. Learners understand the importance of consistent and truthful information, why employers request consent, and what rights candidates may have under data protection laws. They learn to share original documents only when required and to keep copies of everything they submit.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ethical Use of AI Tools and Assistance in Applications",
+              "learning_objective": "Learners will evaluate when the use of AI tools and outside help in resumes, applications and assessments is acceptable.",
+              "description": "This topic examines the ethics of using AI writing tools, templates and help from others when preparing resumes, cover letters and assessment responses. Learners distinguish acceptable support such as grammar checks and feedback from misrepresentation, plagiarism, impersonation or unauthorised help during proctored tests. They understand employer policies, proctoring rules and the consequences of dishonesty, and ensure all submitted content reflects their own abilities.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Requesting Reasonable Accommodations",
+              "learning_objective": "Learners will apply a professional approach to request accommodations during the selection process when needed.",
+              "description": "This topic explains that many employers offer adjustments for candidates with disabilities or other needs, such as extra test time, accessible venues, assistive technology or alternative formats. Learners understand that disclosure is their choice, how to request accommodations clearly and early through HR or recruiters, and what information they may be asked to provide. Sources of support, such as disability services and advocacy organisations, are included.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Closing the Interview, Offers and Joining",
+          "subject_description": "Covers the final stages of the interview journey: closing well, following up, handling outcomes, understanding and negotiating offers, and preparing to join.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will create thoughtful questions for interviewers, close interviews confidently and follow up professionally. They will evaluate rejection and feedback constructively, understand the components of an offer letter and compensation, negotiate entry-level offers appropriately, and accept or decline offers professionally while preparing for a successful start in their first role.",
+          "subject_pathway_json": "This subject completes the pathway by guiding learners from the end of an interview to their first day at work. The topics are sequenced in learning order as follows: (1) Asking Insightful Questions to the Interviewer; (2) Closing the Interview Strongly; (3) Thank-You Notes and Post-Interview Follow-Up; (4) Handling Rejection and Requesting Feedback; (5) Understanding Offer Letters and Compensation; (6) Negotiating an Entry-Level Offer; (7) Accepting, Declining and Preparing to Join. Completing these topics in order allows the learner to achieve the subject learning objective independently.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Resume Building"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Asking Insightful Questions to the Interviewer",
+              "learning_objective": "Learners will create a set of insightful questions to ask interviewers at the end of an interview.",
+              "description": "This topic explains why interviewers invite questions and how good questions show interest and preparation. Learners prepare questions about the role's daily work, success measures, training, team structure, culture and next steps, tailored to HR, technical and managerial interviewers. They avoid questions answered on the company website and avoid leading with salary or leave questions in early rounds.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Closing the Interview Strongly",
+              "learning_objective": "Learners will apply techniques to end an interview with a positive final impression.",
+              "description": "This topic covers how to close an interview: briefly restating interest and fit, addressing any concern raised during the conversation, confirming next steps and timelines, and thanking interviewers by name. Learners practise a short closing statement, polite exit etiquette and noting key points immediately after the interview for follow-up and future preparation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Thank-You Notes and Post-Interview Follow-Up",
+              "learning_objective": "Learners will apply professional practice to send thank-you notes and follow up on interview outcomes.",
+              "description": "This topic teaches learners to send a short, personalised thank-you email within a day of the interview, referencing a specific discussion point and reaffirming interest. Learners understand appropriate follow-up timing when they have not heard back, how to write polite status enquiries, and how to manage multiple interview processes and communicate competing deadlines respectfully.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Rejection and Requesting Feedback",
+              "learning_objective": "Learners will evaluate interview outcomes constructively and use feedback to improve future performance.",
+              "description": "This topic helps learners respond to rejection professionally and resiliently. Learners send a gracious reply, request feedback politely, and understand that many employers cannot provide detailed reasons. They review their own notes, identify patterns across interviews, update their preparation plan and maintain motivation. Keeping relationships positive for future openings and seeking support from mentors and peers are emphasised.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Understanding Offer Letters and Compensation",
+              "learning_objective": "Learners will explain the components of an offer letter and an entry-level compensation package.",
+              "description": "This topic explains common offer letter elements: job title, location, joining date, reporting manager, probation, notice period, working hours, leave, benefits and conditions such as background checks or service agreements. Learners understand compensation terms such as fixed pay, variable pay, cost-to-company, take-home pay, allowances, bonuses, retirement contributions and insurance. They know to read terms carefully and seek clarification before signing.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Negotiating an Entry-Level Offer",
+              "learning_objective": "Learners will evaluate whether and how to negotiate an entry-level offer professionally.",
+              "description": "This topic explains that negotiation room for fresh graduates varies, with standardised campus offers often fixed and off-campus offers sometimes flexible. Learners research market pay ranges from credible salary surveys, identify negotiable elements such as joining date, location, relocation support or role, and frame requests politely with evidence. They understand the risks of ultimatums and how to respond to counter-offers and deadlines.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Accepting, Declining and Preparing to Join",
+              "learning_objective": "Learners will apply professional practices to accept or decline offers and prepare for their first day.",
+              "description": "This topic covers accepting offers in writing, declining offers promptly and courteously, and the professional and reputational risks of reneging after acceptance. Learners complete joining formalities, prepare required documents, stay in touch with the recruiter before joining and use the waiting period to build relevant skills. They set goals for their first ninety days, including learning, relationship building and early contributions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Resume Building",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Resume Building"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

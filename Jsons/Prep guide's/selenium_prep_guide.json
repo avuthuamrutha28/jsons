@@ -1,0 +1,1797 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Selenium Test Automation Prep Guide for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "A structured interview preparation pathway for fresh graduates targeting QA / Test Engineer roles in the Information Technology industry with a focus on Selenium test automation. It progresses from software testing fundamentals and core Java through Selenium WebDriver, synchronization, advanced interactions, TestNG, framework design, CI/CD, Selenium Grid, Cucumber BDD, reporting, API and SQL skills, Agile QA practices and final interview readiness.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain core software testing concepts and processes, write Java programs commonly asked in QA interviews, and build Selenium WebDriver scripts that locate and interact with web elements reliably. They will apply synchronization techniques, handle advanced browser scenarios and diagnose Selenium exceptions. They will organise tests with TestNG, design a maintainable hybrid framework using the Page Object Model and data-driven techniques, run suites through Maven, Git and CI pipelines, and scale execution with Selenium Grid. They will also write BDD scenarios with Cucumber, produce clear reports, validate APIs and databases, work effectively within Agile teams, and present their skills and projects confidently in technical and HR interview rounds.",
+      "proficiency_pathway_pathway_json": "This pathway prepares fresh graduates for QA / Test Engineer interviews in the Information Technology industry by sequencing the knowledge from testing foundations to advanced Selenium automation and interview performance. Each subject builds on the previous one so that learners first understand what to test, then learn the programming and tool skills needed to automate it, and finally learn to explain their work. The pathway includes the following subjects in order: (1) Software Testing Fundamentals; (2) Core Java for Test Automation; (3) Selenium Overview, Architecture and Setup; (4) Locators and Web Element Identification; (5) WebElement Interactions and Browser Commands; (6) Synchronization and Wait Strategies; (7) Advanced User Interactions and Browser Handling; (8) Selenium Exceptions and Troubleshooting; (9) TestNG Framework; (10) Automation Framework Design; (11) Build Tools, Version Control and Continuous Integration; (12) Selenium Grid, Cross-Browser and Headless Execution; (13) Behaviour-Driven Development with Cucumber; (14) Test Reporting and Results Analysis; (15) Complementary Skills: API Testing and SQL for QA; (16) Agile QA Process and Best Practices; (17) Interview Readiness: Scenarios, Projects and Behavioural Preparation. Together these subjects cover 99 topics.",
+      "no_of_subjects": "17",
+      "subjects": [
+        {
+          "subject_name": "Software Testing Fundamentals",
+          "subject_description": "Covers the core concepts of software quality assurance and testing that every QA interview begins with, from the testing life cycle to defect management.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why software testing is performed, describe the SDLC and STLC phases, distinguish testing levels and types, apply black-box test design techniques to create effective test cases, and describe the defect life cycle with correct severity and priority. They will answer foundational interview questions confidently and connect each concept to how automated testing with Selenium fits into the overall quality process.",
+          "subject_pathway_json": "This subject builds the testing vocabulary and process knowledge on which all automation questions depend, moving from principles to life cycles, then to design techniques and defect handling. The topics are sequenced as follows: (1) Principles and Objectives of Software Testing; (2) SDLC Models and the Tester's Role; (3) Software Testing Life Cycle (STLC); (4) Levels of Testing; (5) Types of Testing: Functional and Non-Functional; (6) Black-Box Test Design Techniques; (7) Writing Test Scenarios and Test Cases; (8) Defect Life Cycle, Severity and Priority; (9) Manual Testing versus Automation Testing.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Principles and Objectives of Software Testing",
+              "learning_objective": "Explain the purpose of software testing and the seven testing principles defined by ISTQB.",
+              "description": "This topic covers why testing is needed, the difference between errors, defects and failures, and the cost of finding defects late. It explains the seven ISTQB principles, including exhaustive testing being impossible, early testing, defect clustering, the pesticide paradox, testing being context dependent and the absence-of-errors fallacy. It also distinguishes quality assurance from quality control and verification from validation, which are among the most frequent opening interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SDLC Models and the Tester's Role",
+              "learning_objective": "Describe common SDLC models and explain where testing activities occur in each.",
+              "description": "This topic covers the Waterfall, V-Model, Iterative, Spiral and Agile development models. It explains how the V-Model maps each development phase to a corresponding test level, why Agile favours continuous testing and the shift-left approach, and how the tester's responsibilities change across models. Learners compare the strengths and weaknesses of each model and practise answering questions about which model suits a given project scenario.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Software Testing Life Cycle (STLC)",
+              "learning_objective": "Explain each phase of the STLC with its entry criteria, activities, deliverables and exit criteria.",
+              "description": "This topic covers requirement analysis, test planning, test case development, test environment setup, test execution and test cycle closure. For each phase it describes entry and exit criteria and deliverables such as the test plan, requirement traceability matrix, test cases, test data and the test summary report. It also explains how the STLC runs alongside the SDLC and how automation scripting fits into the test case development and execution phases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Levels of Testing",
+              "learning_objective": "Differentiate unit, integration, system and acceptance testing by scope, owner and objective.",
+              "description": "This topic covers unit testing, integration testing with top-down, bottom-up and big-bang approaches, stubs and drivers, system testing, and user acceptance testing including alpha and beta testing. It explains who typically performs each level, which defects each level is designed to catch, and how the test pyramid recommends distributing automated tests across unit, service and UI layers, which explains why Selenium is used mainly at the UI layer.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Types of Testing: Functional and Non-Functional",
+              "learning_objective": "Classify testing types and choose the appropriate type for a given scenario.",
+              "description": "This topic covers functional testing, smoke and sanity testing, regression and retesting, exploratory and ad-hoc testing, and non-functional testing such as performance, load, stress, security, usability and compatibility testing. It contrasts black-box, white-box and grey-box testing and static versus dynamic testing. Learners practise classic interview comparisons such as smoke versus sanity and regression versus retesting, using realistic examples from web applications.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Black-Box Test Design Techniques",
+              "learning_objective": "Apply equivalence partitioning, boundary value analysis, decision tables and state transition testing to derive test cases.",
+              "description": "This topic covers equivalence class partitioning, boundary value analysis, decision table testing, state transition testing, use case testing and error guessing. Learners work through common interview exercises such as deriving test values for an age field, a login form, or a discount rule. It explains how each technique reduces the number of test cases while maximising coverage, and when to combine techniques for the same requirement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Test Scenarios and Test Cases",
+              "learning_objective": "Create well-structured test scenarios and test cases with clear steps, data and expected results.",
+              "description": "This topic covers the difference between test scenarios, test cases and test scripts, the standard fields of a test case, positive and negative cases, and test data preparation. It explains the requirement traceability matrix and test coverage. Learners practise popular interview tasks such as writing test cases for a login page, a pen, an ATM, a lift or an e-commerce search, and learn how to prioritise cases for automation.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defect Life Cycle, Severity and Priority",
+              "learning_objective": "Describe the defect life cycle and assign appropriate severity and priority to defects.",
+              "description": "This topic covers defect states such as new, assigned, open, fixed, retest, reopened, verified, closed, deferred, rejected and duplicate. It explains the components of a good bug report, including steps to reproduce, environment, evidence and expected versus actual results. It distinguishes severity from priority with examples of high-severity low-priority and low-severity high-priority defects, and introduces defect tracking tools such as Jira.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Manual Testing versus Automation Testing",
+              "learning_objective": "Evaluate when automation is appropriate and justify selecting test cases for automation.",
+              "description": "This topic covers the benefits and limitations of automation, criteria for choosing test cases to automate such as repetitive, regression, data-driven and stable scenarios, and cases better left manual such as exploratory, usability and one-time tests. It introduces return on investment for automation, the role of automation in continuous integration, and a comparison of popular tools such as Selenium, Playwright, Cypress and Appium, setting the context for why organisations adopt Selenium.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Core Java for Test Automation",
+          "subject_description": "Covers the Java programming knowledge interviewers expect from a Selenium automation tester, including OOP, strings, collections, exceptions and file handling.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write, read and debug Java programs commonly asked in QA automation interviews. They will apply object-oriented principles to test code, manipulate strings and collections, handle exceptions correctly and read external files. They will also explain how each Java concept is used inside a Selenium framework, such as interfaces in WebDriver, inheritance in base test classes and collections for handling multiple web elements.",
+          "subject_pathway_json": "This subject provides the programming foundation required before writing Selenium scripts, progressing from syntax basics to OOP, collections and exception handling, and ending with the coding problems most frequently set in tester interviews. The topics are sequenced as follows: (1) Java Basics: Data Types, Operators and Control Flow; (2) Classes, Objects, Constructors and Keywords; (3) OOP Principles in Automation Frameworks; (4) Strings and String Manipulation; (5) Arrays and the Collections Framework; (6) Exception Handling in Java; (7) File Handling and Properties Files; (8) Common Java Coding Questions for QA Interviews.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Java Basics: Data Types, Operators and Control Flow",
+              "learning_objective": "Write Java programs using primitive types, operators, conditionals and loops.",
+              "description": "This topic covers the JDK, JRE and JVM, the structure of a Java class and the main method, primitive and reference data types, type casting, arithmetic, relational and logical operators, if-else and switch statements, and for, while, do-while and enhanced for loops. Learners write short programs such as checking even or odd numbers, finding the largest of three numbers and printing patterns, and predict output for tricky operator questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Classes, Objects, Constructors and Keywords",
+              "learning_objective": "Implement classes with constructors and correctly use static, this, super and final.",
+              "description": "This topic covers defining classes and creating objects, default and parameterised constructors, constructor overloading and chaining, instance versus static variables and methods, and the this, super and final keywords. It explains access modifiers and packages. Learners predict output of code involving static members and constructor calls, and relate these ideas to Selenium, such as storing the WebDriver instance in a static or instance variable within a base class.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "OOP Principles in Automation Frameworks",
+              "learning_objective": "Implement inheritance, polymorphism, abstraction and encapsulation and explain where each appears in a Selenium framework.",
+              "description": "This topic covers inheritance and its types, method overloading and overriding, abstract classes and interfaces, and encapsulation through private fields with getters and setters. It explains the classic interview question on how OOP is used in a Selenium framework, such as WebDriver being an interface, upcasting ChromeDriver to WebDriver, BaseTest inheritance, overloaded wait utilities and encapsulated locators in page classes. Learners write small examples for each principle.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Strings and String Manipulation",
+              "learning_objective": "Write programs that manipulate strings using String, StringBuilder and common string methods.",
+              "description": "This topic covers string immutability, the string constant pool, the difference between == and equals, and String, StringBuilder and StringBuffer. It covers methods such as length, charAt, substring, split, trim, replace, contains, toUpperCase and format. Learners solve frequent interview programs including reversing a string, checking a palindrome, counting characters, removing duplicates and extracting numbers from text, and apply these to validating text returned by getText in Selenium.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Arrays and the Collections Framework",
+              "learning_objective": "Use arrays, List, Set and Map to store and process test data and web elements.",
+              "description": "This topic covers single and two-dimensional arrays, the Collection hierarchy, ArrayList versus LinkedList, HashSet versus LinkedHashSet versus TreeSet, and HashMap versus LinkedHashMap versus TreeMap. It explains iterating with loops and Iterator, sorting with Collections.sort and comparators, and the difference between Array and ArrayList. Learners write code to store a List of WebElements, find duplicates, count word frequency with a map and verify that a dropdown is sorted.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Exception Handling in Java",
+              "learning_objective": "Implement try-catch-finally blocks and custom exceptions and explain checked versus unchecked exceptions.",
+              "description": "This topic covers the Throwable hierarchy, checked and unchecked exceptions, try, catch, finally, multiple catch blocks, try-with-resources, throw versus throws, and creating custom exceptions. It explains the difference between final, finally and finalize. Learners predict output for try-catch-finally questions with return statements and write code that handles a NoSuchElementException gracefully, preparing them for Selenium-specific exception handling later in the pathway.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "File Handling and Properties Files",
+              "learning_objective": "Write code that reads configuration and test data from properties and text files.",
+              "description": "This topic covers reading and writing files with FileInputStream, FileReader, BufferedReader and Files utilities, and loading key-value configuration with the java.util.Properties class. It explains why automation frameworks keep URLs, browser names, credentials and timeouts in a config.properties file instead of hard-coding them. Learners implement a reusable ConfigReader utility and handle FileNotFoundException and IOException correctly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Java Coding Questions for QA Interviews",
+              "learning_objective": "Solve the Java coding problems most frequently asked in QA automation interviews.",
+              "description": "This topic covers frequently set programs including Fibonacci series, prime number checks, factorial, swapping two numbers without a third variable, reversing a number, finding the second largest element in an array, counting vowels, checking anagrams, finding duplicate characters and sorting an array without built-in methods. Learners practise writing clean solutions on paper or a whiteboard, explaining their logic aloud and testing their code with edge cases.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Selenium Overview, Architecture and Setup",
+          "subject_description": "Introduces the Selenium suite, explains how WebDriver communicates with browsers and shows how to set up a working Java Selenium project.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the components of the Selenium suite, describe the Selenium 4 WebDriver architecture and the W3C WebDriver protocol, list Selenium's advantages and limitations, and set up a Maven-based Java project that launches different browsers. They will write and explain a first test script and answer common interview questions about the WebDriver interface hierarchy and browser driver management.",
+          "subject_pathway_json": "This subject establishes what Selenium is and how it works internally before learners start locating and interacting with elements. The topics are sequenced as follows: (1) Introduction to Selenium and Its Components; (2) Selenium WebDriver Architecture and the W3C Protocol; (3) WebDriver Interface Hierarchy; (4) Project Setup with Maven and Selenium Manager; (5) Writing and Running Your First Selenium Script.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Introduction to Selenium and Its Components",
+              "learning_objective": "Describe the Selenium suite components and the purpose of each.",
+              "description": "This topic covers the history of Selenium, Selenium IDE for record and playback, Selenium WebDriver for programmatic browser control and Selenium Grid for distributed execution, along with the retired Selenium RC. It explains the languages, browsers and operating systems Selenium supports, the main advantages of being open source and cross-browser, and limitations such as no support for desktop applications, CAPTCHA, image comparison or built-in reporting.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Selenium WebDriver Architecture and the W3C Protocol",
+              "learning_objective": "Explain how a Selenium command travels from the test script to the browser in Selenium 4.",
+              "description": "This topic covers the four layers of the WebDriver architecture: client language bindings, the W3C WebDriver protocol over HTTP, browser drivers such as ChromeDriver, GeckoDriver and EdgeDriver, and the real browser. It explains how Selenium 4 replaced the JSON Wire Protocol with the W3C standard, what changed as a result, and introduces WebDriver BiDi and Chrome DevTools Protocol support for advanced capabilities such as network interception and console log capture.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "WebDriver Interface Hierarchy",
+              "learning_objective": "Explain the relationship between SearchContext, WebDriver, RemoteWebDriver and browser driver classes.",
+              "description": "This topic covers the interface hierarchy in which SearchContext is extended by WebDriver, implemented by RemoteWebDriver, and extended by ChromiumDriver, ChromeDriver, EdgeDriver, FirefoxDriver and SafariDriver. It explains why WebDriver driver = new ChromeDriver() is preferred, which interfaces such as JavascriptExecutor and TakesScreenshot RemoteWebDriver implements, and why casting is needed to use them. Learners answer the common question of whether WebDriver is a class or an interface.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Project Setup with Maven and Selenium Manager",
+              "learning_objective": "Set up a Maven Java project with Selenium dependencies and run it against multiple browsers.",
+              "description": "This topic covers installing the JDK and an IDE such as IntelliJ IDEA or Eclipse, creating a Maven project, adding Selenium and TestNG dependencies to pom.xml, and understanding how Selenium Manager, available since Selenium 4.6, automatically downloads matching browser drivers. It contrasts this with the older System.setProperty approach and WebDriverManager library, and explains how to resolve common setup errors such as version mismatches between browser and driver.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing and Running Your First Selenium Script",
+              "learning_objective": "Write a Selenium script that opens a browser, navigates to a page, performs an action and closes the browser.",
+              "description": "This topic covers instantiating ChromeDriver, FirefoxDriver and EdgeDriver, maximising the window, opening a URL with get, reading the page title and current URL, interacting with a single element, and validating a result. It explains the difference between close and quit and why quit should be called in teardown. Learners also configure browser options such as headless mode, incognito and disabling notifications using ChromeOptions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Locators and Web Element Identification",
+          "subject_description": "Teaches how to identify web elements reliably using Selenium locator strategies, XPath and CSS selectors.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to inspect HTML using browser developer tools, choose the most reliable locator strategy for an element, write absolute and relative XPath and CSS selectors including axes and functions, use Selenium 4 relative locators and handle dynamic elements. They will explain the difference between findElement and findElements and answer frequent interview questions that ask them to write a locator for a given HTML snippet.",
+          "subject_pathway_json": "This subject moves from understanding the DOM to applying the eight locator strategies, then to advanced XPath and CSS techniques and strategies for dynamic elements. The topics are sequenced as follows: (1) HTML DOM Basics and Browser Developer Tools; (2) Selenium Locator Strategies; (3) XPath: Absolute, Relative and Functions; (4) XPath Axes for Complex Navigation; (5) CSS Selectors; (6) Relative Locators in Selenium 4; (7) findElement versus findElements; (8) Handling Dynamic Elements and Locator Best Practices.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "HTML DOM Basics and Browser Developer Tools",
+              "learning_objective": "Explain the structure of the HTML DOM and inspect elements using browser developer tools.",
+              "description": "This topic covers HTML tags, attributes, parent-child-sibling relationships in the DOM tree, and common form elements such as input, button, select, anchor, table, iframe and div. It explains how to use the Elements panel in Chrome DevTools to inspect elements, test XPath and CSS expressions with Ctrl+F, and use the console with $x and $$ to validate locators before writing them in code.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Selenium Locator Strategies",
+              "learning_objective": "Use id, name, className, tagName, linkText, partialLinkText, cssSelector and xpath locators with the By class.",
+              "description": "This topic covers the eight locator strategies provided by the By class, the preferred order of reliability starting with id and name, and when each strategy is appropriate. It explains why className fails with compound classes, how linkText differs from partialLinkText, and how tagName is used to collect all links or images on a page. Learners write locators for given HTML snippets and justify their choice.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "XPath: Absolute, Relative and Functions",
+              "learning_objective": "Write absolute and relative XPath expressions using attributes and XPath functions.",
+              "description": "This topic covers the difference between absolute and relative XPath and why relative XPath is preferred, attribute-based expressions, the text(), contains(), starts-with() and normalize-space() functions, logical operators and/or, and indexing such as (//input)[2]. Learners write XPath for buttons, links, input fields and table cells from given HTML, and answer the common interview question on the difference between a single slash and double slash.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "XPath Axes for Complex Navigation",
+              "learning_objective": "Write XPath using axes to locate elements relative to other elements.",
+              "description": "This topic covers XPath axes including parent, child, ancestor, descendant, following, preceding, following-sibling and preceding-sibling. It explains how axes help locate elements without unique attributes, such as finding a checkbox in the same table row as a specific name, or a label's associated input field. Learners solve frequent scenario questions, such as clicking the Edit button for a particular employee in a web table.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "CSS Selectors",
+              "learning_objective": "Write CSS selectors using id, class, attributes, substring matches and structural pseudo-classes.",
+              "description": "This topic covers CSS selector syntax for id (#), class (.), attribute selectors, substring matching with ^=, $= and *=, child and descendant combinators, adjacent and general sibling combinators, and nth-child and nth-of-type pseudo-classes. It compares CSS selectors with XPath on performance, readability and capabilities, including CSS being unable to traverse to a parent or match visible text, which is a common interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Relative Locators in Selenium 4",
+              "learning_objective": "Use Selenium 4 relative locators above, below, toLeftOf, toRightOf and near to find elements.",
+              "description": "This topic covers the RelativeLocator class and the with method introduced in Selenium 4, and the above, below, toLeftOf, toRightOf and near methods, including chaining them. It explains how relative locators use element rendering positions, where they are useful such as fields without unique attributes beside a known label, and their limitations with responsive layouts. Learners write examples locating an input field relative to its label.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "findElement versus findElements",
+              "learning_objective": "Differentiate findElement and findElements by return type and behaviour when no element is found.",
+              "description": "This topic covers how findElement returns a single WebElement and throws NoSuchElementException when nothing matches, while findElements returns a List of WebElements and returns an empty list. It explains using findElements to check element presence without exceptions, iterating through lists of links, counting rows in a table and finding elements within another element by chaining. Learners predict behaviour in code snippets and write presence-check utilities.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Dynamic Elements and Locator Best Practices",
+              "learning_objective": "Create stable locators for elements with dynamic ids and changing attributes.",
+              "description": "This topic covers recognising dynamic attributes such as auto-generated ids with changing numeric suffixes, and techniques to handle them with contains, starts-with, text-based XPath, axes from a stable anchor and custom data-test attributes. It discusses locator best practices such as avoiding absolute XPath and indexes, keeping locators short and unique, and collaborating with developers on test-friendly attributes. Learners fix fragile locators in before-and-after examples.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "WebElement Interactions and Browser Commands",
+          "subject_description": "Covers the WebDriver and WebElement methods used to navigate browsers and interact with standard web controls.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use browser, navigation and window commands, perform actions on web elements, read text and attributes for validation, check element state, and handle dropdowns, checkboxes, radio buttons, web tables and links. They will write correct Selenium code for typical interview tasks such as automating a login form, selecting a dropdown value, extracting table data and verifying broken links.",
+          "subject_pathway_json": "This subject applies locators to real interactions, beginning with browser-level commands and progressing to element actions, validations and common web controls. The topics are sequenced as follows: (1) Browser and Navigation Commands; (2) WebElement Action Methods; (3) Retrieving Text, Attributes and Element State; (4) Handling Dropdowns with the Select Class; (5) Checkboxes, Radio Buttons and Links; (6) Handling Web Tables.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Browser and Navigation Commands",
+              "learning_objective": "Use WebDriver browser and navigation commands to control the browser.",
+              "description": "This topic covers get, getTitle, getCurrentUrl, getPageSource, close and quit, the navigate methods to, back, forward and refresh, and the difference between get and navigate().to. It also covers window management with manage().window() to maximise, minimise, set size and position, and managing cookies with addCookie, getCookies and deleteAllCookies. Learners write scripts that navigate between pages and verify titles and URLs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "WebElement Action Methods",
+              "learning_objective": "Perform click, sendKeys, clear and submit actions on web elements.",
+              "description": "This topic covers the WebElement interface methods click, sendKeys, clear and submit, sending special keys with the Keys enum such as ENTER, TAB and CONTROL with 'a', and typing into text areas. It explains common pitfalls such as typing without clearing pre-filled text, clicking hidden or overlapped elements, and differences between submit and clicking a submit button. Learners automate a complete login and registration form.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Retrieving Text, Attributes and Element State",
+              "learning_objective": "Validate UI behaviour using getText, getAttribute, getDomProperty and state methods.",
+              "description": "This topic covers getText versus getAttribute('value') for reading input fields, getDomAttribute and getDomProperty introduced in Selenium 4, getCssValue, getTagName, getSize, getLocation and getRect. It covers isDisplayed, isEnabled and isSelected for state validation. Learners answer the classic question of how to get text typed in a textbox and write validations for error messages, button state and font colours.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Dropdowns with the Select Class",
+              "learning_objective": "Use the Select class to select, deselect and validate options in dropdown lists.",
+              "description": "This topic covers the Select class methods selectByVisibleText, selectByValue and selectByIndex, getOptions, getFirstSelectedOption, getAllSelectedOptions, isMultiple and the deselect methods for multi-select lists. It explains handling custom dropdowns built without the select tag by clicking and choosing list items, and verifying that dropdown options are sorted or contain expected values, which is a common interview coding task.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Checkboxes, Radio Buttons and Links",
+              "learning_objective": "Write code to select checkboxes and radio buttons and to process links on a page.",
+              "description": "This topic covers selecting and verifying checkboxes and radio buttons with click and isSelected, selecting all or specific checkboxes from a list, counting all links using By.tagName('a'), printing link text and href values, and identifying broken links by sending HTTP requests with HttpURLConnection and checking response codes. Learners practise the frequently asked broken links program and explain its approach.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Web Tables",
+              "learning_objective": "Write code to read, search and validate data in static and dynamic web tables.",
+              "description": "This topic covers the structure of HTML tables with table, thead, tbody, tr, th and td tags, counting rows and columns, reading a specific cell, iterating over all cells, searching for a row by value and acting on it, and handling paginated or dynamic tables. Learners write programs that print table contents, find the row for a particular user and verify column sums or sorting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Synchronization and Wait Strategies",
+          "subject_description": "Explains why synchronization is needed in Selenium and how to apply implicit, explicit and fluent waits correctly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why tests fail due to timing issues on modern dynamic web pages, apply implicit, explicit and fluent waits, choose appropriate ExpectedConditions, avoid the anti-pattern of mixing waits or using Thread.sleep, and build reusable wait utilities. They will confidently answer the very common interview question comparing the three types of waits with code examples.",
+          "subject_pathway_json": "This subject moves from the root cause of synchronization problems to each wait type and finally to best practices and reusable utilities. The topics are sequenced as follows: (1) Why Synchronization Is Needed; (2) Thread.sleep and Implicit Wait; (3) Explicit Wait and ExpectedConditions; (4) Fluent Wait and Custom Wait Conditions; (5) Comparing Waits and Synchronization Best Practices.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Synchronization Is Needed",
+              "learning_objective": "Explain how asynchronous page behaviour causes timing failures in Selenium tests.",
+              "description": "This topic covers page load behaviour, AJAX and JavaScript-rendered content, single-page applications, animations and delayed element rendering. It explains how these cause NoSuchElementException, ElementNotInteractableException and StaleElementReferenceException when scripts run faster than the application, and introduces page load strategies normal, eager and none, and the pageLoadTimeout and scriptTimeout settings.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Thread.sleep and Implicit Wait",
+              "learning_objective": "Implement implicit waits and explain why Thread.sleep is an anti-pattern.",
+              "description": "This topic covers Thread.sleep as a static wait and its drawbacks of wasted time and unreliability, and implicitWait configured with manage().timeouts().implicitlyWait(Duration.ofSeconds()), its global scope for the driver session, and how it applies only to findElement and findElements. It explains limitations such as being unable to wait for visibility or clickability. Learners write code using implicit wait and identify its effects on test execution time.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Explicit Wait and ExpectedConditions",
+              "learning_objective": "Implement explicit waits with WebDriverWait and the appropriate ExpectedConditions.",
+              "description": "This topic covers creating WebDriverWait with a Duration in Selenium 4 and using until with ExpectedConditions such as visibilityOfElementLocated, elementToBeClickable, presenceOfElementLocated, textToBePresentInElement, titleContains, alertIsPresent, frameToBeAvailableAndSwitchToIt and invisibilityOf. It explains presence versus visibility and when to choose each condition. Learners write explicit waits for AJAX-loaded results and disappearing loading spinners.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Fluent Wait and Custom Wait Conditions",
+              "learning_objective": "Implement FluentWait with polling frequency, ignored exceptions and custom conditions.",
+              "description": "This topic covers the FluentWait class with withTimeout, pollingEvery and ignoring methods, and writing custom conditions using lambda functions that return a WebElement or Boolean. It explains that WebDriverWait is a specialised FluentWait and when a custom polling interval or condition is needed, such as waiting for a file download or a value to change. Learners write and explain a FluentWait example, a common interview request.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Comparing Waits and Synchronization Best Practices",
+              "learning_objective": "Evaluate wait strategies and justify the best approach for a scenario, including the risk of mixing waits.",
+              "description": "This topic covers a side-by-side comparison of implicit, explicit and fluent waits by scope, conditions, polling and exceptions, and why the Selenium documentation warns against mixing implicit and explicit waits due to unpredictable wait times. It discusses creating a centralised WaitUtils class, choosing sensible timeouts, and diagnosing flaky tests caused by synchronization. Learners refactor scripts that use Thread.sleep into robust explicit waits.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Advanced User Interactions and Browser Handling",
+          "subject_description": "Covers advanced Selenium techniques for mouse and keyboard actions, alerts, frames, windows, JavaScript execution, files, screenshots and Shadow DOM.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to automate complex user interactions using the Actions class, handle JavaScript alerts, switch between frames, windows and tabs, execute JavaScript when native methods fail, upload and download files, capture screenshots and work with Shadow DOM elements. They will write code for these scenarios, which form a large share of scenario-based Selenium interview questions for fresh graduates.",
+          "subject_pathway_json": "This subject extends basic interactions to the advanced scenarios interviewers commonly test, ordered from mouse and keyboard actions through context switching to JavaScript and file handling. The topics are sequenced as follows: (1) Mouse and Keyboard Actions with the Actions Class; (2) Handling JavaScript Alerts and Pop-ups; (3) Handling Frames and iFrames; (4) Handling Multiple Windows and Tabs; (5) JavaScriptExecutor; (6) File Upload and Download; (7) Capturing Screenshots; (8) Handling Shadow DOM and Scrolling Scenarios.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Mouse and Keyboard Actions with the Actions Class",
+              "learning_objective": "Use the Actions class for hover, right-click, double-click, drag-and-drop and keyboard combinations.",
+              "description": "This topic covers the Actions class methods moveToElement, contextClick, doubleClick, dragAndDrop, dragAndDropBy, clickAndHold, release, keyDown, keyUp, sendKeys, scrollToElement and scrollByAmount, and the importance of calling perform. It explains build versus perform, handling hover menus, sliders and copy-paste with keyboard shortcuts. Learners write scripts for mega-menu navigation and drag-and-drop interactions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling JavaScript Alerts and Pop-ups",
+              "learning_objective": "Switch to and handle simple, confirmation and prompt alerts.",
+              "description": "This topic covers the Alert interface and driver.switchTo().alert(), with accept, dismiss, getText and sendKeys methods for simple, confirm and prompt alerts. It explains waiting for alerts with ExpectedConditions.alertIsPresent, the NoAlertPresentException and UnhandledAlertException, and how browser-level authentication pop-ups and HTML modal dialogs differ from JavaScript alerts and must be handled differently.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Frames and iFrames",
+              "learning_objective": "Switch into and out of frames by index, name or WebElement, including nested frames.",
+              "description": "This topic covers why elements inside an iframe cannot be found without switching context, driver.switchTo().frame() by index, name or id, and WebElement, parentFrame and defaultContent, and handling nested frames. It explains how to count frames on a page, identify which frame contains an element and avoid NoSuchFrameException. Learners automate rich text editors and embedded forms inside iframes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Multiple Windows and Tabs",
+              "learning_objective": "Switch between browser windows and tabs using window handles.",
+              "description": "This topic covers getWindowHandle and getWindowHandles, iterating over a Set of handles to switch to a child window, verifying titles, closing child windows and returning to the parent. It also covers Selenium 4's newWindow method with WindowType.TAB and WindowType.WINDOW. Learners write the frequently asked program for switching to a newly opened tab, performing an action and switching back.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "JavaScriptExecutor",
+              "learning_objective": "Use JavascriptExecutor to click, scroll, set values and read page properties when native methods fail.",
+              "description": "This topic covers casting the driver to JavascriptExecutor and using executeScript and executeAsyncScript to click elements, scroll into view or to the bottom of a page, set input values, highlight elements, read document.readyState and fetch the page title. It discusses why JavaScript clicks bypass real user behaviour and should be used sparingly, and when they are justified, such as handling ElementClickInterceptedException.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "File Upload and Download",
+              "learning_objective": "Automate file uploads with sendKeys and configure browsers to download files to a known location.",
+              "description": "This topic covers uploading files by sending an absolute file path to an input element of type file, why the native operating system dialog cannot be controlled by Selenium, and alternatives such as the Robot class or AutoIt. It also covers configuring ChromeOptions preferences for the download directory and verifying downloaded files with Java file APIs and waits. Learners write code for both scenarios.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Capturing Screenshots",
+              "learning_objective": "Capture full-page and element-level screenshots using TakesScreenshot.",
+              "description": "This topic covers casting the driver to TakesScreenshot, getScreenshotAs with OutputType.FILE, BASE64 and BYTES, copying the file with FileUtils or Files, naming screenshots with timestamps, and capturing element-level screenshots in Selenium 4. It explains capturing full-page screenshots in Firefox and why screenshots are typically captured automatically on test failure through listeners, which is covered in the TestNG subject.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Shadow DOM and Scrolling Scenarios",
+              "learning_objective": "Access Shadow DOM elements with getShadowRoot and automate infinite scrolling and lazy-loaded content.",
+              "description": "This topic covers what the Shadow DOM is, why standard locators cannot reach shadow elements, and using getShadowRoot in Selenium 4 with CSS selectors to access them, including nested shadow roots. It also covers scrolling strategies for lazy-loaded and infinite-scroll pages using Actions and JavascriptExecutor, and validating content that loads on scroll. Learners write code for each scenario.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Selenium Exceptions and Troubleshooting",
+          "subject_description": "Covers the common Selenium exceptions, their root causes and fixes, along with techniques for debugging failing scripts.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to identify the most common Selenium exceptions, explain their root causes, apply the correct fix for each and debug failing scripts systematically. They will answer the frequent interview questions on StaleElementReferenceException and NoSuchElementException with clear explanations and corrective code, and describe a structured approach to investigating a test that passes locally but fails in another environment.",
+          "subject_pathway_json": "This subject consolidates earlier learning by focusing on failure analysis, moving from the exception hierarchy to the individual exceptions and then to a debugging process. The topics are sequenced as follows: (1) Selenium Exception Hierarchy; (2) NoSuchElementException and TimeoutException; (3) StaleElementReferenceException; (4) Interaction Exceptions: Not Interactable and Click Intercepted; (5) Debugging Failing and Flaky Tests.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Selenium Exception Hierarchy",
+              "learning_objective": "Describe the WebDriverException hierarchy and classify common Selenium exceptions.",
+              "description": "This topic covers how Selenium exceptions extend WebDriverException, which is an unchecked RuntimeException, and lists the common exceptions: NoSuchElementException, StaleElementReferenceException, ElementNotInteractableException, ElementClickInterceptedException, TimeoutException, NoSuchFrameException, NoSuchWindowException, NoAlertPresentException, InvalidSelectorException and SessionNotCreatedException. It explains what each signals and why understanding the hierarchy helps write targeted catch blocks.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "NoSuchElementException and TimeoutException",
+              "learning_objective": "Diagnose and fix NoSuchElementException and TimeoutException.",
+              "description": "This topic covers causes of NoSuchElementException including incorrect locators, timing issues, elements inside frames or shadow roots and elements on another window, and causes of TimeoutException when an explicit wait condition is never met. Learners compare incorrect and corrected code, adding explicit waits, switching frames, fixing locators and using findElements for optional elements, and explain their reasoning as they would in an interview.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "StaleElementReferenceException",
+              "learning_objective": "Explain why StaleElementReferenceException occurs and implement reliable fixes.",
+              "description": "This topic covers how the reference to an element becomes stale when the DOM is refreshed, the page navigates or the element is re-rendered by JavaScript. It explains fixes such as re-locating the element, using ExpectedConditions.refreshed or stalenessOf, retry loops, and Page Object methods that locate elements at the time of use rather than caching them. Learners correct buggy code that iterates over a list of elements after a page refresh.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Interaction Exceptions: Not Interactable and Click Intercepted",
+              "learning_objective": "Diagnose and fix ElementNotInteractableException and ElementClickInterceptedException.",
+              "description": "This topic covers causes such as hidden, disabled or zero-size elements, elements covered by overlays, cookie banners or loading spinners, and elements outside the viewport. Fixes include waiting for elementToBeClickable or invisibility of overlays, scrolling into view, closing banners, using the Actions class and, as a last resort, a JavaScript click. Learners compare failing and corrected code samples.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Debugging Failing and Flaky Tests",
+              "learning_objective": "Apply a systematic process to debug failing Selenium tests and reduce flakiness.",
+              "description": "This topic covers reading stack traces, using IDE breakpoints, logs, screenshots and browser console output, reproducing failures in the same browser and environment, and isolating whether the failure is a product defect, test defect or environment issue. It discusses common flakiness causes such as timing, test data dependency, shared state and parallel execution conflicts, and strategies like retry analyzers used carefully. This is behaviour-focused with no specific code required.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "TestNG Framework",
+          "subject_description": "Covers TestNG for organising, executing, validating and reporting Selenium tests, including suite configuration and parallel runs.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to structure Selenium tests using TestNG annotations, apply hard and soft assertions, control execution with priority, groups and dependencies, run data-driven tests with DataProvider and parameters, configure suites and parallel execution in testng.xml, and use listeners and retry analyzers. They will also compare TestNG with JUnit 5 and write code for the TestNG questions that appear in almost every Selenium interview.",
+          "subject_pathway_json": "This subject introduces TestNG as the execution backbone of a Selenium framework, progressing from annotations to assertions, execution control, data-driven testing, suite configuration and listeners. The topics are sequenced as follows: (1) Introduction to TestNG and Comparison with JUnit; (2) TestNG Annotations and Execution Order; (3) Hard Assertions and Soft Assertions; (4) Priority, Groups, Dependencies and Test Control; (5) Data-Driven Testing with DataProvider and Parameters; (6) testng.xml Configuration and Parallel Execution; (7) TestNG Listeners and Retry Analyzer.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Introduction to TestNG and Comparison with JUnit",
+              "learning_objective": "Explain the features of TestNG and compare it with JUnit 5.",
+              "description": "This topic covers why a unit test framework is required with Selenium, TestNG features such as annotations, grouping, prioritisation, dependencies, parameterisation, parallel execution and built-in reports, and adding TestNG through Maven. It compares TestNG with JUnit 5 on annotations, data-driven testing, grouping and parallel execution, helping learners answer the common question of why they chose TestNG for their framework.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "TestNG Annotations and Execution Order",
+              "learning_objective": "Use TestNG annotations correctly and predict their execution order.",
+              "description": "This topic covers @Test and the configuration annotations @BeforeSuite, @BeforeTest, @BeforeClass, @BeforeMethod and their @After counterparts. It explains the execution order, how a BaseTest class uses @BeforeMethod for browser setup and @AfterMethod for teardown, and the scope differences between @BeforeTest and @BeforeClass. Learners predict the console output of classes containing all annotations, a very frequent interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Hard Assertions and Soft Assertions",
+              "learning_objective": "Implement hard and soft assertions and explain when to use each.",
+              "description": "This topic covers the Assert class methods assertEquals, assertNotEquals, assertTrue, assertFalse, assertNull and fail, and the SoftAssert class with assertAll. It explains that a hard assertion stops the test immediately while soft assertions collect failures, and the common mistake of forgetting assertAll. Learners write validations for page titles, messages and element states and contrast assertions with verification using if statements.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Priority, Groups, Dependencies and Test Control",
+              "learning_objective": "Control test execution using priority, groups, dependsOnMethods, enabled, timeOut and expectedExceptions.",
+              "description": "This topic covers @Test attributes including priority with default and negative values, groups and their inclusion or exclusion, dependsOnMethods and dependsOnGroups, alwaysRun, enabled=false to skip tests, invocationCount, timeOut and expectedExceptions. Learners predict execution order when priority and alphabetical ordering interact and write tests that group smoke and regression cases, which are common interview questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data-Driven Testing with DataProvider and Parameters",
+              "learning_objective": "Implement data-driven tests using @DataProvider and @Parameters.",
+              "description": "This topic covers the @DataProvider annotation returning Object[][] or Iterator, linking it to a test with the dataProvider attribute, using a data provider from another class with dataProviderClass, and running data providers in parallel. It also covers @Parameters with values supplied from testng.xml and @Optional defaults. Learners write a login test that runs with multiple credential sets and explain the difference between the two approaches.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "testng.xml Configuration and Parallel Execution",
+              "learning_objective": "Write testng.xml suites to include classes, methods and groups and run tests in parallel.",
+              "description": "This topic covers the suite, test, classes, class, methods and groups elements of testng.xml, including and excluding methods, passing parameters, and the parallel attribute with values methods, classes, tests and instances along with thread-count. It explains thread safety issues in parallel runs and using ThreadLocal for WebDriver instances. Learners write suite files for smoke, regression and cross-browser runs and trigger them through Maven Surefire.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "TestNG Listeners and Retry Analyzer",
+              "learning_objective": "Implement ITestListener and IRetryAnalyzer to capture failures and rerun flaky tests.",
+              "description": "This topic covers the purpose of listeners, implementing ITestListener methods onTestStart, onTestSuccess, onTestFailure and onTestSkipped, and registering listeners with the @Listeners annotation or testng.xml. It explains capturing screenshots on failure, integrating with reports and implementing IRetryAnalyzer with a maximum retry count, including IAnnotationTransformer for applying it globally. Learners discuss the risks of hiding genuine defects through retries.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Automation Framework Design",
+          "subject_description": "Covers the design of maintainable Selenium automation frameworks, including Page Object Model, data-driven and hybrid frameworks, utilities and logging.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain different framework types, implement the Page Object Model with and without PageFactory, build base classes and reusable utilities, read test data from Excel and JSON, manage configuration and WebDriver instances, add logging, and design a hybrid framework folder structure. They will confidently answer the most important interview question for automation testers: explain the framework used in your project.",
+          "subject_pathway_json": "This subject combines Java, Selenium and TestNG into a complete, maintainable framework, progressing from framework types to design patterns, data handling, utilities and the final project structure. The topics are sequenced as follows: (1) Types of Automation Frameworks; (2) Page Object Model Design Pattern; (3) PageFactory and @FindBy; (4) Base Classes, Driver Management and Configuration; (5) Data-Driven Testing with Excel and JSON; (6) Reusable Utilities and Logging; (7) Hybrid Framework Structure and Explaining Your Framework.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Types of Automation Frameworks",
+              "learning_objective": "Compare linear, modular, data-driven, keyword-driven, hybrid and BDD frameworks.",
+              "description": "This topic covers what a test automation framework is and why it is needed, and compares linear record-and-playback, modular, data-driven, keyword-driven, hybrid and behaviour-driven frameworks by maintainability, reusability, skill requirements and suitability. It explains why most organisations use hybrid frameworks combining Page Object Model, data-driven testing and TestNG or Cucumber, and how to describe a framework clearly in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Page Object Model Design Pattern",
+              "learning_objective": "Implement page classes that separate locators and page actions from test logic.",
+              "description": "This topic covers the Page Object Model principles, creating one class per page with private By locators and public action methods, returning page objects for navigation and fluent method chaining, and keeping assertions out of page classes. It explains benefits such as reduced duplication and easier maintenance when the UI changes. Learners convert a linear login test into page and test classes and compare the before and after code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "PageFactory and @FindBy",
+              "learning_objective": "Implement page classes with PageFactory, @FindBy, @FindBys and @FindAll and compare with plain POM.",
+              "description": "This topic covers initElements, the @FindBy annotation with how and using attributes, @FindBys for AND conditions, @FindAll for OR conditions, @CacheLookup and lazy initialisation with proxies. It explains the difference between POM and PageFactory, which is a frequently asked interview question, and why some teams avoid PageFactory and @CacheLookup due to stale element risks. Learners write the same page using both approaches.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Base Classes, Driver Management and Configuration",
+              "learning_objective": "Implement a BaseTest class with configurable browser setup and thread-safe driver management.",
+              "description": "This topic covers creating a BaseTest and BasePage, initialising browsers based on configuration values, a DriverFactory that returns ChromeDriver, FirefoxDriver or EdgeDriver, and storing the driver in ThreadLocal for parallel execution. It covers reading environment URLs and timeouts from config.properties and overriding values through Maven system properties. Learners write and explain these classes as the foundation of a framework.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data-Driven Testing with Excel and JSON",
+              "learning_objective": "Implement utilities that read test data from Excel using Apache POI and from JSON files.",
+              "description": "This topic covers adding Apache POI dependencies, reading workbooks, sheets, rows and cells with XSSFWorkbook, handling cell types with DataFormatter, writing results back to Excel, and returning data as Object[][] for a TestNG DataProvider. It also covers reading JSON test data with libraries such as Jackson or Gson and generating random test data. Learners build an ExcelUtils class and a data-driven login test.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Reusable Utilities and Logging",
+              "learning_objective": "Implement reusable element, wait and screenshot utilities and add logging with Log4j2.",
+              "description": "This topic covers creating ElementUtils wrappers for click, type and getText with built-in waits, WaitUtils, JavaScriptUtils and ScreenshotUtils, and the benefits of centralising common actions. It also covers configuring Log4j2 with an XML configuration file, log levels, appenders for console and file output, and adding meaningful log statements to page and test classes. Learners refactor repetitive code into utility methods.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Hybrid Framework Structure and Explaining Your Framework",
+              "learning_objective": "Design a hybrid framework folder structure and explain it clearly in an interview.",
+              "description": "This topic covers a standard Maven framework structure with src/main/java for pages and utilities, src/test/java for tests, src/test/resources for configuration, test data and testng.xml, along with reports, logs and screenshots folders. It explains how the components interact from test trigger to report, and provides a structured way to present the framework in interviews covering design pattern, tools, data handling, reporting, execution and CI integration.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Build Tools, Version Control and Continuous Integration",
+          "subject_description": "Covers Maven, Git and Jenkins as used by automation testers to build, version and continuously execute Selenium test suites.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the Maven project structure, lifecycle and pom.xml, run test suites through Maven commands, use core Git commands and branching workflows to collaborate on test code, and describe how Selenium tests are triggered and reported in a Jenkins or GitHub Actions pipeline. They will answer common interview questions about running tests from the command line and integrating automation into CI/CD.",
+          "subject_pathway_json": "This subject places the framework into a team delivery workflow, moving from building with Maven to versioning with Git and executing in continuous integration pipelines. The topics are sequenced as follows: (1) Maven Fundamentals for Testers; (2) Running Selenium Tests with Maven Surefire; (3) Git Essentials for Automation Testers; (4) Continuous Integration with Jenkins and GitHub Actions.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Maven Fundamentals for Testers",
+              "learning_objective": "Explain the Maven project structure, pom.xml, dependencies and build lifecycle.",
+              "description": "This topic covers what Maven is and why it is used in automation, the standard directory layout, the pom.xml elements groupId, artifactId, version, dependencies, properties and plugins, dependency scopes, the local, central and remote repositories, and the clean, validate, compile, test, package, install and deploy lifecycle phases. Learners answer questions on resolving dependency conflicts and version management.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Running Selenium Tests with Maven Surefire",
+              "learning_objective": "Configure the Maven Surefire plugin and run TestNG suites from the command line.",
+              "description": "This topic covers configuring the Surefire plugin to point at testng.xml suite files, running tests with mvn clean test, selecting a suite or test class with -Dtest and -DsuiteXmlFile, passing browser and environment parameters with -D system properties, and using Maven profiles for different environments. It explains how command-line execution enables continuous integration and scheduled runs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Git Essentials for Automation Testers",
+              "learning_objective": "Use core Git commands and branching to manage and collaborate on test code.",
+              "description": "This topic covers the difference between Git and GitHub, the working directory, staging area and repository, commands such as clone, status, add, commit, push, pull, fetch, branch, checkout, merge, stash, log and diff, and resolving merge conflicts. It explains pull requests, code reviews and the .gitignore file for excluding reports and IDE files. Learners answer common Git interview questions such as fetch versus pull.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Continuous Integration with Jenkins and GitHub Actions",
+              "learning_objective": "Describe how Selenium tests are integrated into a CI/CD pipeline with Jenkins or GitHub Actions.",
+              "description": "This topic covers CI/CD concepts, creating a Jenkins freestyle or Maven job, configuring source code management with Git, build triggers such as scheduled runs, poll SCM and webhooks, running Maven goals, running headless browsers on build agents, publishing TestNG or HTML reports and sending email notifications. It introduces Jenkins pipelines with a Jenkinsfile and GitHub Actions workflows at a conceptual level suitable for fresh graduates.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Selenium Grid, Cross-Browser and Headless Execution",
+          "subject_description": "Covers running Selenium tests across browsers, platforms and machines using headless mode, Selenium Grid 4, Docker and cloud platforms.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain cross-browser testing and its importance, run tests in headless mode, describe the Selenium Grid 4 architecture and its standalone, hub-node and distributed modes, execute tests remotely with RemoteWebDriver and browser options, and describe running Grid with Docker and on cloud platforms such as BrowserStack, Sauce Labs and LambdaTest. They will answer common interview questions on Grid and parallel cross-browser execution.",
+          "subject_pathway_json": "This subject scales test execution beyond a single local browser, moving from cross-browser and headless concepts to Selenium Grid and containerised or cloud execution. The topics are sequenced as follows: (1) Cross-Browser Testing Concepts and Implementation; (2) Headless Browser Testing; (3) Selenium Grid 4 Architecture; (4) Running Tests Remotely with RemoteWebDriver; (5) Selenium Grid with Docker and Cloud Platforms.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Cross-Browser Testing Concepts and Implementation",
+              "learning_objective": "Implement cross-browser tests that run the same suite on Chrome, Firefox and Edge.",
+              "description": "This topic covers why cross-browser testing matters, browser and version coverage decisions based on analytics, and implementing browser selection through TestNG parameters or configuration with a driver factory. It explains common cross-browser issues such as rendering differences, driver behaviour variations and Safari limitations, and running the same suite on multiple browsers in parallel through testng.xml.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Headless Browser Testing",
+              "learning_objective": "Configure Chrome, Firefox and Edge to run in headless mode and evaluate its trade-offs.",
+              "description": "This topic covers what headless execution is, configuring ChromeOptions, FirefoxOptions and EdgeOptions with the headless argument, setting window size for consistent layouts, and when headless mode is useful in CI servers without displays. It discusses the advantages of speed and resource usage, limitations such as visual issues being harder to detect, and debugging techniques like screenshots in headless runs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Selenium Grid 4 Architecture",
+              "learning_objective": "Explain the Selenium Grid 4 components and execution modes.",
+              "description": "This topic covers the purpose of Selenium Grid for distributed and parallel execution, Grid 4 components including the router, distributor, session map, new session queue, event bus and nodes, and the standalone, hub-and-node and fully distributed modes. It explains starting Grid with the selenium-server jar, viewing the Grid UI and how sessions are matched to nodes using capabilities. Learners compare Grid 3 and Grid 4.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Running Tests Remotely with RemoteWebDriver",
+              "learning_objective": "Write code that executes tests on Selenium Grid using RemoteWebDriver and browser options.",
+              "description": "This topic covers creating a RemoteWebDriver with a Grid URL and ChromeOptions or FirefoxOptions, setting platform and browser version capabilities, switching between local and remote execution through configuration, and running tests in parallel on Grid with TestNG. It explains common errors such as SessionNotCreatedException and how to diagnose them. Learners extend the driver factory to support remote execution.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Selenium Grid with Docker and Cloud Platforms",
+              "learning_objective": "Describe running Selenium tests on Docker-based Grid and cloud testing platforms.",
+              "description": "This topic covers the official Selenium Docker images, starting a standalone browser container or a full Grid with Docker Compose, scaling nodes and recording video. It introduces cloud platforms such as BrowserStack, Sauce Labs and LambdaTest for wide browser and device coverage, how remote URLs and credentials are configured, and the trade-offs between self-hosted Grid and cloud services.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Behaviour-Driven Development with Cucumber",
+          "subject_description": "Covers BDD principles and implementing Selenium tests with Cucumber, Gherkin feature files and step definitions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain BDD and its benefits for collaboration, write Gherkin feature files using scenarios, scenario outlines, backgrounds and tags, implement step definitions using Cucumber expressions, configure TestNG or JUnit runners, use hooks for setup and teardown, and share state between steps. They will answer common interview questions comparing BDD and TDD and Cucumber with TestNG.",
+          "subject_pathway_json": "This subject introduces BDD as a widely used framework style, moving from concepts to Gherkin syntax, step definitions, runners and hooks. The topics are sequenced as follows: (1) BDD Concepts and the Three Amigos; (2) Writing Gherkin Feature Files; (3) Step Definitions and Cucumber Expressions; (4) Cucumber Runners, Tags and Hooks.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "BDD Concepts and the Three Amigos",
+              "learning_objective": "Explain BDD, its benefits and how it differs from TDD.",
+              "description": "This topic covers behaviour-driven development, collaboration between business analysts, developers and testers in three amigos sessions, specification by example, and living documentation. It compares BDD with TDD and discusses when BDD adds value and when it adds unnecessary overhead. It also introduces Cucumber as the most common BDD tool for Java and its main components: feature files, step definitions, runners and hooks.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Gherkin Feature Files",
+              "learning_objective": "Write Gherkin feature files using Feature, Scenario, Given-When-Then, Background, Scenario Outline and tags.",
+              "description": "This topic covers Gherkin keywords Feature, Scenario, Given, When, Then, And, But, Background, Scenario Outline with Examples tables, data tables, doc strings and tags. It explains good practices such as writing declarative rather than imperative steps, one behaviour per scenario and reusable step wording. Learners write feature files for login and search functionality and identify poorly written scenarios.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Step Definitions and Cucumber Expressions",
+              "learning_objective": "Implement step definitions that map Gherkin steps to Selenium code using Cucumber expressions.",
+              "description": "This topic covers creating step definition classes, annotations @Given, @When and @Then, Cucumber expressions with {string} and {int} parameters, regular expressions, handling data tables as lists and maps, and calling page objects from steps. It explains undefined and ambiguous step errors and sharing state between step classes using dependency injection with PicoContainer. Learners implement steps for a login feature.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Cucumber Runners, Tags and Hooks",
+              "learning_objective": "Configure Cucumber runner classes with options and use hooks and tags to control execution.",
+              "description": "This topic covers creating a TestNG or JUnit runner with @CucumberOptions including features, glue, tags, plugin and monochrome, running tagged subsets such as @smoke and @regression with logical tag expressions, dry runs to find missing steps, and @Before, @After, @BeforeStep and @AfterStep hooks for browser setup, teardown and screenshots on failure. Learners also generate Cucumber HTML and JSON reports.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Test Reporting and Results Analysis",
+          "subject_description": "Covers generating, interpreting and sharing automated test reports using TestNG, Extent Reports and Allure.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the role of reporting in automation, interpret default TestNG reports, integrate Extent Reports and Allure into a framework with screenshots and logs attached to failed tests, and analyse test results to communicate quality status. They will answer interview questions about how failures are reported and investigated in their framework.",
+          "subject_pathway_json": "This subject completes the framework by covering how results are presented and acted on, moving from built-in reports to rich reporting libraries and result analysis. The topics are sequenced as follows: (1) Built-in TestNG Reports; (2) Extent Reports Integration; (3) Allure Reports; (4) Analysing Test Results and Communicating Quality.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Built-in TestNG Reports",
+              "learning_objective": "Interpret the default TestNG emailable and index reports.",
+              "description": "This topic covers the test-output folder, the emailable-report.html and index.html reports, the testng-results.xml file used by CI tools, and the Reporter.log method for adding messages. It explains the limitations of default reports, such as basic visuals and no screenshots, which motivate rich reporting libraries. Learners read sample reports to identify passed, failed and skipped tests and their causes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Extent Reports Integration",
+              "learning_objective": "Implement Extent Reports with test logging and failure screenshots through a TestNG listener.",
+              "description": "This topic covers adding the Extent Reports dependency, configuring ExtentSparkReporter, creating ExtentReports and ExtentTest objects, logging pass, fail, info and skip steps, attaching screenshots, adding system information and flushing the report. It explains integrating Extent with ITestListener and using ThreadLocal for parallel execution. Learners implement an ExtentManager class and generate a report with failure screenshots.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Allure Reports",
+              "learning_objective": "Implement Allure reporting with annotations and attachments and generate the report.",
+              "description": "This topic covers adding the Allure TestNG or Cucumber integration, annotations such as @Step, @Description, @Severity, @Epic, @Feature and @Story, attaching screenshots and logs, and generating and serving the report with the Allure command-line tool. It compares Allure with Extent Reports on features, history trends and CI integration. Learners annotate tests and produce an Allure report.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing Test Results and Communicating Quality",
+              "learning_objective": "Analyse automation results, categorise failures and communicate quality status to stakeholders.",
+              "description": "This topic covers triaging failures into product defects, script defects, data issues and environment problems, tracking pass rates and flaky tests over time, raising defects with evidence from reports, and preparing concise test execution summaries for daily stand-ups and release decisions. It covers key metrics such as test coverage, pass percentage, defect density and automation coverage, and how to present them clearly in interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Complementary Skills: API Testing and SQL for QA",
+          "subject_description": "Covers the API testing and SQL database skills that interviewers frequently expect alongside Selenium for QA roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain REST API concepts, HTTP methods and status codes, test APIs manually using Postman, write basic REST Assured tests in Java, and write SQL queries to validate application data in the backend. They will understand how API and database checks complement Selenium UI tests and answer common interview questions about combining UI, API and database validation.",
+          "subject_pathway_json": "This subject broadens the tester's toolkit beyond UI automation, moving from API concepts to manual and automated API testing and then to SQL validation. The topics are sequenced as follows: (1) REST API Fundamentals; (2) Manual API Testing with Postman; (3) API Automation Basics with REST Assured; (4) SQL Fundamentals for Testers; (5) Database Validation in Automation with JDBC.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "REST API Fundamentals",
+              "learning_objective": "Explain REST principles, HTTP methods, status codes, headers and JSON payloads.",
+              "description": "This topic covers client-server communication, REST principles, endpoints, request and response structure, HTTP methods GET, POST, PUT, PATCH and DELETE, idempotency, status code classes with examples such as 200, 201, 204, 400, 401, 403, 404 and 500, headers, query and path parameters, JSON and XML formats and authentication types such as basic, bearer token and OAuth. It explains how API testing fits into the test pyramid.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Manual API Testing with Postman",
+              "learning_objective": "Use Postman to send requests, validate responses and organise collections.",
+              "description": "This topic covers creating requests in Postman, setting headers, parameters, authorisation and request bodies, organising collections and environments, using variables, writing simple test scripts for status code and response values, and running collections with the Collection Runner or Newman. It explains positive and negative API test case design and validating response time and schema.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "API Automation Basics with REST Assured",
+              "learning_objective": "Write basic REST Assured tests using given, when and then syntax.",
+              "description": "This topic covers adding REST Assured with Maven, the given-when-then structure, setting base URI, headers, query parameters and JSON bodies, sending GET, POST, PUT and DELETE requests, validating status codes and response fields with Hamcrest matchers and JsonPath, and extracting values for chained requests. It explains how API calls can create test data quickly before Selenium UI checks run.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Fundamentals for Testers",
+              "learning_objective": "Write SQL queries to retrieve, filter, join and aggregate data for backend validation.",
+              "description": "This topic covers relational database concepts, primary and foreign keys, SELECT with WHERE, ORDER BY, DISTINCT, LIKE, IN and BETWEEN, aggregate functions with GROUP BY and HAVING, inner, left, right and self joins, subqueries, and DML commands INSERT, UPDATE and DELETE. Learners solve common interview queries such as finding the second highest salary, duplicate records and employees without departments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Database Validation in Automation with JDBC",
+              "learning_objective": "Write Java JDBC code that queries a database to validate data created through the UI.",
+              "description": "This topic covers the JDBC components DriverManager, Connection, Statement, PreparedStatement and ResultSet, adding the database driver dependency, executing queries and reading results, closing resources safely, and comparing database values with UI values in a Selenium test. It explains why backend validation strengthens end-to-end tests and the security practice of using PreparedStatement and externalised credentials.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Agile QA Process and Best Practices",
+          "subject_description": "Covers how QA and automation work within Agile teams, including Scrum ceremonies, test planning, tools and automation best practices.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the tester's role in Scrum ceremonies, explain user stories and acceptance criteria, contribute to test planning and estimation, use test management and defect tracking tools such as Jira, and apply automation best practices for maintainable and reliable test suites. They will describe a day in the life of a QA engineer and answer process-oriented interview questions confidently.",
+          "subject_pathway_json": "This subject connects technical skills to the team environment in which fresh graduates will work, moving from Agile concepts to planning, tools and best practices. The topics are sequenced as follows: (1) Agile and Scrum for Testers; (2) Test Planning, Strategy and Estimation; (3) Test Management and Defect Tracking Tools; (4) Automation Best Practices and Anti-Patterns.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Agile and Scrum for Testers",
+              "learning_objective": "Explain Scrum roles, artefacts and ceremonies and the tester's contribution to each.",
+              "description": "This topic covers the Agile Manifesto, Scrum roles, the product backlog, sprint backlog and increment, sprint planning, daily stand-up, sprint review and retrospective. It explains user stories, acceptance criteria, the definition of ready and definition of done, story points, and the tester's involvement in backlog refinement. It also introduces Kanban and the testing quadrants for planning Agile test activities.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Planning, Strategy and Estimation",
+              "learning_objective": "Describe the contents of a test plan and test strategy and estimate testing effort.",
+              "description": "This topic covers the difference between a test strategy and a test plan, standard test plan sections such as scope, approach, resources, schedule, entry and exit criteria, risks and deliverables, and risk-based testing. It explains estimation techniques such as work breakdown structure and three-point estimation, regression suite selection and test prioritisation. Learners practise answering how they would test an application with limited time.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Management and Defect Tracking Tools",
+              "learning_objective": "Use Jira and test management tools to manage test cases, executions and defects.",
+              "description": "This topic covers Jira issue types, workflows, boards, filters and dashboards, logging well-written defects with attachments, linking defects to stories, and test management tools such as Zephyr, Xray and TestRail for organising test cases, cycles and traceability. It explains how automation results can be pushed to these tools and how testers report progress during a sprint.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Automation Best Practices and Anti-Patterns",
+              "learning_objective": "Evaluate automation code against best practices and identify common anti-patterns.",
+              "description": "This topic covers writing independent and atomic tests, avoiding hard-coded data and waits, stable locator strategies, meaningful naming, keeping assertions in tests, managing test data, cleaning up after tests, reviewing test code and maintaining the suite as the product evolves. It contrasts good and bad code examples, such as dependent tests, Thread.sleep usage and duplicated locators, and discusses the limits of UI automation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness: Scenarios, Projects and Behavioural Preparation",
+          "subject_description": "Prepares learners to perform in technical, scenario-based and HR interview rounds for QA and Selenium automation roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to structure answers to scenario-based Selenium questions, present their academic or practice automation project clearly, perform live coding and whiteboard tasks calmly, and answer behavioural and HR questions using the STAR method. They will also build a professional resume and online presence suitable for QA roles and know how to prepare for each interview round from online assessments to the final HR discussion.",
+          "subject_pathway_json": "This subject converts knowledge into interview performance, moving from understanding the hiring process to technical scenarios, project presentation, live coding and behavioural preparation. The topics are sequenced as follows: (1) QA Interview Process and Resume Preparation; (2) Scenario-Based Selenium Interview Questions; (3) Presenting Your Automation Project; (4) Live Coding and Whiteboard Practice; (5) Behavioural and HR Interview Preparation.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Selenium"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "QA Interview Process and Resume Preparation",
+              "learning_objective": "Describe the typical hiring rounds for QA roles and prepare a targeted resume and portfolio.",
+              "description": "This topic covers typical rounds such as online aptitude and coding assessments, technical interviews on testing and Selenium, live coding, managerial and HR rounds. It explains writing a QA-focused resume highlighting testing knowledge, Java, Selenium, TestNG and project work, avoiding exaggerated claims, publishing a sample framework on GitHub, building a LinkedIn profile and considering certifications such as ISTQB Foundation Level.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scenario-Based Selenium Interview Questions",
+              "learning_objective": "Analyse scenario-based questions and propose correct Selenium solutions with reasoning.",
+              "description": "This topic covers frequent scenarios such as automating a login with invalid credentials, handling elements that load slowly, verifying a sorted list, handling a CAPTCHA or OTP, testing a date picker, uploading a file, verifying an email or PDF, handling a pop-up that appears randomly and running a suite on multiple browsers. Learners practise explaining their approach, trade-offs and limitations before writing code.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting Your Automation Project",
+              "learning_objective": "Present an automation project covering its scope, framework, challenges and contributions.",
+              "description": "This topic covers structuring a project explanation that includes the application under test, modules automated, framework design, tools and libraries, test data approach, execution and reporting, challenges faced and how they were solved. It explains how fresh graduates can present academic or self-built projects honestly and confidently, and prepares learners for follow-up questions on their specific decisions.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Live Coding and Whiteboard Practice",
+              "learning_objective": "Write and explain Selenium and Java code under interview conditions.",
+              "description": "This topic covers strategies for live coding rounds, including clarifying requirements, writing readable code, naming variables well, thinking aloud, testing edge cases and handling mistakes calmly. Learners practise timed exercises such as automating a search and validating results, counting links, handling a new window, writing an explicit wait and solving a string or array program, and receive guidance on common errors interviewers notice.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural and HR Interview Preparation",
+              "learning_objective": "Answer behavioural and HR questions using the STAR method with professional, honest responses.",
+              "description": "This topic covers common questions such as tell me about yourself, why testing as a career, strengths and weaknesses, handling disagreements with developers, working under deadlines, learning a new tool quickly and where you see yourself in five years. It explains the STAR method, researching the company, asking thoughtful questions, discussing salary expectations professionally, and appropriate conduct in online and in-person interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Selenium",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Selenium"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

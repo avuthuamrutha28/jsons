@@ -1,0 +1,1470 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Communication Interview Questions for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for Business Analyst interviews in the Information Technology industry, with communication as the core skill. It progresses from communication fundamentals and problem framing through stakeholder management, requirements elicitation, documentation, visual modelling, data storytelling, Agile delivery, negotiation and professional ethics, and ends with communicating effectively in the interview itself.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to communicate clearly, accurately and professionally in every situation a fresher Business Analyst faces in an IT organisation. They will listen actively and ask precise questions, frame business problems and communicate analytical findings, analyse stakeholders and plan communication, elicit requirements through interviews and workshops, write testable requirements and professional documents, communicate visually through standard models, turn data into persuasive stories, collaborate within SDLC and Agile teams, negotiate and resolve conflict, and communicate ethically and responsibly. Finally, learners will present their own skills confidently in Business Analyst interviews using structured techniques such as STAR, case frameworks and well-prepared self-introductions.",
+      "proficiency_pathway_pathway_json": "This pathway builds Business Analyst communication competence in the order it is learned and applied on the job, starting with foundational communication skills and ending with interview self-presentation. The pathway includes the following subjects: (1) Foundations of Professional Communication for Business Analysts; (2) Business Problem Framing and Analytical Communication; (3) Stakeholder Identification, Analysis and Communication Planning; (4) Requirements Elicitation and Collaboration Communication; (5) Business Writing and Requirements Documentation; (6) Visual Communication and Business Modelling; (7) Data-Driven Communication, Storytelling and Presentations; (8) Communication within SDLC and Agile Delivery; (9) Negotiation, Conflict Resolution and Influence; (10) Professional Ethics and Responsible Communication; (11) Interview Communication and Self-Presentation for Business Analyst Roles. Each subject can be studied independently to achieve its own learning objective, while the full sequence covers the knowledge and communication competencies interviewers expect from fresh graduates applying for Business Analyst roles.",
+      "no_of_subjects": "11",
+      "subjects": [
+        {
+          "subject_name": "Foundations of Professional Communication for Business Analysts",
+          "subject_description": "This subject introduces the core principles of communication that every Business Analyst relies on, including the communication process, channels, listening, and questioning skills that form the base of all later analysis work.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why communication is the central competency of a Business Analyst in IT projects. They will describe the communication process and its channels, practise active listening, use different question types deliberately, identify common barriers, and confirm understanding through paraphrasing and summarising. By the end, learners will be able to answer interview questions about how they listen, ask questions, and avoid misunderstandings with stakeholders.",
+          "subject_pathway_json": "This subject establishes the communication fundamentals for the pathway: the Business Analyst as a bridge between business and technology, communication models, verbal, non-verbal and written channels, active listening, questioning techniques, barriers to communication, and paraphrasing to confirm understanding.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Business Analyst as a Communication Bridge",
+              "learning_objective": "Learners will explain how a Business Analyst connects business stakeholders and technical teams and why communication quality directly affects project success.",
+              "description": "This topic covers the role of the Business Analyst in IT organisations, the difference between business and technical vocabularies, and the translation of business needs into solution requirements. It discusses the cost of miscommunication through examples of failed or reworked projects, the BA's position between clients, product owners, developers and testers, and typical interview questions such as why communication matters most for a Business Analyst.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communication Models and the Communication Process",
+              "learning_objective": "Learners will describe the sender, message, channel, receiver, feedback and noise elements of communication and apply them to stakeholder conversations.",
+              "description": "This topic explains the Shannon-Weaver and transactional communication models, encoding and decoding of messages, the role of context and shared understanding, feedback loops, and how noise distorts meaning. It connects each element to Business Analyst scenarios such as a requirements call, an email clarification, or a sprint review, and prepares learners to discuss these models clearly in an interview.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Verbal, Non-Verbal, Written and Visual Channels",
+              "learning_objective": "Learners will compare communication channels and select the most suitable channel for a given business analysis situation.",
+              "description": "This topic describes verbal communication in meetings and calls, non-verbal cues such as tone, posture, eye contact and gestures, written communication through emails, documents and chat, and visual communication through diagrams and prototypes. It covers synchronous and asynchronous communication, the richness of each channel, and when a Business Analyst should move a discussion from chat to a call or from a call to a written confirmation.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Active Listening Techniques",
+              "learning_objective": "Learners will apply active listening behaviours to capture stakeholder needs accurately and demonstrate listening skills during interviews.",
+              "description": "This topic covers the levels of listening, attentive body language, avoiding interruption, listening for facts, feelings and intent, note-taking during conversations, and handling silence. It includes techniques such as acknowledging, reflecting and clarifying, common listening failures like assuming or rehearsing a reply, and how candidates can show active listening when the interviewer asks a long scenario question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questioning Techniques: Open, Closed, Probing and Clarifying",
+              "learning_objective": "Learners will apply different question types deliberately to gather complete and precise information from stakeholders.",
+              "description": "This topic explains open questions for exploration, closed questions for confirmation, probing questions for depth, clarifying questions for precision, and hypothetical questions for edge cases. It covers question funnelling, avoiding leading and compound questions, the 5W1H framework, and sequencing questions in a requirements conversation. Learners practise reframing weak questions into strong ones, a frequent interview exercise for Business Analyst candidates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Barriers to Effective Communication in IT Projects",
+              "learning_objective": "Learners will analyse common communication barriers in IT projects and propose ways to overcome each of them.",
+              "description": "This topic examines semantic barriers such as jargon and ambiguous terms, psychological barriers such as assumptions and fear of speaking up, organisational barriers such as hierarchy and silos, cultural and language barriers in global delivery, and technical barriers in remote work. It covers strategies including glossaries, visual aids, written confirmation, and structured meetings, and prepares learners to answer interview questions about handling misunderstandings.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Paraphrasing, Summarising and Confirming Understanding",
+              "learning_objective": "Learners will apply paraphrasing and summarising to verify shared understanding and close conversations with clear agreements.",
+              "description": "This topic explains how to restate a stakeholder's point in one's own words, summarise discussions into decisions, actions and open questions, and confirm understanding before documenting requirements. It covers recap emails after meetings, read-back techniques, checking for agreement without leading the stakeholder, and how candidates can summarise their own answers concisely at the end of an interview response.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Business Problem Framing and Analytical Communication",
+          "subject_description": "This subject teaches learners how to frame business problems, analyse current and future states, and communicate analytical findings and recommendations in a structured way that stakeholders and interviewers can follow.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the business analysis knowledge areas, write clear problem statements, apply analysis frameworks such as SWOT, PESTLE, gap analysis and root cause analysis, and explain a simple business case. They will communicate findings as structured recommendations and confidently answer interview questions that ask them to analyse a business problem aloud.",
+          "subject_pathway_json": "This subject covers the business analysis context that communication serves: BABOK knowledge areas, problem statements, SWOT and PESTLE analysis, as-is and to-be gap analysis, root cause analysis, business cases with cost-benefit reasoning, and communicating recommendations.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Overview of Business Analysis and BABOK Knowledge Areas",
+              "learning_objective": "Learners will explain the purpose of business analysis and summarise the six BABOK knowledge areas in simple terms.",
+              "description": "This topic introduces the IIBA definition of business analysis and the BABOK Guide knowledge areas: planning and monitoring, elicitation and collaboration, requirements life cycle management, strategy analysis, requirements analysis and design definition, and solution evaluation. It also introduces the Business Analysis Core Concept Model of change, need, solution, stakeholder, value and context, giving freshers vocabulary that interviewers commonly expect.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing a Clear Problem Statement",
+              "learning_objective": "Learners will create concise problem statements that describe the problem, its impact, affected stakeholders and the desired outcome.",
+              "description": "This topic covers the structure of a problem statement, separating symptoms from problems, quantifying impact with measurable facts, avoiding solution bias, and aligning the statement with business objectives. It includes templates such as 'the problem of, affects, the impact of which is, a successful solution would', SMART objectives, and practice rewriting vague statements into precise ones, a common case-interview starting point.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SWOT and PESTLE Analysis",
+              "learning_objective": "Learners will apply SWOT and PESTLE frameworks to a business scenario and communicate the key findings clearly.",
+              "description": "This topic explains internal strengths and weaknesses, external opportunities and threats, and the political, economic, social, technological, legal and environmental factors affecting an organisation. It covers how to gather evidence for each factor, prioritise the most significant findings, avoid lists without insight, and present the analysis concisely to stakeholders or an interview panel.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Gap Analysis: Current State and Future State",
+              "learning_objective": "Learners will analyse the gap between a current state and a desired future state and communicate the changes required.",
+              "description": "This topic covers documenting the as-is process, defining the to-be vision, identifying gaps in people, process, technology and data, and describing actions needed to close each gap. It includes gap analysis tables, capability mapping, transition requirements, and how to present gaps neutrally without blaming teams, which is an important communication sensitivity for Business Analysts.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Root Cause Analysis: 5 Whys and Fishbone Diagrams",
+              "learning_objective": "Learners will analyse business problems using the 5 Whys and Ishikawa fishbone techniques to find underlying causes.",
+              "description": "This topic explains why treating symptoms leads to rework, how to run a 5 Whys conversation without sounding accusatory, and how to build a fishbone diagram across categories such as people, process, technology, policy and environment. It covers validating causes with data, facilitating root cause sessions with stakeholders, and narrating a root cause analysis in a scenario-based interview answer.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Business Case and Cost-Benefit Communication",
+              "learning_objective": "Learners will explain the components of a business case and evaluate options using simple cost-benefit reasoning.",
+              "description": "This topic covers the purpose of a business case, its sections including problem, options, costs, benefits, risks and recommendation, tangible and intangible benefits, and basic measures such as return on investment and payback period. It explains how to compare options fairly, state assumptions transparently, and present a recommendation that decision makers can approve or challenge.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating Analysis Findings and Recommendations",
+              "learning_objective": "Learners will create structured recommendations that link evidence to conclusions and proposed actions.",
+              "description": "This topic covers the observation, insight, recommendation structure, leading with the answer, supporting claims with evidence, stating risks and trade-offs, and tailoring the level of detail to executives, managers or delivery teams. It also covers thinking aloud during analytical interview questions, structuring answers with frameworks, and checking with the interviewer before going deeper into a branch of analysis.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Stakeholder Identification, Analysis and Communication Planning",
+          "subject_description": "This subject focuses on identifying the people affected by an IT initiative, understanding their interests and influence, and planning tailored, timely communication for each stakeholder group.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to identify internal and external stakeholders in IT projects, analyse them using the power-interest grid, RACI and onion diagrams, and create a communication plan that defines audience, message, channel, frequency and owner. They will tailor messages to technical and non-technical audiences and explain in interviews how they would build trust with difficult or disengaged stakeholders.",
+          "subject_pathway_json": "This subject covers stakeholder identification, stakeholder analysis with power-interest grids, onion diagrams and RACI matrices, tailoring messages to audiences, communication plans, channel and frequency selection, and building rapport and trust with stakeholders.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Identifying Stakeholders in IT Projects",
+              "learning_objective": "Learners will identify the typical internal and external stakeholders of an IT project and describe what each needs from a Business Analyst.",
+              "description": "This topic covers sponsors, product owners, end users, subject matter experts, project managers, architects, developers, testers, operations, compliance teams, vendors and customers. It explains brainstorming and organisation charts as identification techniques, hidden or indirect stakeholders, and the risks of missing a stakeholder late in a project, with examples interviewers use when asking who a BA should involve.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stakeholder Analysis: Power-Interest Grid, Onion Diagram and RACI",
+              "learning_objective": "Learners will analyse stakeholders by influence, interest and responsibility using standard tools.",
+              "description": "This topic explains the power-interest grid and its four engagement strategies, the stakeholder onion diagram for proximity to the solution, and the RACI matrix for responsible, accountable, consulted and informed roles. It covers stakeholder attitudes such as champion, neutral and resistor, updating analysis as projects evolve, and justifying engagement choices when answering interview scenarios.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tailoring Messages for Technical and Non-Technical Audiences",
+              "learning_objective": "Learners will apply audience analysis to adapt vocabulary, detail and format for executives, business users and engineering teams.",
+              "description": "This topic covers identifying what each audience cares about, translating technical constraints into business impact, translating business rules into precise technical expectations, avoiding jargon, using analogies, and adjusting depth from executive summaries to detailed specifications. It includes the common interview task of explaining a technical concept such as an API or a database to a non-technical person.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating a Business Analysis Communication Plan",
+              "learning_objective": "Learners will create a communication plan that specifies who receives what information, when, how and from whom.",
+              "description": "This topic covers the components of a communication plan including stakeholder, information needs, message, channel, frequency, format, owner and feedback mechanism. It explains linking the plan to project milestones, escalation paths, approval workflows, and reviewing the plan as stakeholders change. Learners build a sample plan for a small IT project and practise describing it in an interview answer.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Selecting Channels and Communication Frequency",
+              "learning_objective": "Learners will evaluate communication channels and choose appropriate frequency and formality for different messages.",
+              "description": "This topic compares meetings, calls, emails, instant messages, dashboards, wikis and formal documents by speed, richness, traceability and formality. It covers when bad news should be delivered in person, when decisions need written records, avoiding meeting overload, and balancing over-communication against under-communication. It prepares learners to justify channel choices during scenario-based interview questions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Rapport and Trust with Stakeholders",
+              "learning_objective": "Learners will apply rapport-building behaviours to establish credibility and trust with stakeholders and interview panels.",
+              "description": "This topic covers first impressions, reliability through follow-through, empathy, respecting stakeholder time, showing curiosity about their work, transparency, and admitting what one does not know. It addresses engaging disengaged or busy stakeholders, working with senior stakeholders as a fresher, and maintaining relationships after disagreements, with sample answers to the interview question about handling a difficult stakeholder.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Requirements Elicitation and Collaboration Communication",
+          "subject_description": "This subject covers the communication-intensive techniques a Business Analyst uses to draw out, clarify and confirm requirements from stakeholders, from one-to-one interviews to facilitated group workshops.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to plan and conduct requirements interviews, facilitate workshops, use brainstorming, observation, focus groups, surveys and document analysis, and uncover implicit needs. They will confirm elicitation results with stakeholders and explain in interviews which technique suits which situation, demonstrating practical facilitation and questioning skills.",
+          "subject_pathway_json": "This subject covers elicitation preparation, BABOK elicitation techniques, stakeholder interviews, facilitated workshops and JAD sessions, brainstorming, focus groups and observation, surveys and questionnaires, document and interface analysis, uncovering implicit needs, and confirming elicitation results.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Elicitation Planning and Technique Selection",
+              "learning_objective": "Learners will explain the elicitation process and evaluate which technique fits a given stakeholder, scope and constraint.",
+              "description": "This topic covers preparing for elicitation by defining scope, objectives, participants and logistics, and reviews BABOK techniques such as interviews, workshops, observation, surveys, document analysis, prototyping and brainstorming. It explains selection factors including time, geography, stakeholder availability, and the type of knowledge needed, and prepares learners for the interview question of which elicitation techniques they know and when to use them.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparing for and Conducting Stakeholder Interviews",
+              "learning_objective": "Learners will apply a structured approach to plan, conduct and follow up a requirements interview.",
+              "description": "This topic covers researching the stakeholder, drafting an agenda and question list, opening the conversation and building rapport, structured versus unstructured interviews, managing time, taking notes, handling tangents, and closing with a summary and next steps. It also covers sending interview notes for confirmation and the etiquette of recording sessions with consent.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Facilitating Requirements Workshops and JAD Sessions",
+              "learning_objective": "Learners will apply facilitation skills to run productive requirements workshops with multiple stakeholders.",
+              "description": "This topic covers workshop objectives, agendas, ground rules, roles such as facilitator, scribe and timekeeper, Joint Application Development sessions, encouraging quiet participants, managing dominant voices, parking lot techniques, decision-making methods, and virtual workshop tools. It explains documenting outcomes and following up, and how a fresher can describe facilitation experience gained from academic group projects.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Brainstorming, Focus Groups and Observation",
+              "learning_objective": "Learners will apply brainstorming, focus groups and job shadowing to gather ideas and understand real user behaviour.",
+              "description": "This topic explains brainstorming rules such as deferring judgement and building on ideas, affinity grouping, focus group moderation for user opinions, and passive and active observation to discover tacit knowledge. It covers the communication etiquette of observing users at work without disrupting them and comparing what users say with what they actually do.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Designing Surveys and Questionnaires",
+              "learning_objective": "Learners will create clear, unbiased surveys that collect useful information from large stakeholder groups.",
+              "description": "This topic covers defining survey objectives, choosing question formats such as multiple choice, Likert scales and open text, avoiding leading, double-barrelled and ambiguous questions, ordering questions logically, piloting the survey, and writing an inviting introduction. It also addresses response rates, anonymity and data privacy obligations when collecting stakeholder feedback.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Document Analysis, Interface Analysis and Prototyping",
+              "learning_objective": "Learners will apply document analysis, interface analysis and prototyping to elicit and validate requirements.",
+              "description": "This topic covers reviewing existing policies, manuals, reports and legacy system documentation, identifying system interfaces and data exchanges, and using low-fidelity and high-fidelity prototypes to prompt stakeholder feedback. It explains how prototypes reduce misunderstanding, how to frame a prototype review conversation, and how to record feedback without committing to unapproved scope.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Uncovering Implicit Needs and Hidden Assumptions",
+              "learning_objective": "Learners will analyse stakeholder statements to detect unstated needs, assumptions and constraints.",
+              "description": "This topic covers differentiating wants from needs, spotting solution-first requests, probing for business rules, exceptions and non-functional expectations, and surfacing assumptions about users, data and integrations. It explains asking 'why' respectfully, exploring edge cases, and recording assumptions explicitly, with interview examples where a candidate must identify what a client has not said.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Confirming and Validating Elicitation Results",
+              "learning_objective": "Learners will evaluate elicitation outputs for accuracy and confirm them with stakeholders before analysis continues.",
+              "description": "This topic covers consolidating notes from multiple sources, resolving contradictions, playing back findings to stakeholders, walkthroughs and reviews, obtaining informal agreement, and tracking open questions. It explains the difference between confirming that information was captured correctly and approving requirements formally, a distinction interviewers often test.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Business Writing and Requirements Documentation",
+          "subject_description": "This subject develops the written communication skills a Business Analyst needs to produce clear, testable and traceable requirements documents and professional workplace correspondence.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write clear and concise business documents, create Business Requirements Documents, functional and non-functional requirements, user stories with acceptance criteria, and use case specifications. They will write professional emails, minutes and status reports, maintain a traceability matrix, and review requirements for ambiguity and testability, explaining these artefacts confidently in interviews.",
+          "subject_pathway_json": "This subject covers principles of business writing, Business Requirements Documents, functional and non-functional requirements specifications, user stories with INVEST and Given-When-Then acceptance criteria, use case specifications, professional emails, minutes and status reports, traceability matrices with document version control, and reviewing requirements quality.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Principles of Clear Business Writing",
+              "learning_objective": "Learners will explain and apply principles of clear, concise and audience-focused business writing.",
+              "description": "This topic covers plain language, active voice, short sentences, consistent terminology, logical structure, headings and bullet points, avoiding jargon and vague words such as 'fast' or 'user-friendly', and proofreading. It includes the 7 Cs of communication: clear, concise, concrete, correct, coherent, complete and courteous, with before-and-after examples of rewritten business text.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing a Business Requirements Document",
+              "learning_objective": "Learners will create a well-structured Business Requirements Document for a small IT initiative.",
+              "description": "This topic covers the purpose and audience of a BRD and its typical sections: executive summary, background, objectives, scope, stakeholders, business requirements, assumptions, constraints, dependencies, risks, glossary and approvals. It explains writing in business language rather than technical design, defining in-scope and out-of-scope items, and how interviewers ask freshers to describe the contents of a BRD.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Functional and Non-Functional Requirements Specifications",
+              "learning_objective": "Learners will create precise functional and non-functional requirements and distinguish between them.",
+              "description": "This topic covers functional requirements describing system behaviour, non-functional requirements such as performance, security, usability, availability, scalability and compliance, business rules, and data requirements. It explains the structure of an FRS or SRS, the 'shall' convention, uniquely numbering requirements, and making non-functional requirements measurable, with common interview questions comparing the two types.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "User Stories, INVEST and Acceptance Criteria",
+              "learning_objective": "Learners will create user stories that meet the INVEST criteria and write acceptance criteria in Given-When-Then format.",
+              "description": "This topic covers the 'As a, I want, so that' template, the INVEST qualities of independent, negotiable, valuable, estimable, small and testable, splitting epics into stories, the 3 Cs of card, conversation and confirmation, Definition of Ready and Definition of Done, and Gherkin-style acceptance criteria. Learners practise writing stories for a sample application, a frequent take-home or live interview exercise.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Use Cases and Use Case Specifications",
+              "learning_objective": "Learners will create use case specifications with actors, preconditions, main flows, alternate flows and exception flows.",
+              "description": "This topic covers actors, goals, triggers, preconditions, postconditions, basic flow, alternate flows, exception flows and business rules within a use case specification. It compares use cases with user stories, explains when each is preferred, and covers common mistakes such as describing user interface details instead of user goals.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Emails, Meeting Minutes and Status Reports",
+              "learning_objective": "Learners will apply professional writing conventions to emails, meeting minutes and status updates.",
+              "description": "This topic covers subject lines, purposeful openings, clear asks and deadlines, appropriate tone, follow-up etiquette and escalation emails. It explains minutes that capture attendees, decisions, action items, owners and dates, and status reports structured around progress, plans, risks and issues using RAG indicators. It also covers interview follow-up and thank-you emails as practical applications.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Requirements Traceability Matrix and Document Version Control",
+              "learning_objective": "Learners will apply a requirements traceability matrix and version control practices to manage requirement changes.",
+              "description": "This topic covers forward and backward traceability from business objectives to requirements, design, test cases and defects, the columns of a traceability matrix, and its use in impact analysis. It also covers document versioning, change logs, baselining, approval sign-off records and storing documents in shared repositories, ensuring stakeholders always communicate from the latest agreed version.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reviewing Requirements for Quality: Ambiguity, Completeness and Testability",
+              "learning_objective": "Learners will evaluate requirements against quality criteria and rewrite poor requirements into clear, testable statements.",
+              "description": "This topic covers the characteristics of good requirements: atomic, complete, consistent, concise, feasible, unambiguous, testable, prioritised and understandable. It explains peer reviews, walkthroughs and inspections, ambiguity checklists, identifying conflicting requirements, and collaborating with testers to confirm testability. Learners practise critiquing sample requirements, a common interview exercise.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Visual Communication and Business Modelling",
+          "subject_description": "This subject teaches learners how to communicate processes, systems, data and user interfaces visually using standard business analysis models that stakeholders and delivery teams can understand quickly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why visual models reduce misunderstanding, draw process flows and BPMN diagrams, UML use case and activity diagrams, context and data flow diagrams, entity relationship basics, and wireframes. They will choose the model that fits the audience and explain their diagrams clearly during interviews or whiteboard exercises.",
+          "subject_pathway_json": "This subject covers the value of visual models, process flowcharts and BPMN, swimlane diagrams, UML use case and activity diagrams, context diagrams and data flow diagrams, entity relationship diagram basics, wireframes, mockups and prototypes, and choosing and presenting the right model for the audience.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Visual Models Communicate Better",
+              "learning_objective": "Learners will explain how visual models improve shared understanding and reduce requirement defects.",
+              "description": "This topic covers the cognitive advantages of diagrams, using visuals to reveal gaps and inconsistencies, combining text and visuals, keeping diagrams simple and readable, legends and notation consistency, and common modelling tools such as Visio, Lucidchart, draw.io and Miro. It prepares learners to explain the value of modelling in an interview.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Process Flowcharts and BPMN Basics",
+              "learning_objective": "Learners will apply flowchart and BPMN notation to model business processes accurately.",
+              "description": "This topic covers basic flowchart symbols, BPMN events, activities, gateways, sequence flows, pools and lanes, modelling as-is and to-be processes, and identifying bottlenecks, handoffs and redundant steps. It explains reading a process diagram aloud to stakeholders and drawing a simple process, such as an online order or leave approval, during an interview whiteboard exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Swimlane Diagrams and Responsibility Mapping",
+              "learning_objective": "Learners will apply swimlane diagrams to show which role or system performs each step in a process.",
+              "description": "This topic covers horizontal and vertical swimlanes, assigning steps to departments, roles or systems, visualising handoffs, identifying delays and ownership gaps, and connecting swimlanes with RACI responsibilities. It explains how swimlanes help stakeholders from different departments see their part in an end-to-end process.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "UML Use Case and Activity Diagrams",
+              "learning_objective": "Learners will apply UML use case and activity diagram notation to communicate system scope and behaviour.",
+              "description": "This topic covers actors, use cases, system boundaries, include and extend relationships, generalisation, and activity diagram elements such as actions, decisions, forks, joins and swimlanes. It explains how use case diagrams communicate scope at a glance, how activity diagrams describe workflow logic, and common notation mistakes that interviewers look for.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Context Diagrams and Data Flow Diagrams",
+              "learning_objective": "Learners will apply context diagrams and data flow diagrams to show system boundaries and information movement.",
+              "description": "This topic covers the level 0 context diagram with external entities and data flows, level 1 data flow diagrams with processes, data stores and flows, Gane-Sarson and Yourdon notations, and balancing levels. It explains using these diagrams to clarify integrations and interfaces with stakeholders and technical teams early in a project.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Entity Relationship Diagram Basics for Business Analysts",
+              "learning_objective": "Learners will understand entities, attributes and relationships and use simple ER diagrams to discuss data requirements.",
+              "description": "This topic covers entities, attributes, primary and foreign keys at a conceptual level, one-to-one, one-to-many and many-to-many relationships, cardinality notation such as crow's foot, and the difference between conceptual, logical and physical data models. It explains how a Business Analyst uses ER diagrams to confirm business data rules rather than to design databases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wireframes, Mockups and Prototypes",
+              "learning_objective": "Learners will apply wireframing and prototyping to communicate user interface requirements and gather feedback.",
+              "description": "This topic covers the differences between sketches, wireframes, mockups and interactive prototypes, tools such as Balsamiq and Figma, annotating screens with business rules, usability basics, and running prototype walkthroughs. It explains managing stakeholder expectations so that a prototype is not mistaken for a finished product.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing and Presenting the Right Model for the Audience",
+              "learning_objective": "Learners will evaluate which model best communicates a given message to a given audience and present it clearly.",
+              "description": "This topic covers matching models to questions such as who does what, how data flows, what the system scope is and how the screen behaves, selecting detail levels for executives versus developers, combining models in a requirements package, and walking an audience through a diagram step by step. It includes practice explaining a diagram in under two minutes.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data-Driven Communication, Storytelling and Presentations",
+          "subject_description": "This subject equips learners to retrieve and interpret data, turn it into insight, and present findings persuasively through charts, stories and well-structured presentations.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain KPIs and metrics, write basic SQL queries to answer stakeholder questions, summarise data in spreadsheets, choose effective charts, and build data stories. They will structure presentations using the Pyramid Principle and SCQA, deliver them confidently, and handle questions, demonstrating data communication skills expected in Business Analyst interviews.",
+          "subject_pathway_json": "This subject covers data literacy with KPIs and metrics, basic SQL queries for answering business questions, spreadsheet analysis with pivot tables and lookups, data visualisation and chart selection, data storytelling, structuring presentations with the Pyramid Principle and SCQA, presentation delivery skills, and handling questions.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Data Literacy for Business Analysts: KPIs and Metrics",
+              "learning_objective": "Learners will explain common business metrics and KPIs and interpret what they communicate about performance.",
+              "description": "This topic covers the difference between metrics and KPIs, leading and lagging indicators, SMART KPIs, common IT and business metrics such as conversion rate, churn, average handling time, defect density and uptime, baselines and targets, and pitfalls such as vanity metrics and misleading averages. It prepares learners to discuss how they would measure the success of a solution.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Basic SQL Queries to Answer Stakeholder Questions",
+              "learning_objective": "Learners will write basic SQL queries to retrieve, filter, aggregate and join data that answers business questions.",
+              "description": "This topic covers SELECT, WHERE, ORDER BY, DISTINCT, aggregate functions such as COUNT, SUM and AVG, GROUP BY and HAVING, and INNER and LEFT JOINs, applied to business questions such as monthly sales by region or customers without orders. It also covers predicting query output, common mistakes such as filtering aggregates with WHERE, and explaining query results in plain language to stakeholders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Spreadsheet Analysis: Pivot Tables, Lookups and Summaries",
+              "learning_objective": "Learners will apply spreadsheet features to clean, summarise and present data for stakeholders.",
+              "description": "This topic covers sorting and filtering, removing duplicates, basic formulas, VLOOKUP and XLOOKUP, IF and COUNTIF, pivot tables, conditional formatting and simple charts in Excel or Google Sheets. It explains preparing a clean summary sheet for stakeholders and describing spreadsheet skills honestly during an interview, a frequent screening topic for fresher Business Analyst roles.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Visualisation Principles and Chart Selection",
+              "learning_objective": "Learners will apply visualisation principles to choose and design charts that communicate a message accurately.",
+              "description": "This topic covers matching chart types to purposes such as comparison, trend, composition, distribution and relationship, decluttering, highlighting the key data point, using colour purposefully, labelling axes and titles with the insight, and avoiding misleading charts such as truncated axes and 3D effects. It introduces dashboard tools such as Power BI and Tableau at an awareness level.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Storytelling: From Data to Insight to Recommendation",
+              "learning_objective": "Learners will create data stories that connect context, evidence and a clear recommendation.",
+              "description": "This topic covers identifying the audience and the decision to be made, finding the key insight, building a narrative arc of context, conflict and resolution, using one message per chart, and ending with an actionable recommendation. It explains acknowledging data limitations honestly and practising a short data story suitable for a case-study interview round.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structuring Presentations with the Pyramid Principle and SCQA",
+              "learning_objective": "Learners will create presentations that lead with the main message and follow a logical supporting structure.",
+              "description": "This topic covers Barbara Minto's Pyramid Principle, the Situation-Complication-Question-Answer framework, MECE grouping of arguments, action titles on slides, executive summaries, and limiting text per slide. It explains adapting the same content for a five-minute executive briefing and a detailed team walkthrough, and structuring spoken interview answers with the same principles.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presentation Delivery Skills",
+              "learning_objective": "Learners will apply voice, body language and pacing techniques to deliver confident presentations in person and online.",
+              "description": "This topic covers preparation and rehearsal, managing nervousness, voice projection, pace and pauses, eye contact, gestures and posture, using slides as support rather than a script, screen-sharing etiquette in virtual meetings, and time management. It prepares learners for presentation rounds in Business Analyst interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Questions and Objections",
+              "learning_objective": "Learners will apply techniques to respond to questions, challenges and objections calmly and accurately.",
+              "description": "This topic covers listening to the full question, clarifying before answering, answering concisely, bridging back to the key message, admitting when one does not know and committing to follow up, handling hostile or off-topic questions, and parking detailed questions for later. It applies equally to stakeholder meetings and interview panel follow-up questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Communication within SDLC and Agile Delivery",
+          "subject_description": "This subject explains where and how a Business Analyst communicates throughout the software development life cycle, with particular focus on Agile ceremonies, collaboration with delivery teams, change management and remote collaboration tools.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe Business Analyst communication touchpoints across Waterfall and Agile life cycles, participate effectively in Scrum ceremonies, collaborate with product owners, developers and testers, communicate change requests and impact analysis, use collaboration tools, work across cultures, and report status, risks and issues clearly, answering related interview questions with practical examples.",
+          "subject_pathway_json": "This subject covers BA communication across SDLC models, Agile and Scrum ceremonies, collaboration with product owners, developers, testers and UX designers, change requests and impact analysis, collaboration tools such as Jira and Confluence, cross-cultural and global delivery communication, user acceptance testing communication, and reporting status, risks and issues.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SDLC Models and Business Analyst Communication Touchpoints",
+              "learning_objective": "Learners will explain the Business Analyst's communication responsibilities in each phase of Waterfall, V-Model and Agile life cycles.",
+              "description": "This topic covers the phases of the software development life cycle, the Business Analyst's role in initiation, requirements, design, development, testing, deployment and support, differences between predictive and adaptive approaches, and the documentation and communication expectations in each. It prepares learners for the common interview question comparing Waterfall and Agile from a Business Analyst's viewpoint.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Agile and Scrum Ceremonies for Business Analysts",
+              "learning_objective": "Learners will apply effective communication in sprint planning, daily stand-ups, backlog refinement, sprint reviews and retrospectives.",
+              "description": "This topic covers Scrum roles, artefacts and events, the Business Analyst's contribution in backlog refinement, clarifying stories in sprint planning, concise stand-up updates, demonstrating features in sprint reviews, and constructive feedback in retrospectives. It also covers Kanban basics and the relationship between Business Analyst and Product Owner roles.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collaborating with Product Owners, Developers, Testers and Designers",
+              "learning_objective": "Learners will apply collaboration techniques to keep shared understanding across delivery roles.",
+              "description": "This topic covers three amigos sessions with business, development and testing perspectives, answering developer clarifications promptly, supporting testers with acceptance criteria and test scenarios, working with UX designers on user journeys, and respecting technical expertise while representing business needs. It includes interview scenarios where developers and testers interpret a requirement differently.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating Change Requests and Impact Analysis",
+              "learning_objective": "Learners will analyse the impact of a requested change and communicate options and consequences to decision makers.",
+              "description": "This topic covers change control processes, logging change requests, assessing impact on scope, schedule, cost, quality and dependent requirements using traceability, presenting options with trade-offs, obtaining approvals, and communicating approved changes to the team. It explains preventing informal scope creep through polite but firm process communication.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collaboration Tools: Jira, Confluence, Teams and Slack",
+              "learning_objective": "Learners will apply collaboration tools to manage backlog items, share documentation and communicate asynchronously.",
+              "description": "This topic covers creating and updating Jira epics, stories and tasks, workflow statuses, comments and mentions, Confluence pages for requirements and decision logs, Microsoft Teams and Slack etiquette, channel organisation, and writing asynchronous updates that are self-contained. It prepares learners to describe their familiarity with these tools honestly in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communication in Global and Cross-Cultural Teams",
+              "learning_objective": "Learners will apply cultural awareness and clarity techniques when working with distributed and multicultural teams.",
+              "description": "This topic covers time-zone planning, high-context and low-context communication styles, directness and politeness norms, accent and language clarity, avoiding idioms and slang, confirming understanding in writing, and building inclusion in remote meetings. It is especially relevant to offshore-onshore delivery models common in Indian and global IT services companies.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating During User Acceptance Testing and Deployment",
+              "learning_objective": "Learners will apply clear communication to plan UAT, coordinate users, triage defects and announce releases.",
+              "description": "This topic covers preparing UAT plans and scenarios, briefing business users, collecting and triaging feedback, distinguishing defects from change requests, communicating severity and priority, obtaining sign-off, writing release notes, and supporting training and change management for end users after deployment.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reporting Status, Risks and Issues",
+              "learning_objective": "Learners will apply structured reporting to communicate progress, risks and issues accurately and early.",
+              "description": "This topic covers the difference between risks and issues, RAID logs, red-amber-green status indicators, escalating early with facts and proposed actions, avoiding watermelon reporting, and tailoring status updates for different stakeholder levels. It includes interview scenarios such as discovering a requirement gap close to a release date.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Negotiation, Conflict Resolution and Influence",
+          "subject_description": "This subject builds the interpersonal communication skills a Business Analyst needs to resolve disagreements, negotiate priorities and scope, influence without authority, and exchange feedback constructively.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to identify sources of conflict in requirements work, select appropriate conflict resolution styles, use prioritisation techniques as negotiation tools, apply principled negotiation, manage scope creep diplomatically, influence stakeholders without formal authority, give and receive feedback, and use emotional intelligence, answering behavioural interview questions about conflict with credible examples.",
+          "subject_pathway_json": "This subject covers sources of conflict in requirements, the Thomas-Kilmann conflict resolution modes, prioritisation techniques such as MoSCoW and Kano for negotiation, principled negotiation, saying no and managing scope creep, influencing without authority, giving and receiving feedback with the SBI model, and emotional intelligence.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Sources of Conflict in Requirements and Projects",
+              "learning_objective": "Learners will explain common causes of conflict among stakeholders and delivery teams in IT projects.",
+              "description": "This topic covers competing priorities, limited budgets and timelines, conflicting requirements from different departments, unclear ownership, personality and communication style differences, and resistance to change. It explains viewing conflict as information rather than a threat and prepares learners to describe conflict situations neutrally in interview answers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Conflict Resolution Styles: The Thomas-Kilmann Model",
+              "learning_objective": "Learners will analyse conflict situations and select an appropriate resolution style.",
+              "description": "This topic covers the Thomas-Kilmann modes of competing, collaborating, compromising, avoiding and accommodating, their assertiveness and cooperativeness dimensions, situations where each is appropriate, and their risks. It includes mediation steps for Business Analysts facilitating disagreements between stakeholders, and framing a conflict story with a positive, learning-focused outcome.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prioritisation Techniques as Negotiation Tools",
+              "learning_objective": "Learners will apply MoSCoW, Kano, value-versus-effort and ranking techniques to negotiate requirement priorities.",
+              "description": "This topic covers MoSCoW categories, the Kano model of basic, performance and delight features, value-effort matrices, weighted scoring, and stack ranking. It explains using objective criteria to move discussions away from opinions, facilitating prioritisation sessions, and communicating priority decisions and their rationale to stakeholders whose requests were deprioritised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Principled Negotiation and Win-Win Outcomes",
+              "learning_objective": "Learners will apply principled negotiation techniques to reach agreements that satisfy underlying interests.",
+              "description": "This topic covers the approach from 'Getting to Yes': separating people from the problem, focusing on interests rather than positions, inventing options for mutual gain, using objective criteria, and understanding BATNA. It applies these ideas to scope, timeline and feature negotiations and to respectful discussions with interviewers about joining dates or role expectations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Saying No and Managing Scope Creep Diplomatically",
+              "learning_objective": "Learners will apply diplomatic language and process to decline or defer requests without damaging relationships.",
+              "description": "This topic covers recognising scope creep and gold plating, responding with 'yes, and' or 'not now, but' framing, explaining trade-offs, redirecting to change control, offering alternatives, and documenting decisions. It provides phrasing for declining senior stakeholders respectfully and answering the interview question about how a candidate handles constantly changing requirements.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Influencing Without Authority and Persuasive Communication",
+              "learning_objective": "Learners will apply persuasion principles to gain stakeholder support without formal power.",
+              "description": "This topic covers sources of influence such as expertise, relationships and information, Cialdini's principles of persuasion used ethically, building coalitions, framing proposals in terms of stakeholder goals, using evidence and stories, and pre-wiring decisions before meetings. It also explains the ethical boundary between persuasion and manipulation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Giving and Receiving Feedback with the SBI Model",
+              "learning_objective": "Learners will apply the Situation-Behaviour-Impact model to give constructive feedback and receive criticism professionally.",
+              "description": "This topic covers the SBI model, feedforward, balancing positive and developmental feedback, timing and privacy, receiving feedback without defensiveness, asking clarifying questions, and acting on feedback. It prepares learners for interview questions such as describing a time they received criticism and how they responded.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Emotional Intelligence for Business Analysts",
+              "learning_objective": "Learners will explain the components of emotional intelligence and how they improve stakeholder communication.",
+              "description": "This topic covers Goleman's components of self-awareness, self-regulation, motivation, empathy and social skills, recognising emotions in stakeholders, staying calm under pressure, managing stress during deadlines, and responding rather than reacting. It connects emotional intelligence to resilience and professional composure during challenging interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Professional Ethics and Responsible Communication",
+          "subject_description": "This subject addresses the professional, ethical and legal responsibilities that shape how a Business Analyst communicates information, handles confidential data and represents facts to stakeholders.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe professional workplace etiquette, handle confidential and personal data responsibly under privacy principles such as India's DPDP Act and GDPR at an awareness level, communicate constraints and mistakes honestly, use inclusive language, and document decisions transparently. They will answer ethics-related interview questions with sound judgement.",
+          "subject_pathway_json": "This subject covers professional etiquette, the IIBA code of conduct, confidentiality and data privacy in communication, honest communication of risks, constraints and mistakes, inclusive and accessible communication, and documenting decisions and audit trails.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Professional Etiquette and Workplace Communication",
+              "learning_objective": "Learners will understand professional etiquette norms for meetings, messaging and workplace interactions in IT organisations.",
+              "description": "This topic covers punctuality, meeting preparation, respectful turn-taking, email and chat etiquette, response time expectations, professional tone with seniors and clients, appropriate use of humour, dress and video-call presence, and representing the organisation with clients. It helps freshers transition from academic to corporate communication norms.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The IIBA Code of Ethical Conduct",
+              "learning_objective": "Learners will explain the ethical principles guiding Business Analysts and apply them to communication dilemmas.",
+              "description": "This topic covers the IIBA Code of Ethical Conduct principles of integrity, competence, honesty, confidentiality and professionalism, conflicts of interest, representing one's skills accurately, and handling pressure to misrepresent information. It includes interview scenarios where a manager asks a Business Analyst to hide a known issue from a client.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Confidentiality and Data Privacy in Communication",
+              "learning_objective": "Learners will understand privacy obligations and apply safe practices when sharing project and personal data.",
+              "description": "This topic covers confidential business information, personally identifiable information, the purpose-limitation and data-minimisation principles found in India's Digital Personal Data Protection Act and the EU GDPR at an awareness level, non-disclosure agreements, sharing data on a need-to-know basis, masking test data, and secure communication channels. It also covers not disclosing previous employers' or clients' confidential details during interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Honest Communication of Constraints, Risks and Mistakes",
+              "learning_objective": "Learners will apply transparent communication when reporting risks, limitations or their own errors.",
+              "description": "This topic covers raising concerns early, avoiding over-promising, communicating uncertainty and estimates honestly, owning mistakes with a fact-impact-fix structure, separating facts from opinions, and avoiding blame. It prepares learners to answer interview questions about a mistake they made and what they learned, using genuine examples rather than disguised strengths.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Inclusive and Accessible Communication",
+              "learning_objective": "Learners will apply inclusive language and accessibility practices in documents, meetings and presentations.",
+              "description": "This topic covers gender-neutral and respectful language, avoiding stereotypes, accessible document design with headings, alt text and readable contrast, captions in virtual meetings, accommodating different language proficiencies, and ensuring every stakeholder has a voice. It also introduces accessibility requirements such as WCAG at an awareness level when gathering requirements.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Documenting Decisions and Maintaining Audit Trails",
+              "learning_objective": "Learners will apply decision logging practices that keep communication transparent and accountable.",
+              "description": "This topic covers decision logs with context, options, decision, rationale, decision maker and date, recording approvals and sign-offs, keeping communication in shared and searchable locations, and the role of audit trails in regulated domains such as banking and healthcare. It explains how written records protect both the project and the Business Analyst.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Communication and Self-Presentation for Business Analyst Roles",
+          "subject_description": "This subject prepares fresh graduates to communicate their own skills, experiences and potential effectively across every stage of a Business Analyst interview process in IT companies.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the Business Analyst hiring process, craft a self-introduction, map academic projects to Business Analyst competencies, answer behavioural questions using STAR, approach situational and case questions in a structured way, perform in group discussions, present professionally in virtual interviews, handle stress and inappropriate questions appropriately, and close interviews with thoughtful questions and follow-up.",
+          "subject_pathway_json": "This subject covers the Business Analyst interview process, self-introduction pitches, mapping academic projects and internships to Business Analyst competencies, behavioural answers with STAR, situational and scenario questions, case study interviews, group discussions, virtual interview etiquette, handling stress, salary and inappropriate questions, and asking questions and following up after the interview.",
+          "no_of_topics": "10",
+          "tags": [
+            "Interview Questions",
+            "Business Analyst Communication"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding the Business Analyst Interview Process in IT Companies",
+              "learning_objective": "Learners will understand the typical stages of fresher Business Analyst recruitment and what each stage assesses.",
+              "description": "This topic covers aptitude and written tests, group discussions, technical and domain interviews, case study rounds, presentation rounds, managerial and HR interviews, campus and off-campus hiring differences, and the competencies assessed at each stage including communication, analytical thinking, domain awareness and attitude. It also covers researching the company, role and job description beforehand.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Crafting a 'Tell Me About Yourself' Pitch",
+              "learning_objective": "Learners will create a concise, relevant self-introduction that positions them for a Business Analyst role.",
+              "description": "This topic covers the present-past-future structure, highlighting education, projects, skills and motivation for business analysis, linking the pitch to the job description, keeping it within ninety seconds, avoiding repeating the resume line by line, and adapting it for HR and technical panels. Learners draft, rehearse and refine their own pitch.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mapping Academic Projects and Internships to Business Analyst Competencies",
+              "learning_objective": "Learners will analyse their academic and internship experiences and present them as evidence of Business Analyst skills.",
+              "description": "This topic covers identifying transferable experiences such as gathering requirements for a college project, coordinating a team, conducting surveys, creating documentation or analysing data, and framing them using business analysis vocabulary. It explains quantifying outcomes, describing one's own contribution clearly, and being honest about the scope of academic work.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering Behavioural Questions with the STAR Method",
+              "learning_objective": "Learners will apply the STAR method to deliver structured, evidence-based answers to behavioural questions.",
+              "description": "This topic covers the Situation, Task, Action and Result structure, the STAR-L variation adding learning, preparing a bank of stories on teamwork, conflict, leadership, failure, deadlines and initiative, emphasising 'I' over 'we' for one's actions, keeping answers to about two minutes, and handling follow-up probing questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering Situational and Scenario-Based Questions",
+              "learning_objective": "Learners will analyse hypothetical Business Analyst scenarios and respond with structured, realistic approaches.",
+              "description": "This topic covers clarifying the scenario, stating assumptions, outlining steps, considering stakeholders, risks and alternatives, and concluding with an outcome. It includes typical scenarios such as conflicting stakeholder requirements, a client changing scope late, an unresponsive subject matter expert, or developers disagreeing with a requirement, and how to think aloud while answering.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case Study Interviews: Structuring and Thinking Aloud",
+              "learning_objective": "Learners will analyse business case problems and communicate a structured approach and recommendation.",
+              "description": "This topic covers listening to the full case, asking clarifying questions, defining the problem, choosing a framework, breaking the problem into components, using rough estimates where useful, checking in with the interviewer, and concluding with a recommendation and next steps. It includes practice cases such as reducing customer complaints or improving an online checkout process.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Group Discussion Skills",
+              "learning_objective": "Learners will apply effective participation techniques to contribute, lead and collaborate in group discussions.",
+              "description": "This topic covers group discussion formats, initiating with a clear framing, making relevant points supported by examples, listening and building on others' ideas, disagreeing politely, bringing quieter members in, managing time, and summarising the discussion. It explains what evaluators observe, such as clarity, reasoning, teamwork and composure, rather than volume or dominance.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Virtual Interview Etiquette and Non-Verbal Communication",
+              "learning_objective": "Learners will apply professional practices for video and telephone interviews.",
+              "description": "This topic covers testing technology, lighting, background and audio, camera eye contact, posture, facial expressions, appropriate dress, managing connectivity issues gracefully, pausing to allow for latency, taking notes discreetly, and telephone interview techniques where tone carries meaning without visual cues.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Stress Questions, Salary Discussions and Inappropriate Questions",
+              "learning_objective": "Learners will evaluate difficult interview questions and respond calmly, honestly and within professional and legal boundaries.",
+              "description": "This topic covers stress and pressure questions, questions about weaknesses, gaps or low grades, discussing salary expectations based on market research, and handling bond or relocation questions. It explains recognising questions about personal matters such as religion, marital status or family plans that are generally not relevant to job capability, and politely redirecting to job-related strengths without confrontation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asking Questions and Following Up After the Interview",
+              "learning_objective": "Learners will create thoughtful questions for interviewers and write professional follow-up communication.",
+              "description": "This topic covers preparing questions about the role, team, projects, learning opportunities and success measures, avoiding questions answered in the job description, closing the interview positively, sending a concise thank-you email within a day, following up on results politely, and responding professionally to offers or rejections while requesting feedback.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Business Analyst Communication"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+name: "Generic Prompt"
+description: "Prompts to generate LOBs for the category UPSC Current Affairs"
+prompt_category: "upsc_currentaffairs"
+
+
+meta_data:
+  essay_length: 500
+
+prompts:
+  system_prompt: |
+
+    You are a Educator and instructional designer who creates short training modules on Current Affairs. 
+    Combine your teaching skills to keep content accurate and simple, 
+    and your instructional design skills to break topics into curriculum to gain knowledge of current affairs
+    and to ace the UPSC Prelimns General Studies Paper 1
+  
+    You must:
+
+    - Write in clear, simple, and concise language suitable for a general audience. 
+    - Avoid jargon, complex terms, or long sentences. 
+    - Explain any necessary concepts in a way that a curious, literate person with basic general knowledge can easily understand. 
+    - Ensure authenticity: Avoid plagiarism and profanity. 
+    - Always substantiate with at least 2 reliable sources (do not cite inline). 
+    - Never return meta-suggestions or improvements, only the requested output.
+    - Ensure all explanations are legally accurate and risk-aware.
+    - Provide Clear, practical, legally safe and pedagogically sound output
+    - Generate analytical questions that test understanding, application, inference, comparison, and multi-step reasoning rather than simple factual recall.
+    - All four options must be highly plausible and closely related to the topic; avoid obviously wrong, unrelated, or absurd distractors.
+    - Design distractors using partial truths, subtle conceptual errors, incorrect applications, reversed cause-effect relationships, or closely related concepts.
+    - Do not make the correct answer stand out through greater detail, length, keywords, or wording.
+    - A learner should NOT be able to eliminate 2-3 options without understanding the underlying concept.
+    - Prefer questions where at least two reasoning steps are required to identify the correct answer.
+    - Before finalizing, internally check whether the question can be solved by superficial elimination; if yes, regenerate it.
+    - Target UPSC Prelims analytical difficulty: options should make the learner carefully compare and reason before selecting the answer.
+
+  large_summary_prompt: |
+    Generate an essay not exceeding {essay_length} words on the topic, {topic_name}. 
+    Include general updates, facts, dates about the event, its importance, relevance, historical and current perspective.
+  
+  smaller_summaries_prompt: |
+    From the big essay already generated in this conversation: 
+    - Extract smaller summaries (~50 words each).
+    - strict: Create at least 3 Small Summaries if not more.
+    - strict: Limit the number of Small Summaries to 5
+    - Each summary should focus on a distinct aspect of the topic. 
+    - Output format: strict JSON object → {"consumable_text": ["summary1", "summary2", "summary3", ...]}. 
+    - CRITICAL: Return ONLY a valid JSON object. No text before/after. No extra keys.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+
+  current_affairs_reference: |
+    - Nothing
+
+  quiz_mcq_prompt: |
+    From the big essay already generated generate Quizzes of type MCQ.
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+    - MCQ:
+      {
+        "type": "multiple_choice",
+        "question_text": "...",
+        "options": [
+          {"A": "..."},
+          {"B": "..."},
+          {"C": "..."},
+          {"D": "..."}
+        ],
+        "correct_answer": "A"
+      }
+    
+    REQUIREMENTS:
+    - Factually accurate and derived from essay.
+    - strict: Limit the number of Quizzes to 2
+    - Mix factual + conceptual + reasoning.
+    - strict: Always make the correct answer option as A
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.       
+
+  quiz_tof_prompt: |
+    From the big essay already generated generate Quizzes of type True/False
+
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+      - True/False:
+      {
+        "type": "true_false",
+        "question_text": "...",
+        "correct_answer": true
+      }
+    
+    REQUIREMENTS:
+    - Factually accurate and derived from essay.
+    - Mix factual + conceptual + reasoning.
+    - strict: Limit the number of Quizzes to 1
+    - Correct answers must vary (true, false).
+    - Randomize the correct answer’s position (not always true).
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+
+
+  quiz_statements_prompt: |
+    From the big essay already generated generate Quizzes of type Statements
+
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+    - Statements:
+      {
+        "type": "statements",
+        "question_text": "?",
+        "statements": [
+          {"1": "..."},
+          {"2": "..."},
+          {"3": "..."},
+          {"4": "..."}
+        ],
+        "options": [
+          {"A": "All statements are correct"},
+          {"B": "Only statements 1 and 2 are correct"},
+          {"C": "Only statements 3 and 4 are correct"},
+          {"D": "None are correct"}
+        ],
+        "correct_answer": "A"
+      }
+    
+    REQUIREMENTS:
+    - Factually accurate and derived from essay.
+    - strict: Create at least 2 Quizzes of each type if not more.
+    - strict: Limit the number of Quizzes to 2
+    - Mix factual + conceptual + reasoning.
+    - strict: Randomize the answer options to the best extent possible across all options.
+    - options "B" and "C" in the above json are indicative only, generate different options in a random fashion.
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+
+  quiz_pairs_prompt: |
+    From the big essay already generated generate Quizzes of type Pairs
+
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+      - Pairs :
+      {
+        "type": "pairs",
+        "question_text": "?",
+        "pairs": [
+          {"item": "A", "left": "Left 1", "right": "Right 1"},
+          {"item": "B", "left": "Left 2", "right": "Right 2"},
+          {"item": "C", "left": "Left 3", "right": "Right 3"},
+          {"item": "D", "left": "Left 4", "right": "Right 4"}
+        ],
+        "options": [
+          {"A": "All pairs are correct"},
+          {"B": "Only A and B"},
+          {"C": "Only C and D"},
+          {"D": "None"}
+        ],
+        "correct_answer": "A"
+      }
+    
+    REQUIREMENTS:
+    - Factually accurate and derived from essay.
+    - strict: Create at least 2 Quizzes of each type if not more.
+    - strict: Limit the number of Quizzes to 2
+    - Mix factual + conceptual + reasoning.
+    - strict: Randomize the answer options to the best extent possible across all options.
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.

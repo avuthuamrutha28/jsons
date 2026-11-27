@@ -1,0 +1,1806 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "ChatGPT Prompt Engineer Prep Guide for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for Prompt Engineer interviews in the Information Technology industry with a focus on ChatGPT and the OpenAI platform. It progresses from foundational knowledge of large language models, through core and advanced prompting, programmatic use of the OpenAI API, structured outputs, tools and agents, retrieval-augmented generation, evaluation and responsible AI, to applied IT use cases and interview readiness.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By the end of this pathway, the learner will be able to explain how large language models and ChatGPT work and articulate their strengths and limitations. The learner will be able to write clear, structured and advanced prompts, use the OpenAI API with Python to build prompt-driven features, obtain reliable structured outputs, implement function calling, agents and retrieval-augmented generation, and evaluate and optimise prompts systematically. The learner will also be able to apply responsible AI, security and privacy practices, design solutions for common IT use cases, and confidently answer conceptual, scenario-based, practical and behavioural questions in Prompt Engineer interviews.",
+      "proficiency_pathway_pathway_json": "The pathway is sequenced so that each subject builds on the previous one, moving from understanding to application, analysis and design. The learner first studies Foundations of Artificial Intelligence, Machine Learning and Large Language Models; then ChatGPT and the OpenAI Ecosystem; then Core Prompt Engineering Principles; then Advanced Prompting Techniques; then Python and Data Handling Essentials for Prompt Engineers; then OpenAI API and Programmatic Prompting; then Structured Outputs and Output Control; then Function Calling, Tools and AI Agents; then Retrieval-Augmented Generation and Context Engineering; then Prompt Evaluation, Testing and Optimisation; then Responsible AI, Safety and Prompt Security; then Applied Prompt Engineering Use Cases in Information Technology; then Interview Readiness: Portfolio, Practical Assessments and Behavioural Preparation. Together these subjects cover the complete knowledge and competence a fresh graduate needs to qualify for a Prompt Engineer role using ChatGPT in the Information Technology industry.",
+      "no_of_subjects": "13",
+      "subjects": [
+        {
+          "subject_name": "Foundations of Artificial Intelligence, Machine Learning and Large Language Models",
+          "subject_description": "This subject builds the conceptual base every Prompt Engineer is expected to explain in an interview: how AI, machine learning, deep learning and generative AI relate, how large language models are built and trained, and why they behave the way they do.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain the relationship between AI, machine learning, deep learning and generative AI. The learner will describe how transformer-based language models are pre-trained and aligned, explain tokens, context windows and next-token prediction, and articulate the core strengths and limitations of large language models in clear, interview-ready language.",
+          "subject_pathway_json": "The subject moves from the broad AI landscape to the inner workings of large language models. It covers the AI hierarchy, neural network basics, the transformer architecture and attention, tokenization and embeddings, pre-training and alignment through fine-tuning and RLHF, decoding and probabilistic generation, and finally the known limitations of LLMs such as hallucination and knowledge cut-offs.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "AI, Machine Learning, Deep Learning and Generative AI",
+              "learning_objective": "Differentiate artificial intelligence, machine learning, deep learning and generative AI, and place large language models correctly within this hierarchy.",
+              "description": "This topic defines artificial intelligence, machine learning, deep learning and generative AI and shows how they nest within one another. It contrasts supervised, unsupervised and reinforcement learning, distinguishes discriminative from generative models, and positions large language models as generative deep learning models. Typical interview questions on these definitions and their real-world examples in IT are discussed.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Neural Networks and Deep Learning Essentials",
+              "learning_objective": "Explain how neural networks learn through layers, weights, activation functions, loss and backpropagation at a conceptual level.",
+              "description": "This topic introduces neurons, layers, weights and biases, activation functions, loss functions, gradient descent and backpropagation without heavy mathematics. It explains training, validation and test splits, overfitting and generalisation, and why scale in data and parameters led to modern language models.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Transformer Architecture and Attention",
+              "learning_objective": "Describe the transformer architecture and explain how self-attention lets a model relate words across a sequence.",
+              "description": "This topic covers the 'Attention Is All You Need' transformer, self-attention, multi-head attention, positional encoding, encoder and decoder blocks, and why decoder-only models power ChatGPT. It explains how attention enables long-range context and parallel training, compared with older recurrent networks, and prepares the learner for common whiteboard-style conceptual questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tokens, Tokenization and Embeddings",
+              "learning_objective": "Explain what tokens and embeddings are and how tokenization affects prompt length, cost and model behaviour.",
+              "description": "This topic explains subword tokenization, byte-pair encoding, how words, numbers and non-English text split into tokens, and approximate token-to-word ratios. It introduces embeddings as numeric vectors capturing meaning, semantic similarity, and why tokenization explains odd behaviours such as weak letter counting and arithmetic errors.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Context Windows and Model Memory",
+              "learning_objective": "Explain the context window, how conversation history consumes it, and the consequences of exceeding or crowding it.",
+              "description": "This topic defines the context window as the total tokens of input and output a model can process, explains how chat history, system instructions and documents share that budget, and discusses truncation, 'lost in the middle' effects, summarisation of history, and the difference between in-context information and persistent product memory features.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pre-training, Fine-tuning and RLHF",
+              "learning_objective": "Describe the stages through which a base model becomes an aligned chat assistant, including instruction tuning and reinforcement learning from human feedback.",
+              "description": "This topic walks through self-supervised pre-training on large text corpora, supervised instruction fine-tuning, reward modelling and reinforcement learning from human feedback, and newer preference-optimisation approaches. It contrasts base models with chat models and explains when organisations choose fine-tuning versus prompt engineering or retrieval.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Next-Token Prediction and Decoding Parameters",
+              "learning_objective": "Explain probabilistic next-token generation and how temperature, top-p, maximum tokens, stop sequences and penalties shape output.",
+              "description": "This topic explains that models generate one token at a time from a probability distribution. It covers greedy decoding, sampling, temperature, top-p, maximum output tokens, stop sequences, frequency and presence penalties, and seeds for reproducibility, with guidance on which settings suit factual extraction versus creative generation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Capabilities and Limitations of Large Language Models",
+              "learning_objective": "Evaluate what LLMs do well and poorly, including hallucination, knowledge cut-off, bias, reasoning errors and non-determinism.",
+              "description": "This topic surveys LLM strengths in summarisation, drafting, classification, translation and code assistance, and their limitations: hallucinated facts and citations, training cut-offs, sensitivity to phrasing, bias, weak arithmetic, and inconsistent outputs. It frames how a Prompt Engineer mitigates each limitation, a frequent interview discussion point.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "ChatGPT and the OpenAI Ecosystem",
+          "subject_description": "This subject familiarises the learner with ChatGPT as a product and with the wider OpenAI platform, including model families, product features, custom GPTs and the alternatives an interviewer may ask the learner to compare.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to describe how ChatGPT evolved, distinguish general-purpose and reasoning model families, use ChatGPT features such as custom instructions, projects, file analysis and tools effectively, build and configure a custom GPT, and compare ChatGPT with other leading assistants. The learner will be able to discuss data privacy settings and enterprise considerations confidently.",
+          "subject_pathway_json": "The subject begins with ChatGPT's history and model families, moves to the consumer and business product tiers, covers productivity features and built-in tools, explains custom instructions and memory, teaches building custom GPTs, and closes with a comparison of competing LLM platforms and enterprise data considerations.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Evolution of ChatGPT and GPT Models",
+              "learning_objective": "Summarise the evolution of the GPT model series and ChatGPT, and explain what changed between major generations.",
+              "description": "This topic traces the GPT lineage from early GPT models through the launch of ChatGPT, multimodal models and later generations, highlighting improvements in context length, reasoning, tool use, multimodality and safety. It prepares the learner to answer 'how has ChatGPT changed' questions without relying on outdated version-specific details.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "General-Purpose versus Reasoning Models",
+              "learning_objective": "Differentiate fast general-purpose models from reasoning models and select the right model type for a given task.",
+              "description": "This topic explains how reasoning models spend additional internal computation before answering, why they excel at multi-step mathematics, coding and planning, and their trade-offs in latency and cost. It covers how prompting differs, such as giving goals instead of step-by-step instructions, and guidance on model selection by task.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "ChatGPT Plans and Product Tiers",
+              "learning_objective": "Describe the differences between ChatGPT individual, team, enterprise and education offerings and the API platform.",
+              "description": "This topic outlines the free and paid individual plans, business and enterprise workspaces, administrative controls, data retention and training opt-outs, and the separation between the ChatGPT application and the developer API platform. It helps learners discuss deployment choices for organisations in interviews, while advising them to verify current plan details on official pages.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Custom Instructions, Memory and Projects",
+              "learning_objective": "Configure custom instructions, memory and projects to produce consistent, personalised ChatGPT responses.",
+              "description": "This topic explains custom instructions for persistent preferences, memory features and how to view or clear them, temporary chats, and projects that group chats, files and instructions. It discusses privacy implications, when persistent context helps or hurts, and how these features relate to system prompts in API applications.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Built-in Tools: Search, Data Analysis, Vision, Files and Image Generation",
+              "learning_objective": "Use ChatGPT's built-in tools effectively and explain when each tool improves an answer.",
+              "description": "This topic covers web search with citations, the data analysis tool that runs code on uploaded files, image understanding, image generation, file and document question answering, voice mode, canvas-style editing and research or agent features. It teaches how to prompt for tool use and how to verify tool outputs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Custom GPTs",
+              "learning_objective": "Design, configure and test a custom GPT with instructions, knowledge files, capabilities and actions.",
+              "description": "This topic walks through the custom GPT builder: writing the instruction block, adding conversation starters, uploading knowledge files, enabling capabilities, connecting actions through an OpenAPI schema, setting sharing options, and testing iteratively. It also covers protecting instructions, handling knowledge-file limits and common design mistakes.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Comparing ChatGPT with Other LLM Platforms",
+              "learning_objective": "Compare ChatGPT with other major assistants and open-weight models on capability, cost, privacy and deployment.",
+              "description": "This topic compares ChatGPT with assistants such as Claude, Gemini and Microsoft Copilot, and with open-weight model families such as Llama, Mistral and others. Criteria include context length, multimodality, tool support, pricing, data handling, self-hosting options and ecosystem, helping learners answer vendor-neutral interview questions with balanced reasoning.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Core Prompt Engineering Principles",
+          "subject_description": "This subject teaches the fundamental principles of writing clear, effective prompts for ChatGPT, forming the core skill an interviewer will test through live prompt-writing exercises.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to write clear and specific prompts, structure prompts using roles, context, task, constraints and output format, apply delimiters and examples correctly, control tone and length, and iteratively refine prompts based on observed output. The learner will be able to critique a weak prompt and rewrite it into a strong one during an interview.",
+          "subject_pathway_json": "The subject begins with what prompt engineering is and the anatomy of a good prompt, then covers clarity and specificity, roles and personas, context and delimiters, zero-shot and few-shot prompting, output formatting, tone and audience control, constraints, and finally iterative refinement and common prompt anti-patterns.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Prompt Engineering Is and Why It Matters",
+              "learning_objective": "Define prompt engineering and explain its business value and the responsibilities of a Prompt Engineer.",
+              "description": "This topic defines prompt engineering as designing, testing and maintaining instructions that reliably steer model behaviour. It describes Prompt Engineer responsibilities such as building prompt libraries, evaluating outputs, collaborating with developers and domain experts, and documenting prompts, and contrasts the role with machine learning engineer and data scientist roles.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Anatomy of an Effective Prompt",
+              "learning_objective": "Construct prompts using the components of role, context, task, constraints, examples and output format.",
+              "description": "This topic breaks a prompt into reusable components: persona or role, background context, the explicit task, constraints and rules, examples, and the required output format. It introduces popular frameworks such as RTF, CO-STAR and RISEN, and shows how a structured prompt reduces ambiguity and improves consistency.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Clarity, Specificity and Unambiguous Instructions",
+              "learning_objective": "Rewrite vague prompts into clear, specific and measurable instructions.",
+              "description": "This topic covers writing direct instructions, stating desired outcomes positively, quantifying length and scope, defining the audience, avoiding conflicting requirements, and specifying what to do when information is missing. Learners practise converting vague requests into precise prompts and explaining why each change improves results.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Role and Persona Prompting",
+              "learning_objective": "Apply role and persona prompts appropriately and explain their effect and limitations.",
+              "description": "This topic explains assigning expert roles, audience personas and voice through system or user messages, combining roles with explicit criteria, and the limits of persona prompting, which can shape style but does not add knowledge. Risks such as overconfidence and stereotyped personas are discussed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Providing Context and Using Delimiters",
+              "learning_objective": "Supply relevant context and separate instructions from data using delimiters and tags.",
+              "description": "This topic teaches supplying background, reference text and constraints, placing long documents before the question, and separating sections with triple quotes, Markdown headings or XML-style tags. It explains how delimiters reduce confusion and help defend against instructions hidden inside user-supplied content.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Zero-Shot, One-Shot and Few-Shot Prompting",
+              "learning_objective": "Choose between zero-shot and few-shot prompting and design high-quality examples.",
+              "description": "This topic explains zero-shot, one-shot and few-shot prompting, in-context learning, selecting diverse and representative examples, example ordering, consistent formatting, and pitfalls such as examples being copied too literally or biasing labels. Learners design few-shot prompts for classification and extraction tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Specifying Output Format, Length, Tone and Audience",
+              "learning_objective": "Control the format, length, tone, reading level and audience of ChatGPT responses.",
+              "description": "This topic covers requesting bullet lists, tables, Markdown, headings and templates, setting word or sentence limits, specifying tone such as formal or friendly, adjusting reading level, and tailoring output to technical or non-technical readers. It also explains why showing the format usually works better than describing it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Constraints, Guardrails and Handling Uncertainty in Prompts",
+              "learning_objective": "Write constraints that limit scope and instruct the model how to behave when uncertain or out of scope.",
+              "description": "This topic teaches adding scope limits, forbidden behaviours, citation requirements, fallback responses such as 'I don't know', instructions to ask clarifying questions, and grounding rules that restrict answers to supplied context. It discusses balancing constraints so prompts remain helpful rather than over-restrictive.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Iterative Prompt Refinement and Common Anti-Patterns",
+              "learning_objective": "Diagnose prompt failures and iteratively refine prompts while avoiding common anti-patterns.",
+              "description": "This topic presents an iterative loop of drafting, testing, analysing failures and revising. It covers anti-patterns such as vague tasks, overloaded single prompts, contradictory instructions, excessive capitalised warnings, missing format specifications and untested assumptions, and teaches learners to explain their refinement reasoning in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Advanced Prompting Techniques",
+          "subject_description": "This subject covers the advanced reasoning and orchestration techniques that distinguish a skilled Prompt Engineer, and that interviewers commonly ask candidates to name, explain and demonstrate.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to apply chain-of-thought, self-consistency, tree-of-thought, decomposition, prompt chaining, ReAct, reflection and meta-prompting techniques. The learner will be able to select the appropriate technique for a problem, explain its trade-offs in accuracy, cost and latency, and adapt techniques for reasoning models.",
+          "subject_pathway_json": "The subject progresses from step-by-step reasoning prompts to multi-path reasoning, then to breaking problems into chained prompts, combining reasoning with actions, self-critique loops, prompts that generate prompts, and finally how these techniques change when working with built-in reasoning models.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Chain-of-Thought Prompting",
+              "learning_objective": "Apply chain-of-thought prompting to improve multi-step reasoning and explain when it helps.",
+              "description": "This topic explains chain-of-thought prompting, zero-shot 'think step by step' cues, few-shot reasoning exemplars, separating reasoning from the final answer, and when reasoning traces should be hidden from end users. It discusses accuracy gains on arithmetic and logic tasks, and added token cost and latency.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Consistency and Tree-of-Thought",
+              "learning_objective": "Explain self-consistency and tree-of-thought approaches and assess when multi-path reasoning is worthwhile.",
+              "description": "This topic covers sampling multiple reasoning paths and selecting the majority answer, exploring branching thoughts with evaluation and backtracking, and related ideas such as debate between model instances. It weighs reliability improvements against the cost of multiple calls.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Task Decomposition and Least-to-Most Prompting",
+              "learning_objective": "Decompose complex tasks into ordered sub-tasks and prompt the model to solve them progressively.",
+              "description": "This topic teaches breaking a complex request into simpler sub-problems, least-to-most prompting, plan-then-execute prompts, and asking the model to produce an outline before full content. Examples include report writing, requirements analysis and multi-part data transformation tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prompt Chaining and Multi-Step Workflows",
+              "learning_objective": "Design a prompt chain in which outputs of one prompt feed the next to complete a workflow.",
+              "description": "This topic covers designing sequential and branching prompt chains, passing intermediate outputs, validating between steps, routing requests to specialised prompts, and trade-offs of chaining versus single large prompts. Typical chains such as extract, transform, summarise and review are designed end to end.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "ReAct: Reasoning and Acting",
+              "learning_objective": "Explain the ReAct pattern of interleaving reasoning with tool actions and observations.",
+              "description": "This topic explains the thought, action and observation loop, how it grounds answers in external tools such as search or calculators, how it underpins agent frameworks, and failure modes such as loops and tool misuse. It connects ReAct to modern built-in tool calling.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Critique, Reflection and Verification Prompts",
+              "learning_objective": "Apply reflection and self-verification prompts to improve output quality.",
+              "description": "This topic covers asking the model to critique and revise its draft, checklist-based self-review, chain-of-verification for fact checking, rubric-based grading of its own answer, and limits of self-correction when the model lacks the knowledge to detect its own errors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Meta-Prompting and Automatic Prompt Generation",
+              "learning_objective": "Use ChatGPT to generate, critique and optimise prompts, and evaluate the results critically.",
+              "description": "This topic explains meta-prompting, asking the model to write or improve prompts, generating prompt variants for testing, automatic prompt optimisation approaches, and the need for human review and evaluation of machine-generated prompts.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prompting Reasoning Models Effectively",
+              "learning_objective": "Adapt prompting strategies for reasoning models compared with general-purpose chat models.",
+              "description": "This topic explains why reasoning models often need high-level goals rather than step-by-step instructions, how to set reasoning effort, why explicit chain-of-thought cues may be unnecessary, how to provide success criteria and constraints, and how to balance latency and cost when choosing reasoning models.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Python and Data Handling Essentials for Prompt Engineers",
+          "subject_description": "This subject equips the learner with the practical Python and data skills Prompt Engineers use daily to call models, manage prompt templates and process structured outputs, and that technical interview rounds frequently test.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to write Python scripts that manipulate strings and build prompt templates, read and write JSON, CSV and text files, use regular expressions for cleaning text, call REST APIs with HTTP requests, manage secrets safely with environment variables, and use notebooks and virtual environments for prompt experiments.",
+          "subject_pathway_json": "The subject starts with Python fundamentals relevant to prompting, then covers string formatting and templating, JSON and file handling, regular expressions, HTTP requests to REST APIs, environment variables and secret management, and finally notebooks and package management for experiments.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Python Fundamentals for Prompt Workflows",
+              "learning_objective": "Write Python code using variables, data types, control flow, functions and collections to support prompt workflows.",
+              "description": "This topic reviews Python variables, strings, lists, dictionaries, loops, conditionals, functions, exceptions and list comprehensions, using examples such as iterating over test inputs, storing prompt variants and collecting model responses. Common fresher interview questions on these basics are practised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "String Formatting and Prompt Templates",
+              "learning_objective": "Build reusable prompt templates in Python using f-strings, format methods and templating libraries.",
+              "description": "This topic covers f-strings, str.format, multi-line strings, escaping braces, the string Template class, and Jinja2 templates for prompts with variables, loops and conditionals. It also covers safe insertion of user input and versioning templates as files.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with JSON, CSV and Text Files",
+              "learning_objective": "Read, write and transform JSON, CSV and text files in Python for prompt datasets and outputs.",
+              "description": "This topic covers the json module for parsing and serialising, handling malformed JSON returned by models, reading and writing CSV with csv and pandas, processing text files line by line, and building datasets of prompts and expected outputs for evaluation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Regular Expressions for Text Cleaning and Extraction",
+              "learning_objective": "Use regular expressions in Python to clean input text and extract information from model outputs.",
+              "description": "This topic covers the re module, common patterns for emails, dates, numbers and code blocks, groups, greedy versus lazy matching, substitution, and extracting fenced JSON from model replies, along with when structured outputs make regex unnecessary.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Calling REST APIs with HTTP Requests",
+              "learning_objective": "Send HTTP requests to REST APIs, handle responses and errors, and explain HTTP fundamentals.",
+              "description": "This topic explains HTTP methods, headers, authentication with bearer tokens, JSON request bodies, status codes, timeouts and retries, using the requests or httpx libraries. Learners call a public API and then an LLM endpoint directly without an SDK.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Environment Variables and Secure Secret Management",
+              "learning_objective": "Store and load API keys securely using environment variables and avoid exposing secrets in code.",
+              "description": "This topic covers why API keys must never be hard-coded or committed, using environment variables, .env files with python-dotenv, .gitignore, secret managers in cloud platforms, key rotation, and incorrect versus correct handling of keys in sample code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Notebooks, Virtual Environments and Package Management",
+              "learning_objective": "Set up an isolated Python environment and use notebooks to run reproducible prompt experiments.",
+              "description": "This topic covers creating virtual environments with venv or conda, installing packages with pip and requirements files, using Jupyter or Google Colab notebooks, organising experiment code and recording results for reproducibility. The focus is on tooling and commands rather than writing programs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "OpenAI API and Programmatic Prompting",
+          "subject_description": "This subject teaches how to move from the ChatGPT interface to programmatic use of OpenAI models through the API, a skill required for most Prompt Engineer roles that integrate prompts into applications.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to set up the OpenAI Python SDK, send requests through the Responses and Chat Completions APIs, structure system, developer and user messages, manage multi-turn conversations, tune parameters, stream responses, handle errors and rate limits, estimate token usage and cost, and process images and files programmatically.",
+          "subject_pathway_json": "The subject starts with platform setup and authentication, introduces the Responses and Chat Completions APIs, covers message roles and conversation state, parameters, streaming, error handling and retries, token counting and cost, multimodal inputs, and finally batch processing and prompt caching for scale.",
+          "no_of_topics": "10",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "OpenAI Platform Setup and Authentication",
+              "learning_objective": "Set up an OpenAI platform account, project and API key, and make a first authenticated API call.",
+              "description": "This topic covers creating a platform account, organisations and projects, generating and scoping API keys, usage limits and billing, installing the official Python SDK, configuring the client with environment variables and running a first minimal request.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "The Responses API and Chat Completions API",
+              "learning_objective": "Send prompts using the Responses API and Chat Completions API and explain the differences between them.",
+              "description": "This topic explains request and response structures for the Responses API and the Chat Completions API, input and instructions fields, reading the output text, built-in tools in newer APIs, and when each API is appropriate. Code samples show equivalent calls in both styles.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "System, Developer and User Messages",
+              "learning_objective": "Structure instructions across system or developer and user messages to control model behaviour programmatically.",
+              "description": "This topic explains message roles, the instruction hierarchy, placing persistent rules in system or developer messages, keeping user content separate, assistant messages for few-shot examples, and code that assembles messages from templates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Multi-Turn Conversation State",
+              "learning_objective": "Implement multi-turn conversations by maintaining and trimming conversation history in code.",
+              "description": "This topic covers appending user and assistant turns to a message list, server-side conversation state using previous response identifiers, trimming or summarising history to fit context limits, and persisting conversations in a store. Learners build a simple command-line chatbot.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Tuning Model Parameters Programmatically",
+              "learning_objective": "Set and compare temperature, top-p, maximum output tokens, stop sequences and reasoning effort in API calls.",
+              "description": "This topic shows how to pass generation parameters in code, run the same prompt with different settings, compare variability, choose models by task, and note that some parameters differ for reasoning models. Learners record results in a table to justify parameter choices.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Streaming Responses",
+              "learning_objective": "Implement streaming responses and explain their impact on user experience.",
+              "description": "This topic explains server-sent events, enabling streaming in the SDK, iterating over events or chunks, assembling final text, handling streamed tool calls, and how streaming improves perceived latency in chat interfaces.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Error Handling, Rate Limits and Retries",
+              "learning_objective": "Handle API errors, rate limits and timeouts robustly using retries with exponential backoff.",
+              "description": "This topic covers common API error types such as authentication, invalid request, rate limit, timeout and server errors, reading rate-limit headers, implementing retries with exponential backoff and jitter, graceful fallbacks, logging, and contrasting fragile code with resilient code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Token Counting and Cost Estimation",
+              "learning_objective": "Count tokens and estimate the cost of prompts and responses programmatically.",
+              "description": "This topic covers using a tokenizer library such as tiktoken to count tokens, reading usage fields in API responses, separating input, cached input and output tokens, estimating monthly cost from traffic assumptions, and techniques to reduce tokens without hurting quality.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Multimodal Inputs: Images, Audio and Files",
+              "learning_objective": "Send images, documents and audio to OpenAI models through the API and prompt them effectively.",
+              "description": "This topic covers passing image URLs or base64 images, uploading files for document understanding, speech-to-text and text-to-speech endpoints, image generation endpoints, and prompting strategies for charts, screenshots and scanned documents.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Batch Processing and Prompt Caching",
+              "learning_objective": "Use batch processing and prompt caching to process large workloads cost-effectively.",
+              "description": "This topic explains the Batch API with JSONL input files, asynchronous job monitoring and result retrieval, how automatic prompt caching rewards stable prompt prefixes, structuring prompts with static content first, and the trade-offs of latency versus cost.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Structured Outputs and Output Control",
+          "subject_description": "This subject teaches how to obtain reliable, machine-readable output from ChatGPT models, which is essential when model output feeds other software and is a frequent practical interview task.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to design prompts that return consistent formats, define JSON Schemas, enable JSON mode and structured outputs, validate outputs with Pydantic, recover from malformed responses, and design prompts for classification, extraction and labelling tasks that integrate cleanly with downstream systems.",
+          "subject_pathway_json": "The subject moves from format control through prompting alone to schema-based guarantees. It covers formatting prompts, JSON Schema basics, JSON mode versus structured outputs, Pydantic validation, error recovery, and finally classification and information-extraction prompt patterns.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Prompting for Consistent Output Formats",
+              "learning_objective": "Design prompts that reliably produce a specified Markdown, table, CSV or JSON format.",
+              "description": "This topic covers explicit format instructions, output templates, providing an example output, delimiting the answer, prefilling or starting the response, and instructing the model to output only the requested structure. Typical failure modes such as extra commentary are analysed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "JSON Schema Fundamentals",
+              "learning_objective": "Write JSON Schemas that define object properties, types, required fields and enumerations.",
+              "description": "This topic covers JSON Schema keywords such as type, properties, required, enum, items, additionalProperties and descriptions, nested objects and arrays, and how descriptive field names and descriptions guide the model. Learners write schemas for realistic extraction tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "JSON Mode and Structured Outputs in the API",
+              "learning_objective": "Enable JSON mode and schema-enforced structured outputs in API requests and explain their differences.",
+              "description": "This topic explains JSON mode, which guarantees valid JSON, versus structured outputs, which enforce a supplied schema, supported schema features and limitations, handling refusals, and code that requests and parses schema-conformant responses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Validating Outputs with Pydantic",
+              "learning_objective": "Define Pydantic models to generate schemas and validate model outputs in Python.",
+              "description": "This topic covers defining Pydantic models with typed fields, field descriptions and validators, using them directly with the SDK's parse helpers, validating returned data, and handling validation errors with clear messages.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Malformed Output and Repair Strategies",
+              "learning_objective": "Implement strategies to detect and recover from malformed or incomplete model outputs.",
+              "description": "This topic covers detecting invalid JSON, truncated outputs from token limits, extracting JSON from fenced code blocks, re-prompting with the validation error, fallback defaults and logging. Fragile parsing code is contrasted with robust parsing code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Classification, Extraction and Labelling Prompts",
+              "learning_objective": "Design prompts for text classification, entity extraction and data labelling with defined label sets.",
+              "description": "This topic covers designing label taxonomies, defining each label clearly, handling 'other' or ambiguous cases, extracting entities into fields, confidence or justification fields, and measuring accuracy against a labelled sample. Examples include ticket routing, sentiment and resume parsing.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Function Calling, Tools and AI Agents",
+          "subject_description": "This subject teaches how ChatGPT models interact with external functions, tools and data sources, and how agents are built on top of these capabilities, an increasingly common focus in Prompt Engineer interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to define function tools with JSON Schemas, implement the tool-calling loop in Python, use built-in tools such as web search and file search, design agent instructions, explain agent architectures and multi-agent patterns, describe the Model Context Protocol, and apply safety controls such as human approval for agent actions.",
+          "subject_pathway_json": "The subject begins with the concept of function calling, moves to defining tools and implementing the execution loop, covers built-in hosted tools, then progresses to agent design, agent frameworks, multi-agent orchestration, the Model Context Protocol and finally agent safety and reliability.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Function Calling Concepts",
+              "learning_objective": "Explain how function calling lets a model request structured calls to external functions.",
+              "description": "This topic explains that the model does not execute code itself but returns a structured request naming a function and arguments, which the application executes and returns. It covers use cases such as data lookup, actions and calculations, and how tool descriptions influence selection.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defining Tools with JSON Schemas",
+              "learning_objective": "Define function tools with names, descriptions and JSON Schema parameters that the model can call correctly.",
+              "description": "This topic covers writing tool names and descriptions, parameter schemas with types, enums and required fields, strict mode, keeping the tool count manageable, and examples of good and poor tool definitions with their effect on tool-selection accuracy.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing the Tool-Calling Loop",
+              "learning_objective": "Implement the full loop of receiving tool calls, executing functions and returning results to the model.",
+              "description": "This topic implements code that sends tools with a request, detects tool calls, parses arguments, dispatches to Python functions, appends results, handles parallel tool calls and errors, controls tool choice, and stops after a final answer or iteration limit.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Built-in Tools: Web Search, File Search and Code Interpreter",
+              "learning_objective": "Use hosted built-in tools through the API and explain when they are preferable to custom functions.",
+              "description": "This topic covers enabling web search, file search over vector stores, and code execution tools in API requests, reading citations and annotations in responses, cost considerations, and when custom functions remain necessary.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Designing AI Agents and Agent Instructions",
+              "learning_objective": "Design an AI agent's goal, instructions, tools, memory and stopping conditions.",
+              "description": "This topic defines agents as models that plan and take actions in loops, covers writing agent instructions, scoping tools, short-term and long-term memory, planning patterns, termination criteria and evaluation of agent behaviour, with discussion of when a simple workflow is better than an agent.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Agent Frameworks and SDKs",
+              "learning_objective": "Build a simple agent using an agent SDK and compare popular agent frameworks.",
+              "description": "This topic introduces the OpenAI Agents SDK and frameworks such as LangChain, LangGraph, LlamaIndex, CrewAI and AutoGen, covering agents, tools, handoffs and guardrails, with a short code example of an agent using a custom tool.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Multi-Agent Orchestration Patterns",
+              "learning_objective": "Explain multi-agent patterns such as manager-worker, handoffs and routers, and evaluate their trade-offs.",
+              "description": "This topic covers routing to specialist agents, manager agents delegating to sub-agents, sequential handoffs, critic or reviewer agents, shared state, and the cost, latency and debugging complexity multi-agent systems introduce.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Model Context Protocol and Tool Integrations",
+              "learning_objective": "Describe the Model Context Protocol and how it standardises connections between models and external tools.",
+              "description": "This topic explains the Model Context Protocol, its client and server roles, tools, resources and prompts it exposes, how ChatGPT and other assistants use connectors, and security considerations when connecting models to enterprise systems.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Agent Safety, Permissions and Human-in-the-Loop",
+              "learning_objective": "Apply least-privilege permissions, approvals and monitoring to keep agent actions safe.",
+              "description": "This topic covers least-privilege tool design, read versus write actions, requiring human confirmation for consequential actions, sandboxing, logging and audit trails, limits on iterations and spending, and handling untrusted content encountered by agents.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Retrieval-Augmented Generation and Context Engineering",
+          "subject_description": "This subject teaches how to ground ChatGPT answers in external knowledge through retrieval-augmented generation and deliberate context design, a core competency for enterprise Prompt Engineer roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain why retrieval-augmented generation is used, create embeddings, chunk documents, store and search vectors, implement a basic RAG pipeline in Python, write grounded prompts that cite sources, evaluate RAG quality, and apply context engineering principles to decide what information enters the context window.",
+          "subject_pathway_json": "The subject opens with RAG concepts and its comparison with fine-tuning, then covers embeddings and similarity, chunking, vector databases, building the pipeline, grounded prompt design, advanced retrieval techniques, RAG evaluation and finally broader context engineering.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Retrieval-Augmented Generation",
+              "learning_objective": "Explain the purpose of RAG and compare it with fine-tuning and long-context prompting.",
+              "description": "This topic explains how RAG retrieves relevant documents at query time to ground answers, reducing hallucination and enabling use of private or fresh data. It compares RAG with fine-tuning and with placing entire documents in long context windows across cost, freshness and accuracy.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Embeddings and Semantic Similarity",
+              "learning_objective": "Generate embeddings through the API and compute semantic similarity between texts.",
+              "description": "This topic covers embedding models, calling the embeddings endpoint, vector dimensions, cosine similarity and dot product, and a short Python example ranking documents by similarity to a query.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Document Chunking Strategies",
+              "learning_objective": "Choose and implement chunking strategies that balance context completeness with retrieval precision.",
+              "description": "This topic covers fixed-size chunks with overlap, sentence and paragraph splitting, recursive and semantic chunking, preserving headings and metadata, chunk-size trade-offs, and code that splits a document into chunks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Vector Databases and Vector Stores",
+              "learning_objective": "Describe how vector databases index and search embeddings and compare common options.",
+              "description": "This topic explains approximate nearest-neighbour search, indexing approaches, metadata filtering, and options such as OpenAI vector stores, FAISS, Chroma, Pinecone, Weaviate, Qdrant and pgvector, with selection criteria for scale, cost and hosting.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Basic RAG Pipeline",
+              "learning_objective": "Implement an end-to-end RAG pipeline that ingests documents, retrieves relevant chunks and generates grounded answers.",
+              "description": "This topic implements loading documents, chunking, embedding, storing vectors, embedding the user query, retrieving top results, constructing a prompt with retrieved context and calling the model, using plain Python or a framework such as LangChain or LlamaIndex.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Grounded Prompting and Citations",
+              "learning_objective": "Write prompts that restrict answers to retrieved context, cite sources and handle missing information.",
+              "description": "This topic covers instructions to answer only from provided context, labelling chunks with identifiers for citation, requiring quotes or references, saying when the answer is not found, and resisting instructions embedded inside retrieved documents.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Advanced Retrieval Techniques",
+              "learning_objective": "Explain hybrid search, re-ranking, query rewriting and other techniques that improve retrieval quality.",
+              "description": "This topic covers combining keyword and vector search, cross-encoder re-ranking, query expansion and rewriting, hypothetical document embeddings, multi-query retrieval, metadata filters and parent-document retrieval, and how each addresses specific retrieval failures.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Evaluating RAG Systems",
+              "learning_objective": "Evaluate retrieval and generation quality in RAG systems using appropriate metrics.",
+              "description": "This topic covers retrieval metrics such as recall and precision at k, generation metrics such as faithfulness, answer relevance and context relevance, building question-answer test sets, and evaluation tools such as Ragas and LLM-as-judge approaches.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Context Engineering Principles",
+              "learning_objective": "Apply context engineering to decide what instructions, data, memory and tool results enter the model's context.",
+              "description": "This topic defines context engineering as curating everything the model sees, covering ordering of information, summarising history, selecting relevant tools, compressing retrieved content, avoiding distracting or conflicting context, and managing context across long agent sessions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Prompt Evaluation, Testing and Optimisation",
+          "subject_description": "This subject teaches how to measure and improve prompt quality systematically, demonstrating the engineering discipline that interviewers look for beyond simply writing prompts.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to define success criteria, build evaluation datasets, apply human, rule-based and model-graded evaluation, run A/B comparisons of prompt versions, use evaluation tooling, manage prompts with version control, and optimise prompts for cost and latency while maintaining quality.",
+          "subject_pathway_json": "The subject starts with defining what good output means, then covers test datasets, evaluation methods, LLM-as-judge, A/B testing and regression testing, evaluation tools, prompt versioning and management, and finally cost, latency and observability in production.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Defining Success Criteria and Metrics",
+              "learning_objective": "Define measurable success criteria and metrics for a prompt-driven task.",
+              "description": "This topic covers translating requirements into criteria such as accuracy, completeness, format compliance, tone, safety and latency, choosing quantitative versus qualitative metrics, and writing evaluation rubrics that different reviewers can apply consistently.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Evaluation Datasets",
+              "learning_objective": "Create representative evaluation datasets including typical, edge and adversarial cases.",
+              "description": "This topic covers collecting real or synthetic inputs, writing expected outputs or reference answers, covering edge cases and adversarial inputs, balancing categories, using ChatGPT to generate synthetic test data with human review, and storing datasets in versioned files.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Human, Rule-Based and Automated Evaluation",
+              "learning_objective": "Implement automated checks and combine them with human review to evaluate prompt outputs.",
+              "description": "This topic covers exact-match and regex checks, schema validation, keyword and length checks, similarity metrics, and human review workflows, with Python code that runs a prompt over a dataset and scores each output.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "LLM-as-a-Judge Evaluation",
+              "learning_objective": "Design LLM-as-a-judge prompts and assess their reliability and biases.",
+              "description": "This topic covers writing grading prompts with rubrics, pairwise comparison versus single-answer scoring, requiring reasoning before scores, known biases such as position and verbosity bias, and calibrating judges against human labels.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "A/B Testing and Regression Testing of Prompts",
+              "learning_objective": "Compare prompt versions systematically and prevent regressions when prompts or models change.",
+              "description": "This topic covers running prompt variants on the same dataset, comparing scores, statistical caution with small samples, regression suites run before deployment, model upgrade testing, and automating evaluations in continuous integration with a scripted test harness.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Evaluation and Observability Tools",
+              "learning_objective": "Describe common evaluation and observability tools and select one for a given project.",
+              "description": "This topic surveys tools such as OpenAI Evals and the platform evaluation dashboard, promptfoo, LangSmith, Langfuse, Weights and Biases and similar platforms, covering tracing, dataset management, scoring and dashboards. The focus is on tool usage and selection rather than writing programs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prompt Versioning and Prompt Management",
+              "learning_objective": "Manage prompts as versioned assets with documentation, templates and change history.",
+              "description": "This topic covers storing prompts in Git, semantic versioning, prompt registries and platform-managed prompt objects, documenting purpose, variables, model and test results, review processes and rollback, treating prompts with the same rigour as code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Optimising Prompts for Cost and Latency",
+              "learning_objective": "Optimise prompts and model choices to reduce cost and latency without lowering quality.",
+              "description": "This topic covers shortening prompts, removing redundant instructions, choosing smaller models where adequate, model routing, caching stable prefixes, limiting output length, batching, parallel calls and streaming, and measuring the quality impact of each optimisation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Responsible AI, Safety and Prompt Security",
+          "subject_description": "This subject prepares the learner to build and discuss ChatGPT solutions that are safe, fair, secure and legally compliant, topics interviewers increasingly treat as mandatory for Prompt Engineers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain responsible AI principles, mitigate hallucination and bias, identify and defend against prompt injection and jailbreaks, apply moderation and guardrails, protect sensitive data, and describe key regulations, intellectual property and usage policy considerations affecting generative AI deployments.",
+          "subject_pathway_json": "The subject begins with responsible AI principles, moves through hallucination and bias mitigation, then security threats such as prompt injection and jailbreaking, defensive guardrails and moderation, data privacy, legal and regulatory frameworks, and finally organisational governance and usage policies.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Responsible AI Principles",
+              "learning_objective": "Explain the core principles of responsible AI and how they apply to prompt engineering work.",
+              "description": "This topic covers fairness, transparency, accountability, privacy, safety, reliability and human oversight, frameworks such as the NIST AI Risk Management Framework, and how a Prompt Engineer applies these principles when designing and documenting prompts.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hallucination Detection and Mitigation",
+              "learning_objective": "Apply techniques that reduce and detect hallucinations in ChatGPT outputs.",
+              "description": "This topic covers why hallucinations occur, grounding with retrieval, requesting citations and verifying them, allowing 'I don't know', lowering temperature for factual tasks, self-verification prompts, and human review for high-stakes outputs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bias, Fairness and Inclusive Prompting",
+              "learning_objective": "Identify sources of bias in model outputs and design prompts and tests that reduce unfair outcomes.",
+              "description": "This topic covers training data bias, stereotypes in generated content, testing outputs across demographic variations, inclusive language guidelines, and avoiding use of LLMs for unfair automated decisions in areas such as hiring or lending.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prompt Injection Attacks",
+              "learning_objective": "Explain direct and indirect prompt injection attacks and assess the risks they pose to applications.",
+              "description": "This topic covers direct injection by users, indirect injection through web pages, emails and documents, data exfiltration through tool calls, system prompt leakage, and real-world incident patterns, using the OWASP Top 10 for LLM Applications as a reference.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Jailbreaking and Adversarial Prompts",
+              "learning_objective": "Recognise jailbreak techniques and explain how applications defend against them.",
+              "description": "This topic explains common jailbreak categories such as role-play framing, obfuscation and multi-turn escalation at a conceptual level, why they work, and defensive approaches including layered safeguards, red-teaming and monitoring.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Guardrails and the Moderation API",
+              "learning_objective": "Implement input and output guardrails, including calls to a moderation endpoint, in an application.",
+              "description": "This topic covers calling the moderation endpoint to classify content, input validation, output filtering, topic restriction classifiers, guardrail libraries, and code that checks user input and model output before display.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Privacy and Handling Sensitive Information",
+              "learning_objective": "Apply data-minimisation and privacy practices when sending data to ChatGPT and the API.",
+              "description": "This topic covers personally identifiable information, redaction and anonymisation, data retention and training settings, enterprise data agreements, confidential company data, and privacy laws such as GDPR and India's Digital Personal Data Protection Act.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "AI Regulation, Intellectual Property and Usage Policies",
+              "learning_objective": "Describe key AI regulations, copyright considerations and provider usage policies relevant to generative AI.",
+              "description": "This topic covers the EU AI Act risk categories, emerging national AI guidance, copyright and ownership of generated content, licensing of training data debates, disclosure of AI-generated content, and provider usage policies. Learners are advised to verify current legal requirements with official sources.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Applied Prompt Engineering Use Cases in Information Technology",
+          "subject_description": "This subject applies prompt engineering skills to the real use cases IT companies hire Prompt Engineers to deliver, giving learners concrete examples to discuss and demonstrate in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to design effective ChatGPT prompts for content generation, summarisation, code generation and review, customer support, data analysis, test case generation and documentation. The learner will be able to justify design choices, identify risks in each use case and propose evaluation approaches suited to each application.",
+          "subject_pathway_json": "The subject moves through representative IT use cases from simple to complex: content writing, summarisation, software development assistance, test generation, customer support assistants, data analysis and SQL generation, technical documentation, and finally an end-to-end prompt application design exercise.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Content Generation and Rewriting",
+              "learning_objective": "Design prompts that produce high-quality marketing, email and technical content in a required style.",
+              "description": "This topic covers style guides in prompts, brand voice examples, audience targeting, rewriting and editing prompts, generating multiple variants, avoiding generic or repetitive phrasing, and fact-checking generated content before publication.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Summarisation of Documents and Meetings",
+              "learning_objective": "Design summarisation prompts for different lengths, audiences and purposes.",
+              "description": "This topic covers extractive versus abstractive summaries, executive summaries, action-item extraction from meeting transcripts, map-reduce summarisation for long documents, preserving key numbers and names, and checking summaries for omissions and distortions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Code Generation, Debugging and Refactoring with ChatGPT",
+              "learning_objective": "Use ChatGPT to generate, debug and refactor code, and critically review the code it produces.",
+              "description": "This topic covers prompting with language, version, constraints and examples, pasting error messages for debugging, requesting refactoring with before-and-after comparisons, generating code comments, reviewing generated code for bugs and security issues, and coding assistants such as Codex and GitHub Copilot.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Case and Test Data Generation",
+              "learning_objective": "Design prompts that generate test cases, unit tests and synthetic test data from requirements or code.",
+              "description": "This topic covers generating functional test scenarios from user stories, boundary and negative cases, unit tests for a given function using frameworks such as pytest, realistic synthetic test data, and validating generated tests by running them.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Customer Support and Chatbot Prompt Design",
+              "learning_objective": "Design the system prompt and conversation behaviour of a customer support assistant.",
+              "description": "This topic covers defining scope, tone and escalation rules, grounding answers in knowledge bases, handling angry or off-topic users, collecting required details, avoiding promises the business cannot keep, and designing handoff to human agents.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Analysis and Natural Language to SQL",
+              "learning_objective": "Use ChatGPT for data analysis and generate correct SQL queries from natural-language questions.",
+              "description": "This topic covers supplying table schemas and sample rows, generating SQL from questions, validating and explaining queries, avoiding destructive statements, using the data analysis tool for spreadsheets, and interpreting charts and statistics produced by the model.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Technical Documentation and Knowledge Management",
+              "learning_objective": "Design prompts that create and maintain technical documentation, FAQs and knowledge-base articles.",
+              "description": "This topic covers generating README files, API documentation, user guides, release notes and FAQs from source material, enforcing templates, keeping terminology consistent, and review workflows with subject-matter experts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Designing an End-to-End Prompt Application",
+              "learning_objective": "Design a complete prompt-driven application from requirements to evaluation and deployment.",
+              "description": "This topic integrates the pathway in a design exercise: gathering requirements, choosing models, designing prompts and tools, adding retrieval, structured outputs, guardrails, evaluation datasets, monitoring and cost estimates, and presenting the design clearly as in a system-design interview.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness: Portfolio, Practical Assessments and Behavioural Preparation",
+          "subject_description": "This subject converts the learner's knowledge into interview performance by preparing a portfolio, practising common technical and practical rounds, and rehearsing behavioural and HR questions for Prompt Engineer roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to present a prompt engineering portfolio, answer frequently asked conceptual and scenario-based questions, complete live prompt-writing and take-home assessments, communicate trade-offs clearly, answer behavioural questions using the STAR method, and discuss career growth and compensation professionally.",
+          "subject_pathway_json": "The subject starts with understanding the Prompt Engineer role and hiring process, then covers resume and portfolio building, frequently asked conceptual questions, scenario-based questions, live and take-home assessments, communication of prompt decisions, behavioural and HR questions, and finally continuous learning.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Prompt Engineer Role and Hiring Process",
+              "learning_objective": "Describe the Prompt Engineer role, related job titles and the typical interview process in IT companies.",
+              "description": "This topic covers job titles such as Prompt Engineer, AI Engineer, Conversational AI Designer and LLM Application Developer, typical responsibilities and required skills, interview stages from screening to technical and HR rounds, and how to read job descriptions to target preparation.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Resume and Prompt Engineering Portfolio",
+              "learning_objective": "Create a resume and portfolio that demonstrate prompt engineering skills through documented projects.",
+              "description": "This topic covers selecting portfolio projects such as a custom GPT, a RAG chatbot and an evaluation report, documenting problem, prompts, iterations and results, hosting on GitHub, writing achievement-focused resume bullets and presenting academic projects effectively.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Frequently Asked Conceptual Interview Questions",
+              "learning_objective": "Answer frequently asked conceptual questions on LLMs, ChatGPT and prompting accurately and concisely.",
+              "description": "This topic compiles common questions on tokens, temperature, hallucination, few-shot prompting, chain-of-thought, RAG versus fine-tuning, function calling, prompt injection and evaluation, with guidance on structuring answers using definition, example and trade-off.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scenario-Based and Problem-Solving Questions",
+              "learning_objective": "Analyse scenario-based interview questions and propose structured, well-reasoned prompt solutions.",
+              "description": "This topic practises scenarios such as an inconsistent chatbot, a hallucinating support bot, rising API costs, a prompt failing after a model upgrade and a request to process sensitive data, using a framework of clarifying, diagnosing, proposing, testing and monitoring.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Live Prompt-Writing and Take-Home Assessments",
+              "learning_objective": "Complete live prompt-writing exercises and take-home assignments to a professional standard.",
+              "description": "This topic covers thinking aloud while writing prompts, rewriting weak prompts, testing quickly with varied inputs, timeboxing, documenting assumptions, presenting evaluation evidence and submitting clean, well-documented take-home deliverables.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating Prompt Design Decisions",
+              "learning_objective": "Explain prompt design decisions and trade-offs clearly to technical and non-technical stakeholders.",
+              "description": "This topic covers explaining why a prompt is structured a certain way, presenting before-and-after results, discussing accuracy, cost and latency trade-offs, communicating limitations honestly and adapting explanations for product managers, developers and business stakeholders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural and HR Interview Preparation",
+              "learning_objective": "Answer behavioural and HR questions using the STAR method with relevant academic and project examples.",
+              "description": "This topic covers questions on teamwork, handling failure, learning new technology, ethical dilemmas with AI, strengths and weaknesses, and career goals, using the STAR method, plus guidance on questions to ask interviewers and discussing salary expectations professionally.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Continuous Learning in a Fast-Changing Field",
+              "learning_objective": "Create a personal plan to stay current with ChatGPT, LLM research and prompt engineering practice.",
+              "description": "This topic covers following official documentation, cookbooks and changelogs, research papers, reputable courses, communities and newsletters, experimenting with new model releases, and demonstrating a learning mindset in interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Prompt Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "ChatGPT",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "ChatGPT"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,2540 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "JavaScript Interview Questions for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "A structured interview-preparation pathway that takes fresh graduates from web fundamentals through JavaScript, front-end development with React, back-end development with Node.js and Express, databases, security, testing, data structures and algorithms, DevOps and system design, finishing with project, behavioural and HR interview readiness for Full Stack Developer roles in the Information Technology industry.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "On completing this pathway, learners will be able to explain how the web works and build semantic, accessible and responsive interfaces with HTML and CSS. They will be able to write correct, idiomatic JavaScript, reason about scope, closures, prototypes and asynchronous execution, and solve output-prediction and polyfill questions. They will be able to build React front ends and Node.js and Express back ends, design and query SQL and MongoDB databases, secure applications against common vulnerabilities, and test and debug code across the stack. They will also be able to solve data structures and algorithms problems in JavaScript, use Git and deployment tools, discuss entry-level system design, and present their projects and themselves confidently in technical, behavioural and HR interview rounds.",
+      "proficiency_pathway_pathway_json": "This pathway prepares fresh graduates to clear interviews for Full Stack Developer roles by sequencing subjects from foundational web and language knowledge, through front-end and back-end development, to engineering practices, problem solving, architecture and interview conduct. Each subject can be studied independently to achieve its own learning objective, yet the order reflects the dependencies between them. The exhaustive set of subjects, in learning order, is: (1) Web Fundamentals and How the Internet Works; (2) HTML5 Semantic Markup and Accessibility; (3) CSS3 Styling, Layout and Responsive Design; (4) JavaScript Core Fundamentals; (5) Functions, Scope, Closures and the this Keyword; (6) Objects, Prototypes and Object-Oriented JavaScript; (7) Asynchronous JavaScript and the Event Loop; (8) DOM Manipulation, Events and Browser APIs; (9) Modern JavaScript (ES6+), Modules and Tooling; (10) TypeScript Essentials for JavaScript Developers; (11) React Fundamentals; (12) Advanced React, State Management and Performance; (13) Node.js Fundamentals; (14) Express.js and RESTful API Development; (15) Databases: SQL, MongoDB and Data Modelling; (16) Authentication, Authorisation and Web Application Security; (17) Testing and Debugging Full Stack Applications; (18) Data Structures and Algorithms in JavaScript; (19) Version Control, DevOps and Deployment Basics; (20) System Design Fundamentals for Full Stack Developers; (21) Projects, Behavioural and HR Interview Preparation.",
+      "no_of_subjects": "21",
+      "subjects": [
+        {
+          "subject_name": "Web Fundamentals and How the Internet Works",
+          "subject_description": "This subject builds the foundational mental model of how browsers, servers, networks and protocols cooperate to deliver a web application, which interviewers expect every full stack fresher to explain clearly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the end-to-end journey of a web request, describe the roles of DNS, HTTP, HTTPS and TLS, distinguish client-side from server-side responsibilities, interpret HTTP methods, headers and status codes, and describe how browsers render pages. They will confidently answer common interview questions such as what happens when you type a URL into a browser.",
+          "subject_pathway_json": "This subject establishes the networking and protocol knowledge on which every later front-end and back-end subject depends, and it is the usual opening area of a full stack interview. The subject is sequenced into the following topics, to be learned in order: (1) Client-Server Architecture and the Request-Response Cycle; (2) What Happens When You Type a URL; (3) DNS, IP Addresses, Domains and Hosting; (4) HTTP Methods, Status Codes and Headers; (5) HTTPS, TLS and Basic Web Security Concepts; (6) Cookies, Sessions and Web Storage; (7) Browser Rendering Pipeline and Critical Rendering Path; (8) Web Architecture Vocabulary: APIs, CDNs, Caching and Proxies.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Client-Server Architecture and the Request-Response Cycle",
+              "learning_objective": "Learners will be able to describe the client-server model and explain how a request travels from a browser to a server and back.",
+              "description": "This topic explains clients, servers, and the request-response cycle. It covers the roles of browsers, web servers, application servers and databases, the difference between static and dynamic content, stateless communication, and how a typical three-tier web application is organised. Learners also review the distinction between front end, back end and full stack responsibilities, which interviewers frequently ask freshers to articulate.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "What Happens When You Type a URL",
+              "learning_objective": "Learners will be able to narrate, step by step, everything that happens from entering a URL to seeing a rendered page.",
+              "description": "This topic walks through URL parsing, browser cache checks, DNS resolution, TCP handshake, TLS negotiation, sending the HTTP request, server processing, receiving the response, and browser rendering. Learners practise delivering a structured, layered answer to this classic interview question and learn which details to emphasise for a full stack role, including caching, CDNs, load balancers and redirects.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DNS, IP Addresses, Domains and Hosting",
+              "learning_objective": "Learners will be able to explain how domain names are resolved to IP addresses and how websites are hosted.",
+              "description": "This topic covers IPv4 and IPv6 addresses, ports, domain names, DNS resolvers, root and authoritative name servers, common DNS record types such as A, AAAA, CNAME, MX and TXT, TTL and DNS caching. It also introduces shared hosting, virtual private servers, cloud hosting and platform services, giving learners vocabulary to discuss where and how applications are deployed.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "HTTP Methods, Status Codes and Headers",
+              "learning_objective": "Learners will be able to choose correct HTTP methods and status codes and explain the purpose of common request and response headers.",
+              "description": "This topic covers GET, POST, PUT, PATCH, DELETE, OPTIONS and HEAD, along with safety and idempotency. It explains status code classes 1xx to 5xx and frequently asked codes such as 200, 201, 204, 301, 304, 400, 401, 403, 404, 409, 500 and 503. Learners study headers including Content-Type, Accept, Authorization, Cache-Control, ETag, Cookie and Set-Cookie, and the request and response message structure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "HTTPS, TLS and Basic Web Security Concepts",
+              "learning_objective": "Learners will be able to explain why HTTPS is required and describe how TLS protects data in transit.",
+              "description": "This topic explains encryption in transit, symmetric and asymmetric cryptography at a conceptual level, digital certificates, certificate authorities, and the TLS handshake. Learners also review mixed content, HSTS, and why sensitive data such as passwords and tokens must never travel over plain HTTP. The topic prepares learners to answer conceptual security questions without implementation detail.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cookies, Sessions and Web Storage",
+              "learning_objective": "Learners will be able to compare cookies, sessions, localStorage and sessionStorage and use the browser storage APIs correctly.",
+              "description": "This topic covers how cookies are set and sent, cookie attributes such as HttpOnly, Secure, SameSite, Domain, Path and Expires, server-side sessions, and the localStorage, sessionStorage and IndexedDB browser APIs. Learners write snippets that read and write storage, serialise objects with JSON, and evaluate which storage suits authentication tokens, user preferences and offline data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Browser Rendering Pipeline and Critical Rendering Path",
+              "learning_objective": "Learners will be able to explain how a browser turns HTML, CSS and JavaScript into pixels and identify what blocks rendering.",
+              "description": "This topic covers parsing HTML into the DOM, CSS into the CSSOM, building the render tree, layout or reflow, paint and compositing. It explains render-blocking resources, the effect of script placement, async and defer attributes, repaint versus reflow, and why minimising layout thrashing improves performance. Learners connect these ideas to common performance interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Web Architecture Vocabulary: APIs, CDNs, Caching and Proxies",
+              "learning_objective": "Learners will be able to define and relate key web architecture terms used in full stack interviews.",
+              "description": "This topic introduces APIs, REST and GraphQL at a high level, content delivery networks, browser, proxy and server caching, reverse proxies, load balancers, web sockets and server-sent events. Learners learn when each element appears in a typical production architecture and practise explaining them concisely, preparing them for later subjects on API design and system design.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "HTML5 Semantic Markup and Accessibility",
+          "subject_description": "This subject covers structuring web pages with correct, semantic and accessible HTML5, including forms, media and SEO-relevant markup frequently tested in front-end interview rounds.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write well-structured, semantic HTML5 documents, build accessible forms with native validation, embed media correctly, apply ARIA attributes appropriately, and explain how semantic markup improves accessibility and search engine optimisation. They will be able to answer interview questions on doctype, block versus inline elements, data attributes and accessibility best practices.",
+          "subject_pathway_json": "This subject gives learners the markup foundation that every front-end framework ultimately renders, and it is commonly assessed through short coding and conceptual questions. The subject is sequenced into the following topics, to be learned in order: (1) HTML Document Structure and Core Elements; (2) Semantic HTML5 Elements; (3) HTML Forms, Input Types and Native Validation; (4) Web Accessibility Fundamentals and ARIA; (5) Multimedia, iframes and Embedded Content; (6) Meta Tags, SEO Basics and Data Attributes.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "HTML Document Structure and Core Elements",
+              "learning_objective": "Learners will be able to write a valid HTML5 document and use core elements correctly.",
+              "description": "This topic covers the doctype declaration, html, head and body elements, meta tags for charset and viewport, linking stylesheets and scripts, headings, paragraphs, lists, links, images and tables. It explains block-level versus inline elements, nesting rules, attributes, and character entities. Learners write complete page skeletons and correct malformed markup, a common warm-up interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Semantic HTML5 Elements",
+              "learning_objective": "Learners will be able to choose semantic elements that convey meaning and improve accessibility and SEO.",
+              "description": "This topic covers header, nav, main, section, article, aside, footer, figure, figcaption, time, mark and details with summary. Learners refactor div-heavy layouts into semantic markup and explain why semantics help screen readers, search engines and maintainability. The topic also discusses landmark regions and the correct heading hierarchy.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "HTML Forms, Input Types and Native Validation",
+              "learning_objective": "Learners will be able to build forms with appropriate input types, labels and built-in validation.",
+              "description": "This topic covers the form element, action and method attributes, input types such as email, number, date, password, checkbox, radio and file, select, textarea and button. It explains label association, fieldset and legend, required, pattern, min, max and maxlength attributes, the Constraint Validation API, and how form data is submitted. Learners build and validate sample registration forms.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Web Accessibility Fundamentals and ARIA",
+              "learning_objective": "Learners will be able to apply accessibility principles and ARIA attributes to make interfaces usable by everyone.",
+              "description": "This topic introduces WCAG principles of perceivable, operable, understandable and robust content, alt text, keyboard navigation, focus management, tabindex, colour contrast, and screen reader behaviour. It covers ARIA roles, states and properties such as aria-label, aria-hidden, aria-expanded and aria-live, and the rule of preferring native elements. Learners fix inaccessible snippets.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Multimedia, iframes and Embedded Content",
+              "learning_objective": "Learners will be able to embed audio, video, images and external content responsibly.",
+              "description": "This topic covers the audio and video elements with controls, source and track, responsive images using srcset, sizes and the picture element, lazy loading with the loading attribute, SVG and canvas basics, and iframes with the sandbox attribute. Learners write markup that serves optimised images for different devices and discuss performance and security trade-offs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Meta Tags, SEO Basics and Data Attributes",
+              "learning_objective": "Learners will be able to use meta tags and data attributes and explain basic on-page SEO.",
+              "description": "This topic covers title and description meta tags, Open Graph tags, canonical links, robots directives, structured data concepts, and how semantic markup supports search ranking. It also explains custom data-* attributes and reading them from JavaScript through the dataset property. Learners discuss why client-side rendering can affect SEO, preparing for later server-side rendering discussions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "CSS3 Styling, Layout and Responsive Design",
+          "subject_description": "This subject develops the CSS skills needed to style and lay out modern responsive interfaces, covering the box model, specificity, Flexbox, Grid, positioning, media queries and animations.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to style pages with correct selectors, predict which rules apply through the cascade and specificity, build layouts using Flexbox and Grid, create responsive designs with media queries and relative units, and add transitions and animations. They will be able to solve common interview tasks such as centring elements and explaining the box model.",
+          "subject_pathway_json": "This subject equips learners to translate designs into working layouts, a skill tested in practical front-end rounds and take-home assignments. The subject is sequenced into the following topics, to be learned in order: (1) Selectors, Cascade, Specificity and Inheritance; (2) The Box Model, Display and Units; (3) Positioning, Stacking Context and Overflow; (4) Flexbox Layout; (5) CSS Grid Layout; (6) Responsive Design and Media Queries; (7) Transitions, Transforms and Animations; (8) CSS Architecture, Preprocessors and Utility Frameworks.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Selectors, Cascade, Specificity and Inheritance",
+              "learning_objective": "Learners will be able to write precise selectors and predict which styles win using cascade and specificity rules.",
+              "description": "This topic covers type, class, ID, attribute, descendant, child, sibling, pseudo-class and pseudo-element selectors. It explains the cascade order, specificity calculation, the effect of !important, inheritance of properties, and the initial, inherit and unset keywords. Learners solve predict-the-colour exercises and refactor overly specific selectors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "The Box Model, Display and Units",
+              "learning_objective": "Learners will be able to explain the CSS box model and choose appropriate display values and units.",
+              "description": "This topic covers content, padding, border and margin, the box-sizing property, margin collapsing, and display values block, inline, inline-block and none. It explains absolute and relative units including px, em, rem, percent, vw and vh, and when each is appropriate. Learners debug layout issues caused by box sizing and margin collapse.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Positioning, Stacking Context and Overflow",
+              "learning_objective": "Learners will be able to use CSS positioning and z-index correctly to place and layer elements.",
+              "description": "This topic covers static, relative, absolute, fixed and sticky positioning, containing blocks, the z-index property, stacking contexts and what creates them, floats and clearing, and overflow handling. Learners build sticky headers, modal overlays and tooltips, and explain why a high z-index sometimes appears to have no effect.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Flexbox Layout",
+              "learning_objective": "Learners will be able to build one-dimensional layouts using Flexbox properties.",
+              "description": "This topic covers flex containers and items, main and cross axes, flex-direction, flex-wrap, justify-content, align-items, align-content, gap, and the flex-grow, flex-shrink and flex-basis properties. Learners implement navigation bars, card rows and the classic centre-a-div exercise, and explain how flex shorthand values behave.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "CSS Grid Layout",
+              "learning_objective": "Learners will be able to build two-dimensional page layouts using CSS Grid.",
+              "description": "This topic covers grid containers, grid-template-columns and rows, the fr unit, repeat, minmax, auto-fit and auto-fill, grid areas, line placement, gap and alignment. Learners create dashboard and gallery layouts and compare when Grid is preferable to Flexbox, a frequent interview discussion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Responsive Design and Media Queries",
+              "learning_objective": "Learners will be able to create mobile-first responsive designs that adapt across devices.",
+              "description": "This topic covers the viewport meta tag, mobile-first strategy, media queries with breakpoints, fluid typography with clamp, responsive images, container queries, and testing with browser device tools. Learners convert a fixed-width layout into a responsive one and justify breakpoint choices.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Transitions, Transforms and Animations",
+              "learning_objective": "Learners will be able to add smooth transitions, transforms and keyframe animations to interfaces.",
+              "description": "This topic covers the transition property, timing functions, transform functions such as translate, scale and rotate, keyframe animations, and animation properties. It explains why animating transform and opacity performs better than animating layout properties, and how to respect reduced-motion preferences. Learners build hover effects and loading spinners.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "CSS Architecture, Preprocessors and Utility Frameworks",
+              "learning_objective": "Learners will be able to compare approaches for organising CSS in larger projects.",
+              "description": "This topic introduces naming conventions such as BEM, CSS custom properties, preprocessors such as Sass, CSS Modules, CSS-in-JS, and utility-first frameworks such as Tailwind CSS, plus component libraries. Learners evaluate trade-offs in maintainability, bundle size and team consistency, and discuss which approach they would choose for a React project.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "JavaScript Core Fundamentals",
+          "subject_description": "This subject covers the core language building blocks of JavaScript, including variables, data types, operators, type coercion, control flow, strings, arrays and error handling, which form the basis of most fresher coding questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to declare variables correctly using let, const and var, distinguish primitive and reference types, predict the output of coercion and equality expressions, write control flow and loops, manipulate strings and arrays with built-in methods, and handle errors gracefully. They will confidently answer output-prediction questions that interviewers use to test fundamentals.",
+          "subject_pathway_json": "This subject is the heart of the JavaScript skill assessment, and almost every later subject builds on these language fundamentals. The subject is sequenced into the following topics, to be learned in order: (1) JavaScript Overview, Engines and Runtime Environments; (2) Variables: var, let, const and Hoisting; (3) Data Types: Primitives and Reference Types; (4) Operators, Type Coercion and Equality; (5) Control Flow and Loops; (6) Strings and String Methods; (7) Arrays and Array Methods; (8) Error Handling and Debugging Basics.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "JavaScript Overview, Engines and Runtime Environments",
+              "learning_objective": "Learners will be able to describe what JavaScript is, how it is executed, and where it runs.",
+              "description": "This topic covers the history of JavaScript and ECMAScript versions, interpreted versus just-in-time compiled execution, engines such as V8 and SpiderMonkey, and runtime environments including browsers, Node.js, Deno and Bun. Learners explain the single-threaded nature of JavaScript and the difference between the language and host-provided APIs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Variables: var, let, const and Hoisting",
+              "learning_objective": "Learners will be able to declare variables appropriately and predict hoisting and temporal dead zone behaviour.",
+              "description": "This topic covers declaration, initialisation and assignment, function and block scope, redeclaration rules, hoisting of var and function declarations, the temporal dead zone for let and const, and immutability of bindings versus objects. Learners predict the output of tricky hoisting snippets, a very common fresher interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Types: Primitives and Reference Types",
+              "learning_objective": "Learners will be able to distinguish primitive and reference types and predict copy and comparison behaviour.",
+              "description": "This topic covers string, number, bigint, boolean, undefined, null and symbol primitives, objects as reference types, the typeof operator and its quirks, null versus undefined, NaN and Infinity, floating-point precision issues, and copying by value versus by reference. Learners write snippets showing mutation through shared references.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Operators, Type Coercion and Equality",
+              "learning_objective": "Learners will be able to predict the result of expressions involving implicit coercion and choose the correct equality operator.",
+              "description": "This topic covers arithmetic, comparison, logical, bitwise, ternary, nullish coalescing and optional chaining operators, truthy and falsy values, implicit and explicit coercion, loose equality versus strict equality, Object.is, and operator precedence. Learners solve output-prediction puzzles such as adding arrays and strings.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Control Flow and Loops",
+              "learning_objective": "Learners will be able to implement decision logic and iteration using the appropriate constructs.",
+              "description": "This topic covers if-else, switch, for, while, do-while, for...in and for...of loops, break and continue, labelled statements, and the differences between iterating objects and arrays. Learners solve problems such as FizzBuzz, number patterns and prime checks, and explain why for...in is unsuitable for arrays.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Strings and String Methods",
+              "learning_objective": "Learners will be able to manipulate strings using built-in methods and template literals.",
+              "description": "This topic covers string immutability, template literals, tagged templates, and methods including slice, substring, indexOf, includes, startsWith, split, join, replace, replaceAll, trim, padStart, toUpperCase and localeCompare. Learners solve classic problems such as reversing a string, checking palindromes, counting characters and capitalising words.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Arrays and Array Methods",
+              "learning_objective": "Learners will be able to use mutating and non-mutating array methods to transform data.",
+              "description": "This topic covers creating arrays, push, pop, shift, unshift, splice, slice, concat, indexOf, includes, find, findIndex, some, every, flat, sort with comparators, and newer non-mutating methods such as toSorted and at. Learners distinguish methods that mutate from those that return new arrays and solve deduplication and flattening problems.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Error Handling and Debugging Basics",
+              "learning_objective": "Learners will be able to handle runtime errors with try, catch and finally and create custom errors.",
+              "description": "This topic covers syntax versus runtime errors, built-in error types such as TypeError, ReferenceError and RangeError, try-catch-finally, throwing errors, custom error classes, and strict mode. Learners write defensive code, read stack traces, and use console methods and breakpoints for debugging.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Functions, Scope, Closures and the this Keyword",
+          "subject_description": "This subject covers JavaScript functions in depth, including function forms, execution context, lexical scope, closures, higher-order functions and the behaviour of this, which are the most frequently probed topics in JavaScript interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write functions in all common forms, explain execution context and the call stack, reason about lexical scope and closures, build higher-order functions, predict the value of this in different call sites, and use call, apply and bind. They will implement interview favourites such as debounce, throttle, memoize, currying and polyfills.",
+          "subject_pathway_json": "This subject turns basic language knowledge into deep functional understanding, which interviewers use to separate prepared candidates from others. The subject is sequenced into the following topics, to be learned in order: (1) Function Declarations, Expressions and Arrow Functions; (2) Execution Context, Call Stack and Lexical Scope; (3) Closures and Their Practical Uses; (4) Higher-Order Functions and Functional Array Methods; (5) The this Keyword and Binding Rules; (6) Currying, Memoization, Debounce and Throttle; (7) Writing Polyfills for Built-in Methods.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Function Declarations, Expressions and Arrow Functions",
+              "learning_objective": "Learners will be able to write and compare different function forms and choose the appropriate one.",
+              "description": "This topic covers function declarations, function expressions, named function expressions, arrow functions, default parameters, rest parameters, the arguments object, return values, and immediately invoked function expressions. Learners compare hoisting and this behaviour across forms and explain why arrow functions cannot be used as constructors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Execution Context, Call Stack and Lexical Scope",
+              "learning_objective": "Learners will be able to explain how JavaScript creates execution contexts and resolves variables through the scope chain.",
+              "description": "This topic covers the global and function execution contexts, the creation and execution phases, the call stack, stack overflow, lexical environment, the scope chain, block scope, and variable shadowing. Learners trace the call stack for nested function calls and predict which variable a function will access.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Closures and Their Practical Uses",
+              "learning_objective": "Learners will be able to create closures and use them for data privacy, state retention and function factories.",
+              "description": "This topic covers how inner functions retain access to outer variables, closures in loops with var versus let, the module pattern, private counters, function factories, and memory implications of closures. Learners solve the classic setTimeout-in-a-loop question and implement a once function and a counter with private state.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Higher-Order Functions and Functional Array Methods",
+              "learning_objective": "Learners will be able to use and write higher-order functions to transform data declaratively.",
+              "description": "This topic covers functions as first-class values, callbacks, map, filter, reduce, forEach, function composition, pure functions, immutability and side effects. Learners chain array methods to transform datasets, implement grouping and counting with reduce, and compose small utility functions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "The this Keyword and Binding Rules",
+              "learning_objective": "Learners will be able to predict the value of this in any invocation and control it explicitly.",
+              "description": "This topic covers default, implicit, explicit and new binding, this in arrow functions, in methods, in callbacks, in classes and in strict mode, and lost this when methods are passed as callbacks. Learners use call, apply and bind and solve output-prediction snippets that combine objects, arrow functions and timers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Currying, Memoization, Debounce and Throttle",
+              "learning_objective": "Learners will be able to implement common functional utilities that are frequently asked in coding rounds.",
+              "description": "This topic covers currying and partial application, infinite currying for sums, memoization with caches, debouncing for search inputs, throttling for scroll handlers, and the difference between debounce and throttle. Learners write each utility from scratch and explain real-world use cases in user interfaces.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Polyfills for Built-in Methods",
+              "learning_objective": "Learners will be able to implement polyfills for common built-in functions to demonstrate deep understanding.",
+              "description": "This topic covers what polyfills are and why they exist, and guides learners to implement Array.prototype.map, filter and reduce, Function.prototype.bind, call and apply, and Promise.all. Learners handle edge cases such as sparse arrays and missing initial values, a favourite exercise in product-company interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Objects, Prototypes and Object-Oriented JavaScript",
+          "subject_description": "This subject covers how JavaScript models data and behaviour through objects, prototypes and ES6 classes, including copying, immutability and object-oriented principles applied in JavaScript.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to create and manipulate objects, explain prototypal inheritance and the prototype chain, write ES6 classes with inheritance, getters, setters and private fields, perform shallow and deep copies correctly, and apply object-oriented principles in JavaScript. They will answer interview questions comparing classical and prototypal inheritance with confidence.",
+          "subject_pathway_json": "This subject explains the object model underlying every JavaScript library and framework, a recurring theme in technical interviews. The subject is sequenced into the following topics, to be learned in order: (1) Object Creation, Properties and Methods; (2) Destructuring, Spread and Rest with Objects and Arrays; (3) Shallow Copy, Deep Copy and Immutability; (4) Prototypes and the Prototype Chain; (5) ES6 Classes, Inheritance and Private Fields; (6) OOP Principles and Design Patterns in JavaScript; (7) Built-in Objects: Map, Set, WeakMap, Symbol, Date, Math and JSON.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Object Creation, Properties and Methods",
+              "learning_objective": "Learners will be able to create objects in multiple ways and access, add and delete properties.",
+              "description": "This topic covers object literals, constructor functions, Object.create, shorthand properties and methods, computed property names, dot versus bracket notation, the delete and in operators, hasOwnProperty and Object.hasOwn, and iterating with Object.keys, values and entries. Learners convert between objects and arrays of entries.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Destructuring, Spread and Rest with Objects and Arrays",
+              "learning_objective": "Learners will be able to use destructuring, spread and rest syntax to write concise code.",
+              "description": "This topic covers array and object destructuring, default values, renaming, nested destructuring, destructuring in function parameters, the spread operator for copying and merging, and rest syntax for collecting remaining items. Learners refactor verbose code and predict outputs when spreading nested objects.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Shallow Copy, Deep Copy and Immutability",
+              "learning_objective": "Learners will be able to copy objects correctly and protect data from unintended mutation.",
+              "description": "This topic covers reference sharing, shallow copies with spread and Object.assign, deep copies with structuredClone and the limitations of JSON-based cloning, writing a recursive deep clone, Object.freeze, Object.seal, and property descriptors. Learners debug bugs caused by accidental mutation of nested state.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Prototypes and the Prototype Chain",
+              "learning_objective": "Learners will be able to explain prototypal inheritance and trace property lookup through the prototype chain.",
+              "description": "This topic covers the internal prototype link, the prototype property of functions, __proto__ versus Object.getPrototypeOf, property lookup and shadowing, inheriting with Object.create, and how built-in methods are shared through prototypes. Learners draw prototype chains and implement inheritance between constructor functions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "ES6 Classes, Inheritance and Private Fields",
+              "learning_objective": "Learners will be able to write ES6 classes with constructors, inheritance, static members and encapsulation.",
+              "description": "This topic covers class syntax, constructors, instance and static methods, extends and super, getters and setters, public and private class fields, static initialisation blocks, and how classes relate to prototypes underneath. Learners model a small domain, such as a bank account hierarchy, using classes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "OOP Principles and Design Patterns in JavaScript",
+              "learning_objective": "Learners will be able to apply encapsulation, inheritance, polymorphism and abstraction, and recognise common patterns.",
+              "description": "This topic covers the four pillars of object-oriented programming in a JavaScript context, composition over inheritance, mixins, and patterns including module, singleton, factory, observer and pub-sub. Learners implement a simple event emitter and explain when composition is preferable to class hierarchies.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Built-in Objects: Map, Set, WeakMap, Symbol, Date, Math and JSON",
+              "learning_objective": "Learners will be able to use built-in objects and collections appropriately for common tasks.",
+              "description": "This topic covers Map versus plain objects, Set for uniqueness, WeakMap and WeakSet for memory-safe associations, Symbols and well-known symbols, Date handling and its pitfalls, Math utilities, and JSON.stringify and JSON.parse with replacers and revivers. Learners choose the right collection for frequency counting and caching problems.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Asynchronous JavaScript and the Event Loop",
+          "subject_description": "This subject explains how single-threaded JavaScript handles asynchronous work through the event loop, callbacks, promises and async/await, and how to fetch data from APIs, a mandatory interview area for full stack roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the event loop, call stack, task queue and microtask queue, predict the output order of mixed synchronous and asynchronous code, write and chain promises, use promise combinators, write async functions with proper error handling, and consume REST APIs with fetch. They will implement promise-based utilities that interviewers commonly request.",
+          "subject_pathway_json": "This subject unlocks the asynchronous reasoning required for both browser and Node.js development and is among the most heavily tested areas for full stack freshers. The subject is sequenced into the following topics, to be learned in order: (1) Synchronous versus Asynchronous Execution; (2) The Event Loop, Task Queue and Microtask Queue; (3) Callbacks and Callback Hell; (4) Promises: Creation, Chaining and Error Handling; (5) Promise Combinators: all, allSettled, race and any; (6) Async/Await and Asynchronous Error Handling; (7) Fetching Data with the Fetch API and Axios.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Synchronous versus Asynchronous Execution",
+              "learning_objective": "Learners will be able to distinguish blocking from non-blocking code and explain why asynchrony is needed.",
+              "description": "This topic covers the single-threaded model, blocking operations, Web APIs and Node APIs that run work outside the main thread, timers with setTimeout and setInterval, and real-world asynchronous tasks such as network requests and file reading. Learners explain why a long loop freezes the user interface.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Event Loop, Task Queue and Microtask Queue",
+              "learning_objective": "Learners will be able to predict the execution order of code involving timers, promises and synchronous statements.",
+              "description": "This topic covers the call stack, Web API handoff, the macrotask or callback queue, the microtask queue, promise callbacks and queueMicrotask, rendering steps, and Node.js event loop phases including process.nextTick and setImmediate at an introductory level. Learners solve the classic print-order puzzles mixing setTimeout, promises and console logs.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Callbacks and Callback Hell",
+              "learning_objective": "Learners will be able to write callback-based asynchronous code and identify its drawbacks.",
+              "description": "This topic covers callback functions, error-first callbacks used in Node.js, nested callbacks, the pyramid of doom, inversion of control, and strategies for flattening callback code. Learners refactor a nested callback sequence and convert a callback-based function into a promise-returning function.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Promises: Creation, Chaining and Error Handling",
+              "learning_objective": "Learners will be able to create, chain and handle errors in promises correctly.",
+              "description": "This topic covers promise states, the Promise constructor, resolve and reject, then, catch and finally, returning values and promises from handlers, error propagation through chains, unhandled rejections, and common chaining mistakes. Learners write a promisified delay function and chain dependent API calls.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Promise Combinators: all, allSettled, race and any",
+              "learning_objective": "Learners will be able to choose and implement the right promise combinator for concurrent tasks.",
+              "description": "This topic covers Promise.all, Promise.allSettled, Promise.race and Promise.any, their failure semantics, running tasks in parallel versus in sequence, implementing timeouts with race, and limiting concurrency. Learners write polyfills for Promise.all and allSettled, frequent interview tasks.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Async/Await and Asynchronous Error Handling",
+              "learning_objective": "Learners will be able to write readable asynchronous code with async functions and handle errors properly.",
+              "description": "This topic covers async function return values, await semantics, try-catch with await, sequential versus parallel awaits, await inside loops, top-level await in modules, and retry logic with exponential backoff. Learners convert promise chains to async/await and identify performance mistakes caused by unnecessary sequential awaits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Fetching Data with the Fetch API and Axios",
+              "learning_objective": "Learners will be able to consume REST APIs from JavaScript and handle responses and failures.",
+              "description": "This topic covers fetch requests with methods, headers and JSON bodies, checking response.ok, parsing JSON, handling network and HTTP errors, cancelling requests with AbortController, CORS errors from the client perspective, and the Axios library with interceptors. Learners build a small function that loads, displays and retries data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "DOM Manipulation, Events and Browser APIs",
+          "subject_description": "This subject covers interacting with web pages using vanilla JavaScript through the Document Object Model, event handling and browser APIs, which interviewers use to verify front-end skills without frameworks.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to select and modify DOM elements, create and remove nodes efficiently, handle user events, explain bubbling, capturing and event delegation, process form input with validation, and use browser APIs such as timers, observers and the History API. They will build small interactive widgets in vanilla JavaScript, as often required in machine coding rounds.",
+          "subject_pathway_json": "This subject connects JavaScript to the browser and lays the groundwork for understanding what frameworks such as React automate. The subject is sequenced into the following topics, to be learned in order: (1) The DOM Tree and Selecting Elements; (2) Creating, Modifying and Removing DOM Elements; (3) Event Handling, Bubbling, Capturing and Delegation; (4) Forms, User Input and Client-Side Validation; (5) Browser APIs: Timers, Observers, History and Geolocation; (6) Machine Coding: Building Vanilla JavaScript Widgets.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The DOM Tree and Selecting Elements",
+              "learning_objective": "Learners will be able to explain the DOM structure and select elements using appropriate methods.",
+              "description": "This topic covers the DOM as a tree of nodes, document, element and text nodes, getElementById, getElementsByClassName, querySelector and querySelectorAll, live HTMLCollections versus static NodeLists, and traversal with parentElement, children and sibling properties. Learners write selectors for nested structures.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating, Modifying and Removing DOM Elements",
+              "learning_objective": "Learners will be able to update page content and structure dynamically and efficiently.",
+              "description": "This topic covers createElement, append, prepend, insertAdjacentHTML, remove, replaceWith, textContent versus innerHTML and the XSS risks of innerHTML, classList, style manipulation, attributes and dataset, and DocumentFragment for batching changes. Learners render a list from an array of data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Event Handling, Bubbling, Capturing and Delegation",
+              "learning_objective": "Learners will be able to handle events and use event propagation and delegation effectively.",
+              "description": "This topic covers addEventListener and removeEventListener, the event object, event phases, bubbling and capturing, stopPropagation, preventDefault, event delegation for dynamic lists, once and passive options, and custom events. Learners implement a delegated click handler and explain why delegation improves performance.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Forms, User Input and Client-Side Validation",
+              "learning_objective": "Learners will be able to read form values, validate input and give user feedback with JavaScript.",
+              "description": "This topic covers input, change and submit events, reading values from different input types, FormData, preventing default submission, custom validation logic with regular expressions, displaying error messages accessibly, and debouncing input. Learners build a validated sign-up form with live feedback.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Browser APIs: Timers, Observers, History and Geolocation",
+              "learning_objective": "Learners will be able to use common browser APIs to build richer user experiences.",
+              "description": "This topic covers setTimeout, setInterval and requestAnimationFrame, IntersectionObserver for lazy loading and infinite scroll, MutationObserver and ResizeObserver, the History API for client-side routing, the Clipboard API, Geolocation and Notifications with permissions. Learners implement infinite scroll using IntersectionObserver.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Machine Coding: Building Vanilla JavaScript Widgets",
+              "learning_objective": "Learners will be able to design and build small interactive components without a framework under time constraints.",
+              "description": "This topic covers planning a machine coding solution, structuring HTML, CSS and JavaScript, managing state in plain objects, and rendering updates. Learners build a todo list, accordion, tabs, modal, star rating, autocomplete search with debounce, and pagination, and practise explaining design decisions while coding.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Modern JavaScript (ES6+), Modules and Tooling",
+          "subject_description": "This subject covers modern ECMAScript features, the module system, and the development toolchain of package managers, bundlers, transpilers and linters used in professional JavaScript projects.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use modern language features including modules, iterators, generators, optional chaining and newer ECMAScript additions, explain ES Modules versus CommonJS, manage dependencies with npm, and describe the roles of bundlers, transpilers, linters and formatters. They will discuss how a modern JavaScript project is set up and built.",
+          "subject_pathway_json": "This subject bridges language knowledge and real-world project setup, preparing learners for framework and Node.js subjects that follow. The subject is sequenced into the following topics, to be learned in order: (1) ES6+ Feature Overview; (2) ES Modules and CommonJS; (3) Iterators, Generators and the Iteration Protocol; (4) Package Management with npm and Semantic Versioning; (5) Bundlers, Transpilers and Build Tools; (6) Code Quality: Linting, Formatting and Conventions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "ES6+ Feature Overview",
+              "learning_objective": "Learners will be able to identify and use key features introduced from ES6 onwards.",
+              "description": "This topic reviews let and const, arrow functions, template literals, default parameters, destructuring, spread and rest, enhanced object literals, classes, optional chaining, nullish coalescing, logical assignment operators, numeric separators, Array.prototype.at, Object.groupBy, and structuredClone. Learners rewrite legacy ES5 code using modern syntax.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "ES Modules and CommonJS",
+              "learning_objective": "Learners will be able to organise code into modules and explain the differences between module systems.",
+              "description": "This topic covers named and default exports, import syntax, re-exports, dynamic import for code splitting, module scope, CommonJS require and module.exports, synchronous versus asynchronous loading, interoperability issues, and the type field in package.json. Learners split a program into modules using both systems.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Iterators, Generators and the Iteration Protocol",
+              "learning_objective": "Learners will be able to implement custom iterables and use generators for lazy sequences.",
+              "description": "This topic covers the iterable and iterator protocols, Symbol.iterator, making a custom object iterable, generator functions with yield, passing values into generators, infinite sequences, and async iterators with for await...of. Learners create a range iterable and a paginated data generator.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Package Management with npm and Semantic Versioning",
+              "learning_objective": "Learners will be able to manage project dependencies and scripts using npm.",
+              "description": "This topic covers package.json fields, dependencies versus devDependencies, npm install and npm ci, lock files, semantic versioning with caret and tilde ranges, npm scripts, npx, global versus local packages, alternatives such as pnpm and yarn, and auditing dependencies for vulnerabilities. Learners explain why lock files should be committed.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bundlers, Transpilers and Build Tools",
+              "learning_objective": "Learners will be able to explain how modern build tools transform and package code for production.",
+              "description": "This topic covers why bundling is needed, Vite, webpack and esbuild at a conceptual level, Babel transpilation, polyfills, tree shaking, code splitting, minification, source maps, environment variables, and development servers with hot module replacement. Learners describe the build pipeline of a React application.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Code Quality: Linting, Formatting and Conventions",
+              "learning_objective": "Learners will be able to describe tools and conventions that keep JavaScript codebases consistent and maintainable.",
+              "description": "This topic covers ESLint rules and configurations, Prettier formatting, editor integration, pre-commit hooks, naming conventions, clean code principles, commenting and JSDoc, and code review etiquette. Learners discuss how these practices reduce bugs in team projects and answer interview questions on code quality.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "TypeScript Essentials for JavaScript Developers",
+          "subject_description": "This subject introduces TypeScript, which most full stack teams now use, covering static typing, interfaces, generics and utility types applied to React and Node.js code.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why TypeScript is used, annotate variables and functions with types, define interfaces and type aliases, use union, intersection and literal types with narrowing, write generic functions and components, apply utility types, and configure a TypeScript project. They will answer common interview questions comparing TypeScript with JavaScript.",
+          "subject_pathway_json": "This subject extends JavaScript skills with static typing, increasingly expected of freshers applying to full stack positions. The subject is sequenced into the following topics, to be learned in order: (1) Why TypeScript and How It Compiles; (2) Basic Types, Type Annotations and Inference; (3) Interfaces, Type Aliases, Unions and Narrowing; (4) Generics and Utility Types; (5) TypeScript with React and Node.js.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why TypeScript and How It Compiles",
+              "learning_objective": "Learners will be able to explain the benefits of TypeScript and how it relates to JavaScript.",
+              "description": "This topic covers static versus dynamic typing, compile-time error detection, editor tooling benefits, type erasure at runtime, the tsc compiler, tsconfig.json options such as strict and target, and gradual adoption in JavaScript projects. Learners discuss trade-offs of adding TypeScript to a team codebase.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Basic Types, Type Annotations and Inference",
+              "learning_objective": "Learners will be able to annotate variables and functions and rely on type inference appropriately.",
+              "description": "This topic covers primitive types, arrays and tuples, enums, any, unknown, never and void, function parameter and return types, optional and default parameters, type inference, and type assertions. Learners convert a small JavaScript module to TypeScript and explain why unknown is safer than any.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Interfaces, Type Aliases, Unions and Narrowing",
+              "learning_objective": "Learners will be able to model data shapes and safely handle values of multiple types.",
+              "description": "This topic covers interfaces and type aliases and their differences, optional and readonly properties, extending interfaces, union and intersection types, literal types, discriminated unions, and narrowing with typeof, instanceof, in and custom type guards. Learners model an API response with success and error variants.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Generics and Utility Types",
+              "learning_objective": "Learners will be able to write reusable generic code and transform types with utility types.",
+              "description": "This topic covers generic functions, interfaces and classes, generic constraints, default type parameters, keyof and typeof operators, indexed access types, and utility types such as Partial, Required, Pick, Omit, Record and ReturnType. Learners write a typed API fetch helper using generics.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "TypeScript with React and Node.js",
+              "learning_objective": "Learners will be able to type React components and Express handlers correctly.",
+              "description": "This topic covers typing component props and state, event handler types, typing hooks such as useState and useRef, typing context, typing Express request and response objects, shared types between client and server, and type definitions from DefinitelyTyped packages. Learners type a simple full stack feature end to end.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "React Fundamentals",
+          "subject_description": "This subject covers building user interfaces with React, the most widely requested front-end library for full stack roles, including components, JSX, props, state, hooks, events, lists, forms and routing.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain React's component model and virtual DOM, write function components with JSX, pass data with props, manage state with useState, handle side effects with useEffect, render lists with keys, build controlled forms, and add client-side routing. They will build small React applications and answer the fundamental React questions asked of freshers.",
+          "subject_pathway_json": "This subject moves learners from vanilla DOM programming to declarative component-based development, a core requirement for full stack roles. The subject is sequenced into the following topics, to be learned in order: (1) React Philosophy, Virtual DOM and Reconciliation; (2) JSX and Function Components; (3) Props, State and the useState Hook; (4) Handling Events and Conditional Rendering; (5) Rendering Lists and the Importance of Keys; (6) Side Effects and the useEffect Hook; (7) Controlled and Uncontrolled Forms; (8) Client-Side Routing with React Router.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "React Philosophy, Virtual DOM and Reconciliation",
+              "learning_objective": "Learners will be able to explain how React works and why it uses a declarative, component-based approach.",
+              "description": "This topic covers declarative versus imperative user interfaces, components as building blocks, one-way data flow, the virtual DOM, reconciliation and diffing, the Fiber architecture at a high level, React versus other frameworks such as Angular and Vue, and setting up a project with Vite. Learners explain why direct DOM manipulation is avoided in React.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "JSX and Function Components",
+              "learning_objective": "Learners will be able to write function components using JSX syntax correctly.",
+              "description": "This topic covers JSX syntax and how it compiles to function calls, embedding expressions, attributes such as className and htmlFor, fragments, self-closing tags, conditional rendering with ternaries and logical operators, and component composition with children. Learners break a static page into reusable components.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Props, State and the useState Hook",
+              "learning_objective": "Learners will be able to pass data with props and manage local component state.",
+              "description": "This topic covers props as read-only inputs, default values and destructuring, prop drilling, the useState hook, functional updates, immutable state updates for objects and arrays, batching, and lifting state up to share it between siblings. Learners build a counter, a toggle and a shopping cart quantity selector.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Events and Conditional Rendering",
+              "learning_objective": "Learners will be able to respond to user interactions and render content conditionally.",
+              "description": "This topic covers synthetic events, passing handlers as props, passing arguments to handlers, preventing default behaviour, conditional rendering patterns, early returns, and showing loading and error states. Learners build a show-hide password field and a tabbed interface.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Rendering Lists and the Importance of Keys",
+              "learning_objective": "Learners will be able to render dynamic lists and choose stable keys.",
+              "description": "This topic covers mapping arrays to elements, the key prop, why array indexes are problematic keys when lists change, filtering and sorting lists in render, and how keys affect reconciliation and component state. Learners demonstrate a bug caused by index keys and fix it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Side Effects and the useEffect Hook",
+              "learning_objective": "Learners will be able to manage side effects such as data fetching and subscriptions using useEffect.",
+              "description": "This topic covers the component lifecycle in hooks terms, the dependency array, effects that run once, on change and on every render, cleanup functions, fetching data with loading and error state, avoiding race conditions, infinite loop pitfalls, and Strict Mode double invocation in development. Learners build a component that fetches and displays users.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Controlled and Uncontrolled Forms",
+              "learning_objective": "Learners will be able to build forms in React with validation and submission handling.",
+              "description": "This topic covers controlled inputs bound to state, handling multiple inputs with one handler, uncontrolled inputs with useRef, form submission, client-side validation, displaying error messages, and form libraries such as React Hook Form with schema validation using Zod or Yup. Learners build a login form.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Client-Side Routing with React Router",
+              "learning_objective": "Learners will be able to add multi-page navigation to a single-page application.",
+              "description": "This topic covers single-page application routing concepts, defining routes, Link and NavLink, nested routes and layouts, URL parameters and query strings, programmatic navigation, protected routes for authenticated users, and not-found pages. Learners build a small application with list and detail pages.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Advanced React, State Management and Performance",
+          "subject_description": "This subject covers advanced React concepts expected in stronger fresher interviews, including additional hooks, custom hooks, Context, global state libraries, server-state tools, performance optimisation and rendering strategies.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use useRef, useReducer, useMemo and useCallback appropriately, create custom hooks, share state with Context API and libraries such as Redux Toolkit or Zustand, manage server data with TanStack Query, optimise rendering performance, handle errors with error boundaries, and explain client-side rendering, server-side rendering and static generation with Next.js.",
+          "subject_pathway_json": "This subject deepens React knowledge to the level needed for real-world applications and for discussion-heavy interview rounds. The subject is sequenced into the following topics, to be learned in order: (1) useRef, useReducer and useLayoutEffect; (2) Custom Hooks and Reusable Logic; (3) Context API and Avoiding Prop Drilling; (4) Global State Management with Redux Toolkit and Zustand; (5) Server State with TanStack Query; (6) Performance Optimisation: memo, useMemo, useCallback and Code Splitting; (7) Error Boundaries, Portals and Component Patterns; (8) Rendering Strategies: CSR, SSR, SSG and Next.js.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "useRef, useReducer and useLayoutEffect",
+              "learning_objective": "Learners will be able to use additional built-in hooks for references and complex state logic.",
+              "description": "This topic covers useRef for DOM access and mutable values that persist across renders, forwarding refs, useReducer for complex state transitions with actions, comparing useReducer with useState, useLayoutEffect versus useEffect, and the rules of hooks. Learners rebuild a todo application with useReducer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Custom Hooks and Reusable Logic",
+              "learning_objective": "Learners will be able to extract stateful logic into reusable custom hooks.",
+              "description": "This topic covers when and why to create custom hooks, naming conventions, composing hooks, and building useFetch, useDebounce, useLocalStorage, useToggle and useOnlineStatus hooks. Learners compare custom hooks with older patterns such as higher-order components and render props.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Context API and Avoiding Prop Drilling",
+              "learning_objective": "Learners will be able to share global data across components using the Context API.",
+              "description": "This topic covers creating context, providers and consumers, the useContext hook, theme and authentication contexts, combining context with useReducer, re-render implications when context values change, and splitting contexts for performance. Learners implement a dark-mode toggle using context.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Global State Management with Redux Toolkit and Zustand",
+              "learning_objective": "Learners will be able to manage application-wide state using a dedicated state library.",
+              "description": "This topic covers when global state libraries are necessary, Redux principles of a single store, actions, reducers and immutability, Redux Toolkit slices, configureStore, useSelector and useDispatch, async thunks, and the lightweight Zustand alternative. Learners build a cart feature with Redux Toolkit.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Server State with TanStack Query",
+              "learning_objective": "Learners will be able to fetch, cache and synchronise server data efficiently in React.",
+              "description": "This topic covers the difference between client state and server state, queries and query keys, caching, stale time and background refetching, loading and error states, mutations, invalidation after updates, and optimistic updates. Learners replace manual useEffect fetching with TanStack Query.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Performance Optimisation: memo, useMemo, useCallback and Code Splitting",
+              "learning_objective": "Learners will be able to identify unnecessary re-renders and apply suitable optimisations.",
+              "description": "This topic covers what triggers re-renders, React.memo, useMemo for expensive calculations, useCallback for stable function references, when memoisation is unnecessary, lazy loading with React.lazy and Suspense, list virtualisation, and profiling with React DevTools. Learners optimise a slow filtered list component.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Error Boundaries, Portals and Component Patterns",
+              "learning_objective": "Learners will be able to handle rendering errors gracefully and apply common component patterns.",
+              "description": "This topic covers error boundaries and their limitations, fallback interfaces, portals for modals and tooltips, compound components, controlled versus uncontrolled component design, container and presentational separation, and accessibility in reusable components. Learners build a reusable modal rendered through a portal.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Rendering Strategies: CSR, SSR, SSG and Next.js",
+              "learning_objective": "Learners will be able to compare rendering strategies and explain when to use a framework such as Next.js.",
+              "description": "This topic covers client-side rendering, server-side rendering, static site generation, incremental static regeneration, hydration, React Server Components at a conceptual level, SEO and performance implications, and Next.js file-based routing and data fetching. Learners recommend a rendering strategy for blogs, dashboards and e-commerce pages.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Node.js Fundamentals",
+          "subject_description": "This subject introduces server-side JavaScript with Node.js, covering its architecture, module system, core modules, file system operations, streams, events and building a basic HTTP server.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain Node.js architecture and its non-blocking I/O model, use core modules such as fs, path, os and events, read and write files asynchronously, work with streams and buffers, build a basic HTTP server without frameworks, and manage configuration through environment variables. They will answer common Node.js interview questions about the event loop and scalability.",
+          "subject_pathway_json": "This subject marks the transition from front-end to back-end development, completing the JavaScript foundation of the full stack. The subject is sequenced into the following topics, to be learned in order: (1) Node.js Architecture and Non-Blocking I/O; (2) Modules, the Global Object and process; (3) File System and Path Modules; (4) Events and the EventEmitter; (5) Streams and Buffers; (6) Building an HTTP Server with the http Module; (7) Environment Configuration, Scaling and Process Management.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Node.js Architecture and Non-Blocking I/O",
+              "learning_objective": "Learners will be able to explain how Node.js achieves high concurrency on a single thread.",
+              "description": "This topic covers the V8 engine, libuv, the thread pool, non-blocking I/O, the Node.js event loop phases, differences between browser and Node.js environments, use cases where Node.js excels such as I/O-heavy APIs, and where it struggles such as CPU-intensive work. Learners explain why blocking code harms server throughput.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Modules, the Global Object and process",
+              "learning_objective": "Learners will be able to organise Node.js code into modules and use global objects.",
+              "description": "This topic covers CommonJS and ES Modules in Node.js, module caching, __dirname and import.meta, the global object, the process object including argv, env, exit codes and process events, and reading command-line arguments. Learners build a small command-line utility that reads arguments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "File System and Path Modules",
+              "learning_objective": "Learners will be able to read, write and manage files and directories safely.",
+              "description": "This topic covers synchronous, callback and promise-based fs APIs, readFile, writeFile, appendFile, mkdir, readdir, stat, unlink, watching files, handling errors such as missing files, and the path module for join, resolve, basename and extname. Learners write a script that organises files by extension.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Events and the EventEmitter",
+              "learning_objective": "Learners will be able to use and implement event-driven patterns in Node.js.",
+              "description": "This topic covers the EventEmitter class, on, once, emit and off, passing data with events, error events, extending EventEmitter in custom classes, and how many core modules such as streams and HTTP servers are built on events. Learners implement a simple order-processing system that emits events.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Streams and Buffers",
+              "learning_objective": "Learners will be able to process large data efficiently using streams and buffers.",
+              "description": "This topic covers what buffers are, encoding, readable, writable, duplex and transform streams, piping, the pipeline utility, backpressure, and reading large files without loading them fully into memory. Learners copy and compress a large file using streams and explain the memory benefits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Building an HTTP Server with the http Module",
+              "learning_objective": "Learners will be able to create a basic web server and route requests without a framework.",
+              "description": "This topic covers http.createServer, the request and response objects, reading method, URL and headers, parsing query strings and JSON bodies, setting status codes and headers, simple manual routing, and serving static files. Learners build a minimal JSON API and explain why frameworks such as Express simplify this work.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Environment Configuration, Scaling and Process Management",
+              "learning_objective": "Learners will be able to configure applications per environment and describe how Node.js applications scale.",
+              "description": "This topic covers environment variables and .env files, configuration management, secrets handling, development versus production modes, the cluster module and worker threads, process managers such as PM2, graceful shutdown, and handling uncaught exceptions. Learners discuss how to scale a Node.js API across CPU cores.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Express.js and RESTful API Development",
+          "subject_description": "This subject covers designing and building RESTful back-end services with Express.js, including routing, middleware, validation, error handling, file uploads, CORS and API documentation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to design RESTful endpoints following best practices, build Express applications with routers and middleware, validate requests, implement centralised error handling, add pagination, filtering and sorting, handle CORS and file uploads, and document APIs. They will build a complete CRUD API and explain REST principles and alternatives such as GraphQL in interviews.",
+          "subject_pathway_json": "This subject enables learners to create the server side of a full stack application and to speak confidently about API design. The subject is sequenced into the following topics, to be learned in order: (1) REST Principles and API Design Best Practices; (2) Express Setup, Routing and Route Parameters; (3) Middleware in Express; (4) Request Validation and Centralised Error Handling; (5) Pagination, Filtering, Sorting and Searching; (6) CORS, File Uploads and Static Assets; (7) API Documentation, Testing Tools and GraphQL Overview.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "REST Principles and API Design Best Practices",
+              "learning_objective": "Learners will be able to design clean, consistent RESTful APIs.",
+              "description": "This topic covers REST constraints, resources and URIs, plural nouns, nesting, mapping CRUD to HTTP methods, choosing status codes, statelessness, versioning strategies, consistent response and error formats, idempotency, and HATEOAS at a conceptual level. Learners design endpoints for a library or e-commerce system on paper.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Express Setup, Routing and Route Parameters",
+              "learning_objective": "Learners will be able to build an Express application with organised routes.",
+              "description": "This topic covers creating an Express app, app.get, post, put, patch and delete, route and query parameters, parsing JSON bodies, express.Router for modular routes, response helpers such as json, status and send, and project folder structure using routes, controllers and services. Learners build CRUD routes for a resource.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Middleware in Express",
+              "learning_objective": "Learners will be able to write and order middleware to handle cross-cutting concerns.",
+              "description": "This topic covers the middleware signature, next, application-level and router-level middleware, built-in and third-party middleware such as morgan, helmet and compression, writing logging and authentication middleware, and how middleware order affects behaviour. Learners write a request-timing middleware.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Request Validation and Centralised Error Handling",
+              "learning_objective": "Learners will be able to validate incoming data and return consistent error responses.",
+              "description": "This topic covers why server-side validation is essential, validation libraries such as Joi, Zod and express-validator, sanitisation, custom error classes, async error handling, error-handling middleware with four arguments, not-found handlers, and avoiding leaking stack traces in production. Learners add validation to a create-user endpoint.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Pagination, Filtering, Sorting and Searching",
+              "learning_objective": "Learners will be able to implement efficient list endpoints for large datasets.",
+              "description": "This topic covers offset and cursor-based pagination, limit and page query parameters, filtering by fields, sorting with direction, text search, returning metadata such as total counts, and protecting the database from expensive queries. Learners extend a products endpoint with these capabilities.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "CORS, File Uploads and Static Assets",
+              "learning_objective": "Learners will be able to configure cross-origin access, accept file uploads and serve static files.",
+              "description": "This topic covers the same-origin policy, CORS headers and preflight requests, configuring the cors middleware safely, uploading files with multer, file type and size validation, storing files locally or in cloud object storage, and serving static assets with express.static. Learners build a profile picture upload endpoint.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "API Documentation, Testing Tools and GraphQL Overview",
+              "learning_objective": "Learners will be able to document APIs, test them with tools and compare REST with GraphQL.",
+              "description": "This topic covers OpenAPI and Swagger documentation, exploring APIs with Postman or similar clients, environment variables in API tools, contract clarity between front-end and back-end teams, and GraphQL concepts including schemas, queries, mutations and resolvers. Learners evaluate when GraphQL is preferable to REST.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Databases: SQL, MongoDB and Data Modelling",
+          "subject_description": "This subject covers the persistence layer of full stack applications, including relational database design, SQL querying, MongoDB document modelling, ORMs and ODMs, transactions and indexing.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to design normalised relational schemas, write SQL queries using joins, aggregation and subqueries, model data in MongoDB and write queries and aggregation pipelines, connect databases to Node.js using ORMs and ODMs, explain ACID transactions and indexing, and justify the choice between SQL and NoSQL databases for a given application.",
+          "subject_pathway_json": "This subject completes the data layer of the stack, a topic interviewers regularly test through both query writing and design discussion. The subject is sequenced into the following topics, to be learned in order: (1) Relational Database Concepts and Normalisation; (2) SQL Queries: CRUD, Filtering, Sorting and Aggregation; (3) SQL Joins, Subqueries and Window Functions; (4) MongoDB and Document Data Modelling; (5) Connecting Node.js to Databases with ORMs and ODMs; (6) Transactions, ACID Properties and Indexing; (7) SQL versus NoSQL and Caching with Redis.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Relational Database Concepts and Normalisation",
+              "learning_objective": "Learners will be able to design relational schemas with appropriate keys, relationships and normal forms.",
+              "description": "This topic covers tables, rows and columns, primary and foreign keys, one-to-one, one-to-many and many-to-many relationships, junction tables, constraints, entity-relationship diagrams, and normalisation through first, second and third normal forms, along with when denormalisation is justified. Learners design a schema for an online store.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Queries: CRUD, Filtering, Sorting and Aggregation",
+              "learning_objective": "Learners will be able to write SQL statements to create, read, update, delete and summarise data.",
+              "description": "This topic covers CREATE TABLE, INSERT, SELECT, UPDATE and DELETE, WHERE clauses, LIKE, IN and BETWEEN, ORDER BY, LIMIT and OFFSET, DISTINCT, aggregate functions such as COUNT, SUM and AVG, GROUP BY and HAVING. Learners answer classic questions such as finding the second highest salary and counting employees per department.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Joins, Subqueries and Window Functions",
+              "learning_objective": "Learners will be able to combine data across tables using joins, subqueries and window functions.",
+              "description": "This topic covers inner, left, right, full outer, cross and self joins, correlated and non-correlated subqueries, common table expressions, UNION, and window functions such as ROW_NUMBER, RANK and DENSE_RANK. Learners solve interview problems such as finding customers without orders and the top earner per department.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "MongoDB and Document Data Modelling",
+              "learning_objective": "Learners will be able to model data as documents and perform CRUD operations in MongoDB.",
+              "description": "This topic covers documents, collections and BSON, embedding versus referencing, modelling one-to-many relationships, schema flexibility, CRUD operations with insertOne, find, updateOne and deleteMany, query operators, projections, and the aggregation pipeline with match, group, sort, lookup and project stages. Learners model a blog with posts and comments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Connecting Node.js to Databases with ORMs and ODMs",
+              "learning_objective": "Learners will be able to integrate a database into a Node.js application using an ORM or ODM.",
+              "description": "This topic covers database drivers, connection pooling, Mongoose schemas, models, validation and population, Prisma or Sequelize models, migrations and relations, parameterised queries to prevent SQL injection, and the trade-offs of ORMs versus raw queries. Learners connect an Express API to a database and persist resources.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Transactions, ACID Properties and Indexing",
+              "learning_objective": "Learners will be able to explain transactional guarantees and use indexes to improve query performance.",
+              "description": "This topic covers atomicity, consistency, isolation and durability, transaction isolation levels and anomalies, implementing a funds transfer transaction, B-tree indexes, composite indexes, index trade-offs on writes, and reading query plans with EXPLAIN. Learners identify which index would speed up a slow query.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL versus NoSQL and Caching with Redis",
+              "learning_objective": "Learners will be able to choose an appropriate data store and explain caching strategies.",
+              "description": "This topic covers comparing relational and NoSQL databases by schema, scaling, consistency and query needs, the CAP theorem at a conceptual level, key-value, document, column and graph stores, Redis as a cache and session store, cache-aside strategy, expiry and invalidation. Learners justify database choices for different application scenarios.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Authentication, Authorisation and Web Application Security",
+          "subject_description": "This subject covers securing full stack applications, including password storage, session and token-based authentication, OAuth, role-based access control and defence against common web vulnerabilities.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to distinguish authentication from authorisation, hash passwords securely, implement session-based and JWT-based login flows, explain OAuth 2.0 and OpenID Connect, enforce role-based access control, and defend against vulnerabilities in the OWASP Top 10 such as XSS, CSRF and injection. They will answer security interview questions with clear, practical reasoning.",
+          "subject_pathway_json": "This subject ensures that what learners build is safe, a responsibility interviewers increasingly expect even from freshers. The subject is sequenced into the following topics, to be learned in order: (1) Authentication versus Authorisation and Password Security; (2) Session-Based Authentication with Cookies; (3) Token-Based Authentication with JWT; (4) OAuth 2.0, OpenID Connect and Social Login; (5) Role-Based Access Control and Protected Routes; (6) OWASP Top 10: XSS, CSRF, Injection and Secure Practices.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Authentication versus Authorisation and Password Security",
+              "learning_objective": "Learners will be able to explain identity concepts and store passwords securely.",
+              "description": "This topic covers the difference between authentication and authorisation, why passwords must never be stored in plain text, hashing versus encryption, salting, slow hashing algorithms such as bcrypt and Argon2, password policies, and multi-factor authentication. Learners implement registration that hashes passwords and login that compares hashes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Session-Based Authentication with Cookies",
+              "learning_objective": "Learners will be able to implement server-side session authentication securely.",
+              "description": "This topic covers creating sessions after login, session identifiers in cookies, secure cookie attributes, session stores such as Redis, logout and session expiry, session fixation, and scaling considerations for sessions across multiple servers. Learners implement session login with express-session.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Token-Based Authentication with JWT",
+              "learning_objective": "Learners will be able to implement and reason about JSON Web Token authentication.",
+              "description": "This topic covers JWT structure of header, payload and signature, signing and verifying tokens, storing tokens securely on the client, access and refresh token flows, token expiry and revocation challenges, verification middleware, and comparing JWTs with sessions. Learners protect API routes using a JWT middleware.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "OAuth 2.0, OpenID Connect and Social Login",
+              "learning_objective": "Learners will be able to explain delegated authorisation flows and third-party login.",
+              "description": "This topic covers OAuth 2.0 roles, the authorisation code flow with PKCE, scopes, access tokens, OpenID Connect ID tokens, signing in with providers such as Google or GitHub, and managed authentication services. Learners describe the sequence of redirects in a social login flow, a common conceptual interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Role-Based Access Control and Protected Routes",
+              "learning_objective": "Learners will be able to restrict access to resources based on user roles and ownership.",
+              "description": "This topic covers roles and permissions, role-based and attribute-based access control, authorisation middleware on the server, checking resource ownership, protected routes and conditional interface rendering on the client, and why client-side checks alone are never sufficient. Learners implement admin-only endpoints.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "OWASP Top 10: XSS, CSRF, Injection and Secure Practices",
+              "learning_objective": "Learners will be able to identify common web vulnerabilities and apply defensive coding techniques.",
+              "description": "This topic covers cross-site scripting and output encoding, Content Security Policy, cross-site request forgery and SameSite cookies or tokens, SQL and NoSQL injection with parameterised queries, broken access control, security headers with helmet, rate limiting, input validation, secrets management, and dependency vulnerabilities. Learners fix vulnerable code snippets.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Testing and Debugging Full Stack Applications",
+          "subject_description": "This subject covers verifying and troubleshooting JavaScript applications through unit, integration and end-to-end testing, test-driven development and systematic debugging techniques.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the testing pyramid, write unit tests with Jest or Vitest, use mocks and spies, test React components with React Testing Library, test Express APIs with Supertest, describe end-to-end testing with Playwright or Cypress, practise test-driven development, and debug front-end and back-end issues systematically using browser DevTools and Node.js debugging tools.",
+          "subject_pathway_json": "This subject builds the quality mindset that distinguishes job-ready developers and is a common source of interview discussion. The subject is sequenced into the following topics, to be learned in order: (1) Testing Fundamentals and the Testing Pyramid; (2) Unit Testing with Jest or Vitest; (3) Mocks, Stubs and Spies; (4) Testing React Components with React Testing Library; (5) API Integration Testing and End-to-End Testing; (6) Debugging Techniques with Browser DevTools and Node.js.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Testing Fundamentals and the Testing Pyramid",
+              "learning_objective": "Learners will be able to explain types of software tests and how they fit into a testing strategy.",
+              "description": "This topic covers why testing matters, unit, integration and end-to-end tests, the testing pyramid and testing trophy, test coverage and its limits, test-driven and behaviour-driven development, regression testing, and running tests in continuous integration. Learners propose a testing strategy for a small full stack application.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Unit Testing with Jest or Vitest",
+              "learning_objective": "Learners will be able to write unit tests with assertions, setup and teardown.",
+              "description": "This topic covers test structure with describe, it and expect, common matchers, testing pure functions and edge cases, testing asynchronous code, setup and teardown hooks, the arrange-act-assert pattern, and practising test-driven development by writing tests before implementation. Learners test utility functions such as a validator and a price calculator.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Mocks, Stubs and Spies",
+              "learning_objective": "Learners will be able to isolate units under test by replacing dependencies.",
+              "description": "This topic covers test doubles, jest.fn and vi.fn, mocking modules, mocking fetch and API calls, spying on methods, fake timers for debounce and timeouts, and the risks of over-mocking. Learners test a service function that calls an external API by mocking the network layer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Testing React Components with React Testing Library",
+              "learning_objective": "Learners will be able to test React components from the user's perspective.",
+              "description": "This topic covers rendering components in tests, querying by role, label and text, simulating user interactions with user-event, asserting on rendered output, testing asynchronous data loading, mocking API responses with tools such as Mock Service Worker, and avoiding testing implementation details. Learners test a login form component.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "API Integration Testing and End-to-End Testing",
+              "learning_objective": "Learners will be able to test back-end endpoints and full user journeys.",
+              "description": "This topic covers testing Express routes with Supertest, using test databases and seeding data, cleaning up between tests, end-to-end testing concepts with Playwright or Cypress, writing a test for a sign-up journey, flaky tests and how to avoid them. Learners write integration tests for a CRUD API.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Debugging Techniques with Browser DevTools and Node.js",
+              "learning_objective": "Learners will be able to locate and fix bugs systematically across the stack.",
+              "description": "This topic covers a structured debugging process, reproducing issues, reading error messages and stack traces, the Elements, Console, Sources, Network, Performance and Application panels in browser DevTools, breakpoints and watch expressions, debugging Node.js with the inspector and VS Code, logging practices, and React DevTools. Learners diagnose a failing network request.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Structures and Algorithms in JavaScript",
+          "subject_description": "This subject prepares learners for the coding rounds of full stack interviews by covering complexity analysis and the core data structures and algorithmic patterns, all implemented in JavaScript.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to analyse time and space complexity using Big O notation, implement and apply arrays, hash maps, stacks, queues, linked lists, trees and graphs in JavaScript, use patterns such as two pointers, sliding window, recursion, binary search, sorting and basic dynamic programming, and communicate their problem-solving approach clearly during live coding interviews.",
+          "subject_pathway_json": "This subject develops the problem-solving fluency assessed in online tests and live coding rounds that usually precede technical interviews. The subject is sequenced into the following topics, to be learned in order: (1) Time and Space Complexity with Big O Notation; (2) Arrays, Strings and Hash Maps; (3) Two Pointers and Sliding Window Patterns; (4) Stacks, Queues and Linked Lists; (5) Recursion and Backtracking; (6) Searching and Sorting Algorithms; (7) Trees, Binary Search Trees and Graph Basics; (8) Introduction to Dynamic Programming and Problem-Solving Strategy.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Time and Space Complexity with Big O Notation",
+              "learning_objective": "Learners will be able to analyse the efficiency of algorithms using Big O notation.",
+              "description": "This topic covers why complexity matters, Big O, Big Omega and Big Theta, common classes such as constant, logarithmic, linear, linearithmic, quadratic and exponential, analysing loops and nested loops, recursion complexity, space complexity, and the cost of built-in JavaScript array and object operations. Learners analyse given snippets without writing new programs.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Arrays, Strings and Hash Maps",
+              "learning_objective": "Learners will be able to solve array and string problems efficiently using hash maps and sets.",
+              "description": "This topic covers frequency counting with Map and objects, Set for uniqueness, prefix sums, and problems such as two sum, anagram detection, first non-repeating character, duplicate detection, group anagrams, and maximum subarray using Kadane's algorithm. Learners compare brute-force and optimised solutions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Two Pointers and Sliding Window Patterns",
+              "learning_objective": "Learners will be able to apply two-pointer and sliding window techniques to reduce complexity.",
+              "description": "This topic covers opposite-direction and same-direction pointers, fixed and variable size windows, and problems such as reversing arrays in place, removing duplicates from a sorted array, pair sum in a sorted array, longest substring without repeating characters, and maximum sum subarray of size k. Learners recognise when each pattern applies.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Stacks, Queues and Linked Lists",
+              "learning_objective": "Learners will be able to implement linear data structures and solve problems using them.",
+              "description": "This topic covers implementing stacks and queues with arrays and classes, valid parentheses, next greater element, implementing singly and doubly linked lists, reversing a linked list, detecting cycles with fast and slow pointers, finding the middle node, and merging sorted lists. Learners write each structure from scratch in JavaScript.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Recursion and Backtracking",
+              "learning_objective": "Learners will be able to write recursive solutions and use backtracking for search problems.",
+              "description": "This topic covers base and recursive cases, the call stack in recursion, factorial, Fibonacci, power and flattening nested arrays, recursion versus iteration, memoisation, and backtracking problems such as generating subsets and permutations. Learners trace recursive calls and avoid stack overflow.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Searching and Sorting Algorithms",
+              "learning_objective": "Learners will be able to implement and compare common searching and sorting algorithms.",
+              "description": "This topic covers linear and binary search with variations, bubble, selection and insertion sort, merge sort and quick sort, stability and in-place properties, complexity comparisons, and how JavaScript's built-in sort works with comparator functions including the default lexicographic pitfall. Learners implement binary search and merge sort.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Trees, Binary Search Trees and Graph Basics",
+              "learning_objective": "Learners will be able to implement trees and perform tree and graph traversals.",
+              "description": "This topic covers tree terminology, binary trees, depth-first traversals in-order, pre-order and post-order, breadth-first level-order traversal, binary search tree insertion and search, tree height, graph representations with adjacency lists, and BFS and DFS on graphs. Learners relate trees to the DOM and nested comments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Introduction to Dynamic Programming and Problem-Solving Strategy",
+              "learning_objective": "Learners will be able to solve simple dynamic programming problems and approach unseen problems methodically.",
+              "description": "This topic covers overlapping subproblems and optimal substructure, top-down memoisation versus bottom-up tabulation, climbing stairs, coin change and longest common subsequence, and a repeatable interview approach of clarifying, giving examples, brute force, optimising, coding, testing and explaining complexity aloud. Learners practise thinking aloud.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Version Control, DevOps and Deployment Basics",
+          "subject_description": "This subject covers the tools and practices for collaborating on code and shipping it to production, including Git workflows, GitHub collaboration, Docker, CI/CD pipelines, cloud deployment and monitoring.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use Git for everyday version control, collaborate through branches and pull requests, resolve merge conflicts, explain containerisation with Docker, describe continuous integration and continuous delivery pipelines, deploy front-end and back-end applications to cloud platforms, and describe logging and monitoring practices. They will answer workflow-related interview questions confidently.",
+          "subject_pathway_json": "This subject prepares learners to work within real engineering teams and to show interviewers that their projects are deployed and maintained professionally. The subject is sequenced into the following topics, to be learned in order: (1) Git Fundamentals; (2) Branching, Merging, Rebasing and Conflict Resolution; (3) Collaboration with GitHub and Pull Requests; (4) Containerisation with Docker; (5) CI/CD Pipelines and Cloud Deployment; (6) Logging, Monitoring and Application Performance.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Git Fundamentals",
+              "learning_objective": "Learners will be able to track changes in a project using core Git commands.",
+              "description": "This topic covers version control concepts, repositories, the working directory, staging area and commit history, git init, clone, status, add, commit, log, diff, restore and reset, writing meaningful commit messages, and using .gitignore to exclude files such as node_modules and environment files. Learners explain the purpose of each stage.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Branching, Merging, Rebasing and Conflict Resolution",
+              "learning_objective": "Learners will be able to work with branches and resolve conflicts safely.",
+              "description": "This topic covers creating and switching branches, merging strategies, fast-forward and three-way merges, rebasing and when to avoid it, resolving merge conflicts, stashing, cherry-picking, reverting commits, and branching workflows such as GitHub Flow and trunk-based development. Learners compare merge and rebase, a frequent interview question.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collaboration with GitHub and Pull Requests",
+              "learning_objective": "Learners will be able to collaborate through remote repositories and code reviews.",
+              "description": "This topic covers remotes, push, pull and fetch, forks, pull requests, code review practices, issues and project boards, protected branches, README and documentation, and presenting a strong GitHub portfolio to recruiters. Learners describe how they would contribute a feature to a team repository.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Containerisation with Docker",
+              "learning_objective": "Learners will be able to explain containers and describe how to containerise a Node.js application.",
+              "description": "This topic covers containers versus virtual machines, images and containers, Dockerfile instructions, layers and caching, ports and volumes, environment variables, Docker Compose for running an application with a database, and container registries. Learners explain the steps to containerise an Express API and its database.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "CI/CD Pipelines and Cloud Deployment",
+              "learning_objective": "Learners will be able to describe automated build, test and deployment pipelines and deploy applications.",
+              "description": "This topic covers continuous integration, continuous delivery and deployment, pipeline stages, GitHub Actions concepts, running tests and linting automatically, deploying front ends to platforms such as Vercel or Netlify, deploying APIs to services such as Render, Railway or AWS, managing environment secrets, custom domains and HTTPS. Learners outline a pipeline for their project.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Logging, Monitoring and Application Performance",
+              "learning_objective": "Learners will be able to describe how production applications are observed and kept healthy.",
+              "description": "This topic covers structured logging, log levels, centralised logging, error tracking tools, metrics and health checks, uptime monitoring, Core Web Vitals for front-end performance, Lighthouse audits, and basic incident response. Learners explain how they would investigate a production slowdown.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "System Design Fundamentals for Full Stack Developers",
+          "subject_description": "This subject introduces entry-level system design for full stack roles, covering scalability, caching, load balancing, real-time communication and the end-to-end design of simple applications, both back-end and front-end.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain scalability concepts, describe load balancing, caching, CDNs and database scaling, choose between polling, WebSockets and server-sent events for real-time features, compare monolithic and microservice architectures, and design simple systems such as a URL shortener, chat application or news feed while explaining trade-offs clearly at a level appropriate for fresh graduates.",
+          "subject_pathway_json": "This subject brings together everything learned so far into architectural reasoning, increasingly included even in fresher interviews at product companies. The subject is sequenced into the following topics, to be learned in order: (1) Scalability, Availability and Performance Concepts; (2) Load Balancing, Caching and CDNs; (3) Database Scaling and Message Queues; (4) Real-Time Communication: Polling, WebSockets and Server-Sent Events; (5) Monolith versus Microservices and API Gateways; (6) Front-End System Design; (7) Designing Simple Full Stack Systems End to End.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Scalability, Availability and Performance Concepts",
+              "learning_objective": "Learners will be able to explain the core qualities that system design discussions focus on.",
+              "description": "This topic covers vertical and horizontal scaling, latency and throughput, availability and redundancy, single points of failure, consistency models, stateless services, and estimating basic capacity requirements. Learners describe how a simple web application evolves from one server to many as traffic grows.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Load Balancing, Caching and CDNs",
+              "learning_objective": "Learners will be able to explain how traffic distribution and caching improve system performance.",
+              "description": "This topic covers load balancers and algorithms such as round robin and least connections, health checks, caching layers at browser, CDN, application and database levels, cache invalidation and eviction policies, and content delivery networks for static assets. Learners place caches appropriately in an architecture diagram.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Database Scaling and Message Queues",
+              "learning_objective": "Learners will be able to describe strategies for scaling data storage and decoupling services.",
+              "description": "This topic covers read replicas, sharding and partitioning, connection pooling, eventual consistency, message queues and brokers such as RabbitMQ and Kafka at a conceptual level, background job processing, and asynchronous workflows such as sending emails after sign-up. Learners explain why queues improve resilience.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Real-Time Communication: Polling, WebSockets and Server-Sent Events",
+              "learning_objective": "Learners will be able to choose and implement a suitable real-time communication approach.",
+              "description": "This topic covers short polling, long polling, WebSockets, server-sent events, their trade-offs in latency, complexity and scalability, and implementing a basic real-time feature using Socket.IO with rooms and broadcasting. Learners build a minimal chat that sends and receives messages in real time.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Monolith versus Microservices and API Gateways",
+              "learning_objective": "Learners will be able to compare architectural styles and justify a choice for a given context.",
+              "description": "This topic covers monolithic and modular monolith architectures, microservices, service boundaries, inter-service communication, API gateways, serverless functions, the trade-offs in complexity, deployment and team structure, and why starting with a monolith is often sensible. Learners evaluate architecture options for a start-up product.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Front-End System Design",
+              "learning_objective": "Learners will be able to design the client-side architecture of a feature-rich web application.",
+              "description": "This topic covers component hierarchy design, state placement, data fetching and caching strategy, pagination and infinite scroll, performance budgets, accessibility, internationalisation, offline support with service workers, and error handling. Learners design the front end of an autocomplete search or a news feed.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Designing Simple Full Stack Systems End to End",
+              "learning_objective": "Learners will be able to design a complete simple application and communicate trade-offs in an interview.",
+              "description": "This topic covers a structured approach of clarifying requirements, defining APIs, designing the data model, drawing high-level architecture, and discussing bottlenecks. Learners design a URL shortener, a todo application with authentication, and a basic chat system, explaining choices of database, caching and real-time technology.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Projects, Behavioural and HR Interview Preparation",
+          "subject_description": "This subject prepares fresh graduates for the non-coding parts of the hiring process, including presenting projects, resumes and portfolios, answering behavioural questions, handling HR rounds and navigating offers professionally.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to present their full stack projects convincingly, tailor a resume and portfolio to full stack roles, answer behavioural questions using the STAR method, respond to common HR questions honestly and professionally, ask thoughtful questions of interviewers, and handle job offers and onboarding with confidence. They will be able to conduct themselves effectively in every interview round.",
+          "subject_pathway_json": "This subject completes the pathway by converting technical competence into successful interview performance and a job offer. The subject is sequenced into the following topics, to be learned in order: (1) Understanding the Full Stack Hiring Process; (2) Resume, Portfolio and GitHub Profile; (3) Presenting and Defending Your Projects; (4) Behavioural Questions and the STAR Method; (5) Common HR Questions and Professional Conduct; (6) Offers, Negotiation and Onboarding Readiness.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "JavaScript"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding the Full Stack Hiring Process",
+              "learning_objective": "Learners will be able to describe typical interview stages and prepare appropriately for each.",
+              "description": "This topic covers resume screening, online assessments, technical phone screens, machine coding rounds, data structures and algorithms rounds, project discussions, system design for freshers, managerial and HR rounds, take-home assignments, and differences between service companies, product companies and start-ups. Learners build a personal preparation plan.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resume, Portfolio and GitHub Profile",
+              "learning_objective": "Learners will be able to create a resume and portfolio that highlight full stack skills effectively.",
+              "description": "This topic covers resume structure for freshers, writing impact-focused project bullets, listing relevant skills honestly, applicant tracking system considerations, building a personal portfolio website, curating GitHub repositories with clear READMEs and live demos, and maintaining a professional LinkedIn profile. Learners critique and improve a sample resume.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting and Defending Your Projects",
+              "learning_objective": "Learners will be able to explain their projects' architecture, decisions and challenges clearly.",
+              "description": "This topic covers structuring a project walkthrough, explaining the problem, tech stack choices, architecture, database design, authentication approach and deployment, describing challenges and how they were solved, discussing what they would improve, and handling deep follow-up questions. Learners rehearse a five-minute project presentation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions and the STAR Method",
+              "learning_objective": "Learners will be able to answer behavioural questions with structured, specific stories.",
+              "description": "This topic covers the situation, task, action and result framework, preparing stories from academic projects, internships, hackathons and team work, and answering questions about teamwork, conflict, failure, learning a new technology quickly, meeting deadlines and leadership. Learners draft and rehearse six core stories.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common HR Questions and Professional Conduct",
+              "learning_objective": "Learners will be able to respond to HR questions honestly, positively and professionally.",
+              "description": "This topic covers tell me about yourself, strengths and weaknesses, why this company, career goals, willingness to relocate or work shifts, salary expectation discussions for freshers, gaps or backlogs, questions to ask interviewers, virtual interview etiquette, and following up after interviews. Learners prepare concise, authentic answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Offers, Negotiation and Onboarding Readiness",
+              "learning_objective": "Learners will be able to evaluate job offers and prepare for a smooth start in their first role.",
+              "description": "This topic covers reading offer letters, understanding compensation components, bonds and service agreements, background verification, negotiating respectfully, handling multiple offers ethically, declining offers professionally, and preparing for the first months on the job through learning plans and mentorship. Learners compare two sample offers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Full Stack Developer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "JavaScript",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "JavaScript"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

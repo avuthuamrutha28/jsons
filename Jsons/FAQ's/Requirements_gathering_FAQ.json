@@ -1,0 +1,2050 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Requirements Gathering Interview Questions for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for Business Analyst interviews in the Information Technology industry with a focus on Requirements Gathering. It progresses from the foundations of the BA role and delivery methodologies through requirements concepts, stakeholder analysis, elicitation, analysis, documentation, Agile requirements, modelling, data and SQL, validation and change management, testing support, tools, professional skills, domain case studies and complete interview readiness. Content is drawn from the BABOK Guide, IEEE and ISO requirements standards, Agile and Scrum literature, popular BA courses, white papers, articles, blogs and university curricula.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain the Business Analyst role and its place in IT delivery, gather requirements using a range of elicitation techniques, and analyse, prioritise, model and document those requirements in both traditional and Agile formats. They will be able to write clear user stories and acceptance criteria, build process and data models, write basic SQL queries to analyse and validate data, maintain traceability, manage change, and support testing and User Acceptance Testing. Learners will also be able to apply communication and facilitation skills, solve domain case studies, and answer technical, scenario-based, behavioural and HR interview questions with confidence.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that each subject builds on the previous one, starting with role and methodology context, moving into the core Requirements Gathering life cycle, and finishing with application and interview readiness. The exhaustive set of subjects included in the pathway is: 1. Foundations of the Business Analyst Role in IT; 2. Software Development Life Cycle and Delivery Methodologies; 3. Requirements Fundamentals and Classification; 4. Stakeholder Identification and Analysis; 5. Requirements Elicitation Techniques; 6. Requirements Analysis, Modelling and Prioritisation; 7. Requirements Documentation and Specifications; 8. Agile Requirements: User Stories, Backlogs and Acceptance Criteria; 9. Process and System Modelling; 10. Data Analysis and SQL Basics for Business Analysts; 11. Requirements Validation, Traceability and Change Management; 12. Supporting Testing and User Acceptance Testing; 13. Business Analysis Tools and Collaboration Platforms; 14. Communication, Facilitation and Professional Skills; 15. Domain Knowledge and Scenario-Based Case Studies; 16. Interview Readiness: Technical, Behavioural and HR Preparation.",
+      "no_of_subjects": "16",
+      "subjects": [
+        {
+          "subject_name": "Foundations of the Business Analyst Role in IT",
+          "subject_description": "This subject introduces the Business Analyst role within Information Technology organisations, covering responsibilities, career paths, core competencies and how the role differs from adjacent roles. It equips fresh graduates to answer common opening interview questions confidently.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define the Business Analyst role in IT, describe its key responsibilities and deliverables, differentiate it from related roles such as Product Owner, Project Manager and Systems Analyst, and explain the competencies and industry frameworks that shape professional business analysis practice. They will be able to articulate why they want the role and how their education prepares them for it in an interview setting.",
+          "subject_pathway_json": "This subject builds the foundation for the pathway by covering the definition of business analysis, the BA's position in IT delivery, BA responsibilities and deliverables, comparisons with related roles, core competencies, the BABOK Guide knowledge areas, and BA career paths and certifications.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Business Analysis Is and Why It Matters",
+              "learning_objective": "Learners will be able to define business analysis and explain the value it delivers to IT projects and organisations.",
+              "description": "This topic covers the definition of business analysis as the practice of enabling change by defining needs and recommending solutions that deliver value to stakeholders. It explains the cost of poor requirements, project failure statistics commonly cited in industry reports, the BA as a bridge between business and technology, and typical interview questions such as 'What does a Business Analyst do?' and 'Why is business analysis important?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Roles and Responsibilities of an IT Business Analyst",
+              "learning_objective": "Learners will be able to list and explain the day-to-day responsibilities and key deliverables of a Business Analyst in IT projects.",
+              "description": "This topic covers eliciting and documenting requirements, facilitating workshops, analysing processes, writing user stories and specifications, supporting design and testing, managing scope and change, and communicating with stakeholders. It also explains typical deliverables such as BRDs, FRDs, process maps, use cases, backlogs and traceability matrices, and how responsibilities vary across service, product and consulting companies.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "BA Versus Related Roles",
+              "learning_objective": "Learners will be able to differentiate the Business Analyst from the Product Owner, Project Manager, Systems Analyst, Data Analyst and Business Systems Analyst roles.",
+              "description": "This topic compares the Business Analyst with the Product Owner, Project Manager, Systems Analyst, Data Analyst, Scrum Master and solution architect. It discusses overlapping responsibilities, decision rights, focus on 'what' versus 'how', ownership of scope, time and budget, and how these roles collaborate. It prepares learners for the frequent interview question asking them to distinguish a BA from a PM or PO.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Competencies of a Business Analyst",
+              "learning_objective": "Learners will be able to describe the underlying competencies a Business Analyst needs and map their own strengths to them.",
+              "description": "This topic covers analytical thinking and problem solving, behavioural characteristics, business and domain knowledge, communication, interaction skills, and tools and technology awareness as described in the BABOK Guide. It explains critical thinking, curiosity, attention to detail, active listening and negotiation, and shows learners how to evidence these competencies using academic projects, internships and extracurricular activities.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The BABOK Guide and Business Analysis Knowledge Areas",
+              "learning_objective": "Learners will be able to name the six BABOK knowledge areas and explain the purpose of each at a high level.",
+              "description": "This topic introduces the IIBA Business Analysis Body of Knowledge, its six knowledge areas: Business Analysis Planning and Monitoring, Elicitation and Collaboration, Requirements Life Cycle Management, Strategy Analysis, Requirements Analysis and Design Definition, and Solution Evaluation. It also covers the Business Analysis Core Concept Model of change, need, solution, stakeholder, value and context, and how interviewers use these terms.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "BA Career Paths, Certifications and Domains",
+              "learning_objective": "Learners will be able to describe entry-level BA job titles, growth paths, relevant certifications and common IT domains.",
+              "description": "This topic covers entry roles such as Associate BA, Junior BA and Business Analyst Trainee, progression to Senior BA, Product Owner, Product Manager or Consultant, and certifications including IIBA ECBA, CCBA, CBAP, PMI-PBA and agile certifications. It explains domain specialisations such as banking, insurance, healthcare, retail and telecom, and how to answer 'Why do you want to be a Business Analyst?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Software Development Life Cycle and Delivery Methodologies",
+          "subject_description": "This subject explains how IT solutions are delivered through the Software Development Life Cycle and how requirements gathering fits into Waterfall, Agile, Scrum, Kanban and hybrid models. It prepares learners for methodology-focused interview questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe each SDLC phase, explain the Business Analyst's contribution in every phase, compare Waterfall, V-Model, Agile, Scrum, Kanban and hybrid approaches, and justify which methodology suits a given project scenario. They will be able to explain Scrum roles, events and artefacts and describe how requirements activities change between plan-driven and adaptive approaches.",
+          "subject_pathway_json": "This subject covers SDLC phases, the BA's role across them, Waterfall and V-Model, the Agile Manifesto and principles, Scrum framework, Kanban and lean, hybrid models, and choosing a methodology for a project.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SDLC Phases and Their Outputs",
+              "learning_objective": "Learners will be able to list the SDLC phases and describe the inputs and outputs of each phase.",
+              "description": "This topic covers planning, feasibility, requirements analysis, design, development, testing, deployment and maintenance. It explains outputs such as the project charter, business requirements document, design specifications, code, test cases and release notes, and introduces the cost of fixing defects at later phases. It addresses the common interview question 'Explain the SDLC'.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Business Analyst's Role Across the SDLC",
+              "learning_objective": "Learners will be able to explain what a Business Analyst contributes in each SDLC phase.",
+              "description": "This topic maps BA activities to every phase: enterprise analysis and business case support in planning, elicitation and documentation in requirements, clarifying requirements and reviewing designs during design, answering developer queries during build, supporting test case design and UAT during testing, and supporting training, change management and benefits measurement after deployment.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Waterfall and V-Model",
+              "learning_objective": "Learners will be able to describe Waterfall and V-Model approaches and evaluate their strengths and limitations for requirements management.",
+              "description": "This topic explains sequential phase-gated delivery, sign-off of requirements baselines, the V-Model pairing of development phases with test levels such as unit, integration, system and acceptance testing, and when these models suit regulated or fixed-scope projects. It discusses disadvantages such as late feedback, change resistance and the risk of building the wrong product.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Agile Manifesto and Principles",
+              "learning_objective": "Learners will be able to state the four Agile values and explain how the twelve principles influence requirements work.",
+              "description": "This topic covers the Agile Manifesto values of individuals and interactions, working software, customer collaboration and responding to change, and selected principles such as welcoming changing requirements, frequent delivery and daily business-developer collaboration. It explains just-in-time requirements, progressive elaboration and why Agile does not mean 'no documentation'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scrum Framework: Roles, Events and Artefacts",
+              "learning_objective": "Learners will be able to describe Scrum accountabilities, events and artefacts and explain where a Business Analyst fits in a Scrum team.",
+              "description": "This topic covers the Product Owner, Scrum Master and Developers; sprint planning, daily scrum, sprint review and retrospective; and the product backlog, sprint backlog and increment with the Definition of Done. It explains backlog refinement, sprint goals and velocity, and discusses how a BA supports the Product Owner or acts as a proxy Product Owner.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Kanban, Lean and Hybrid Approaches",
+              "learning_objective": "Learners will be able to explain Kanban and lean concepts and describe how hybrid models combine plan-driven and agile practices.",
+              "description": "This topic covers Kanban boards, work-in-progress limits, flow, lead time and cycle time, lean principles of eliminating waste and delivering value, and hybrid or 'water-scrum-fall' models common in service companies. It also introduces scaled frameworks such as SAFe at awareness level and how requirements are handled at epic, feature and story levels.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing a Methodology for a Project",
+              "learning_objective": "Learners will be able to recommend and justify an appropriate delivery methodology for a given project scenario.",
+              "description": "This topic covers decision factors including requirement stability, regulatory constraints, customer availability, team size, contract type, risk and time-to-market. It uses scenario-based interview questions such as 'Which methodology would you choose for a banking compliance project versus a startup mobile app?' and teaches learners to structure a balanced answer with trade-offs.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Requirements Fundamentals and Classification",
+          "subject_description": "This subject establishes the vocabulary of requirements engineering, including requirement types, levels, characteristics of good requirements and common terms such as scope, assumptions and constraints. It is the conceptual core for all later requirements gathering topics.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define a requirement, classify requirements into business, stakeholder, solution, functional, non-functional and transition requirements, distinguish needs from wants and requirements from design, apply quality criteria to evaluate requirement statements, and explain scope, assumptions, constraints and dependencies. They will be able to rewrite poorly written requirements into clear, testable statements.",
+          "subject_pathway_json": "This subject covers the definition of a requirement, requirement types and levels, functional versus non-functional requirements, NFR categories, characteristics of good requirements, scope, assumptions, constraints and dependencies, and requirement versus design.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Is a Requirement",
+              "learning_objective": "Learners will be able to define a requirement and distinguish it from a need, a wish, a feature and a design.",
+              "description": "This topic covers formal definitions of a requirement as a usable representation of a need, the difference between business needs, stakeholder wants and solution requirements, and why requirements must be independent of implementation where possible. It also explains the terms 'requirement' and 'specification', and common interview questions such as 'What is a requirement?' and 'Requirement versus design?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Requirement Types and Levels",
+              "learning_objective": "Learners will be able to classify requirements as business, stakeholder, solution or transition requirements and explain the relationships between levels.",
+              "description": "This topic covers the BABOK requirement classification schema: business requirements describing goals and objectives, stakeholder requirements describing needs of groups, solution requirements split into functional and non-functional, and transition requirements describing temporary capabilities like data migration and training. It shows how requirements decompose from high-level goals to detailed specifications with worked examples.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Functional Versus Non-Functional Requirements",
+              "learning_objective": "Learners will be able to distinguish functional from non-functional requirements and give correct examples of each.",
+              "description": "This topic explains functional requirements as behaviours and capabilities the system must provide, and non-functional requirements as quality attributes and constraints on how the system performs. It provides examples from e-commerce, banking and HR systems, discusses business rules as a separate category, and addresses the very common interview question asking for differences with examples.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Non-Functional Requirement Categories",
+              "learning_objective": "Learners will be able to identify and write non-functional requirements across key quality categories.",
+              "description": "This topic covers performance, scalability, availability, reliability, security, usability, accessibility, maintainability, portability, compliance and auditability. It introduces quality models such as ISO 25010 and FURPS+, explains how to quantify NFRs with measurable targets like response time and uptime percentages, and discusses legal and regulatory requirements such as data privacy obligations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Characteristics of Good Requirements",
+              "learning_objective": "Learners will be able to evaluate requirement statements against quality criteria and rewrite poor requirements.",
+              "description": "This topic covers criteria including atomic, complete, consistent, concise, feasible, unambiguous, testable, prioritised, traceable and understandable, along with SMART requirements. It identifies ambiguous words such as 'fast', 'user-friendly' and 'etc.', and practices rewriting vague statements into precise, verifiable ones, which is a frequent practical interview exercise.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scope, Assumptions, Constraints and Dependencies",
+              "learning_objective": "Learners will be able to define scope, assumptions, constraints and dependencies and explain how each influences requirements.",
+              "description": "This topic covers in-scope and out-of-scope statements, context diagrams for scope, scope creep, documenting assumptions and validating them, budget, time, technology and regulatory constraints, and internal and external dependencies. It explains why each must be recorded, reviewed and communicated, and how unmanaged assumptions become project risks.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Business Rules and Their Role in Requirements",
+              "learning_objective": "Learners will be able to identify business rules and separate them from functional requirements.",
+              "description": "This topic explains business rules as policies, calculations, constraints and guidelines that govern business behaviour, such as eligibility criteria, discount rules and approval limits. It covers definitional and behavioural rules, decision tables for complex rules, and why rules should be stored centrally and referenced by requirements rather than duplicated across documents.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Stakeholder Identification and Analysis",
+          "subject_description": "This subject teaches how Business Analysts identify, analyse and engage stakeholders, which determines whose requirements are gathered and how. It prepares fresh graduates for questions about difficult stakeholders and communication planning.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define stakeholders, identify them systematically using checklists and organisation charts, analyse them with power-interest grids, RACI matrices and onion diagrams, plan communication and engagement, and handle conflicting or unavailable stakeholders. They will be able to answer scenario-based interview questions about stakeholder management with structured, professional responses.",
+          "subject_pathway_json": "This subject covers stakeholder definitions and types, identification techniques, stakeholder analysis tools, RACI, personas, communication planning, and managing difficult or conflicting stakeholders.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Who Are Stakeholders",
+              "learning_objective": "Learners will be able to define stakeholders and categorise them into internal, external, primary and secondary groups.",
+              "description": "This topic covers the definition of a stakeholder as any person or group affected by or able to influence a change, BABOK stakeholder roles such as sponsor, customer, end user, domain SME, implementation SME, operational support, regulator, supplier and tester, and why missing a stakeholder leads to missed requirements.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stakeholder Identification Techniques",
+              "learning_objective": "Learners will be able to apply techniques to identify a complete list of stakeholders for a project.",
+              "description": "This topic covers brainstorming, reviewing organisation charts, process maps and RACI, interviewing the sponsor, using stakeholder checklists, and the onion diagram to visualise stakeholders from the core solution outward to the wider environment. It includes worked examples for a loan origination system and an online food delivery app.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Power-Interest Grid and Stakeholder Mapping",
+              "learning_objective": "Learners will be able to analyse stakeholders using the power-interest grid and decide an engagement strategy for each quadrant.",
+              "description": "This topic covers the power-interest and influence-impact grids, the strategies of manage closely, keep satisfied, keep informed and monitor, and assessing attitude, influence and attitude toward change. It explains how stakeholder positions shift during a project and how mapping helps plan elicitation time and escalation.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "RACI Matrix",
+              "learning_objective": "Learners will be able to construct a RACI matrix and explain how it clarifies decision-making for requirements.",
+              "description": "This topic covers Responsible, Accountable, Consulted and Informed roles, rules such as one Accountable per activity, variants like RASCI, and applying RACI to requirements approval, change requests and sign-off. It discusses common mistakes such as too many Accountables and uses a sample matrix for a CRM implementation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "User Personas and User Classes",
+              "learning_objective": "Learners will be able to create user personas and user classes to represent end-user needs.",
+              "description": "This topic covers identifying user classes by role, frequency of use, expertise and privileges, building personas with goals, frustrations, behaviours and context, and using personas to drive user stories and usability requirements. It also explains empathy maps and the difference between users, customers and buyers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stakeholder Communication and Engagement Planning",
+              "learning_objective": "Learners will be able to design a communication plan tailored to different stakeholder groups.",
+              "description": "This topic covers communication objectives, audience, frequency, channel, format and owner, the use of status reports, demos, emails and steering committees, and adapting technical depth for executives versus developers. It also covers cultural and remote-team considerations and how to confirm understanding through feedback loops.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Difficult and Conflicting Stakeholders",
+              "learning_objective": "Learners will be able to propose strategies for resolving stakeholder conflicts and engaging unavailable or resistant stakeholders.",
+              "description": "This topic covers conflict causes such as competing priorities, unclear ownership and change resistance, and resolution approaches including facilitation, data-driven prioritisation, escalation to sponsors and the Thomas-Kilmann conflict modes. It prepares answers to behavioural questions like 'How would you handle two stakeholders demanding conflicting requirements?' using the STAR technique.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Requirements Elicitation Techniques",
+          "subject_description": "This subject is the heart of the Requirements Gathering skill. It covers planning elicitation and applying the major techniques, including interviews, workshops, observation, surveys, document analysis, prototyping and brainstorming, with guidance on choosing the right technique.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to plan an elicitation activity, prepare and conduct interviews with effective open and closed questions, facilitate requirements workshops and JAD sessions, apply observation, surveys, document analysis, interface analysis, brainstorming, focus groups and prototyping, and select suitable techniques for a given context. They will be able to confirm and document elicitation results and answer technique-selection interview questions.",
+          "subject_pathway_json": "This subject covers elicitation planning, interviews, questioning techniques, workshops and JAD, observation, surveys, document analysis, interface analysis, brainstorming and focus groups, prototyping, choosing techniques, and confirming elicitation results.",
+          "no_of_topics": "11",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Planning and Preparing for Elicitation",
+              "learning_objective": "Learners will be able to plan an elicitation activity with clear objectives, participants, techniques and logistics.",
+              "description": "This topic covers defining elicitation goals, selecting stakeholders, choosing techniques, preparing agendas and background research, scheduling, gathering existing documentation and setting expectations. It explains the BABOK tasks of prepare for elicitation, conduct elicitation, confirm results and communicate information, and the importance of understanding the domain before meeting stakeholders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stakeholder Interviews",
+              "learning_objective": "Learners will be able to plan and conduct structured and unstructured requirements interviews.",
+              "description": "This topic covers one-on-one and group interviews, structured versus unstructured formats, preparing question sets, opening, conducting and closing an interview, note-taking and recording with consent, follow-up and documenting minutes. It also covers advantages, limitations and common mistakes such as leading questions and solution-jumping.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questioning Techniques for Business Analysts",
+              "learning_objective": "Learners will be able to formulate open, closed, probing and clarifying questions to uncover underlying needs.",
+              "description": "This topic covers open versus closed questions, probing, clarifying, hypothetical and context-free questions, the 5 Whys, the 5W1H framework, active listening, paraphrasing and summarising. It shows how to move from stated solutions to root needs and includes practice converting leading questions into neutral ones, a common practical interview task.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Requirements Workshops and JAD Sessions",
+              "learning_objective": "Learners will be able to plan and facilitate a requirements workshop or Joint Application Design session.",
+              "description": "This topic covers workshop objectives, participant selection, roles of facilitator, scribe and timekeeper, agenda design, ground rules, parking lots, managing dominant or quiet participants, reaching consensus and producing outputs. It compares workshops with interviews and explains JAD sessions for rapid joint design and decision-making.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Observation and Job Shadowing",
+              "learning_objective": "Learners will be able to use passive and active observation to discover tacit requirements.",
+              "description": "This topic covers passive and active observation, job shadowing, apprenticing, contextual inquiry and time-and-motion style studies. It explains how observation reveals workarounds, tacit knowledge and pain points that users fail to articulate, along with limitations such as the Hawthorne effect and privacy considerations when observing real work.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Surveys and Questionnaires",
+              "learning_objective": "Learners will be able to design surveys and questionnaires to gather requirements from large or dispersed groups.",
+              "description": "This topic covers survey objectives, sampling, question types such as multiple choice, Likert scale and open text, avoiding biased or double-barrelled questions, piloting, distribution tools, response rates and analysing results. It explains when surveys are appropriate and how to combine them with interviews for depth.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Document Analysis and Interface Analysis",
+              "learning_objective": "Learners will be able to extract requirements from existing documentation and analyse system interfaces.",
+              "description": "This topic covers reviewing policies, procedures, legacy system manuals, regulations, reports, contracts and previous project artefacts to identify requirements and business rules. It also explains interface analysis for user, system and hardware interfaces, identifying data exchanged, frequency, formats and integration constraints such as APIs and file transfers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Brainstorming and Focus Groups",
+              "learning_objective": "Learners will be able to run brainstorming sessions and focus groups to generate and test ideas.",
+              "description": "This topic covers brainstorming rules such as deferring judgement and building on ideas, variants like brainwriting, mind mapping and affinity grouping, and focus groups for gathering attitudes and feedback from representative users. It discusses facilitation skills, groupthink risks and converting ideas into candidate requirements.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prototyping and Wireframing for Elicitation",
+              "learning_objective": "Learners will be able to use prototypes and wireframes to elicit and validate requirements.",
+              "description": "This topic covers low-fidelity and high-fidelity prototypes, throwaway versus evolutionary prototypes, paper sketches, wireframes, mock-ups and clickable prototypes, storyboarding, and tools such as Balsamiq, Figma and Axure. It explains how visual models surface hidden requirements and the risk of stakeholders mistaking prototypes for finished products.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Selecting the Right Elicitation Technique",
+              "learning_objective": "Learners will be able to evaluate and recommend elicitation techniques based on project context.",
+              "description": "This topic covers selection factors such as stakeholder availability, geography, number of users, requirement type, time, budget, tacit knowledge and project methodology. It compares techniques in a decision matrix and practises scenario questions like 'Which technique would you use if users cannot explain their process?' or 'How do you gather requirements from 5,000 users?'.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Confirming and Communicating Elicitation Results",
+              "learning_objective": "Learners will be able to confirm elicited information with stakeholders and communicate it accurately.",
+              "description": "This topic covers consolidating notes, identifying gaps and conflicts, playback sessions, sharing meeting minutes and action items, obtaining confirmation, and recording open questions in an issue log. It explains why elicitation is iterative and how to avoid misunderstanding through visual summaries and walkthroughs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Requirements Analysis, Modelling and Prioritisation",
+          "subject_description": "This subject teaches how to turn raw elicitation output into structured, analysed and prioritised requirements using analysis techniques such as gap analysis, root cause analysis, SWOT and prioritisation frameworks.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to organise and analyse elicited information, perform gap analysis and root cause analysis, apply SWOT, PESTLE and MoSCoW, use Kano and weighted scoring for prioritisation, decompose requirements into manageable components and evaluate feasibility and risk. They will be able to justify prioritisation decisions in interviews with clear criteria.",
+          "subject_pathway_json": "This subject covers analysing and organising requirements, AS-IS and TO-BE analysis, gap analysis, root cause analysis with 5 Whys and fishbone, SWOT and PESTLE, functional decomposition, MoSCoW, Kano and weighted scoring prioritisation, and feasibility and risk analysis.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Organising and Analysing Elicited Information",
+              "learning_objective": "Learners will be able to structure raw elicitation output into categorised, de-duplicated requirements.",
+              "description": "This topic covers grouping requirements by feature, process or stakeholder, removing duplicates, resolving conflicts, identifying missing information, assigning unique identifiers and attributes such as source, priority, status and owner. It explains affinity grouping and building a requirements repository or spreadsheet as the single source of truth.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "AS-IS and TO-BE Analysis",
+              "learning_objective": "Learners will be able to document current and future states and describe the change between them.",
+              "description": "This topic covers documenting the current state of processes, systems, people and data, defining the desired future state aligned with business objectives, and identifying the changes required. It explains the use of process maps to compare states and how AS-IS analysis uncovers pain points and improvement opportunities.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Gap Analysis",
+              "learning_objective": "Learners will be able to perform gap analysis to identify the capabilities needed to reach a target state.",
+              "description": "This topic covers the steps of gap analysis, from defining the current state and target state to identifying gaps across process, technology, people and data, and proposing actions. It includes templates, a worked example for moving from manual to digital invoicing, and the difference between gap analysis and fit-gap analysis for packaged software implementations.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Root Cause Analysis",
+              "learning_objective": "Learners will be able to apply the 5 Whys and fishbone diagram to identify the root cause of a business problem.",
+              "description": "This topic covers distinguishing symptoms from causes, the 5 Whys technique, Ishikawa fishbone diagrams with categories such as people, process, technology, policy and environment, and Pareto analysis to focus on the vital few causes. It includes a worked example on declining customer satisfaction and explains why solving root causes prevents wasted development effort.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SWOT, PESTLE and Business Case Basics",
+              "learning_objective": "Learners will be able to apply SWOT and PESTLE analysis and explain the elements of a business case.",
+              "description": "This topic covers strengths, weaknesses, opportunities and threats, political, economic, social, technological, legal and environmental factors, and how these frameworks inform strategy analysis. It introduces the business case including problem statement, options, costs, benefits, ROI, risks and recommendation, and how a BA contributes to it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Functional Decomposition",
+              "learning_objective": "Learners will be able to decompose high-level capabilities into features, functions and detailed requirements.",
+              "description": "This topic covers breaking business goals into capabilities, features and functions, decomposition diagrams, work breakdown concepts, epics into stories, and ensuring decomposed elements remain complete and non-overlapping. It explains how decomposition supports estimation, prioritisation and traceability.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "MoSCoW Prioritisation",
+              "learning_objective": "Learners will be able to prioritise requirements using the MoSCoW method and justify decisions.",
+              "description": "This topic covers Must have, Should have, Could have and Won't have this time categories, guidelines on how much effort should be Must-have, criteria such as legal obligation, business value and dependency, and facilitating MoSCoW sessions with stakeholders. It addresses the common interview question 'How do you prioritise requirements?'.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Kano Model, Weighted Scoring and Other Prioritisation Techniques",
+              "learning_objective": "Learners will be able to compare prioritisation techniques and select one suited to a decision context.",
+              "description": "This topic covers the Kano model of basic, performance and delighter features, weighted scoring matrices, value versus effort quadrants, cost of delay, WSJF at awareness level, ranking, and the 100-dollar test. It explains how to combine techniques and how to present prioritisation results to stakeholders transparently.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Feasibility and Risk Analysis of Requirements",
+              "learning_objective": "Learners will be able to assess the technical, operational and economic feasibility of requirements and identify associated risks.",
+              "description": "This topic covers technical, operational, economic, legal and schedule feasibility, consulting implementation SMEs, spikes and proofs of concept, and identifying requirement risks such as ambiguity, volatility and dependencies. It introduces a basic risk register with probability, impact and mitigation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Requirements Documentation and Specifications",
+          "subject_description": "This subject teaches how to document requirements in the formats used by IT organisations, including BRD, FRD, SRS, use cases, business rules catalogues and data dictionaries, with emphasis on clarity and audience.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the purpose and structure of the Business Requirements Document, Functional Requirements Document and Software Requirements Specification, write use cases with main, alternate and exception flows, create requirement attribute lists, data dictionaries and glossaries, and apply writing guidelines that make documents clear and testable. They will be able to explain which document suits which audience and methodology.",
+          "subject_pathway_json": "This subject covers BRD, FRD and SRS structure, differences between documents, use case specifications, writing requirement statements, data dictionaries and glossaries, document templates and version control.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Business Requirements Document (BRD)",
+              "learning_objective": "Learners will be able to explain the purpose of a BRD and outline its standard sections.",
+              "description": "This topic covers the BRD's purpose of capturing business needs and objectives, typical sections including executive summary, background, objectives, scope, stakeholders, business requirements, assumptions, constraints, success criteria and sign-off. It explains audience, ownership, level of detail and how the BRD feeds later specifications.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Functional Requirements Document and SRS",
+              "learning_objective": "Learners will be able to explain the purpose and structure of the FRD and SRS and how they differ from the BRD.",
+              "description": "This topic covers the Functional Requirements Document and Software Requirements Specification, the IEEE 830 and ISO/IEC/IEEE 29148 structures, sections on functional requirements, interfaces, data, non-functional requirements and constraints, and the transition from business to technical language. It addresses the frequent interview question 'Difference between BRD, FRD and SRS?'.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Clear Requirement Statements",
+              "learning_objective": "Learners will be able to write clear, atomic and testable requirement statements using standard patterns.",
+              "description": "This topic covers 'The system shall' statements, active voice, one requirement per statement, avoiding ambiguity and implementation detail, EARS patterns for event-driven, state-driven and unwanted behaviour, and consistent terminology. It includes before-and-after rewriting exercises of poorly written requirements frequently used in BA interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Use Case Specifications",
+              "learning_objective": "Learners will be able to write a use case specification with actors, preconditions, flows and postconditions.",
+              "description": "This topic covers actors, goals, triggers, preconditions, postconditions, main success scenario, alternate flows, exception flows, business rules and non-functional notes. It explains Alistair Cockburn's goal levels, include and extend relationships, and walks through a full use case for 'Withdraw Cash from ATM' and 'Place Online Order'.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Dictionary and Glossary",
+              "learning_objective": "Learners will be able to create a data dictionary and a business glossary for a project.",
+              "description": "This topic covers data element names, definitions, data types, lengths, formats, allowed values, validation rules, mandatory flags, sources and owners. It explains the business glossary for shared terminology, why inconsistent terms cause defects, and how data dictionaries support developers, testers and reporting teams.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Templates, Version Control and Sign-off",
+              "learning_objective": "Learners will be able to manage requirements documents with templates, versioning, review cycles and formal sign-off.",
+              "description": "This topic covers standard templates, document control tables, version numbering, change history, review and approval workflows, baseline creation, and storing documents in tools such as Confluence or SharePoint. It explains the meaning and importance of sign-off and how to handle stakeholders who delay approval.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Agile Requirements: User Stories, Backlogs and Acceptance Criteria",
+          "subject_description": "This subject covers how requirements are captured and managed in Agile teams through epics, user stories, acceptance criteria, backlog refinement and Definition of Ready and Done, with practical story-writing skills.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write user stories in the standard format, evaluate them with the INVEST criteria, split large stories using recognised patterns, write acceptance criteria as rules and as Given-When-Then scenarios, organise epics, features and stories, use story mapping, and participate in backlog refinement with Definition of Ready and Done. They will be able to complete live story-writing exercises in interviews.",
+          "subject_pathway_json": "This subject covers the epic-feature-story hierarchy, user story format and the 3 Cs, INVEST criteria, story splitting, acceptance criteria, Gherkin scenarios, story mapping, backlog refinement, estimation and Definition of Ready and Done.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Epics, Features and User Stories",
+              "learning_objective": "Learners will be able to explain the hierarchy of themes, epics, features, user stories and tasks.",
+              "description": "This topic covers the definitions of themes, epics, features, user stories and tasks, how they relate, how large initiatives are progressively decomposed, and how this hierarchy is represented in tools such as Jira. It includes examples from a banking app and an e-commerce platform and explains when an item is too large to be a story.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing User Stories and the 3 Cs",
+              "learning_objective": "Learners will be able to write user stories in the 'As a, I want, so that' format and explain the Card, Conversation, Confirmation concept.",
+              "description": "This topic covers the role-goal-benefit template, choosing the right user role, focusing on value rather than solution, the 3 Cs of Card, Conversation and Confirmation, and common mistakes such as technical stories written from the system's perspective. It includes practice writing stories for a library management system and a food delivery app.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "INVEST Criteria for Good User Stories",
+              "learning_objective": "Learners will be able to evaluate user stories against the INVEST criteria and improve weak stories.",
+              "description": "This topic covers Independent, Negotiable, Valuable, Estimable, Small and Testable criteria, with examples of stories that violate each criterion and how to fix them. It explains how INVEST supports sprint planning and is a frequent fresher interview question about user story quality.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Splitting User Stories",
+              "learning_objective": "Learners will be able to split large stories into smaller, valuable stories using recognised patterns.",
+              "description": "This topic covers vertical slicing versus horizontal splitting, patterns such as workflow steps, business rule variations, happy and unhappy paths, data variations, interfaces, CRUD operations and deferring performance, and the SPIDR technique. It includes worked examples splitting an epic such as 'Customer can manage their account'.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Acceptance Criteria",
+              "learning_objective": "Learners will be able to write clear, testable acceptance criteria for user stories.",
+              "description": "This topic covers the purpose of acceptance criteria, rule-oriented checklist format, covering positive, negative and boundary conditions, keeping criteria outcome-focused rather than UI-specific, and the difference between acceptance criteria and Definition of Done. It includes practice writing criteria for login, password reset and checkout stories.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Gherkin and Behaviour-Driven Development Scenarios",
+              "learning_objective": "Learners will be able to write acceptance scenarios in Gherkin syntax using Given, When, Then, And and But keywords.",
+              "description": "This topic covers Behaviour-Driven Development concepts, Gherkin keywords Feature, Scenario, Given, When, Then, And, But, Background and Scenario Outline with Examples tables, writing declarative rather than imperative steps, and how scenarios become automated tests in tools like Cucumber. It includes correct and incorrect scenario examples for a login feature.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "User Story Mapping",
+              "learning_objective": "Learners will be able to build a user story map to visualise the user journey and plan releases.",
+              "description": "This topic covers Jeff Patton's story mapping technique: backbone activities, user tasks, stories beneath each task, slicing horizontally into releases and identifying the minimum viable product. It explains how story maps prevent a flat backlog and help stakeholders see the whole product journey.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Backlog Refinement, Estimation, Definition of Ready and Done",
+              "learning_objective": "Learners will be able to describe backlog refinement practices and explain Definition of Ready and Definition of Done.",
+              "description": "This topic covers ordering and grooming the product backlog, the DEEP qualities of a backlog, relative estimation with story points and planning poker, velocity, Definition of Ready checklists and Definition of Done. It explains the BA's role in preparing stories ahead of sprint planning.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Process and System Modelling",
+          "subject_description": "This subject teaches the visual modelling techniques Business Analysts use to analyse and communicate requirements, including flowcharts, BPMN, UML diagrams, data flow diagrams, entity relationship diagrams and wireframes.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to draw and interpret flowcharts and swimlane diagrams, BPMN process models, UML use case, activity, sequence and class diagrams, context diagrams and data flow diagrams, entity relationship diagrams, SIPOC and state diagrams, and select the right model for a communication need. They will be able to sketch and explain diagrams during interviews.",
+          "subject_pathway_json": "This subject covers the purpose of modelling, flowcharts and swimlanes, BPMN, UML use case, activity, sequence and class diagrams, context and data flow diagrams, ERDs, SIPOC and value stream maps, state diagrams and choosing modelling techniques.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Business Analysts Model",
+              "learning_objective": "Learners will be able to explain the benefits of visual models and categorise modelling techniques.",
+              "description": "This topic covers the role of models in reducing ambiguity, revealing gaps, aiding communication across business and technical audiences, and supporting validation. It categorises models into people and roles, rationale, activity flow, capability and data and information, as described in the BABOK Guide.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Flowcharts and Swimlane Diagrams",
+              "learning_objective": "Learners will be able to draw flowcharts and swimlane diagrams for business processes.",
+              "description": "This topic covers standard flowchart symbols such as terminator, process, decision, document and connector, swimlanes showing responsibilities by role or department, handoffs, decision points and loops. It includes practice mapping a leave approval process and an order fulfilment process, and common mistakes such as missing end states.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "BPMN Process Modelling",
+              "learning_objective": "Learners will be able to read and create BPMN 2.0 process diagrams using core notation elements.",
+              "description": "This topic covers BPMN events, activities, gateways such as exclusive, parallel and inclusive, sequence and message flows, pools and lanes, data objects and annotations. It explains differences from basic flowcharts, modelling AS-IS and TO-BE processes, and tools such as Visio, Lucidchart, draw.io and Bizagi.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "UML Use Case Diagrams",
+              "learning_objective": "Learners will be able to create use case diagrams showing actors, use cases, system boundary and relationships.",
+              "description": "This topic covers actors, use cases, system boundaries, associations, include, extend and generalisation relationships, and how use case diagrams complement written use case specifications. It includes an example for an online banking system and common errors such as modelling steps as use cases.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "UML Activity and Sequence Diagrams",
+              "learning_objective": "Learners will be able to interpret and draw UML activity and sequence diagrams for workflows and system interactions.",
+              "description": "This topic covers activity diagram elements such as initial and final nodes, actions, decisions, forks, joins and partitions, and sequence diagram elements such as lifelines, messages, activation bars, return messages and combined fragments. It explains when a BA uses each diagram, such as describing an API interaction for a payment flow.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Context Diagrams and Data Flow Diagrams",
+              "learning_objective": "Learners will be able to create context diagrams and levelled data flow diagrams.",
+              "description": "This topic covers context diagrams defining system scope with external entities and data flows, DFD notation for processes, data stores, external entities and data flows, Level 0 and Level 1 decomposition, and balancing rules. It explains the difference between DFDs and flowcharts, a frequent interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Entity Relationship Diagrams and Class Diagrams",
+              "learning_objective": "Learners will be able to read and draw entity relationship diagrams and basic UML class diagrams for business domains.",
+              "description": "This topic covers entities, attributes, primary and foreign keys, relationships and cardinality such as one-to-one, one-to-many and many-to-many, crow's foot notation, and conceptual versus logical models. It introduces UML class diagrams for domain modelling and shows a student enrolment and an order management example.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SIPOC, Value Stream and State Diagrams",
+              "learning_objective": "Learners will be able to apply SIPOC, value stream maps and state transition diagrams to analyse processes and object lifecycles.",
+              "description": "This topic covers SIPOC for high-level process scoping, value stream mapping for identifying waste and delays, and state transition diagrams for entities such as orders, tickets and loan applications, including states, transitions, events and guards. It explains how state models reveal missing requirements and business rules.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing the Right Model for the Audience",
+              "learning_objective": "Learners will be able to select appropriate models for a given audience and analysis purpose.",
+              "description": "This topic covers matching models to questions such as who, what, when, why and how, tailoring detail for executives, users, developers and testers, combining textual and visual requirements, and avoiding over-modelling. It includes scenario questions where learners justify their choice of diagram.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Analysis and SQL Basics for Business Analysts",
+          "subject_description": "This subject builds the data literacy that IT Business Analysts need, including database concepts, writing SQL queries to validate requirements and analyse data, spreadsheet analysis and reporting requirements.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain relational database concepts, write SQL queries using SELECT, WHERE, ORDER BY, aggregate functions, GROUP BY, HAVING and joins, use subqueries for data validation, analyse data in spreadsheets with pivot tables and lookups, define reporting and dashboard requirements, and capture data migration and data quality requirements. They will be able to solve basic SQL questions commonly asked in BA interviews.",
+          "subject_pathway_json": "This subject covers relational database concepts, SQL SELECT and filtering, aggregate functions and grouping, joins, subqueries, spreadsheet analysis, reporting and dashboard requirements, data quality and data migration requirements.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Relational Database Concepts for BAs",
+              "learning_objective": "Learners will be able to explain tables, keys, relationships, normalisation and the difference between OLTP and OLAP systems.",
+              "description": "This topic covers tables, rows, columns, primary keys, foreign keys, constraints, relationships, normalisation to third normal form at a conceptual level, OLTP versus OLAP, data warehouses and data marts. It explains why BAs need these concepts to write data requirements and communicate with developers and data teams.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL SELECT, Filtering and Sorting",
+              "learning_objective": "Learners will be able to write SQL queries using SELECT, WHERE, ORDER BY, DISTINCT, LIKE, IN and BETWEEN.",
+              "description": "This topic covers selecting columns, aliases, filtering rows with comparison and logical operators, pattern matching with LIKE, IN and BETWEEN, handling NULL with IS NULL, removing duplicates with DISTINCT, sorting with ORDER BY and limiting rows. It includes practice queries on a customer orders table typical of BA interview tests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Aggregate Functions, GROUP BY and HAVING",
+              "learning_objective": "Learners will be able to write SQL queries that summarise data using aggregate functions with GROUP BY and HAVING.",
+              "description": "This topic covers COUNT, SUM, AVG, MIN and MAX, grouping by one or more columns, filtering groups with HAVING, the difference between WHERE and HAVING, and common pitfalls such as selecting non-aggregated columns. It includes queries such as total sales per region and customers with more than five orders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Joins",
+              "learning_objective": "Learners will be able to write INNER, LEFT, RIGHT and FULL OUTER joins and predict their result sets.",
+              "description": "This topic covers join types, join conditions, table aliases, joining three tables, self joins at an introductory level, and predicting which rows appear in each join result. It includes interview tasks such as listing customers with no orders using LEFT JOIN and IS NULL, and explains how joins reflect business relationships.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Subqueries and Data Validation Queries",
+              "learning_objective": "Learners will be able to write subqueries and validation queries to verify data against business requirements.",
+              "description": "This topic covers subqueries in WHERE and FROM clauses, EXISTS and NOT EXISTS, finding duplicates, finding the second highest value, CASE expressions for categorisation, and validating that system data matches business rules during testing. It includes before-and-after examples correcting faulty queries.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Spreadsheet Analysis for Business Analysts",
+              "learning_objective": "Learners will be able to analyse business data in spreadsheets using pivot tables, lookups, filters and charts.",
+              "description": "This topic covers sorting, filtering, conditional formatting, pivot tables, VLOOKUP and XLOOKUP, IF and COUNTIF functions, removing duplicates, data validation and creating charts to support analysis. It explains how BAs use spreadsheets to maintain requirement trackers, analyse survey results and reconcile data during testing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reporting and Dashboard Requirements",
+              "learning_objective": "Learners will be able to elicit and document requirements for reports, KPIs and dashboards.",
+              "description": "This topic covers identifying report purpose and audience, KPIs and metrics definitions, dimensions and measures, filters, drill-downs, refresh frequency, data sources, access security, export formats and mock-ups. It introduces BI tools such as Power BI and Tableau at awareness level and the importance of agreed metric definitions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Quality and Data Migration Requirements",
+              "learning_objective": "Learners will be able to define data quality rules and capture requirements for data migration.",
+              "description": "This topic covers data quality dimensions such as accuracy, completeness, consistency, timeliness, validity and uniqueness, source-to-target mapping, transformation rules, data cleansing, reconciliation, cut-over planning and validation sign-off. It explains why data migration is often a transition requirement and a major project risk.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Requirements Validation, Traceability and Change Management",
+          "subject_description": "This subject covers how Business Analysts verify and validate requirements, maintain traceability, manage requirements through their life cycle and control changes to scope.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to distinguish verification from validation, conduct requirements reviews, walkthroughs and inspections, build and use a Requirements Traceability Matrix, manage requirement attributes and baselines, run a change control process with impact analysis, and prevent scope creep. They will be able to answer scenario questions about late changes and missing requirements.",
+          "subject_pathway_json": "This subject covers verification versus validation, review techniques, the requirements traceability matrix, requirement attributes and life cycle states, baselining, change control and impact analysis, scope creep and gold plating, and requirements reuse.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Verification Versus Validation of Requirements",
+              "learning_objective": "Learners will be able to distinguish requirements verification from validation and explain the purpose of each.",
+              "description": "This topic covers verification as checking that requirements are well formed, consistent and meet quality standards, and validation as confirming that requirements meet stakeholder needs and business objectives. It explains checklists, acceptance criteria and evaluation against business goals, and is a common interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Requirements Reviews, Walkthroughs and Inspections",
+              "learning_objective": "Learners will be able to plan and conduct requirements reviews to detect defects early.",
+              "description": "This topic covers peer reviews, walkthroughs, formal inspections, desk checks and stakeholder playbacks, roles such as author, reviewer and moderator, review checklists, recording review comments and defect logs, and the cost benefit of early defect detection. It also covers how to receive and respond to review feedback professionally.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Requirements Traceability Matrix",
+              "learning_objective": "Learners will be able to build and use a Requirements Traceability Matrix to trace requirements forward and backward.",
+              "description": "This topic covers the purpose of traceability, forward, backward and bidirectional tracing, linking business objectives to requirements, design, test cases and defects, RTM columns and structure, and how traceability supports impact analysis, coverage checks and audits. It includes a sample RTM and interview questions about its use.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Requirement Attributes, Life Cycle and Baselines",
+              "learning_objective": "Learners will be able to manage requirement attributes and status through the requirements life cycle.",
+              "description": "This topic covers attributes such as ID, source, priority, status, owner, complexity, stability and version, life cycle states from proposed through approved, implemented, verified and deferred, creating baselines, and maintaining requirements for reuse after the project. It relates these practices to the BABOK Requirements Life Cycle Management area.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Change Control and Impact Analysis",
+              "learning_objective": "Learners will be able to run a change control process and perform impact analysis on a change request.",
+              "description": "This topic covers change request forms, logging, impact analysis on scope, schedule, cost, quality, risk and dependent requirements, Change Control Boards, approval and communication of decisions, and updating documents and traceability. It explains how Agile teams absorb change through the backlog and addresses the question 'How do you handle a change request late in the project?'.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scope Creep and Gold Plating",
+              "learning_objective": "Learners will be able to identify causes of scope creep and gold plating and propose prevention strategies.",
+              "description": "This topic covers definitions of scope creep and gold plating, causes such as unclear scope, weak change control and stakeholder pressure, warning signs, prevention through clear scope statements, baselines, prioritisation and formal change management, and handling stakeholders who request out-of-scope features diplomatically.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Supporting Testing and User Acceptance Testing",
+          "subject_description": "This subject explains how Business Analysts support quality assurance, particularly by deriving test scenarios from requirements, coordinating User Acceptance Testing and managing defects from a business perspective.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe testing levels and types, explain the BA's role in testing, derive test scenarios and test cases from requirements and acceptance criteria, plan and coordinate User Acceptance Testing, triage defects by severity and priority, and support go-live readiness decisions. They will be able to answer interview questions about UAT and defect management.",
+          "subject_pathway_json": "This subject covers testing levels and types, the BA's role in QA, deriving test scenarios and cases, UAT planning and execution, defect life cycle and severity versus priority, and go-live readiness and post-implementation review.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Testing Levels and Types",
+              "learning_objective": "Learners will be able to describe unit, integration, system and acceptance testing and key testing types.",
+              "description": "This topic covers testing levels from unit to acceptance, functional and non-functional testing, regression, smoke, sanity, performance, security and usability testing, and black-box versus white-box testing. It explains which levels involve the BA most and how the V-Model links requirements to acceptance testing.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Deriving Test Scenarios and Test Cases from Requirements",
+              "learning_objective": "Learners will be able to derive test scenarios and test cases from requirements and acceptance criteria.",
+              "description": "This topic covers the difference between test scenarios and test cases, test case components such as ID, preconditions, steps, test data and expected results, positive and negative testing, boundary value analysis and equivalence partitioning at a conceptual level, and using the RTM to ensure coverage. It includes an example for a login requirement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "User Acceptance Testing Planning and Execution",
+              "learning_objective": "Learners will be able to plan and coordinate User Acceptance Testing with business users.",
+              "description": "This topic covers UAT objectives, entry and exit criteria, UAT plans, selecting testers, preparing business scenarios and test data, environment readiness, conducting sessions, tracking progress, alpha and beta testing, and obtaining UAT sign-off. It explains why UAT is the final validation of requirements against real business needs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defect Life Cycle, Severity and Priority",
+              "learning_objective": "Learners will be able to explain the defect life cycle and differentiate severity from priority with examples.",
+              "description": "This topic covers defect states such as new, assigned, open, fixed, retest, closed, reopened, deferred and rejected, writing clear defect reports, severity versus priority with classic examples, defect triage meetings, and distinguishing defects from change requests, a frequent interview question.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Go-Live Readiness and Post-Implementation Review",
+              "learning_objective": "Learners will be able to evaluate go-live readiness and explain post-implementation activities.",
+              "description": "This topic covers go/no-go criteria, cut-over plans, training and user documentation, hypercare support, measuring benefits against business objectives, collecting user feedback, solution evaluation and conducting lessons learned. It explains the BA's role in confirming the solution delivers intended value.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Business Analysis Tools and Collaboration Platforms",
+          "subject_description": "This subject introduces the tools fresh BAs are expected to know in IT companies for requirements management, collaboration, diagramming, prototyping and reporting.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe how Jira, Azure DevOps, Confluence and SharePoint support requirements management and collaboration, use diagramming tools such as Visio, Lucidchart and draw.io, create wireframes in Balsamiq or Figma, apply Excel and presentation tools for analysis and communication, and explain how to select tools appropriate to a project. They will be able to speak credibly about tool experience in interviews.",
+          "subject_pathway_json": "This subject covers requirements and backlog management tools, documentation and collaboration platforms, diagramming tools, wireframing and prototyping tools, office productivity tools, and tool selection and demonstrating tool skills in interviews.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Jira and Azure DevOps for Requirements and Backlogs",
+              "learning_objective": "Learners will be able to explain how Jira and Azure DevOps are used to manage epics, stories, sprints and defects.",
+              "description": "This topic covers issue types, workflows, boards, backlogs, sprints, components, labels, filters and dashboards in Jira, equivalent work item concepts in Azure DevOps, linking stories to test cases and defects, and generating reports such as burndown charts. It discusses how BAs maintain backlog hygiene in these tools.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Confluence, SharePoint and Documentation Platforms",
+              "learning_objective": "Learners will be able to describe how collaboration platforms store and share requirements documentation.",
+              "description": "This topic covers Confluence spaces, page templates, requirements pages linked to Jira, meeting notes, decision logs and version history, and SharePoint document libraries and approval workflows. It explains good practices for structuring a project knowledge base so stakeholders can find current requirements easily.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Diagramming Tools",
+              "learning_objective": "Learners will be able to identify diagramming tools and explain their use for process and system models.",
+              "description": "This topic covers Microsoft Visio, Lucidchart, draw.io, Miro and Bizagi Modeler, their shape libraries for flowcharts, BPMN and UML, collaboration features, exporting and embedding diagrams in documentation, and keeping diagrams consistent with written requirements.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wireframing and Prototyping Tools",
+              "learning_objective": "Learners will be able to describe wireframing tools and use them to create simple screen mock-ups.",
+              "description": "This topic covers Balsamiq, Figma, Axure and Adobe XD, low versus high fidelity mock-ups, reusable components, clickable prototypes, sharing for feedback and handing over designs to development. It explains the boundary between BA wireframes and UX designer responsibilities.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Office Productivity Tools for Analysis and Communication",
+              "learning_objective": "Learners will be able to use spreadsheets, word processors and presentation software to analyse and communicate requirements.",
+              "description": "This topic covers Excel trackers for requirements, issues and RAID logs, Word templates for specifications, PowerPoint for stakeholder presentations and steering committee updates, and best practices for clear visual communication. It includes tips on summarising complex analysis on a single slide.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Tool Skills in Interviews",
+              "learning_objective": "Learners will be able to present their tool knowledge honestly and convincingly in an interview.",
+              "description": "This topic covers how to describe tool usage from academic projects, internships and self-learning, building a small portfolio of sample artefacts such as a user story backlog, BPMN diagram and wireframe, free trials and community editions, and answering questions like 'Which BA tools have you used?' without overstating experience.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Communication, Facilitation and Professional Skills",
+          "subject_description": "This subject develops the interpersonal and professional skills that determine success in requirements gathering, including communication, active listening, facilitation, negotiation, presentation and business writing.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to demonstrate active listening, adapt communication to technical and non-technical audiences, facilitate meetings, negotiate requirements and priorities, present findings persuasively, write professional emails and meeting minutes, and apply critical thinking and ethical conduct. They will be able to provide evidence of these skills in interviews using concrete examples.",
+          "subject_pathway_json": "This subject covers active listening and empathy, communicating with technical and non-technical audiences, meeting facilitation, negotiation and influencing, presentation and storytelling, business writing, critical thinking, and professional ethics and confidentiality.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Active Listening and Empathy",
+              "learning_objective": "Learners will be able to apply active listening techniques to understand stakeholder needs accurately.",
+              "description": "This topic covers attending, paraphrasing, summarising, reflecting feelings, asking clarifying questions, reading non-verbal cues and avoiding interruptions or premature solutions. It explains empathy as a requirements tool, how to detect unspoken concerns and how active listening builds trust with stakeholders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating with Technical and Non-Technical Audiences",
+              "learning_objective": "Learners will be able to adapt the content and style of communication to different audiences.",
+              "description": "This topic covers translating business needs into technical language for developers and technical constraints into business impact for stakeholders, avoiding jargon, using visuals and analogies, and checking for understanding. It includes practice explaining an API or database concept to a business user and a business rule to a developer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Meeting Facilitation Skills",
+              "learning_objective": "Learners will be able to run productive meetings with clear agendas, participation and outcomes.",
+              "description": "This topic covers meeting purpose, agendas, timeboxing, ground rules, encouraging participation, managing dominant voices, handling digressions with parking lots, decision-making methods, capturing actions and distributing minutes. It applies equally to elicitation workshops, reviews and Agile ceremonies.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Negotiation and Influencing Without Authority",
+              "learning_objective": "Learners will be able to negotiate requirements, priorities and trade-offs and influence stakeholders without formal authority.",
+              "description": "This topic covers interest-based negotiation, BATNA, finding win-win options, using data and business value to persuade, building credibility and relationships, and saying 'no' or 'not now' diplomatically. It prepares answers for interview questions on persuading a stakeholder to drop a low-value requirement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presentation and Storytelling",
+              "learning_objective": "Learners will be able to structure and deliver a clear presentation of analysis findings and recommendations.",
+              "description": "This topic covers the pyramid principle, situation-complication-resolution structure, data storytelling, designing simple slides, tailoring messages for executives, handling questions and rehearsing. It also helps learners prepare for case-study presentation rounds used in BA hiring.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Business Writing: Emails, Minutes and Status Reports",
+              "learning_objective": "Learners will be able to write clear professional emails, meeting minutes and status updates.",
+              "description": "This topic covers concise subject lines, structuring emails with purpose, context and requested action, writing minutes with decisions, actions, owners and due dates, status reports with RAG indicators, risks and next steps, and appropriate tone and etiquette in global teams.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Critical Thinking and Problem Solving",
+              "learning_objective": "Learners will be able to apply structured critical thinking to analyse business problems and options.",
+              "description": "This topic covers questioning assumptions, separating facts from opinions, structured problem-solving frameworks such as MECE and issue trees, evaluating evidence, considering alternatives and trade-offs, and avoiding cognitive biases such as confirmation bias. It prepares learners for guesstimate and problem-solving interview rounds.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Ethics and Confidentiality",
+              "learning_objective": "Learners will be able to explain ethical responsibilities of a Business Analyst including confidentiality and data privacy.",
+              "description": "This topic covers the IIBA Code of Ethical Conduct, confidentiality of client and stakeholder information, data privacy principles and laws such as GDPR and India's Digital Personal Data Protection Act at awareness level, conflicts of interest, honesty in reporting status, and handling sensitive requirements responsibly.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Domain Knowledge and Scenario-Based Case Studies",
+          "subject_description": "This subject applies requirements gathering skills to realistic IT domains and case studies, preparing fresh graduates for scenario and case-study interview rounds.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe key processes and terminology in common IT domains such as banking and financial services, insurance, e-commerce and healthcare, approach a case study using a structured framework, elicit and document requirements for a sample system end to end, and respond to scenario-based questions about ambiguous requirements, missing stakeholders and tight deadlines.",
+          "subject_pathway_json": "This subject covers domain fundamentals for BFSI, insurance, e-commerce, healthcare and telecom, a structured case-study approach, end-to-end requirements case studies, and common scenario-based interview questions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Banking and Financial Services Domain Basics",
+              "learning_objective": "Learners will be able to explain core banking processes and terminology relevant to IT business analysis.",
+              "description": "This topic covers retail and corporate banking, accounts, deposits, loans, payments such as UPI, NEFT, RTGS and cards, KYC and AML compliance, core banking systems, digital banking channels and regulatory reporting. It explains typical BA projects such as loan origination, mobile banking enhancements and payment gateway integration.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Insurance, E-commerce, Healthcare and Telecom Domain Basics",
+              "learning_objective": "Learners will be able to describe key processes and terminology in insurance, e-commerce, healthcare and telecom domains.",
+              "description": "This topic covers insurance policy administration, underwriting and claims; e-commerce catalogue, cart, checkout, order management, returns and logistics; healthcare patient registration, electronic health records, billing and privacy; and telecom provisioning, billing and CRM. It explains how domain knowledge accelerates requirements gathering.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "A Structured Approach to BA Case Studies",
+              "learning_objective": "Learners will be able to apply a step-by-step framework to solve business analysis case studies in interviews.",
+              "description": "This topic covers clarifying the problem and objectives, identifying stakeholders, understanding the current process, eliciting requirements, defining scope, prioritising, proposing a solution with success metrics, and identifying risks. It explains how to think aloud, ask clarifying questions and manage time during case-study rounds.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "End-to-End Case Study: Gathering Requirements for an Online Food Ordering App",
+              "learning_objective": "Learners will be able to produce stakeholders, requirements, user stories and process flows for a sample application.",
+              "description": "This topic walks through a complete case: identifying customers, restaurants, delivery partners and admins, eliciting needs, writing functional and non-functional requirements, user stories with acceptance criteria, an order process flow, MoSCoW prioritisation and success metrics. It demonstrates how individual techniques connect into a coherent requirements package.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "End-to-End Case Study: Digitising a Manual Business Process",
+              "learning_objective": "Learners will be able to analyse a manual process and define requirements for its automation.",
+              "description": "This topic covers a case such as digitising an employee reimbursement or library management process: AS-IS mapping, pain point identification, root cause analysis, TO-BE design, gap analysis, requirements documentation, data requirements, reporting needs and UAT approach. It reinforces process thinking for interview case rounds.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Scenario-Based Interview Questions",
+              "learning_objective": "Learners will be able to answer scenario-based questions on requirements gathering with structured, realistic responses.",
+              "description": "This topic covers scenarios such as unclear requirements, a stakeholder who is unavailable, conflicting priorities, a developer disagreeing with a requirement, a change request before release, a missed requirement found in UAT and a client who keeps changing their mind. It provides answer frameworks emphasising communication, documentation and escalation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness: Technical, Behavioural and HR Preparation",
+          "subject_description": "This subject consolidates preparation for the full Business Analyst interview process, from resume and portfolio to technical, behavioural and HR rounds, so fresh graduates can present themselves confidently.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the typical BA hiring process for fresh graduates, prepare a targeted resume and portfolio, introduce themselves effectively, answer frequently asked BA technical questions, structure behavioural answers using the STAR method, handle HR questions including strengths, weaknesses and salary expectations, and prepare questions and follow-up communication. They will be able to self-assess readiness using mock interviews.",
+          "subject_pathway_json": "This subject covers the BA hiring process, resume and portfolio building, self-introduction, frequently asked BA technical questions, the STAR method for behavioural questions, HR questions, group discussions and aptitude rounds, questions to ask interviewers and mock interview practice.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Requirements Gathering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Business Analyst Hiring Process for Fresh Graduates",
+              "learning_objective": "Learners will be able to describe the stages of typical BA recruitment processes in IT companies.",
+              "description": "This topic covers campus and off-campus hiring, online aptitude and logical reasoning tests, group discussions, case-study rounds, technical BA interviews, managerial rounds and HR interviews. It explains what each round evaluates in service companies, product companies, consulting firms and startups, and how to prepare for each.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a BA-Focused Resume and Portfolio",
+              "learning_objective": "Learners will be able to create a resume and sample portfolio that highlight Business Analyst competencies.",
+              "description": "This topic covers tailoring resumes with BA keywords, writing achievement-oriented project descriptions, highlighting internships, academic projects, certifications and tools, and building a portfolio with sample BRD extracts, user stories, process diagrams and wireframes. It also covers LinkedIn profile optimisation and avoiding exaggerated claims.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Introduction and 'Why Business Analysis?'",
+              "learning_objective": "Learners will be able to deliver a concise, compelling self-introduction tailored to a BA role.",
+              "description": "This topic covers structuring 'Tell me about yourself' as present, past and future, linking education and projects to BA competencies, answering 'Why do you want to be a BA?' and 'Why our company?', researching the employer and practising delivery for clarity and confidence within two minutes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Frequently Asked BA Technical Interview Questions",
+              "learning_objective": "Learners will be able to answer frequently asked conceptual BA interview questions accurately and concisely.",
+              "description": "This topic consolidates questions on BA responsibilities, requirement types, elicitation techniques, BRD versus FRD, use cases versus user stories, INVEST, MoSCoW, RTM, gap analysis, UAT, severity versus priority, change requests, Agile ceremonies and diagram types. It provides concise model-answer structures and guidance on giving examples.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions and the STAR Method",
+              "learning_objective": "Learners will be able to structure behavioural answers using Situation, Task, Action and Result.",
+              "description": "This topic covers the STAR and CAR frameworks, building a story bank from academic, internship and personal experiences, and answering questions on teamwork, conflict, leadership, failure, tight deadlines, learning a new skill and handling ambiguity. It explains how to quantify results and show reflection on lessons learned.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "HR Round Questions",
+              "learning_objective": "Learners will be able to respond professionally to common HR interview questions.",
+              "description": "This topic covers strengths and weaknesses, career goals, willingness to relocate or work shifts, handling pressure, salary expectations for freshers, notice periods, gaps in education, and questions about higher studies plans. It explains honest, positive framing and how to research typical fresher compensation ranges.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Group Discussions and Aptitude Rounds",
+              "learning_objective": "Learners will be able to participate effectively in group discussions and prepare for aptitude assessments.",
+              "description": "This topic covers group discussion formats, initiating, contributing, summarising, respectful disagreement and evaluation criteria, as well as preparation for quantitative aptitude, logical reasoning, data interpretation and verbal ability tests often used to screen BA freshers. It provides practice strategies and common topics.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questions to Ask, Follow-Up and Mock Interview Practice",
+              "learning_objective": "Learners will be able to prepare thoughtful questions for interviewers, follow up professionally and evaluate their readiness through mock interviews.",
+              "description": "This topic covers asking about team structure, methodology, domain, training and growth, sending thank-you emails, handling rejections and feedback, conducting mock interviews with peers or mentors, recording and reviewing answers, and using a readiness checklist across technical, behavioural and communication criteria.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Requirements Gathering",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Requirements Gathering"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

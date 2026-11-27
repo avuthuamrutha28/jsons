@@ -1,0 +1,2037 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "SQL - Data Engineer Interview Questions for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "A sequenced interview preparation pathway that takes fresh graduates from relational database fundamentals to advanced analytical SQL, data modelling, data warehousing, pipeline-oriented SQL, cloud data platforms and interview strategy, so they can confidently answer the conceptual, coding and design questions asked in SQL interviews for Data Engineer roles in the Information Technology industry.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain relational database concepts and the logical processing of SQL queries, and write correct queries that filter, transform, aggregate and join data. They will be able to solve multi-step problems with subqueries, common table expressions and window functions, define and load tables with appropriate constraints, and design normalised and dimensional data models. Learners will also be able to reason about transactions, indexing and query performance, implement pipeline patterns such as incremental loads, deduplication, slowly changing dimensions and data quality checks, query semi-structured data on cloud platforms, and communicate their solutions clearly in Data Engineer interviews.",
+      "proficiency_pathway_pathway_json": "This pathway prepares fresh graduates for SQL interviews for Data Engineer roles in the Information Technology industry by progressing from foundational concepts to applied, interview-ready problem solving. It includes the following subjects in learning order: 1. Relational Database Fundamentals; 2. Querying Data from a Single Table; 3. Built-in Functions and Expressions; 4. Aggregation and Grouping; 5. Joins; 6. Subqueries, Common Table Expressions and Set Operations; 7. Window Functions; 8. Data Definition, Data Manipulation and Constraints; 9. Data Modeling and Normalization; 10. Transactions and Concurrency Control; 11. Indexing and Query Performance Tuning; 12. Views, Stored Procedures, Functions, Triggers and Security; 13. Data Warehousing and Dimensional Modeling; 14. SQL for ETL, ELT and Data Quality; 15. Classic SQL Interview Problem Patterns; 16. SQL in Modern Cloud Data Warehouses and Big Data Platforms; 17. SQL Interview Strategy and Communication.",
+      "no_of_subjects": "17",
+      "subjects": [
+        {
+          "subject_name": "Relational Database Fundamentals",
+          "subject_description": "Builds the foundational vocabulary of relational databases and SQL that interviewers expect every Data Engineer candidate to explain clearly, including the relational model, keys, SQL language categories, data types and the logical order in which SQL clauses are processed.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain what a relational database management system is, describe tables, rows, columns and keys, classify SQL commands into their language categories, choose suitable data types, and describe the logical processing order of a SQL query. They will also be able to distinguish transactional from analytical workloads and articulate how a Data Engineer uses SQL across different database platforms during interviews.",
+          "subject_pathway_json": "This subject covers databases and DBMS concepts, the relational model, primary, foreign, candidate and composite keys, DDL, DML, DCL, TCL and DQL command categories, SQL data types, logical query processing order, OLTP versus OLAP workloads, and dialect differences across popular relational database platforms.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Introduction to Databases and DBMS",
+              "learning_objective": "Explain what a database and a database management system are and why organisations store data in relational systems.",
+              "description": "This topic introduces databases, database management systems and their core responsibilities such as storage, retrieval, integrity, security, concurrency and recovery. It contrasts file-based storage with DBMS-based storage, outlines relational and non-relational database families, and explains where relational databases fit within a modern data platform that a Data Engineer builds and maintains.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Relational Model: Tables, Rows, Columns and Keys",
+              "learning_objective": "Describe relations, tuples, attributes and the different kinds of keys used to identify and relate records.",
+              "description": "This topic explains tables as relations, rows as tuples and columns as attributes, along with domains and schemas. It defines super keys, candidate keys, primary keys, alternate keys, composite keys and foreign keys, and shows how keys enforce entity integrity and referential integrity. Learners practise answering common interview questions that ask them to distinguish primary keys from unique keys.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Language Categories",
+              "learning_objective": "Classify SQL statements into DDL, DML, DQL, DCL and TCL and state the purpose of each category.",
+              "description": "This topic organises SQL commands into Data Definition Language such as CREATE, ALTER and DROP, Data Manipulation Language such as INSERT, UPDATE and DELETE, Data Query Language with SELECT, Data Control Language with GRANT and REVOKE, and Transaction Control Language with COMMIT, ROLLBACK and SAVEPOINT. It also explains which categories auto-commit in common database engines.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Data Types",
+              "learning_objective": "Explain the main SQL data types and justify an appropriate data type choice for a given column.",
+              "description": "This topic covers numeric types including INTEGER, BIGINT, DECIMAL and FLOAT, character types including CHAR, VARCHAR and TEXT, date and time types including DATE, TIMESTAMP and time-zone aware timestamps, BOOLEAN, and binary and JSON types. It discusses precision and scale, storage size, floating-point rounding risks for monetary values, and the impact of type choice on storage and performance.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Logical Query Processing Order",
+              "learning_objective": "Explain the order in which SQL clauses are logically evaluated and predict errors caused by misunderstanding that order.",
+              "description": "This topic explains that SQL is evaluated logically as FROM, JOIN, WHERE, GROUP BY, HAVING, SELECT, DISTINCT, ORDER BY and LIMIT rather than in written order. It uses incorrect and corrected queries to show why a column alias cannot be used in WHERE, why aggregates cannot appear in WHERE, and why ORDER BY can reference aliases. This is a frequent interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "OLTP versus OLAP and the Role of SQL in Data Engineering",
+              "learning_objective": "Distinguish transactional and analytical workloads and describe how a Data Engineer uses SQL in each.",
+              "description": "This topic contrasts Online Transaction Processing systems, which handle many small reads and writes with normalised schemas, against Online Analytical Processing systems, which handle large scans and aggregations over denormalised schemas. It describes how Data Engineers use SQL for extraction, transformation, loading, data modelling, data quality checks and serving analytics, and why interviewers test SQL heavily for this role.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "RDBMS Platforms and SQL Dialects",
+              "learning_objective": "Compare popular relational database platforms and describe common dialect differences that appear in interviews.",
+              "description": "This topic surveys PostgreSQL, MySQL, Microsoft SQL Server, Oracle and SQLite alongside cloud warehouses such as Snowflake, BigQuery and Amazon Redshift. It highlights the ANSI SQL standard and common dialect differences in row limiting, string concatenation, date functions, identity columns and upsert syntax, and advises candidates to state their assumed dialect clearly during an interview.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Querying Data from a Single Table",
+          "subject_description": "Develops fluency in writing basic SELECT queries against a single table, covering projection, filtering, NULL behaviour, sorting, duplicate removal and row limiting, which together form the opening questions of almost every SQL interview.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write correct SELECT statements that project columns with aliases, filter rows using comparison, logical, range, list and pattern operators, and handle NULL values correctly using three-valued logic. They will also be able to sort results, remove duplicates and limit or paginate output across common SQL dialects, and explain the behaviour of each clause when asked by an interviewer.",
+          "subject_pathway_json": "This subject covers SELECT and column aliases, the WHERE clause with comparison, logical, BETWEEN, IN and LIKE operators, NULL semantics and three-valued logic, ORDER BY with multiple keys and NULL ordering, DISTINCT, and row limiting with LIMIT, OFFSET, TOP and FETCH FIRST including pagination.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SELECT Statements and Column Aliases",
+              "learning_objective": "Write SELECT queries that retrieve specific columns, computed expressions and aliased columns from a table.",
+              "description": "This topic covers selecting all columns versus named columns, why SELECT star is discouraged in production pipelines, computed columns using arithmetic expressions, literal values, and column and table aliases with the AS keyword. It also explains quoting identifiers that contain spaces or reserved words and how aliases improve readability of queries written during interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Filtering Rows with WHERE",
+              "learning_objective": "Write WHERE clauses that filter rows using comparison, logical, range, list and pattern-matching operators.",
+              "description": "This topic covers comparison operators, combining conditions with AND, OR and NOT, operator precedence and the use of parentheses, BETWEEN for inclusive ranges, IN for value lists, and LIKE with percent and underscore wildcards, including case sensitivity differences and ILIKE. It also shows common mistakes such as mixing AND and OR without parentheses and incorrect date range boundaries.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "NULL Semantics and Three-Valued Logic",
+              "learning_objective": "Predict the results of queries involving NULL values and write predicates that handle NULL correctly.",
+              "description": "This topic explains NULL as an unknown or missing value, the TRUE, FALSE and UNKNOWN outcomes of three-valued logic, and why comparisons such as equals NULL never return true. It covers IS NULL and IS NOT NULL, NULL propagation in arithmetic and concatenation, NULL behaviour in NOT IN, IS DISTINCT FROM, and typical interview questions that ask learners to predict the row count returned.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sorting Results with ORDER BY",
+              "learning_objective": "Write ORDER BY clauses that sort results by multiple columns, expressions and directions with controlled NULL placement.",
+              "description": "This topic covers ascending and descending sorts, sorting by multiple keys, sorting by column position and alias, sorting by expressions and CASE-based custom orders, and NULLS FIRST and NULLS LAST behaviour across dialects. It also explains that relational results have no guaranteed order without ORDER BY and why deterministic tie-breakers matter in pipelines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Removing Duplicates with DISTINCT",
+              "learning_objective": "Use DISTINCT correctly to return unique rows and explain its behaviour across multiple columns.",
+              "description": "This topic explains how DISTINCT applies to the full selected row rather than a single column, how NULL values are treated as equal for DISTINCT, the PostgreSQL DISTINCT ON extension, and COUNT DISTINCT. It also discusses the performance cost of DISTINCT, and why using DISTINCT to hide duplicates caused by a faulty join is an anti-pattern that interviewers watch for.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Limiting Rows and Pagination",
+              "learning_objective": "Write row-limiting and pagination queries using the syntax of common SQL dialects.",
+              "description": "This topic covers LIMIT and OFFSET in PostgreSQL and MySQL, TOP in SQL Server, and the ANSI FETCH FIRST and OFFSET FETCH clauses. It explains why row limiting must be combined with ORDER BY for predictable results, the performance problem of large offsets, and keyset or seek pagination as a scalable alternative used when extracting data in batches.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Built-in Functions and Expressions",
+          "subject_description": "Equips learners to transform and clean column values using built-in string, numeric, date, conversion, conditional and NULL-handling functions, which Data Engineers use constantly in transformation logic and which interviewers test through small data-cleaning problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply string, numeric and date functions to transform raw values, convert between data types safely, implement conditional logic with CASE expressions, and replace or neutralise NULL values with COALESCE and NULLIF. They will be able to recognise pitfalls such as integer division, implicit conversion and time-zone errors, and explain the dialect differences they assume when writing interview answers.",
+          "subject_pathway_json": "This subject covers string functions, numeric functions and integer division, date and time functions, explicit and implicit type conversion, CASE expressions, and NULL-handling functions such as COALESCE, NULLIF and IFNULL.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "String Functions",
+              "learning_objective": "Apply string functions to extract, combine, clean and search text values.",
+              "description": "This topic covers concatenation with the double-pipe operator and CONCAT, UPPER and LOWER, LENGTH, TRIM, LTRIM and RTRIM, SUBSTRING, LEFT and RIGHT, POSITION and INSTR, REPLACE, LPAD and RPAD, SPLIT_PART, and an introduction to regular expression functions. Learners apply them to tasks such as extracting email domains, standardising names and masking sensitive values.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Numeric Functions and Arithmetic Pitfalls",
+              "learning_objective": "Apply numeric functions and avoid errors caused by integer division and rounding.",
+              "description": "This topic covers ROUND, CEIL, FLOOR, TRUNC, ABS, MOD and POWER, and explains how integer division silently truncates results in many databases. It shows incorrect and corrected percentage calculations using casting or decimal literals, division-by-zero protection with NULLIF, and the difference between DECIMAL and floating-point arithmetic when calculating financial metrics.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Date and Time Functions",
+              "learning_objective": "Apply date and time functions to extract parts, truncate, add intervals and compute differences.",
+              "description": "This topic covers CURRENT_DATE and CURRENT_TIMESTAMP, EXTRACT and DATE_PART, DATE_TRUNC for monthly or weekly bucketing, interval arithmetic and DATEADD, DATEDIFF and age calculations, formatting dates as strings and parsing strings into dates. It also discusses time zones, UTC storage, and inclusive versus half-open date ranges for filtering timestamps correctly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Type Conversion with CAST and CONVERT",
+              "learning_objective": "Convert values between data types explicitly and explain the risks of implicit conversion.",
+              "description": "This topic covers CAST, the double-colon shorthand, CONVERT, and safe conversion functions such as TRY_CAST and SAFE_CAST. It explains implicit conversion rules, the performance cost of comparing mismatched types, conversion failures on dirty data, and lexical comparison problems when numbers or dates are stored as strings, all of which appear frequently in data pipeline debugging questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Conditional Logic with CASE Expressions",
+              "learning_objective": "Write simple and searched CASE expressions to derive categories and implement conditional logic.",
+              "description": "This topic covers simple CASE and searched CASE syntax, evaluation order and the first-match rule, the default ELSE NULL behaviour, CASE inside SELECT, WHERE, ORDER BY and aggregate functions, and building bucketed categories such as age bands or order sizes. It also introduces IIF and DECODE dialect variants and common mistakes with overlapping conditions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "NULL-Handling Functions",
+              "learning_objective": "Use COALESCE, NULLIF and related functions to replace, generate and compare NULL values safely.",
+              "description": "This topic covers COALESCE for first non-null selection and default values, NULLIF for converting sentinel values to NULL and preventing division by zero, and dialect-specific functions such as IFNULL, ISNULL and NVL. It explains how these functions differ in argument count and type handling and how to use them when joining or comparing nullable columns.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Aggregation and Grouping",
+          "subject_description": "Teaches learners to summarise data with aggregate functions, GROUP BY and HAVING, conditional aggregation and multi-level subtotals, which underpin reporting tables and are among the most frequently tested topics in Data Engineer SQL interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to compute summary statistics with aggregate functions, group data by one or more columns, filter groups with HAVING, and produce pivoted metrics using conditional aggregation. They will also be able to generate subtotals with ROLLUP, CUBE and GROUPING SETS, and diagnose common aggregation errors involving non-grouped columns, NULL values and incorrect counts.",
+          "subject_pathway_json": "This subject covers aggregate functions including the COUNT variants, GROUP BY on single and multiple columns, the difference between WHERE and HAVING, conditional aggregation, ROLLUP, CUBE and GROUPING SETS, and common aggregation mistakes.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Aggregate Functions",
+              "learning_objective": "Apply aggregate functions and explain how each one treats NULL values and duplicates.",
+              "description": "This topic covers COUNT star, COUNT of a column and COUNT DISTINCT, SUM, AVG, MIN and MAX, along with string aggregation using STRING_AGG, LISTAGG or GROUP_CONCAT. It explains that aggregates other than COUNT star ignore NULL values, how this affects averages, and what each function returns on an empty table, a classic output-prediction interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Grouping Data with GROUP BY",
+              "learning_objective": "Write GROUP BY queries that summarise data by one or more columns or expressions.",
+              "description": "This topic covers grouping on single and multiple columns, grouping by expressions such as truncated dates, the rule that every non-aggregated selected column must be grouped, how NULL values form their own group, and functional dependency relaxations in some databases. Learners write queries such as total sales per region per month and number of orders per customer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Filtering Groups with HAVING",
+              "learning_objective": "Distinguish WHERE from HAVING and write HAVING clauses to filter aggregated results.",
+              "description": "This topic explains that WHERE filters rows before grouping while HAVING filters groups after aggregation. It contrasts incorrect queries that place aggregates in WHERE with corrected versions, shows when a condition belongs in WHERE for performance, and covers interview problems such as customers with more than five orders or departments whose average salary exceeds a threshold.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Conditional Aggregation",
+              "learning_objective": "Use CASE inside aggregate functions and FILTER clauses to compute multiple metrics in a single pass.",
+              "description": "This topic covers SUM with CASE, COUNT with CASE, AVG with CASE, and the ANSI FILTER clause to calculate segmented metrics such as completed versus cancelled orders side by side. It shows how conditional aggregation pivots rows into columns, computes ratios and percentages in one query, and avoids multiple scans or self-joins in reporting pipelines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "ROLLUP, CUBE and GROUPING SETS",
+              "learning_objective": "Produce subtotals and grand totals using ROLLUP, CUBE and GROUPING SETS.",
+              "description": "This topic covers hierarchical subtotals with ROLLUP, all-combination subtotals with CUBE, and explicitly chosen groupings with GROUPING SETS. It explains the NULL placeholders that appear in subtotal rows, the GROUPING function used to label them, and how these features replace multiple UNION ALL queries when building summary tables for dashboards.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Aggregation Mistakes",
+              "learning_objective": "Identify and correct typical errors in aggregation queries.",
+              "description": "This topic examines selecting non-grouped columns, averaging columns containing NULL values, counting a nullable column instead of rows, double counting after joins that multiply rows, aggregating already aggregated data, and confusing COUNT DISTINCT with COUNT. Each mistake is shown with incorrect and corrected code so learners can spot similar defects when reviewing queries in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Joins",
+          "subject_description": "Builds deep understanding of combining tables with inner, outer, self, cross, semi and anti joins, including filter placement and row-count prediction, since join reasoning is the single most tested SQL skill in Data Engineer interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain join types and relationship cardinality, write inner, outer, self and cross joins across multiple tables, and place filter conditions correctly in ON or WHERE clauses. They will also be able to implement semi joins and anti joins, avoid the NOT IN NULL trap, and predict the number of rows a join will return when keys are duplicated or missing.",
+          "subject_pathway_json": "This subject covers join concepts and cardinality, inner joins, left, right and full outer joins, ON versus WHERE filtering in outer joins, self joins, cross joins, semi and anti joins, and predicting row counts and duplicates produced by joins.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Join Concepts and Relationship Cardinality",
+              "learning_objective": "Explain what a join does and how one-to-one, one-to-many and many-to-many relationships affect join results.",
+              "description": "This topic explains joins as combining rows from two tables based on a predicate, the difference between equi-joins and non-equi-joins, and how relationship cardinality determines whether a join preserves, multiplies or drops rows. It also discusses why Venn diagrams are an imperfect model for joins and how to describe join types clearly in an interview.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "INNER JOIN and Multi-Table Joins",
+              "learning_objective": "Write inner joins that combine two or more tables using single and composite keys.",
+              "description": "This topic covers INNER JOIN syntax with ON and USING, joining three or more tables, composite-key joins, table aliases, qualifying ambiguous column names, and the older comma-style join syntax. Learners write queries such as listing orders with customer and product details and explain why an inner join removes unmatched rows from both sides.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "LEFT, RIGHT and FULL OUTER JOIN",
+              "learning_objective": "Write outer joins that preserve unmatched rows and interpret the NULL values they produce.",
+              "description": "This topic covers LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN, how unmatched rows are filled with NULL values, rewriting right joins as left joins for readability, and using FULL OUTER JOIN to reconcile two datasets. Learners solve problems such as listing all customers with their order counts, including customers who have never ordered.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Filter Placement in Outer Joins: ON versus WHERE",
+              "learning_objective": "Analyse how placing a condition in ON or WHERE changes the result of an outer join.",
+              "description": "This topic contrasts a condition placed in the ON clause, which only restricts matching, with the same condition placed in WHERE, which filters the final result and can silently turn a left join into an inner join. It uses before-and-after query examples and output prediction exercises, a very common source of trick questions in Data Engineer interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SELF JOIN",
+              "learning_objective": "Write self joins to compare rows within the same table.",
+              "description": "This topic covers joining a table to itself using different aliases, with classic examples such as finding each employee's manager, employees who earn more than their managers, pairs of customers in the same city, and comparing consecutive records. It also discusses avoiding duplicate and mirrored pairs using inequality conditions on keys.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "CROSS JOIN and Cartesian Products",
+              "learning_objective": "Use cross joins deliberately and recognise accidental Cartesian products.",
+              "description": "This topic covers CROSS JOIN syntax, calculating the resulting row count, legitimate uses such as generating date-by-product scaffolds or combinations for gap filling, and how a missing or incorrect join condition produces an accidental Cartesian product that inflates metrics and overloads pipelines. Learners compare a correct scaffold query with a faulty join.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Semi Joins and Anti Joins",
+              "learning_objective": "Implement semi joins and anti joins and avoid the NOT IN NULL trap.",
+              "description": "This topic covers finding rows that have a match using EXISTS or IN, and rows without a match using NOT EXISTS, LEFT JOIN with IS NULL, and EXCEPT. It demonstrates how NOT IN returns no rows when the subquery contains a NULL value, contrasts it with NOT EXISTS, and solves problems such as customers who never placed an order.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Predicting Join Output and Duplicate Rows",
+              "learning_objective": "Predict the number of rows returned by joins on tables with duplicate, missing or NULL keys.",
+              "description": "This topic provides output-prediction exercises in which learners calculate how many rows inner, left, full and cross joins return when key columns contain duplicates and NULL values. It explains fan-out when joining one-to-many tables before aggregation, why NULL keys never match, and techniques such as pre-aggregation to prevent inflated totals.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Subqueries, Common Table Expressions and Set Operations",
+          "subject_description": "Teaches learners to break complex problems into steps using subqueries, derived tables, common table expressions and recursive queries, and to combine result sets with set operators, which together allow clear, modular SQL during interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write scalar, multi-row and correlated subqueries, use derived tables and common table expressions to structure multi-step logic, and traverse hierarchies with recursive CTEs. They will also be able to combine result sets with UNION, UNION ALL, INTERSECT and EXCEPT, and evaluate when a join, subquery or CTE is the most readable and efficient choice.",
+          "subject_pathway_json": "This subject covers scalar and multi-row subqueries, correlated subqueries and EXISTS, derived tables, common table expressions, recursive CTEs, set operators, and choosing between joins, subqueries and CTEs.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Scalar and Multi-Row Subqueries",
+              "learning_objective": "Write subqueries that return a single value or a list of values and use them in filters and projections.",
+              "description": "This topic covers scalar subqueries in SELECT and WHERE, multi-row subqueries with IN, ANY and ALL, errors raised when a scalar subquery returns more than one row, and typical problems such as employees earning above the company average or products never sold. It also explains how subqueries are nested and evaluated.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Correlated Subqueries and EXISTS",
+              "learning_objective": "Write correlated subqueries and explain how they are evaluated for each outer row.",
+              "description": "This topic covers subqueries that reference columns from the outer query, EXISTS and NOT EXISTS, and problems such as employees earning more than their department average or customers whose latest order exceeds a threshold. It explains the logical row-by-row evaluation model, performance implications, and how optimisers often rewrite correlated subqueries as joins.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Derived Tables",
+              "learning_objective": "Use subqueries in the FROM clause as derived tables to stage intermediate results.",
+              "description": "This topic covers inline views or derived tables, the requirement to alias them, joining derived tables to base tables, and aggregating before joining to avoid fan-out. It also introduces LATERAL joins and CROSS APPLY for per-row subqueries, such as fetching the latest three orders for each customer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Table Expressions",
+              "learning_objective": "Write single and chained common table expressions to structure multi-step queries readably.",
+              "description": "This topic covers WITH clause syntax, defining multiple CTEs that build on one another, referencing a CTE more than once, and the scope of a CTE within a single statement. It discusses readability benefits in interviews, materialisation behaviour across databases, and refactoring a deeply nested subquery into a sequence of named CTE steps.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Recursive CTEs",
+              "learning_objective": "Write recursive common table expressions to traverse hierarchies and generate sequences.",
+              "description": "This topic covers the anchor member, recursive member and termination condition of a recursive CTE, using UNION ALL, and examples including employee-manager hierarchies, bill-of-materials trees, category paths and generating date or number series. It also covers depth tracking, cycle prevention and recursion limits in common databases.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Set Operators: UNION, UNION ALL, INTERSECT and EXCEPT",
+              "learning_objective": "Combine result sets using set operators and explain their duplicate-handling and column rules.",
+              "description": "This topic covers UNION versus UNION ALL and the performance cost of duplicate elimination, INTERSECT for common rows, EXCEPT or MINUS for differences, the requirement for matching column counts and compatible types, column naming from the first query, and ordering combined results. Learners use set operators to reconcile source and target tables.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing Between Joins, Subqueries and CTEs",
+              "learning_objective": "Evaluate alternative formulations of the same query and justify the most suitable one.",
+              "description": "This topic compares equivalent solutions written with joins, IN subqueries, EXISTS, derived tables and CTEs, discussing readability, correctness with NULL values and duplicates, and typical optimiser behaviour. Learners rewrite queries between forms and explain their choice, a skill interviewers probe by asking for an alternative solution after the first one is written.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Window Functions",
+          "subject_description": "Develops mastery of window functions for ranking, comparing rows, running totals and moving averages, which are essential for analytical and pipeline SQL and appear in nearly every intermediate Data Engineer interview round.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain how the OVER clause defines partitions, ordering and frames, and apply ranking, offset, aggregate and value window functions to solve analytical problems. They will be able to compute running totals, moving averages and percentages of totals, avoid frame-related pitfalls, and filter on window results using subqueries, CTEs or QUALIFY.",
+          "subject_pathway_json": "This subject covers window function fundamentals, ranking functions, LAG and LEAD, running totals and moving averages with ROWS and RANGE frames, FIRST_VALUE, LAST_VALUE and NTH_VALUE, window aggregates versus GROUP BY, and filtering window results.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Window Function Fundamentals",
+              "learning_objective": "Explain the OVER clause and how PARTITION BY and ORDER BY define the window for each row.",
+              "description": "This topic explains that window functions compute values across related rows without collapsing them, unlike GROUP BY. It covers the OVER clause, PARTITION BY, ORDER BY within the window, the default frame, named windows with the WINDOW clause, and where window functions are evaluated in logical query order, illustrated with simple annotated queries and their outputs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Ranking Functions: ROW_NUMBER, RANK, DENSE_RANK and NTILE",
+              "learning_objective": "Apply ranking functions and predict how each one handles ties.",
+              "description": "This topic covers ROW_NUMBER for unique sequential numbers, RANK with gaps after ties, DENSE_RANK without gaps, NTILE for bucketing and PERCENT_RANK and CUME_DIST. Learners predict outputs for tied values and solve problems such as ranking products by revenue within each category and assigning customers to quartiles.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Offset Functions: LAG and LEAD",
+              "learning_objective": "Use LAG and LEAD to compare each row with previous or following rows.",
+              "description": "This topic covers LAG and LEAD syntax, offsets greater than one, default values for missing rows, and partitioning by entity. Learners compute day-over-day changes, time between consecutive events, detection of status changes and identifying customers whose spending increased compared with their previous order.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Running Totals and Moving Averages with Frame Clauses",
+              "learning_objective": "Write window frames with ROWS and RANGE to calculate running totals and moving averages.",
+              "description": "This topic covers frame specifications such as UNBOUNDED PRECEDING, CURRENT ROW and N PRECEDING, the difference between ROWS and RANGE with duplicate ordering values, and the default frame when ORDER BY is present. Learners build cumulative sales, seven-day moving averages and running balances, and fix incorrect totals caused by RANGE frames over tied dates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Value Functions: FIRST_VALUE, LAST_VALUE and NTH_VALUE",
+              "learning_objective": "Use value window functions correctly and diagnose the LAST_VALUE default-frame pitfall.",
+              "description": "This topic covers FIRST_VALUE, LAST_VALUE and NTH_VALUE, explaining why LAST_VALUE often returns the current row because of the default frame, and correcting it with an explicit full frame. Learners retrieve the first and most recent purchase per customer and compare value functions with ROW_NUMBER-based alternatives.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Window Aggregates and Percent-of-Total Calculations",
+              "learning_objective": "Apply aggregate functions as window functions to compare rows with group totals.",
+              "description": "This topic covers SUM, AVG, COUNT, MIN and MAX with OVER, computing each row's share of a partition total, comparing individual values with departmental averages, and the difference in output shape between window aggregates and GROUP BY. It also shows combining GROUP BY with window functions over the aggregated result.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Filtering on Window Function Results",
+              "learning_objective": "Filter rows based on window function results using subqueries, CTEs or QUALIFY.",
+              "description": "This topic explains why window functions cannot appear in WHERE or HAVING, contrasts an invalid query with corrected versions using a CTE or derived table, and introduces the QUALIFY clause available in Snowflake, BigQuery, Databricks and Teradata. Learners apply these patterns to keep the latest record per key and the top performers per group.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Definition, Data Manipulation and Constraints",
+          "subject_description": "Prepares learners to create and alter tables, enforce data integrity with constraints, and insert, update, delete and upsert data safely, which are core responsibilities when a Data Engineer builds and loads tables.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to create, alter and drop tables, define primary key, foreign key, unique, not null, check and default constraints, and load data with single-row, multi-row and INSERT SELECT statements. They will be able to update and delete data safely, including join-based modifications, explain the differences between DELETE, TRUNCATE and DROP, generate surrogate keys, and write MERGE or upsert statements.",
+          "subject_pathway_json": "This subject covers CREATE, ALTER, DROP and TRUNCATE, integrity constraints, INSERT variants, UPDATE and DELETE including join-based forms, DELETE versus TRUNCATE versus DROP, identity columns and sequences, and MERGE and upsert statements.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Creating and Altering Tables",
+              "learning_objective": "Write DDL statements to create, modify and remove tables and schemas.",
+              "description": "This topic covers CREATE TABLE with column definitions, CREATE TABLE AS SELECT, CREATE SCHEMA, ALTER TABLE to add, drop, rename and change columns, DROP TABLE with IF EXISTS, temporary tables, and the impact of schema changes on downstream pipelines. Learners write table definitions for a small sales database used in later exercises.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Integrity Constraints",
+              "learning_objective": "Define constraints that enforce data integrity and explain how each one rejects invalid data.",
+              "description": "This topic covers PRIMARY KEY, FOREIGN KEY with ON DELETE and ON UPDATE actions, UNIQUE, NOT NULL, CHECK and DEFAULT constraints, inline versus table-level declarations, and naming constraints. It explains how unique constraints treat NULL values, the indexes created automatically, and why many cloud warehouses declare but do not enforce primary and foreign keys.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Inserting Data",
+              "learning_objective": "Write INSERT statements that load single rows, multiple rows and query results into tables.",
+              "description": "This topic covers INSERT with explicit column lists, multi-row VALUES, INSERT INTO SELECT for copying and transforming data, inserting default values, RETURNING clauses, and the risk of omitting column lists when table structures change. It also introduces bulk loading commands such as COPY and BULK INSERT used by data pipelines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Updating and Deleting Data",
+              "learning_objective": "Write UPDATE and DELETE statements, including join-based forms, and apply safe modification practices.",
+              "description": "This topic covers UPDATE with SET and WHERE, updating multiple columns, updating from another table using UPDATE FROM or UPDATE with JOIN, DELETE with WHERE, DELETE using a subquery or join, and the danger of omitting WHERE. It recommends previewing affected rows with SELECT and wrapping modifications in transactions before committing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "DELETE versus TRUNCATE versus DROP",
+              "learning_objective": "Compare DELETE, TRUNCATE and DROP in terms of behaviour, logging, rollback and performance.",
+              "description": "This topic compares row-by-row deletion with filtering, full-table truncation that resets storage and identity values, and dropping the table structure entirely. It discusses transaction logging, trigger firing, rollback support across databases, permissions required and foreign key restrictions, which together form one of the most frequently asked fresher interview questions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Identity Columns, Sequences and Surrogate Keys",
+              "learning_objective": "Generate surrogate key values using identity columns, sequences and hash functions.",
+              "description": "This topic covers IDENTITY and GENERATED AS IDENTITY columns, AUTO_INCREMENT, SERIAL, CREATE SEQUENCE and NEXTVAL, gaps in generated values, and hash-based surrogate keys built with MD5 or SHA functions in warehouses. Learners create tables with generated keys and discuss why surrogate keys are preferred in dimensional models.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "MERGE and Upsert Statements",
+              "learning_objective": "Write MERGE and upsert statements that insert new rows and update existing rows in one operation.",
+              "description": "This topic covers the ANSI MERGE statement with WHEN MATCHED and WHEN NOT MATCHED clauses, conditional updates and deletes inside MERGE, PostgreSQL INSERT ON CONFLICT, and MySQL ON DUPLICATE KEY UPDATE. It explains how upserts make incremental loads idempotent and how duplicate source keys cause MERGE failures.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Modeling and Normalization",
+          "subject_description": "Builds the ability to design relational schemas through entity-relationship modelling and normalisation, and to reason about denormalisation trade-offs, a design skill interviewers test through schema questions for Data Engineer roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to model business requirements as entities, attributes and relationships, identify functional dependencies and data anomalies, and normalise tables to first, second, third and Boyce-Codd normal form. They will be able to implement one-to-many and many-to-many relationships in SQL, choose between natural and surrogate keys, and evaluate when denormalisation is appropriate for analytical workloads.",
+          "subject_pathway_json": "This subject covers entity-relationship modelling, functional dependencies and anomalies, normal forms from 1NF to BCNF, denormalisation trade-offs, implementing relationships with DDL, and natural, surrogate and composite keys.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Entity-Relationship Modelling",
+              "learning_objective": "Translate business requirements into entities, attributes and relationships with correct cardinality.",
+              "description": "This topic covers entities, attributes, relationships, cardinality and optionality, crow's foot notation, conceptual, logical and physical data models, and weak entities. Learners model scenarios such as an e-commerce store, a library and a ride-sharing application, which mirror the schema design questions asked in Data Engineer interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Functional Dependencies and Data Anomalies",
+              "learning_objective": "Explain functional dependencies and identify insertion, update and deletion anomalies in poorly designed tables.",
+              "description": "This topic defines functional dependencies, partial dependencies and transitive dependencies, and shows how redundant data causes insertion, update and deletion anomalies. Learners analyse sample tables to locate redundancy and explain how each anomaly could corrupt data in a production system.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Normal Forms: 1NF, 2NF, 3NF and BCNF",
+              "learning_objective": "Analyse tables and decompose them into higher normal forms.",
+              "description": "This topic covers first normal form and atomic values, second normal form and removal of partial dependencies, third normal form and removal of transitive dependencies, and Boyce-Codd normal form. It briefly introduces fourth normal form and uses worked decomposition examples so learners can normalise a given table step by step during an interview.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Denormalization and Its Trade-offs",
+              "learning_objective": "Evaluate when to denormalise a schema and justify the trade-offs involved.",
+              "description": "This topic discusses read performance versus write complexity, storage cost, redundancy and consistency risks, and why analytical systems and wide tables favour denormalisation. It covers pre-joined tables, aggregate tables and nested structures, and helps learners argue for or against denormalisation in a given scenario.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing One-to-Many and Many-to-Many Relationships",
+              "learning_objective": "Write DDL that implements one-to-many and many-to-many relationships using foreign keys and bridge tables.",
+              "description": "This topic covers placing foreign keys on the many side of a relationship, creating junction or bridge tables with composite primary keys for many-to-many relationships, and implementing one-to-one relationships. Learners write CREATE TABLE statements for students and courses or orders and products, then query across the bridge table.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Natural, Surrogate and Composite Keys",
+              "learning_objective": "Compare natural, surrogate and composite keys and choose a suitable key strategy.",
+              "description": "This topic explains natural keys drawn from business data, system-generated surrogate keys and composite keys, discussing stability, uniqueness, privacy, join performance and the handling of changing business identifiers. It also introduces business keys versus warehouse keys in preparation for dimensional modelling.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Transactions and Concurrency Control",
+          "subject_description": "Explains how databases keep data correct when many users and pipelines read and write simultaneously, covering ACID properties, transaction control, isolation levels, locking and MVCC, and how these ideas make data loads atomic and idempotent.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain each ACID property, control transactions with BEGIN, COMMIT, ROLLBACK and SAVEPOINT, and describe concurrency anomalies such as dirty reads, non-repeatable reads, phantom reads and lost updates. They will be able to compare isolation levels, explain locking, deadlocks and multi-version concurrency control, and design data loads that are atomic and safe to rerun.",
+          "subject_pathway_json": "This subject covers ACID properties, transaction control statements, concurrency anomalies, isolation levels, locking, deadlocks and MVCC, and atomic and idempotent data loads.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "ACID Properties",
+              "learning_objective": "Explain atomicity, consistency, isolation and durability with practical examples.",
+              "description": "This topic defines each ACID property using examples such as a bank transfer and an order placement, explains how write-ahead logging supports atomicity and durability, and contrasts ACID with the BASE model used by some distributed systems. It prepares learners for one of the most common conceptual interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Transaction Control Statements",
+              "learning_objective": "Write transactions that commit or roll back groups of statements and use savepoints.",
+              "description": "This topic covers BEGIN or START TRANSACTION, COMMIT, ROLLBACK, SAVEPOINT and ROLLBACK TO SAVEPOINT, auto-commit mode, implicit commits caused by DDL in some databases, and error handling inside transactions. Learners write a transfer transaction and a multi-step load that rolls back cleanly on failure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Concurrency Anomalies",
+              "learning_objective": "Describe dirty reads, non-repeatable reads, phantom reads and lost updates.",
+              "description": "This topic explains each anomaly with timelines of two concurrent transactions, including write skew, and describes the business impact of each on reports and pipelines. It links each anomaly to the isolation level that prevents it, preparing learners to answer scenario-based interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Isolation Levels",
+              "learning_objective": "Compare isolation levels and analyse which anomalies each permits.",
+              "description": "This topic covers Read Uncommitted, Read Committed, Repeatable Read, Snapshot and Serializable isolation, default levels in PostgreSQL, MySQL, SQL Server and Oracle, and the trade-off between consistency and concurrency. Learners analyse scenarios and choose a suitable isolation level.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Locking, Deadlocks and MVCC",
+              "learning_objective": "Explain how databases use locks and multi-version concurrency control, and how deadlocks occur and are resolved.",
+              "description": "This topic covers shared and exclusive locks, row, page and table lock granularity, lock escalation, optimistic and pessimistic concurrency, deadlock formation and detection, and multi-version concurrency control in which readers do not block writers. It also covers strategies such as consistent access ordering to reduce deadlocks in batch jobs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Atomic and Idempotent Data Loads",
+              "learning_objective": "Write load procedures that are atomic and can be safely rerun without creating duplicates.",
+              "description": "This topic covers wrapping delete-and-insert partition replacement in a transaction, using MERGE for idempotent upserts, staging-table swaps, and load audit tables. It contrasts a non-idempotent append that duplicates data on retry with an idempotent alternative, a design concern interviewers frequently raise for Data Engineers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Indexing and Query Performance Tuning",
+          "subject_description": "Develops the ability to explain how indexes work, read execution plans and rewrite slow queries, so that learners can answer performance questions and demonstrate awareness of efficient SQL in Data Engineer interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain B-tree and hash index structures, distinguish clustered, non-clustered, composite and covering indexes, and create indexes that support specific queries. They will be able to read execution plans, write sargable predicates, apply query optimisation techniques, use table partitioning, and evaluate when indexes and statistics help or hurt performance.",
+          "subject_pathway_json": "This subject covers index internals, clustered and non-clustered indexes, composite and covering index design, execution plans with EXPLAIN, sargability, query optimisation techniques, table partitioning, and statistics and index trade-offs.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "How Indexes Work",
+              "learning_objective": "Explain the structure of B-tree and hash indexes and how they speed up data retrieval.",
+              "description": "This topic explains full table scans versus index lookups, B-tree structure with root, branch and leaf nodes, hash indexes for equality lookups, and specialised indexes such as bitmap, GIN and full-text indexes. It uses the analogy of a book index and explains the read and write cost of maintaining indexes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Clustered, Non-Clustered, Composite and Covering Indexes",
+              "learning_objective": "Create indexes that support specific query patterns and explain the leftmost prefix rule.",
+              "description": "This topic covers clustered versus non-clustered indexes, CREATE INDEX and CREATE UNIQUE INDEX syntax, composite indexes and column order, the leftmost prefix rule, covering indexes with INCLUDE columns, and partial or filtered indexes. Learners design indexes for given queries and predict which queries can use them.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading Execution Plans",
+              "learning_objective": "Use EXPLAIN and EXPLAIN ANALYZE to interpret execution plans and locate bottlenecks.",
+              "description": "This topic covers EXPLAIN and EXPLAIN ANALYZE output, sequential scans, index scans and index-only scans, nested loop, hash and merge join algorithms, sort and aggregate operators, estimated versus actual rows, and cost figures. Learners read sample plans and identify the most expensive operations.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sargable Queries",
+              "learning_objective": "Rewrite non-sargable predicates so that the optimiser can use indexes.",
+              "description": "This topic explains search-argument-able predicates and shows how wrapping indexed columns in functions, leading wildcards in LIKE, implicit type conversion and arithmetic on columns prevent index use. Each pitfall is shown with a slow query and its sargable rewrite, such as replacing a YEAR function filter with a date range.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Query Optimization Techniques",
+              "learning_objective": "Evaluate and apply rewrites that reduce data scanned, joined and sorted.",
+              "description": "This topic covers selecting only needed columns, filtering early, aggregating before joining, replacing correlated subqueries with joins or window functions, choosing EXISTS over IN for large sets, avoiding unnecessary DISTINCT and ORDER BY, using UNION ALL instead of UNION, and batching large updates. Learners optimise slow sample queries.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Table Partitioning",
+              "learning_objective": "Create partitioned tables and explain how partition pruning improves performance.",
+              "description": "This topic covers range, list and hash partitioning, CREATE TABLE with PARTITION BY syntax, partition pruning, choosing partition keys such as event date, partition maintenance by attaching and dropping partitions, and the difference between partitioning and sharding. It links partitioning to efficient incremental pipeline loads.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Statistics, Cardinality Estimation and Index Trade-offs",
+              "learning_objective": "Evaluate when indexes and statistics help or harm workload performance.",
+              "description": "This topic explains table statistics, histograms, cardinality estimation and ANALYZE, how stale statistics lead to poor plans, low-selectivity columns that do not benefit from indexes, over-indexing that slows inserts and bulk loads, and dropping and rebuilding indexes around large data loads.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Views, Stored Procedures, Functions, Triggers and Security",
+          "subject_description": "Covers reusable and server-side database objects and access control, including views, materialized views, stored procedures, user-defined functions, triggers, privileges and protection against SQL injection.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to create views and materialized views to encapsulate and accelerate queries, write stored procedures and user-defined functions with parameters and control flow, and implement triggers for auditing. They will also be able to grant and revoke privileges using roles, and explain how parameterised queries prevent SQL injection in applications and pipelines.",
+          "subject_pathway_json": "This subject covers views, materialized views and refresh strategies, stored procedures, scalar and table-valued user-defined functions, triggers, and database security including GRANT, REVOKE, roles, least privilege and SQL injection prevention.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Views",
+              "learning_objective": "Create and use views to simplify queries, enforce consistent logic and restrict data access.",
+              "description": "This topic covers CREATE VIEW, CREATE OR REPLACE VIEW, querying views, updatable views and WITH CHECK OPTION, using views to hide sensitive columns, and the performance implications of nested views. Learners build a reporting view over joined sales tables and discuss when a view is preferable to a table.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Materialized Views",
+              "learning_objective": "Create materialized views and choose an appropriate refresh strategy.",
+              "description": "This topic covers how materialized views store query results physically, CREATE MATERIALIZED VIEW and REFRESH syntax, full versus incremental refresh, staleness, automatic query rewrite in some warehouses, and comparing materialized views with summary tables maintained by pipelines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Stored Procedures",
+              "learning_objective": "Write stored procedures with parameters, variables, control flow and error handling.",
+              "description": "This topic covers CREATE PROCEDURE syntax, input and output parameters, variables, IF and loop constructs, exception handling with TRY CATCH or EXCEPTION blocks, calling procedures, and using procedures to orchestrate multi-step loads. It also discusses the trade-offs of procedural logic compared with orchestration tools.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "User-Defined Functions",
+              "learning_objective": "Write scalar and table-valued user-defined functions and contrast them with stored procedures.",
+              "description": "This topic covers CREATE FUNCTION syntax, scalar functions, table-valued functions, deterministic versus non-deterministic functions, using functions within queries, and the performance risk of row-by-row scalar functions. It also lists the interview-relevant differences between functions and stored procedures.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Triggers",
+              "learning_objective": "Write triggers that react to data changes and explain their risks.",
+              "description": "This topic covers BEFORE, AFTER and INSTEAD OF triggers, row-level and statement-level triggers, accessing OLD and NEW values, building audit logs and maintaining updated-at timestamps. It also covers hidden side effects, cascading triggers and performance impacts on bulk loads that make many teams avoid triggers in pipelines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Database Security, Privileges and SQL Injection",
+              "learning_objective": "Grant and revoke privileges using roles and write parameterised queries that prevent SQL injection.",
+              "description": "This topic covers GRANT and REVOKE on objects, roles and role hierarchies, the principle of least privilege, service accounts for pipelines, row-level security and column masking. It contrasts vulnerable string-concatenated queries with parameterised queries and explains how SQL injection attacks work and how to prevent them.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Warehousing and Dimensional Modeling",
+          "subject_description": "Introduces data warehouse architecture and Kimball dimensional modelling, including facts, dimensions, grain, star and snowflake schemas and slowly changing dimensions, which Data Engineer interviews test through both design discussions and SQL implementation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain data warehouse architectures and layers, identify facts, dimensions and grain for a business process, and compare star and snowflake schemas. They will be able to describe slowly changing dimension types, implement a Type 2 dimension in SQL, build a date dimension, and write analytical queries that join fact tables to dimensions.",
+          "subject_pathway_json": "This subject covers data warehouse concepts and architectures, fact and dimension tables and grain, star and snowflake schemas, slowly changing dimension types, implementing SCD Type 2, building a date dimension, and analytical queries over star schemas.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Data Warehouse Concepts and Architecture",
+              "learning_objective": "Explain the purpose, architecture and layers of a data warehouse.",
+              "description": "This topic covers why organisations build data warehouses, Kimball and Inmon approaches, data marts, staging, integration and presentation layers, the medallion bronze, silver and gold architecture, and data lakes and lakehouses. It explains where SQL transformations sit in each layer and how a Data Engineer moves data between them.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Fact Tables, Dimension Tables and Grain",
+              "learning_objective": "Identify facts, dimensions and the grain for a given business process.",
+              "description": "This topic covers declaring the grain, additive, semi-additive and non-additive measures, transaction, periodic snapshot and accumulating snapshot fact tables, factless fact tables, and conformed dimensions. Learners model business processes such as retail sales and loan payments and explain their choices.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Star Schema versus Snowflake Schema",
+              "learning_objective": "Compare star and snowflake schemas and analyse their trade-offs.",
+              "description": "This topic contrasts denormalised dimensions in a star schema with normalised dimension hierarchies in a snowflake schema, discussing query simplicity, join count, storage, maintenance and BI tool compatibility. It also introduces galaxy or fact constellation schemas and junk and degenerate dimensions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Slowly Changing Dimensions",
+              "learning_objective": "Explain slowly changing dimension types and choose the right type for a requirement.",
+              "description": "This topic covers SCD Type 0 for fixed attributes, Type 1 overwrite, Type 2 history with new rows, effective dates and current flags, Type 3 previous-value columns, and hybrid Types 4 and 6. Learners decide which type suits attributes such as customer address or product category.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing SCD Type 2 in SQL",
+              "learning_objective": "Write SQL that loads a Type 2 slowly changing dimension from a staging table.",
+              "description": "This topic covers detecting changed records by comparing attributes or hash values, expiring current rows by setting end dates and current flags, inserting new versions, handling brand-new keys, and implementing the logic with UPDATE and INSERT or a single MERGE statement. Learners also query the dimension as of a given date.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Date Dimension",
+              "learning_objective": "Generate and populate a date dimension table using SQL.",
+              "description": "This topic covers why a date dimension is needed, generating a continuous date range using recursive CTEs or GENERATE_SERIES, deriving attributes such as day name, week, month, quarter, fiscal period, weekend and holiday flags, and using a date dimension to fill gaps in reports.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Analytical Queries on a Star Schema",
+              "learning_objective": "Write analytical queries that join facts to dimensions and aggregate measures correctly.",
+              "description": "This topic covers joining fact tables to multiple dimensions, filtering by dimension attributes, aggregating additive measures, handling semi-additive measures like balances, querying Type 2 dimensions with point-in-time joins, and avoiding double counting when combining two fact tables at different grains.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SQL for ETL, ELT and Data Quality",
+          "subject_description": "Applies SQL to the day-to-day work of building data pipelines, including staging and incremental loading, deduplication, cleansing, validation and handling of late or bad data, which interviewers explore through practical pipeline scenarios.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain ETL and ELT approaches and the role of SQL-based transformation tools, implement incremental loads using watermarks, and remove duplicate records reliably. They will be able to cleanse and standardise raw data, write data quality and reconciliation checks, describe change data capture, and evaluate strategies for late-arriving and invalid records.",
+          "subject_pathway_json": "This subject covers ETL versus ELT and SQL transformation frameworks, staging and incremental loading, deduplication, data cleansing, data quality validation and reconciliation, change data capture, and handling late-arriving and bad records.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "ETL versus ELT and SQL Transformation Frameworks",
+              "learning_objective": "Explain ETL and ELT patterns and the role of SQL-based transformation tools.",
+              "description": "This topic contrasts transforming data before loading with loading raw data and transforming inside the warehouse, discusses why cloud warehouses favour ELT, and introduces SQL transformation frameworks such as dbt with models, tests, sources and lineage. It also outlines how orchestration tools like Airflow schedule SQL tasks.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Staging Tables and Incremental Loading",
+              "learning_objective": "Write incremental load queries that process only new or changed data using watermarks.",
+              "description": "This topic covers staging tables, full versus incremental loads, high-watermark columns such as updated-at timestamps or increasing IDs, storing and advancing watermarks in a control table, overlapping windows to capture late updates, and loading increments with INSERT SELECT or MERGE.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Deduplication Techniques",
+              "learning_objective": "Write queries that identify and remove duplicate records while keeping the correct version.",
+              "description": "This topic covers finding duplicates with GROUP BY and HAVING, keeping the latest record per key with ROW_NUMBER, deleting duplicates in place using CTEs or self-joins, deduplicating with DISTINCT ON or QUALIFY, and defining duplicates using business keys versus entire rows.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Cleansing and Standardization",
+              "learning_objective": "Write SQL transformations that clean and standardise raw source data.",
+              "description": "This topic covers trimming whitespace, normalising case, standardising phone numbers, codes and country names with CASE and mapping tables, parsing dates stored as text, splitting delimited columns, replacing invalid values with NULL, and using safe casting to avoid pipeline failures on dirty input.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Quality Validation and Reconciliation",
+              "learning_objective": "Write SQL checks that validate completeness, uniqueness, validity and consistency of loaded data.",
+              "description": "This topic covers checks for NULL values in mandatory columns, primary key uniqueness, referential integrity orphans, accepted value ranges, freshness, row-count and sum reconciliation between source and target, and recording check results in an audit table. It connects these checks to dbt tests and data observability practices.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Change Data Capture Concepts",
+              "learning_objective": "Explain change data capture approaches and their trade-offs.",
+              "description": "This topic covers timestamp-based, trigger-based, snapshot-comparison and log-based change data capture, tools such as Debezium, handling inserts, updates and deletes including soft deletes, and how CDC feeds downstream MERGE operations and slowly changing dimensions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Late-Arriving and Invalid Data",
+              "learning_objective": "Evaluate strategies for processing late-arriving facts, early-arriving facts and invalid records.",
+              "description": "This topic covers late-arriving facts and dimensions, placeholder or inferred dimension members, reprocessing windows, quarantine or error tables for invalid records, alerting thresholds, and backfilling historical data. Learners compare strategies for given scenarios and justify their recommendations.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Classic SQL Interview Problem Patterns",
+          "subject_description": "Consolidates earlier subjects by practising the recurring problem patterns used in SQL coding rounds for Data Engineers, such as Nth highest values, top-N per group, duplicates, gaps and islands, pivoting, growth metrics, sessionisation, percentiles and hierarchies.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to recognise and solve the most common SQL interview problem patterns using joins, subqueries, CTEs and window functions. They will be able to produce more than one valid solution for each pattern, handle ties, NULL values and edge cases correctly, and explain the reasoning and performance of their chosen approach to an interviewer.",
+          "subject_pathway_json": "This subject covers the Nth highest value, top-N per group, finding and deleting duplicates, gaps and islands, pivoting and unpivoting, period-over-period growth and retention, sessionisation, median and percentile calculations, and hierarchical queries.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Nth Highest Value",
+              "learning_objective": "Write multiple solutions to find the Nth highest salary or value, handling ties and missing values.",
+              "description": "This topic solves the classic second and Nth highest salary problem using LIMIT with OFFSET, a subquery with MAX, a correlated count subquery, and DENSE_RANK. It discusses tie handling, returning NULL when fewer than N distinct values exist, and the per-department variant.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Top-N Records per Group",
+              "learning_objective": "Write queries that return the top N records within each group.",
+              "description": "This topic solves problems such as the top three products by revenue in each category and the highest-paid employee per department, using ROW_NUMBER, RANK and DENSE_RANK in CTEs, LATERAL joins and correlated subqueries. It discusses how the choice of ranking function changes results when ties exist.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Finding and Removing Duplicate Records",
+              "learning_objective": "Write queries that list duplicate records and delete all but one copy.",
+              "description": "This topic covers listing duplicated emails or keys with GROUP BY and HAVING, returning full duplicate rows with window counts, deleting duplicates while keeping the lowest ID using a self-join or ROW_NUMBER CTE, and handling tables with no unique identifier using ctid, ROWID or a rebuild approach.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Gaps and Islands",
+              "learning_objective": "Analyse sequences to find consecutive runs and missing values using window functions.",
+              "description": "This topic covers finding consecutive login days, streaks of wins, ranges of consecutive numbers and missing IDs or dates. It explains the row-number difference technique and the LAG-based flag-and-cumulative-sum technique for grouping islands, and calculating the length, start and end of each island.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Pivoting and Unpivoting Data",
+              "learning_objective": "Transform rows into columns and columns into rows using SQL.",
+              "description": "This topic covers pivoting with conditional aggregation, the PIVOT and UNPIVOT operators in SQL Server, Oracle, Snowflake and BigQuery, unpivoting with UNION ALL, CROSS JOIN LATERAL and VALUES, and handling dynamic column lists. Learners produce monthly revenue by product in wide format and convert wide survey data into long format.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Period-over-Period Growth, Retention and Cohort Analysis",
+              "learning_objective": "Write queries that calculate growth rates, retention and cohort metrics.",
+              "description": "This topic covers month-over-month and year-over-year growth using LAG or self-joins, handling division by zero, calculating first purchase cohorts, monthly retention matrices, churned and reactivated users, and rolling active-user counts. These problems appear frequently in product analytics and data engineering interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sessionization of Event Data",
+              "learning_objective": "Group clickstream events into sessions based on inactivity thresholds.",
+              "description": "This topic covers ordering user events, computing time since the previous event with LAG, flagging new sessions when a gap exceeds a threshold, assigning session IDs with a cumulative sum, and summarising sessions by duration and event count. It also discusses handling sessions that cross midnight or partition boundaries.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Median and Percentile Calculations",
+              "learning_objective": "Calculate medians and percentiles using built-in and portable SQL techniques.",
+              "description": "This topic covers PERCENTILE_CONT and PERCENTILE_DISC with WITHIN GROUP, MEDIAN and APPROX_PERCENTILE functions, and portable median solutions using ROW_NUMBER and counts for odd and even row totals. It explains the difference between continuous and discrete percentiles and the use of approximate functions on large datasets.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Hierarchical and Organisational Queries",
+              "learning_objective": "Write queries that traverse parent-child hierarchies to any depth.",
+              "description": "This topic covers listing all direct and indirect reports of a manager, computing the level of each employee, building full paths such as CEO to analyst, finding root and leaf nodes, and aggregating values up a hierarchy using recursive CTEs, with comparisons to fixed-depth self-joins.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SQL in Modern Cloud Data Warehouses and Big Data Platforms",
+          "subject_description": "Extends SQL knowledge to cloud warehouses and big data engines, covering columnar and massively parallel architectures, platform features, semi-structured data, arrays, Spark SQL and cost-aware design, which modern Data Engineer roles increasingly expect.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain columnar storage and massively parallel processing, compare major cloud data warehouse platforms, and query semi-structured JSON and array data using platform-specific SQL. They will also be able to describe Spark SQL, Hive and open file and table formats, and evaluate partitioning, clustering and cost optimisation strategies for cloud warehouse workloads.",
+          "subject_pathway_json": "This subject covers columnar storage and MPP architecture, Snowflake, BigQuery, Redshift and Databricks SQL, querying JSON and semi-structured data, flattening arrays, Spark SQL, Hive and file and table formats, and partitioning, clustering and cost optimisation.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Columnar Storage and MPP Architecture",
+              "learning_objective": "Explain how columnar storage and massively parallel processing speed up analytical SQL.",
+              "description": "This topic contrasts row-oriented and column-oriented storage, explains compression, column pruning and zone maps or micro-partition metadata, and describes how MPP engines distribute data across nodes, shuffle data for joins and aggregations, and separate storage from compute in modern cloud warehouses.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cloud Data Warehouse Platforms",
+              "learning_objective": "Compare the architecture and key SQL features of Snowflake, BigQuery, Redshift and Databricks SQL.",
+              "description": "This topic surveys virtual warehouses, slots and clusters, time travel and zero-copy cloning, distribution and sort keys in Redshift, the serverless model of BigQuery, Delta Lake tables in Databricks, and pricing models. It helps learners discuss platform choices and dialect differences confidently in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Querying JSON and Semi-Structured Data",
+              "learning_objective": "Write queries that extract fields from JSON and semi-structured columns.",
+              "description": "This topic covers JSON and VARIANT data types, path extraction operators and functions such as the arrow operators in PostgreSQL, JSON_EXTRACT and JSON_VALUE, colon notation in Snowflake, casting extracted values, handling missing keys, and flattening nested event payloads into relational columns.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with Arrays and Nested Data",
+              "learning_objective": "Write queries that expand and aggregate arrays using UNNEST, FLATTEN and EXPLODE.",
+              "description": "This topic covers array data types, UNNEST in PostgreSQL and BigQuery, LATERAL FLATTEN in Snowflake, EXPLODE and LATERAL VIEW in Spark and Hive, preserving rows with empty arrays using outer variants, and rebuilding arrays with ARRAY_AGG. Learners flatten order line items stored as nested arrays.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Spark SQL, Hive and Open File and Table Formats",
+              "learning_objective": "Explain how SQL runs on distributed engines over open file and table formats.",
+              "description": "This topic introduces Spark SQL and Hive query engines, external tables over data lake files, Parquet, ORC, Avro and CSV formats, and open table formats such as Delta Lake, Apache Iceberg and Apache Hudi that add ACID transactions, schema evolution and time travel to data lakes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Partitioning, Clustering and Cost Optimization",
+              "learning_objective": "Evaluate partitioning, clustering and query practices that reduce cost and runtime in cloud warehouses.",
+              "description": "This topic covers partition and cluster key selection, partition pruning, avoiding small files, data skew in distributed joins, broadcast versus shuffle joins, result caching, limiting scanned columns, and monitoring query cost. Learners evaluate scenarios and recommend designs that balance performance and spend.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SQL Interview Strategy and Communication",
+          "subject_description": "Prepares learners to perform confidently in Data Engineer interviews by understanding interview formats, following a structured problem-solving approach, explaining and testing queries aloud, presenting projects and answering behavioural questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe common SQL interview formats, apply a structured method to clarify requirements, design and verify a query, and explain their reasoning and trade-offs clearly. They will be able to debug queries using edge cases, present academic and personal data projects convincingly, answer behavioural questions using the STAR method, and create a focused preparation plan.",
+          "subject_pathway_json": "This subject covers interview formats and platforms, a structured approach to SQL problems, explaining query logic aloud, debugging and testing queries with edge cases, presenting projects, behavioural and HR questions, and building a preparation plan.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SQL Interview Formats and Assessment Platforms",
+              "learning_objective": "Describe the stages and formats of Data Engineer SQL interviews and what each evaluates.",
+              "description": "This topic covers online assessments on platforms such as HackerRank, LeetCode, StrataScratch and CodeSignal, live coding with an interviewer, whiteboard and shared-document rounds, take-home assignments, schema design discussions and conceptual rapid-fire questions. It explains typical time limits and the evaluation criteria interviewers use for freshers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "A Structured Approach to Solving SQL Problems",
+              "learning_objective": "Apply a repeatable method to clarify, plan, write and verify answers to SQL interview questions.",
+              "description": "This topic teaches restating the problem, asking about grain, duplicates, NULL values, ties and expected output, sketching the tables involved, breaking the solution into CTE steps, writing the query incrementally, and verifying against a small sample. It also covers stating dialect assumptions and managing time when stuck.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Query Logic and Trade-offs Aloud",
+              "learning_objective": "Communicate the reasoning, assumptions and trade-offs of a SQL solution clearly to an interviewer.",
+              "description": "This topic covers thinking aloud, narrating each step of a query, justifying the choice of joins, subqueries or window functions, discussing complexity and indexing implications, responding to hints and follow-up questions, and offering alternative solutions without losing composure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Debugging and Testing Queries with Edge Cases",
+              "learning_objective": "Analyse a faulty query, identify the defect and correct it using targeted test data.",
+              "description": "This topic covers reading error messages, isolating failing parts of a query, checking intermediate CTE results, constructing small test datasets with VALUES that include NULL values, duplicates, ties and empty groups, and fixing common defects such as wrong join type, filter placement and integer division.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting SQL and Data Projects",
+              "learning_objective": "Create a compelling explanation of academic or personal data projects that demonstrates SQL skills.",
+              "description": "This topic guides learners in selecting relevant projects, describing the problem, data sources, schema design, transformations, data quality checks and outcomes, quantifying impact, and preparing a portfolio on GitHub with readable SQL. It also covers answering deep-dive questions about design decisions and mistakes.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural and HR Questions for Data Engineer Freshers",
+              "learning_objective": "Apply the STAR method to answer behavioural and HR questions with relevant examples.",
+              "description": "This topic covers questions about teamwork, handling failure, learning new tools, attention to data accuracy, managing deadlines and motivation for data engineering. It explains the Situation, Task, Action and Result structure, honest discussion of weaknesses, salary and relocation conversations, and questions to ask the interviewer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a SQL Interview Preparation Plan",
+              "learning_objective": "Create a personalised study and practice plan to prepare for Data Engineer SQL interviews.",
+              "description": "This topic helps learners assess their current level, prioritise subjects, schedule daily practice problems by pattern, use recommended books, courses and practice platforms, run timed mock interviews, maintain an error log of mistakes, and revise conceptual questions in the final week before interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "SQL"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

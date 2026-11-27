@@ -1,0 +1,1063 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Time Management Interview Questions for Fresh Graduates in Cross-Industry",
+      "proficiency_pathway_description": "A structured interview preparation pathway that helps fresh graduates in any role and industry understand, practise, and demonstrate time management, one of the most frequently assessed competencies in entry-level interviews. It progresses from core concepts and planning through prioritisation, tools, focus, pressure, and teamwork, to answer frameworks, question practice, and demonstrating time management during the hiring process itself.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain what time management means in a professional context and why interviewers assess it in fresh graduates. They will set goals, plan work, prioritise using recognised frameworks, and organise their time with appropriate techniques and tools. They will manage focus, procrastination, deadlines, pressure, and team commitments, and describe these skills using structured, evidence-based STAR answers. Finally, learners will rehearse common, behavioural, and situational time management questions and demonstrate reliable time management through their own conduct throughout the job search and interview process.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that learners first build a conceptual foundation, then develop practical planning and prioritisation skills, then address behavioural and collaborative dimensions, and finally convert these skills into strong interview performance. The pathway includes the following subjects: (1) Foundations of Time Management for Workplace Readiness, (2) Goal Setting and Planning, (3) Prioritisation Frameworks and Decision Making, (4) Scheduling Techniques and Productivity Tools, (5) Focus, Procrastination, and Energy Management, (6) Handling Deadlines, Pressure, and Multiple Responsibilities, (7) Time Management in Teams and Workplace Communication, (8) Structuring Answers to Time Management Interview Questions, (9) Practice: Common, Behavioural, and Situational Time Management Questions, (10) Demonstrating Time Management Throughout the Hiring Process.",
+      "no_of_subjects": "10",
+      "subjects": [
+        {
+          "subject_name": "Foundations of Time Management for Workplace Readiness",
+          "subject_description": "This subject introduces what time management means in a professional setting and why employers screen fresh graduates for it during interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define time management in workplace terms, explain why interviewers assess it in entry-level candidates, and distinguish it from simply being busy. They will describe how the transition from college to work changes the way time is structured and judged. By the end, learners will recognise the core vocabulary and principles interviewers expect, enabling them to frame later answers on a sound conceptual base.",
+          "subject_pathway_json": "This subject builds the conceptual base for the pathway. It covers the definition of time management, why recruiters value it, the shift from academic to workplace time, common myths, and the key vocabulary used in interview questions.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Time Management"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Defining Time Management in a Professional Context",
+              "learning_objective": "Explain what time management means at work and how it differs from personal schedule keeping.",
+              "description": "This topic defines time management as the deliberate planning and control of time spent on activities to improve effectiveness and productivity. It distinguishes efficiency from effectiveness, explains outputs versus activity, and introduces the idea that time is a fixed resource managed through choices. Learners also explore how employers link time management to reliability, accountability, and trust in a new hire.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Why Interviewers Assess Time Management in Fresh Graduates",
+              "learning_objective": "Describe the reasons employers probe time management and the signals they look for in entry-level candidates.",
+              "description": "This topic explains why time management appears in nearly every entry-level interview. It covers employer concerns about onboarding, meeting deadlines without close supervision, and balancing learning with delivery. Learners examine the competencies interviewers infer, such as dependability, self-direction, and organisation, and how these map to competency frameworks used by graduate recruiters and HR teams.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "From Academic Time to Workplace Time",
+              "learning_objective": "Compare how time is structured in college with how it is structured in a professional role.",
+              "description": "This topic contrasts semester-based deadlines, fixed timetables, and individual grading with continuous workflows, shifting priorities, and shared team outcomes at work. It covers the absence of syllabi, the presence of interruptions, meetings, and stakeholder demands, and the need to self-impose structure. Learners identify which college habits transfer well and which need adapting for the workplace.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Myths and Misconceptions About Time Management",
+              "learning_objective": "Identify common myths about time management and explain why each can weaken an interview answer.",
+              "description": "This topic examines misconceptions such as multitasking being efficient, working longer hours equalling productivity, never missing a deadline being realistic, and time management meaning rigid schedules. Learners explore research on task switching costs and burnout, and learn why answers built on these myths can sound naive or unsustainable to experienced interviewers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Vocabulary for Time Management Questions",
+              "learning_objective": "Use key time management terms accurately when answering interview questions.",
+              "description": "This topic covers terms frequently used by interviewers and in workplace discussions, including prioritisation, urgency, importance, deadlines, milestones, deliverables, bandwidth, buffer time, time blocking, scope, dependencies, and escalation. Learners practise using these terms correctly in sentences so that their answers sound professional, precise, and aligned with how hiring managers describe work.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Goal Setting and Planning",
+          "subject_description": "This subject teaches how to set clear goals and convert them into actionable plans, a foundation interviewers expect candidates to demonstrate.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write SMART goals, break large objectives into milestones and tasks, estimate the time tasks require, and build realistic weekly and daily plans. They will explain how they review and adjust plans when circumstances change. By the end, learners can describe a structured planning process with concrete examples from academics, internships, or projects in an interview.",
+          "subject_pathway_json": "This subject moves from concepts to planning practice. It covers SMART goals, decomposing work, time estimation, building plans at different horizons, and reviewing and adapting plans.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Time Management"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Setting SMART Goals",
+              "learning_objective": "Apply the SMART framework to write specific, measurable, achievable, relevant, and time-bound goals.",
+              "description": "This topic explains each element of the SMART framework and shows how to rewrite vague intentions into precise goals. It covers common errors such as unmeasurable outcomes or missing deadlines, and the variants SMARTER and OKRs. Learners practise writing SMART goals drawn from coursework, internships, and job search activities so they can cite them confidently in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Breaking Goals into Milestones and Tasks",
+              "learning_objective": "Decompose a large goal into milestones, deliverables, and actionable tasks.",
+              "description": "This topic covers work breakdown techniques, including the work breakdown structure, identifying deliverables, defining milestones, and writing tasks that start with a verb. It explains dependencies between tasks and the critical path concept at a basic level. Learners practise decomposing a capstone project or event into a sequenced task list they can describe in interview answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Estimating Time for Tasks Accurately",
+              "learning_objective": "Estimate task duration realistically and explain how to account for uncertainty.",
+              "description": "This topic introduces the planning fallacy, Hofstadter's law, and techniques for better estimates such as reference class estimation, three-point estimating, and tracking actual versus planned time. It covers adding buffer time and communicating estimates as ranges. Learners practise estimating familiar tasks and reflecting on past misestimates to prepare honest interview examples.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Weekly and Daily Plans",
+              "learning_objective": "Create weekly and daily plans that align tasks with goals and available time.",
+              "description": "This topic covers weekly planning reviews, choosing a few key outcomes per week, translating them into daily task lists, and limiting daily commitments to a realistic number. It discusses the Ivy Lee method, the one-three-five rule, and end-of-day shutdown routines. Learners build a sample weekly plan to illustrate a repeatable planning habit to interviewers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reviewing and Adapting Plans",
+              "learning_objective": "Evaluate progress against a plan and adjust priorities when circumstances change.",
+              "description": "This topic covers daily and weekly reviews, comparing planned versus completed work, identifying causes of slippage, and re-planning without abandoning goals. It introduces retrospectives and the plan-do-check-act cycle. Learners practise explaining how they adapted a plan after unexpected events, which is a frequent follow-up question in time management interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Prioritisation Frameworks and Decision Making",
+          "subject_description": "This subject equips learners with recognised prioritisation frameworks and the judgement to apply them when tasks compete for limited time.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to distinguish urgency from importance, apply frameworks such as the Eisenhower Matrix, ABCDE, MoSCoW, and the Pareto principle, and justify prioritisation decisions using impact, effort, and deadlines. They will evaluate trade-offs between competing tasks and explain their reasoning clearly. By the end, learners can answer 'How do you prioritise?' with a structured, credible method and an example.",
+          "subject_pathway_json": "This subject addresses the most common time management interview question. It covers urgency versus importance, major frameworks, impact-effort analysis, deadline and dependency based ordering, and justifying trade-offs.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Time Management"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Urgency Versus Importance",
+              "learning_objective": "Differentiate urgent tasks from important tasks and explain why the distinction matters.",
+              "description": "This topic explains the difference between tasks that demand immediate attention and those that contribute to long-term goals. It covers the mere urgency effect, reactive versus proactive work, and the risk of letting urgent but unimportant tasks crowd out valuable work. Learners classify sample workplace tasks and articulate the distinction in plain, interview-ready language.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Eisenhower Matrix",
+              "learning_objective": "Apply the Eisenhower Matrix to sort tasks into do, schedule, delegate, and eliminate quadrants.",
+              "description": "This topic covers the four quadrants of the Eisenhower Matrix, the actions associated with each, and practical limits for fresh graduates who may have little authority to delegate. It shows how to adapt delegation into asking for help or negotiating timelines. Learners apply the matrix to a realistic task list and prepare a concise explanation for interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "ABCDE, MoSCoW, and Ranking Methods",
+              "learning_objective": "Apply ABCDE and MoSCoW prioritisation to rank tasks and requirements.",
+              "description": "This topic explains the ABCDE method, which labels tasks by consequence, and the MoSCoW method of must have, should have, could have, and will not have. It also covers simple forced ranking and the most important task approach. Learners compare when each method fits best and practise applying them to project and daily workload scenarios.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pareto Principle and Impact-Effort Analysis",
+              "learning_objective": "Use the Pareto principle and an impact-effort matrix to identify high-value tasks.",
+              "description": "This topic explains the 80/20 principle, its limits as a heuristic, and how to identify the small set of tasks that drive most results. It introduces the impact-effort matrix with quick wins, major projects, fill-ins, and thankless tasks. Learners analyse a task list to identify quick wins and explain value-based prioritisation in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prioritising by Deadlines, Dependencies, and Stakeholders",
+              "learning_objective": "Analyse how deadlines, task dependencies, and stakeholder expectations influence priority order.",
+              "description": "This topic covers ordering work by hard versus soft deadlines, identifying tasks that block others, and considering who depends on each deliverable. It discusses clarifying priorities with a manager when instructions conflict and aligning with team or business goals. Learners practise reasoning through multi-stakeholder scenarios typical of entry-level roles.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Justifying Prioritisation Decisions and Trade-offs",
+              "learning_objective": "Evaluate trade-offs between competing tasks and justify a prioritisation decision clearly.",
+              "description": "This topic covers how to explain why one task was chosen over another using criteria such as impact, risk, deadline, and effort. It addresses opportunity cost, accepting imperfect outcomes on lower priorities, and communicating what will be deferred. Learners practise structuring a justification that shows sound judgement rather than a memorised framework.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Scheduling Techniques and Productivity Tools",
+          "subject_description": "This subject covers practical scheduling techniques and digital tools that help professionals organise time, along with how to discuss them credibly in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply time blocking, the Pomodoro Technique, and task batching, and use calendars, to-do apps, and task boards to organise work. They will explain how they choose tools that fit a task and avoid over-engineering their systems. By the end, learners can describe a personal workflow system with specific techniques and tools when asked how they stay organised.",
+          "subject_pathway_json": "This subject turns planning into execution. It covers time blocking, Pomodoro, batching, calendar management, task management tools, the Getting Things Done approach, and choosing a sustainable system.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Time Management"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Time Blocking and Calendar Management",
+              "learning_objective": "Apply time blocking to allocate calendar time to specific tasks and protect focus periods.",
+              "description": "This topic explains time blocking, time boxing, and day theming, including how to schedule deep work, meetings, and buffers. It covers colour coding, recurring blocks, managing shared calendars, and respecting other people's calendars when scheduling. Learners build a sample time-blocked day and practise describing how they protect time for important work.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Pomodoro Technique and Timed Work Sessions",
+              "learning_objective": "Use the Pomodoro Technique to structure focused work intervals and breaks.",
+              "description": "This topic covers the origins and steps of the Pomodoro Technique, including twenty-five minute intervals, short and long breaks, and tracking completed sessions. It discusses variations such as longer intervals for deep work, and when the technique is unsuitable, such as in collaborative or interruption-driven roles. Learners reflect on when timed sessions helped them during studies.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Task Batching and Reducing Context Switching",
+              "learning_objective": "Apply task batching to group similar tasks and reduce context-switching costs.",
+              "description": "This topic explains context switching and attention residue, and how batching emails, calls, administrative work, or errands improves efficiency. It covers setting specific times for checking messages and grouping low-effort tasks. Learners identify tasks in their own routine suitable for batching and prepare an example showing improved efficiency.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Digital Task Management Tools",
+              "learning_objective": "Compare common task management tools and explain how they support planning and tracking.",
+              "description": "This topic surveys to-do list apps, Kanban boards, shared trackers, and project management platforms commonly used in workplaces, such as Trello, Asana, Microsoft To Do, Notion, Jira, and spreadsheets. It covers features like due dates, reminders, labels, and status columns. Learners compare tool categories and practise describing tool use without overstating proficiency.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Getting Things Done and Capture Systems",
+              "learning_objective": "Explain the Getting Things Done workflow and apply its capture and clarify steps.",
+              "description": "This topic introduces David Allen's Getting Things Done method, including capture, clarify, organise, reflect, and engage, along with the two-minute rule and next-action thinking. It covers keeping a trusted inbox for ideas and requests so nothing is forgotten. Learners apply the capture and clarify steps to a cluttered list of commitments.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing a Sustainable Personal System",
+              "learning_objective": "Evaluate personal workflow options and select a sustainable system suited to role and working style.",
+              "description": "This topic covers matching techniques and tools to role demands, avoiding over-complicated systems, and the risk of productivity tool hopping. It discusses consistency, simplicity, and adapting to team conventions on day one. Learners design a simple personal system and prepare a concise answer describing how they stay organised and why that system works.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Focus, Procrastination, and Energy Management",
+          "subject_description": "This subject explores the behavioural side of time management, including focus, procrastination, distractions, and personal energy.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the causes of procrastination, apply strategies to start and sustain work, manage digital and environmental distractions, and align demanding tasks with their energy levels. They will describe healthy habits that keep productivity sustainable. By the end, learners can honestly discuss a time-related weakness and the concrete steps they took to improve it.",
+          "subject_pathway_json": "This subject addresses why people struggle to use time well. It covers procrastination causes and fixes, deep work, distraction management, energy alignment, and sustainable work habits.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Time Management"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding Procrastination",
+              "learning_objective": "Explain psychological causes of procrastination and how they affect task completion.",
+              "description": "This topic examines procrastination as an emotion regulation problem rather than laziness, covering task aversion, fear of failure, perfectionism, ambiguity, and present bias. It reviews the temporal motivation theory at an introductory level. Learners analyse their own procrastination triggers so they can discuss them candidly and constructively when asked about weaknesses.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Strategies to Overcome Procrastination",
+              "learning_objective": "Apply practical strategies to start tasks promptly and maintain momentum.",
+              "description": "This topic covers techniques such as the two-minute rule, eat the frog, breaking tasks into tiny first steps, implementation intentions, accountability partners, and self-imposed deadlines. It explains how to reduce ambiguity by clarifying the next action. Learners select strategies that suit their triggers and prepare a before-and-after improvement story.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Deep Work and Sustained Concentration",
+              "learning_objective": "Apply deep work principles to schedule and protect periods of focused effort.",
+              "description": "This topic introduces Cal Newport's concept of deep work versus shallow work and how focus produces higher quality output. It covers scheduling deep work blocks, setting up a focus-friendly environment, and building concentration gradually. Learners plan a deep work routine and practise explaining how they handle complex tasks requiring sustained attention.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Distractions and Interruptions",
+              "learning_objective": "Apply techniques to minimise digital distractions and handle workplace interruptions professionally.",
+              "description": "This topic covers notification management, website blockers, phone placement, and status indicators, along with handling colleague interruptions politely. It discusses open-plan offices, remote work distractions, and negotiating response times. Learners create a personal distraction management plan and prepare examples that show awareness without seeming unapproachable to colleagues.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Energy Management and Peak Performance Times",
+              "learning_objective": "Analyse personal energy patterns and align demanding tasks with peak performance periods.",
+              "description": "This topic explains the difference between managing time and managing energy, covering circadian rhythms, chronotypes, ultradian cycles, and the role of breaks. It discusses scheduling demanding work in high-energy periods and routine tasks in low-energy periods. Learners track their energy for a week and analyse patterns to inform their planning.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sustainable Habits, Work-Life Balance, and Avoiding Burnout",
+              "learning_objective": "Evaluate habits that support sustainable productivity and explain how to prevent burnout.",
+              "description": "This topic covers sleep, exercise, boundaries, realistic workloads, and recovery time as foundations of long-term productivity. It discusses early signs of burnout, saying no appropriately, and why consistently working excessive hours is not a strong interview message. Learners evaluate their routines and prepare a balanced answer about maintaining performance over time.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Handling Deadlines, Pressure, and Multiple Responsibilities",
+          "subject_description": "This subject prepares learners to manage tight deadlines, competing commitments, and setbacks, and to describe these situations convincingly in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to plan backward from deadlines, juggle multiple projects, perform under pressure, respond constructively to missed or at-risk deadlines, and handle unexpected changes. They will explain how they communicate risks early and recover from setbacks. By the end, learners can answer pressure and deadline questions with structured, honest examples that show composure and accountability.",
+          "subject_pathway_json": "This subject addresses high-frequency questions on deadlines and pressure. It covers backward planning, multiple projects, stress management, missed deadlines, changing priorities, and balancing academics with other commitments.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Time Management"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Backward Planning from Deadlines",
+              "learning_objective": "Apply backward planning to schedule tasks from a final deadline to the present.",
+              "description": "This topic explains reverse scheduling, starting from the due date and working back through milestones, reviews, and buffers. It covers identifying the latest start date, building checkpoints, and allowing time for feedback and revisions. Learners apply backward planning to a sample assignment or project and prepare to describe the method in an interview answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Multiple Projects Simultaneously",
+              "learning_objective": "Apply techniques to track and progress several projects or responsibilities at the same time.",
+              "description": "This topic covers maintaining a master task list, weekly cross-project reviews, status tracking, allocating time blocks per project, and avoiding the illusion of multitasking. It discusses balancing part-time work, studies, clubs, and internships as relatable evidence. Learners prepare an example showing how they handled several commitments without dropping quality.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Working Effectively Under Pressure",
+              "learning_objective": "Explain strategies for staying composed and productive when time pressure is high.",
+              "description": "This topic covers recognising stress responses, reframing pressure, triaging tasks, narrowing scope to essentials, and using short breaks to reset. It explains the Yerkes-Dodson relationship between pressure and performance at a basic level. Learners prepare an answer to 'How do you work under pressure?' that shows composure and method rather than claims of thriving on stress.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responding to Missed or At-Risk Deadlines",
+              "learning_objective": "Evaluate appropriate actions when a deadline is at risk or has been missed.",
+              "description": "This topic covers early warning signs, communicating risks proactively, proposing options such as reduced scope or revised timelines, and taking ownership without excessive excuses. It discusses learning from the failure and preventing recurrence. Learners practise describing a missed or near-missed deadline honestly, focusing on accountability and the lessons applied afterward.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Adapting to Changing Priorities and Last-Minute Requests",
+              "learning_objective": "Apply strategies to reorganise work when priorities shift or urgent requests arrive.",
+              "description": "This topic covers clarifying the new request, assessing its impact on existing commitments, re-prioritising, and confirming expectations with the requester or manager. It discusses flexibility versus scope creep and documenting changes. Learners practise responding to scenarios where a manager adds an urgent task during a busy week.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Balancing Academics, Work, and Personal Commitments",
+              "learning_objective": "Analyse past experiences of balancing studies with other commitments to build credible interview evidence.",
+              "description": "This topic helps learners mine their college experience, including exams, part-time jobs, internships, sports, volunteering, and family responsibilities, for evidence of time management. It covers quantifying workloads, outcomes achieved, and methods used. Learners analyse their experiences to select the strongest, most relevant examples for different question types.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Time Management in Teams and Workplace Communication",
+          "subject_description": "This subject addresses how individual time management interacts with teams, managers, meetings, and communication norms in the workplace.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to coordinate tasks and deadlines within teams, run and attend meetings efficiently, set expectations and negotiate timelines with managers, say no or push back respectfully, and ask for help at the right time. They will explain how they respect colleagues' time. By the end, learners can answer collaborative time management questions with examples from group projects or internships.",
+          "subject_pathway_json": "This subject extends time management beyond the individual. It covers team coordination, meetings, expectation setting, saying no, asking for help, and respecting others' time in remote and hybrid settings.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Time Management"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Coordinating Tasks and Deadlines in Teams",
+              "learning_objective": "Apply techniques to coordinate work, ownership, and deadlines in a team setting.",
+              "description": "This topic covers dividing work, assigning clear owners, using shared trackers, setting internal deadlines ahead of final ones, and status updates. It explains the RACI concept at an introductory level and handling teammates who fall behind. Learners prepare a group project example showing how they kept a team on schedule.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Efficient Meetings and Time Respect",
+              "learning_objective": "Explain practices that make meetings efficient and show respect for colleagues' time.",
+              "description": "This topic covers punctuality, agendas, preparation, timekeeping, clear action items, and follow-up notes. It discusses when a meeting is unnecessary and an email or message suffices. Learners understand professional norms around time in meetings and prepare to show interviewers that they value others' time as much as their own.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Setting Expectations and Negotiating Timelines",
+              "learning_objective": "Apply techniques to clarify expectations and negotiate realistic deadlines with managers.",
+              "description": "This topic covers asking clarifying questions about scope, quality, and due dates, confirming understanding in writing, and proposing alternatives when a timeline is unrealistic. It discusses under-promising and over-delivering versus accurate estimates. Learners practise phrasing for negotiating a deadline respectfully as a new team member.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Saying No and Managing Workload Boundaries",
+              "learning_objective": "Evaluate when and how to decline or defer requests while maintaining professional relationships.",
+              "description": "This topic covers recognising overcommitment, the cost of always saying yes, and respectful ways to decline, defer, or redirect requests. It discusses escalating to a manager to resolve conflicting priorities rather than silently overloading. Learners practise scripts that protect commitments while showing a cooperative attitude appropriate for a fresh graduate.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asking for Help and Escalating Early",
+              "learning_objective": "Explain when to ask for help or escalate issues to protect deadlines and quality.",
+              "description": "This topic covers the cost of staying stuck, setting a personal time limit before seeking help, preparing specific questions, and escalating blockers early. It discusses balancing independence with timely collaboration during onboarding. Learners prepare an example showing they sought help appropriately, which interviewers often view as a sign of maturity.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Time Management in Remote and Hybrid Work",
+              "learning_objective": "Apply time management practices suited to remote and hybrid working arrangements.",
+              "description": "This topic covers structuring a remote workday, managing time zones, asynchronous communication, response time expectations, visibility of progress, and separating work from home life. It discusses tools for status sharing and self-accountability. Learners prepare to answer questions on how they would stay productive and responsive while working remotely.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Structuring Answers to Time Management Interview Questions",
+          "subject_description": "This subject teaches the answer frameworks and preparation methods needed to respond to time management questions confidently and credibly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to identify what interviewers assess in time management questions, structure answers using STAR and its variants, build a bank of personal examples, quantify outcomes, and avoid common answer pitfalls. They will tailor answers to different roles and industries. By the end, learners can deliver concise, evidence-based answers that demonstrate genuine time management competence.",
+          "subject_pathway_json": "This subject converts knowledge into interview performance. It covers decoding question intent, the STAR method, building an example bank, quantifying results, avoiding pitfalls, and tailoring answers.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Time Management"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Decoding the Intent Behind Time Management Questions",
+              "learning_objective": "Analyse common time management questions to identify the competency each is designed to assess.",
+              "description": "This topic examines frequently asked questions such as how you prioritise, describe juggling multiple deadlines, tell me about a missed deadline, and how you handle interruptions. It maps each to underlying competencies like judgement, reliability, accountability, and adaptability. Learners analyse question wording to identify what a strong answer must demonstrate.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The STAR Method for Behavioural Answers",
+              "learning_objective": "Apply the STAR method to structure behavioural answers about time management.",
+              "description": "This topic explains Situation, Task, Action, and Result, with guidance on proportion, emphasising actions and results. It covers variants such as STARR with reflection and CAR. Learners practise converting a raw experience into a concise STAR answer of about two minutes, focusing on personal actions rather than team actions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Personal Example Bank",
+              "learning_objective": "Create a bank of personal examples that can be adapted to different time management questions.",
+              "description": "This topic guides learners to collect six to eight stories from academics, internships, part-time jobs, projects, and extracurriculars that show prioritisation, deadlines, pressure, failure, and teamwork. It covers mapping stories to question types and preparing flexible versions. Learners create an organised example bank ready for interview practice.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Quantifying Results and Showing Impact",
+              "learning_objective": "Apply techniques to quantify outcomes and make time management results concrete.",
+              "description": "This topic covers using numbers such as hours saved, deadlines met, tasks completed, grades achieved, or turnaround times improved. It explains estimating honestly when exact figures are unavailable and linking results to the benefit for a team or stakeholder. Learners rewrite vague result statements into specific, measurable outcomes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Mistakes in Time Management Answers",
+              "learning_objective": "Evaluate weak answers and identify mistakes that reduce credibility with interviewers.",
+              "description": "This topic reviews pitfalls such as generic claims without examples, overstating perfection, blaming others, describing chaos without resolution, citing frameworks without application, and fake weaknesses like perfectionism. It covers honesty and avoiding fabricated stories. Learners evaluate sample answers, identify weaknesses, and suggest improvements.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tailoring Answers to Roles and Industries",
+              "learning_objective": "Apply knowledge of a target role to adapt time management examples and emphasis.",
+              "description": "This topic explains how time management expectations differ across roles, such as client-facing, operations, technical, sales, and creative roles, and across fast-paced versus structured environments. It covers researching the job description and company culture to choose relevant examples. Learners tailor one example to two different roles.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Practice: Common, Behavioural, and Situational Time Management Questions",
+          "subject_description": "This subject provides structured practice on the most frequently asked time management interview questions across common, behavioural, and situational formats.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to answer common direct questions, behavioural past-experience questions, and situational hypothetical questions about time management. They will compare model answers, critique their own responses, and refine delivery. By the end, learners will have rehearsed complete, polished answers to the questions most likely to appear in fresh graduate interviews across industries.",
+          "subject_pathway_json": "This subject is the rehearsal stage of the pathway. It covers direct questions, behavioural questions, situational questions, weakness questions, follow-up probing, and mock interview self-evaluation.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Time Management"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Direct Questions on Time Management Approach",
+              "learning_objective": "Apply learned frameworks to answer direct questions about personal time management methods.",
+              "description": "This topic covers questions such as how do you manage your time, how do you prioritise your work, what tools do you use to stay organised, and how do you plan your week. It provides answer structures combining a method, a tool, and a brief example. Learners draft and rehearse answers that are concise and specific.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions on Deadlines and Workload",
+              "learning_objective": "Apply the STAR method to answer behavioural questions about deadlines and heavy workloads.",
+              "description": "This topic covers questions such as tell me about a time you had multiple deadlines, describe a time you worked under tight time pressure, and give an example of a long-term project you managed. It provides model answer outlines and evaluation criteria. Learners rehearse complete STAR answers drawn from their example bank.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Situational and Hypothetical Questions",
+              "learning_objective": "Analyse hypothetical workplace scenarios and propose reasoned time management responses.",
+              "description": "This topic covers scenario questions such as what would you do if two managers gave you urgent tasks at once, if you realised you would miss a deadline, or if a colleague kept interrupting you. It explains a reasoning structure of clarify, assess, prioritise, communicate, and act. Learners practise thinking aloud through scenarios.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Weakness, Failure, and Improvement Questions",
+              "learning_objective": "Evaluate personal time management weaknesses and present them with evidence of improvement.",
+              "description": "This topic covers questions such as what is your biggest weakness regarding time management, tell me about a time you failed to meet a deadline, and how have you improved your productivity. It explains choosing a genuine but manageable weakness, showing self-awareness, and describing concrete improvement steps and results. Learners draft balanced, honest answers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Follow-up and Probing Questions",
+              "learning_objective": "Apply strategies to respond to interviewer follow-ups that test the depth of an answer.",
+              "description": "This topic covers probes such as what would you do differently, how did others react, what was the outcome, and how do you know it worked. It explains preparing details behind each story, staying consistent, and admitting limits honestly. Learners practise answering follow-ups to their own stories to demonstrate authenticity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mock Interview Practice and Self-Evaluation",
+              "learning_objective": "Evaluate mock interview performance using a rubric and refine answers accordingly.",
+              "description": "This topic covers running timed mock interviews with peers, mentors, or recordings, and assessing answers against criteria such as structure, specificity, relevance, results, and delivery. It discusses managing answer length, pace, and filler words. Learners complete a mock round, score themselves, and create an improvement plan for weak answers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Demonstrating Time Management Throughout the Hiring Process",
+          "subject_description": "This subject shows learners how to demonstrate time management through their own conduct during the job search and interview process, not only through answers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to manage a structured job search schedule, prepare for interviews to a timeline, arrive punctually for in-person and virtual interviews, manage time during timed assessments and case tasks, keep answers within appropriate lengths, and follow up promptly. By the end, learners will show employers reliable time management through actions that reinforce the claims made in their interview answers.",
+          "subject_pathway_json": "This final subject connects claims with conduct. It covers job search planning, interview preparation timelines, punctuality, timed assessments, answer length control, and timely follow-up.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Time Management"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Planning and Tracking the Job Search",
+              "learning_objective": "Apply planning techniques to organise applications, deadlines, and interview stages.",
+              "description": "This topic covers setting weekly application goals, tracking applications and deadlines in a spreadsheet or tracker, scheduling follow-ups, and balancing the search with other commitments. It discusses avoiding missed application windows for graduate schemes. Learners build a job search tracker that also serves as a live example of their organisation skills.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building an Interview Preparation Timeline",
+              "learning_objective": "Create a preparation timeline covering company research, practice, and logistics before an interview.",
+              "description": "This topic covers backward planning from the interview date, allocating time for researching the company and role, rehearsing answers, preparing questions for the interviewer, and checking logistics. It includes a day-before and morning-of checklist. Learners create a preparation timeline for an upcoming or sample interview.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Punctuality for In-Person and Virtual Interviews",
+              "learning_objective": "Apply punctuality practices that signal reliability in in-person and virtual interviews.",
+              "description": "This topic covers planning travel with buffer time, arriving ten to fifteen minutes early, testing technology and links before virtual interviews, handling time zones, and communicating promptly if delays occur. It explains why punctuality is often the first time management signal an interviewer observes. Learners prepare a punctuality checklist for both interview formats.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Time in Assessments and Case Exercises",
+              "learning_objective": "Apply time allocation strategies during aptitude tests, assignments, group exercises, and case tasks.",
+              "description": "This topic covers reading instructions fully, allocating time per section, skipping and returning to difficult items, keeping time in group exercises, and submitting take-home assignments on or before deadlines. It discusses time-boxing case presentations. Learners practise allocating time on a sample timed assessment or case exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Controlling Answer Length and Pacing",
+              "learning_objective": "Apply techniques to keep interview answers concise and well paced within typical time expectations.",
+              "description": "This topic covers aiming for roughly one to two minutes per behavioural answer, signposting structure, avoiding rambling, and checking whether the interviewer wants more detail. It discusses respecting the interview's overall time and leaving room for candidate questions. Learners time their rehearsed answers and trim them to appropriate lengths.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Timely Follow-up and Professional Communication",
+              "learning_objective": "Apply best practices for prompt, professional follow-up after interviews.",
+              "description": "This topic covers sending a thank-you note within twenty-four hours, responding to recruiter emails promptly, meeting deadlines for documents or references, and following up appropriately when decisions are delayed. It discusses respectful response time expectations. Learners draft a follow-up email and a response schedule that demonstrates reliability after the interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Time Management",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Time Management"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

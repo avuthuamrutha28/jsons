@@ -1,0 +1,1551 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Case Analysis Interview Questions for Fresh Graduates in Legal Services",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh law graduates for Legal Associate interviews in the legal services industry, with a focus on case analysis. It moves from legal foundations and research through judgment reading, precedent, reasoning, fact analysis, issue spotting, strategy, procedure, writing, ethics and legal technology, and ends with targeted technical and behavioural interview preparation.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to research the law accurately, read and brief judgments, apply precedent and statutory interpretation, and reason through legal problems using structured frameworks such as IRAC. They will be able to organise facts, assess evidence, spot issues in unfamiliar fact patterns, evaluate merits and risks, and recommend suitable remedies and dispute resolution options. They will also be able to communicate analysis in clear written and spoken form, act within professional and ethical duties, use legal technology and AI responsibly, and answer technical, situational and behavioural interview questions for a Legal Associate role with confidence.",
+      "proficiency_pathway_pathway_json": "The pathway is sequenced so that each subject builds on the previous one. It contains the following subjects: 1. Foundations of the Legal System and Sources of Law; 2. Legal Research Methods and Tools; 3. Reading and Briefing Judgments; 4. Precedent and Statutory Interpretation; 5. Legal Reasoning and Analytical Frameworks; 6. Fact Analysis and Evidence Assessment; 7. Issue Spotting and Problem-Question Analysis; 8. Case Assessment, Strategy and Remedies; 9. Procedural Analysis and the Litigation Lifecycle; 10. Legal Writing for Case Analysis; 11. Professional Ethics and Risk-Aware Practice; 12. Technology and AI in Case Analysis; 13. Interview Preparation: Technical Case Analysis Questions; 14. Interview Preparation: Behavioural, Situational and Mock Interviews. Together these subjects cover the knowledge and competencies a fresh graduate needs to analyse cases and succeed in Legal Associate interviews.",
+      "no_of_subjects": "14",
+      "subjects": [
+        {
+          "subject_name": "Foundations of the Legal System and Sources of Law",
+          "subject_description": "This subject builds the conceptual base for case analysis by explaining how legal systems are organised, where law comes from, and how courts and tribunals are structured.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe how common law and civil law systems differ, identify the primary and secondary sources of law, explain the court hierarchy and jurisdiction, and distinguish substantive from procedural law. They will use this foundation to frame interview answers that place any case within its correct legal and institutional context.",
+          "subject_pathway_json": "The subject moves from legal system families to sources of law, the court hierarchy, jurisdiction, the substantive and procedural divide, and the main branches of law, giving learners the context needed before they analyse any individual case.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Legal System Families",
+              "learning_objective": "Explain the key differences between common law, civil law and mixed legal systems and how these differences affect case analysis.",
+              "description": "This topic covers the features of common law systems, which rely on judicial precedent, and civil law systems, which rely on codified law. It also covers mixed systems and the role of customary and religious law in some countries. Learners examine how the system shapes the weight given to judgments and statutes, and why an associate must identify the governing system before analysing a case.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Primary and Secondary Sources of Law",
+              "learning_objective": "Distinguish primary sources such as constitutions, statutes, delegated legislation and judgments from secondary sources such as commentaries, journals and restatements.",
+              "description": "This topic explains the hierarchy of legal sources, starting with constitutions and moving through statutes, rules, regulations and binding judgments. It contrasts these with persuasive secondary sources, including textbooks, law review articles, law commission reports and practitioner commentaries. Learners also study when secondary sources may be cited and how much weight courts usually give them.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Court Hierarchy and Tribunals",
+              "learning_objective": "Describe the structure of trial courts, appellate courts, apex courts and specialised tribunals, and explain why hierarchy matters for precedent.",
+              "description": "This topic maps the typical hierarchy from trial courts to intermediate appellate courts and an apex court. It covers specialised tribunals and quasi-judicial bodies, such as tax, consumer, company law and labour forums. Learners study original, appellate and revisional jurisdiction, and how a court's position in the hierarchy decides whether its decisions bind other courts.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Jurisdiction and Forum",
+              "learning_objective": "Explain the types of jurisdiction, including subject-matter, territorial, pecuniary and personal, and identify the appropriate forum for a dispute.",
+              "description": "This topic explains subject-matter, territorial, pecuniary and personal jurisdiction, along with exclusive and concurrent jurisdiction. It covers forum selection clauses and arbitration agreements that may oust court jurisdiction. Learners practise checking jurisdiction as the first gate in case analysis, because a judgment from a court without jurisdiction may be void or open to challenge.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Substantive Law versus Procedural Law",
+              "learning_objective": "Differentiate substantive rights and liabilities from the procedural rules that govern how those rights are enforced.",
+              "description": "This topic defines substantive law, which creates rights, duties and liabilities, and procedural law, which governs pleadings, evidence, timelines and appeals. Learners examine why a strong substantive claim can still fail on procedural grounds such as limitation, improper service or lack of standing. They also learn to analyse both layers when reviewing a case file.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Major Branches of Law",
+              "learning_objective": "Classify legal problems into public, private, criminal and civil law branches so that the correct legal framework can be applied.",
+              "description": "This topic surveys constitutional, administrative, criminal, contract, tort, property, family, corporate, labour, tax and intellectual property law. Learners practise classifying fact patterns that touch several branches at once, such as a commercial dispute with criminal fraud allegations. The topic explains how the branch decides the burden of proof, the remedies available and the forum.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Research Methods and Tools",
+          "subject_description": "This subject teaches the structured research process an associate uses to find, verify and organise the law that applies to a case.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to plan a research strategy, use legal databases and citators effectively, locate statutes and judgments, check that authorities are still good law, and record their research in a way a supervisor can audit. They will be able to explain their research method clearly in an interview and show awareness of common research errors.",
+          "subject_pathway_json": "The subject follows the research workflow from framing the research question, through planning and database searching, to statutory research, case-law research, validation of authorities, citation and research documentation.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Framing the Research Question",
+              "learning_objective": "Convert a client problem into precise, answerable legal research questions.",
+              "description": "This topic covers how to extract legal questions from a client brief, separate factual queries from legal ones, and narrow broad problems into specific issues. Learners practise identifying the jurisdiction, the relevant time period and the applicable branch of law. They also learn to confirm the scope with a supervisor before researching, which prevents wasted effort.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Research Planning and Search Strategy",
+              "learning_objective": "Design a research plan that moves from secondary sources to primary authorities using effective search techniques.",
+              "description": "This topic explains starting with commentaries and digests to understand an area, then moving to statutes and leading cases. It covers keyword selection, synonyms, Boolean operators, proximity searching, filters by court and date, and headnote or topic browsing. Learners also learn to set time limits and to decide when research is complete enough to report.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Legal Databases and Official Sources",
+              "learning_objective": "Use commercial databases, free legal resources and official government portals to retrieve reliable legal materials.",
+              "description": "This topic surveys the main kinds of research platform: commercial databases, free case-law repositories, official gazettes, legislative portals and court websites. Learners compare the coverage, reliability and update frequency of each kind. The topic stresses checking official sources for the authoritative text of statutes and amendments, and verifying reported judgments against certified or official copies where needed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Statutory Research",
+              "learning_objective": "Locate the current version of a statute, its amendments, rules and notifications, and trace its legislative history.",
+              "description": "This topic covers finding a principal statute, consolidated or point-in-time versions, amendment acts, rules framed under the statute, notifications and circulars. Learners study commencement dates, savings and repeal clauses, and transitional provisions. They also learn how legislative history, statements of objects and reasons and committee reports can support interpretation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case Law Research",
+              "learning_objective": "Find leading and recent judgments on an issue and assess their relevance and precedential value.",
+              "description": "This topic explains searching by legal issue, statute section, party name and citation. It covers using headnotes carefully, reading the full judgment rather than summaries, and identifying the leading case on a point. Learners practise sorting authorities by court level, bench strength, date and factual similarity, so that the most persuasive authorities are presented first.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Validating Authorities and Citators",
+              "learning_objective": "Verify that a judgment or statute remains good law by checking subsequent treatment.",
+              "description": "This topic covers using citators and case-history tools to see whether a judgment has been followed, distinguished, overruled, reversed on appeal or doubted. It also covers checking whether a statute has been amended, repealed or struck down. Learners study the professional risk of citing bad law and how to record the validation step in a research note.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Citation Practice and Research Documentation",
+              "learning_objective": "Cite authorities accurately and keep a clear research trail that a supervisor can review.",
+              "description": "This topic explains standard citation formats, pinpoint citations to paragraphs, and consistent use of a firm's or court's preferred style. It covers keeping a research log of sources, search terms, dates searched and conclusions. Learners understand why accurate citations and an auditable trail protect the firm and save senior lawyers time.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Reading and Briefing Judgments",
+          "subject_description": "This subject trains learners to read judgments efficiently and to produce accurate, concise case briefs.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to navigate the structure of a judgment, extract the material facts, issues, holdings and reasoning, separate the ratio decidendi from obiter dicta, and write a case brief that a senior lawyer can rely on. In interviews they will be able to summarise a landmark judgment clearly and accurately in under two minutes.",
+          "subject_pathway_json": "The subject covers the anatomy of a judgment, active reading techniques, extracting facts and issues, identifying the ratio decidendi and obiter dicta, handling multiple and dissenting opinions, and writing a standard case brief.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Anatomy of a Judgment",
+              "learning_objective": "Identify the standard components of a judgment and their purpose.",
+              "description": "This topic explains the cause title, bench composition, counsel appearances, headnote, facts, submissions, issues, analysis, findings and operative order. Learners study how reporters add headnotes that are not part of the judgment itself. They also learn where to look first when time is short, such as the issues framed and the operative portion.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Active Reading Techniques",
+              "learning_objective": "Apply structured reading strategies to understand long judgments quickly and accurately.",
+              "description": "This topic covers skimming for structure, reading the final order first, annotating margins, colour-coding facts, arguments and reasoning, and noting paragraph numbers for pinpoint citation. Learners practise summarising each section in one line and recording questions as they read. The topic also warns against relying only on headnotes or third-party summaries.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Extracting Material Facts and Issues",
+              "learning_objective": "Separate material facts from background detail and state the legal issues the court decided.",
+              "description": "This topic explains that material facts are those on which the outcome depends. Learners practise stripping a judgment down to its essential facts, procedural history and the precise questions of law the court answered. They also learn to frame issues as neutral questions, distinguishing issues raised by the parties from issues the court actually decided.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ratio Decidendi and Obiter Dicta",
+              "learning_objective": "Distinguish the binding ratio decidendi of a judgment from non-binding obiter dicta.",
+              "description": "This topic defines the ratio decidendi as the legal principle necessary to the decision, and obiter dicta as observations not essential to the outcome. Learners study tests used to identify the ratio, such as asking whether the result would change if a proposition were reversed. They also examine why obiter from apex courts may still carry strong persuasive weight.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Concurring, Dissenting and Plurality Opinions",
+              "learning_objective": "Analyse judgments with several opinions and determine what the court as a whole held.",
+              "description": "This topic explains majority, concurring, dissenting and plurality opinions in multi-judge benches. Learners practise identifying the common ground among majority judges to find the binding holding. They also study the value of dissents in predicting future changes in the law and in building persuasive arguments for reform.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing a Case Brief",
+              "learning_objective": "Prepare a concise case brief using a consistent structure.",
+              "description": "This topic covers a standard brief format: citation, court, parties, material facts, procedural history, issues, holding, reasoning, ratio, obiter, disposition and relevance to the client matter. Learners practise keeping briefs to one page, quoting key paragraphs accurately with pinpoint references, and adding a short note on how the judgment may be applied or distinguished.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Precedent and Statutory Interpretation",
+          "subject_description": "This subject explains how courts use precedent and interpret statutes, which are the two main tools for predicting how a case will be decided.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply the doctrine of stare decisis, distinguish and analogise cases, apply the main rules and aids of statutory interpretation, and resolve conflicts between authorities. They will be able to explain in an interview how they would argue that a precedent applies, or does not apply, to a new set of facts.",
+          "subject_pathway_json": "The subject progresses from stare decisis and binding versus persuasive authority, to distinguishing and analogising cases, the rules of statutory interpretation, internal and external aids, and resolving conflicting authorities.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Stare Decisis and Binding Authority",
+              "learning_objective": "Explain the doctrine of stare decisis and determine whether an authority is binding or persuasive.",
+              "description": "This topic covers vertical precedent, where lower courts follow higher courts, and horizontal precedent, where courts usually follow benches of equal strength. Learners study the role of bench strength, per incuriam decisions, and decisions overruled by later authority or statute. They also examine persuasive authorities such as foreign judgments and decisions of other courts at the same level.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Distinguishing and Analogising Cases",
+              "learning_objective": "Compare the material facts and reasoning of precedents with a client's facts to argue for or against their application.",
+              "description": "This topic teaches reasoning by analogy, identifying factual and legal similarities that justify applying a precedent. It also teaches distinguishing, which shows that material differences make a precedent inapplicable. Learners practise building both arguments for the same fact pattern, because associates must anticipate how opposing counsel will treat each authority.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Literal, Golden and Mischief Rules",
+              "learning_objective": "Apply the classic rules of statutory interpretation to ambiguous provisions.",
+              "description": "This topic covers the literal or plain-meaning rule, the golden rule that avoids absurd results, and the mischief rule that asks what problem the statute was meant to address. Learners study how courts choose between these approaches and practise applying each rule to the same ambiguous provision to see how the outcome can change.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Purposive and Harmonious Construction",
+              "learning_objective": "Apply purposive interpretation and harmonious construction to read provisions consistently with legislative intent.",
+              "description": "This topic explains purposive interpretation, which reads text in light of the statute's objectives, and harmonious construction, which reconciles provisions that appear to conflict. It also covers presumptions such as the presumption against retrospective operation, and strict construction of penal and taxing statutes. Learners practise applying these approaches to realistic drafting problems.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Internal and External Aids to Interpretation",
+              "learning_objective": "Use internal aids such as definitions, provisos and explanations, and external aids such as legislative history, to interpret a statute.",
+              "description": "This topic covers internal aids, including the long title, preamble, definitions, headings, marginal notes, provisos, explanations, illustrations and schedules. It also covers external aids such as parliamentary debates, committee reports, earlier statutes, dictionaries and international conventions. Learners study how much weight courts usually give each aid.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resolving Conflicting Authorities",
+              "learning_objective": "Evaluate conflicting judgments and statutes to determine which authority should prevail.",
+              "description": "This topic explains how to handle conflicting decisions of benches of equal strength, conflicts between older and newer judgments, and conflicts between a judgment and a later amendment. It covers the general-versus-specific principle and later-in-time rules for statutes. Learners practise presenting conflicts honestly to a supervisor and recommending the most defensible position.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Reasoning and Analytical Frameworks",
+          "subject_description": "This subject provides the structured reasoning frameworks that associates use to analyse problems and present conclusions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply the IRAC and CREAC frameworks, use deductive and inductive reasoning correctly, identify logical fallacies in arguments, weigh competing arguments and reach a reasoned conclusion. In interviews they will be able to talk through an unfamiliar problem in a clear, step-by-step way that shows sound legal judgment.",
+          "subject_pathway_json": "The subject covers IRAC, CREAC and related frameworks, deductive and inductive legal reasoning, policy-based reasoning, common fallacies, and the construction and testing of counter-arguments.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The IRAC Method",
+              "learning_objective": "Apply the Issue, Rule, Application and Conclusion framework to analyse a legal problem.",
+              "description": "This topic explains each step of IRAC: identifying the issue, stating the governing rule with authority, applying the rule to the facts, and reaching a conclusion. Learners practise writing IRAC answers for short fact patterns and see common mistakes, such as stating the rule without applying it or concluding without addressing contrary facts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "CREAC and Variants for Persuasive Analysis",
+              "learning_objective": "Use CREAC and related structures to organise persuasive and predictive legal analysis.",
+              "description": "This topic covers Conclusion, Rule, Explanation, Application and Conclusion, and explains why leading with the conclusion suits busy supervisors and judges. It contrasts CREAC with IRAC and variants such as TREAT. Learners practise choosing a structure based on the audience and on whether the document is predictive, such as a memo, or persuasive, such as a brief.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Deductive and Inductive Legal Reasoning",
+              "learning_objective": "Distinguish deductive reasoning from rules and inductive reasoning from cases, and use both in analysis.",
+              "description": "This topic explains deductive reasoning, where a general rule is applied to specific facts in syllogistic form, and inductive reasoning, where a principle is synthesised from several decided cases. Learners practise rule synthesis from a line of authorities and test whether a proposed rule fits all the cases it claims to summarise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Policy and Principle-Based Reasoning",
+              "learning_objective": "Use policy considerations and legal principles to support arguments where rules are unclear.",
+              "description": "This topic covers arguments based on fairness, certainty, administrative workability, economic efficiency, public interest and constitutional values. Learners study when courts accept policy arguments, such as cases of first impression or ambiguous statutes, and how to present them as support for rule-based arguments rather than as substitutes for them.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Identifying Logical Fallacies",
+              "learning_objective": "Recognise common logical fallacies in legal arguments and avoid them in one's own analysis.",
+              "description": "This topic covers fallacies including false analogy, circular reasoning, hasty generalisation, slippery slope, appeal to authority without analysis, and confusing correlation with causation. Learners practise spotting these fallacies in sample submissions and rewriting weak arguments so that the reasoning is supported by facts and authority.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Constructing and Testing Counter-Arguments",
+              "learning_objective": "Anticipate opposing arguments and evaluate the strength of one's own position against them.",
+              "description": "This topic teaches steelmanning, which means building the strongest version of the opponent's case. Learners practise identifying adverse authorities and unfavourable facts, preparing rebuttals, and adjusting their conclusion when a counter-argument is decisive. The topic stresses candour, because supervisors need an honest view of weaknesses as well as strengths.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Fact Analysis and Evidence Assessment",
+          "subject_description": "This subject trains learners to organise facts and assess evidence, since most cases are decided on facts rather than on law alone.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to build chronologies, separate disputed from undisputed facts, understand burden and standard of proof, assess the admissibility and weight of evidence, evaluate witness credibility and identify factual gaps that need investigation. They will be able to explain in an interview how they would review a large case file systematically.",
+          "subject_pathway_json": "The subject moves from building chronologies and fact matrices to burden and standard of proof, types and admissibility of evidence, documentary and electronic evidence, witness credibility and gap analysis.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Building Chronologies and Fact Matrices",
+              "learning_objective": "Organise case facts into accurate chronologies and fact matrices linked to source documents.",
+              "description": "This topic covers creating a dated chronology with a source reference for each event, a dramatis personae list of people and entities, and a fact matrix that maps each fact to the issue it supports. Learners practise flagging inconsistencies between documents and keeping the chronology updated as new material arrives.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Disputed and Undisputed Facts",
+              "learning_objective": "Classify facts as admitted, disputed or unknown and explain the effect on case strategy.",
+              "description": "This topic explains how pleadings, admissions and replies narrow the facts in dispute. Learners practise sorting facts into admitted, denied, not admitted and unknown categories. They also study how this classification decides what must be proved, which witnesses are needed and where settlement may be possible.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Burden and Standard of Proof",
+              "learning_objective": "Explain who bears the burden of proof on each issue and the standard that must be met.",
+              "description": "This topic covers the legal burden and the evidential burden, shifting burdens, and statutory presumptions. It explains the civil standard of balance of probabilities and the criminal standard of proof beyond reasonable doubt. Learners practise allocating burdens for each element of a claim or defence.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Types and Admissibility of Evidence",
+              "learning_objective": "Classify evidence and assess whether it is likely to be admissible.",
+              "description": "This topic covers oral, documentary, real, circumstantial, expert and electronic evidence. It introduces relevance, hearsay and its exceptions, privilege, opinion evidence and the exclusion of improperly obtained evidence where applicable. Learners practise checking each piece of evidence against admissibility rules before relying on it in analysis.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Documentary and Electronic Evidence",
+              "learning_objective": "Assess the authenticity, completeness and proof requirements of documents and electronic records.",
+              "description": "This topic covers primary and secondary evidence of documents, proof of execution, stamping and registration requirements, and certification requirements for electronic records where the law imposes them. It also covers metadata, email chains, chat messages and chain of custody. Learners practise identifying documents that may be challenged and planning how to prove them.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Witness Credibility and Expert Evidence",
+              "learning_objective": "Evaluate the reliability of witness accounts and the value of expert opinions.",
+              "description": "This topic covers consistency, corroboration, demeanour, interest in the outcome, opportunity to observe, and prior statements as factors in credibility. It also covers the role of expert witnesses, their qualifications, the basis of their opinions, and how to identify weaknesses in an expert report. Learners practise preparing credibility notes for a supervisor.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Gap Analysis and Further Investigation",
+              "learning_objective": "Identify missing facts and evidence and propose steps to obtain them.",
+              "description": "This topic teaches comparing the elements that must be proved against the available evidence to find gaps. Learners practise drafting lists of documents to request from the client, discovery or disclosure requests, and questions for client interviews. They also learn to tell the supervisor clearly when a gap could defeat a claim.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Issue Spotting and Problem-Question Analysis",
+          "subject_description": "This subject develops the core interview skill of reading a fact pattern and identifying every relevant legal issue.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to read a fact pattern systematically, identify the main and subsidiary issues, break claims into their legal elements, analyse problems that span several areas of law, prioritise issues by significance, and present a structured oral answer. They will be able to handle the hypothetical case questions commonly used in associate interviews.",
+          "subject_pathway_json": "The subject covers systematic reading of fact patterns, element-based issue spotting, threshold issues, multi-area problems, prioritisation and structured oral answers to hypotheticals.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Systematic Reading of Fact Patterns",
+              "learning_objective": "Read a fact pattern methodically to capture every legally significant detail.",
+              "description": "This topic teaches reading a problem twice: first for the story and then for legal triggers such as dates, amounts, relationships, documents, statements and conduct. Learners practise annotating triggers, noting who wants what from whom, and listing the questions the client is actually asking. The topic also covers spotting deliberately planted red herrings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Element-Based Issue Spotting",
+              "learning_objective": "Break causes of action and offences into elements and test each element against the facts.",
+              "description": "This topic explains that each claim, such as breach of contract, negligence or a criminal offence, has specific elements. Learners practise listing the elements, matching facts to each one, and marking elements that are clearly met, contested or unsupported. This method prevents missed issues and produces organised answers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Threshold and Preliminary Issues",
+              "learning_objective": "Identify preliminary issues such as jurisdiction, limitation, standing and maintainability before the merits.",
+              "description": "This topic covers threshold questions that can end a case early: jurisdiction, limitation periods, standing or locus standi, maintainability, arbitration clauses, the need for statutory notice and prior litigation on the same matter. Learners practise checking these issues first because they often decide the case faster than the merits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multi-Area Problem Analysis",
+              "learning_objective": "Analyse fact patterns that raise issues across several branches of law at once.",
+              "description": "This topic covers problems that combine contract and tort, civil and criminal liability, or corporate and employment law. Learners practise identifying overlapping and alternative claims, choosing the most effective remedy and recognising when parallel proceedings may affect each other. The topic also covers the risks of inconsistent positions across forums.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prioritising Issues",
+              "learning_objective": "Rank identified issues by legal strength, commercial importance and urgency.",
+              "description": "This topic teaches sorting issues into those that are decisive, significant and minor. Learners consider the client's goals, deadlines, costs and the probability of success when prioritising. They practise presenting the most important issues first and explaining briefly why other issues were given less attention.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structured Oral Answers to Hypotheticals",
+              "learning_objective": "Deliver clear, structured spoken answers to hypothetical legal problems under interview conditions.",
+              "description": "This topic covers signposting the structure at the start, addressing issues in a logical order, stating assumptions openly, giving a reasoned conclusion and noting what further facts would change the answer. Learners practise thinking aloud, asking clarifying questions and recovering calmly when they do not know a specific rule.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Assessment, Strategy and Remedies",
+          "subject_description": "This subject moves learners from analysing issues to advising on what the client should do, which is the practical purpose of case analysis.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to assess the merits of a case, estimate litigation risk, identify available remedies, compare litigation with negotiation, mediation and arbitration, and consider costs and commercial factors. They will be able to explain in an interview how an associate supports a senior lawyer in forming a balanced recommendation to the client.",
+          "subject_pathway_json": "The subject covers merits assessment, litigation risk analysis, remedies, alternative dispute resolution, cost and commercial considerations, and case theory development.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Merits Assessment",
+              "learning_objective": "Evaluate the overall strength of a client's legal position on each issue.",
+              "description": "This topic teaches combining legal analysis and evidence assessment into a reasoned view of each issue. Learners practise using cautious, calibrated language such as strong, arguable or weak, and explain the main factors behind each assessment. The topic warns against guaranteeing outcomes and stresses recording key assumptions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Litigation Risk Analysis",
+              "learning_objective": "Identify and weigh the legal, factual, procedural and practical risks in a case.",
+              "description": "This topic covers risks such as adverse precedent, weak evidence, limitation problems, counterclaims, adverse costs, enforcement difficulties, delay and reputational harm. Learners practise building a simple risk register that rates likelihood and impact and suggests mitigation steps. They also learn how decision trees can help discuss outcomes with a supervisor.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Remedies and Reliefs",
+              "learning_objective": "Identify suitable remedies and assess their availability on the facts.",
+              "description": "This topic covers damages, including compensatory, liquidated and nominal damages, specific performance, injunctions, declarations, restitution, rescission and interim relief. It explains the conditions for interim injunctions, such as a prima facie case, balance of convenience and irreparable harm. Learners practise matching remedies to client goals.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Alternative Dispute Resolution Options",
+              "learning_objective": "Compare litigation with negotiation, mediation, conciliation and arbitration for a given dispute.",
+              "description": "This topic covers the features, advantages and limits of each dispute resolution method, including confidentiality, speed, cost, enforceability and control over the outcome. Learners study how arbitration clauses and pre-litigation mediation requirements affect strategy. They practise recommending a method based on the client's priorities and the relationship between the parties.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Costs, Timelines and Commercial Considerations",
+              "learning_objective": "Factor legal costs, likely timelines and business goals into case strategy.",
+              "description": "This topic covers estimating professional fees, court fees, expert costs and the risk of paying the other side's costs. It also covers realistic timelines for different forums and the commercial context, such as ongoing business relationships, publicity and management time. Learners practise presenting advice that is legally sound and commercially sensible.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Developing a Case Theory",
+              "learning_objective": "Create a coherent case theory that ties facts, law and themes together.",
+              "description": "This topic explains that a case theory is a concise, persuasive account of why the client should win. Learners practise building a theory that fits all the key facts, addresses bad facts honestly, rests on clear legal grounds and can be stated in a few sentences. They also learn how the theory guides evidence collection and drafting.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Procedural Analysis and the Litigation Lifecycle",
+          "subject_description": "This subject explains the stages of a case so that learners can analyse procedural posture and support matters at every stage.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the stages of civil and criminal proceedings, analyse pleadings, track limitation periods and deadlines, understand interim applications, support discovery and trial preparation, and identify grounds of appeal. They will be able to explain in an interview how procedural analysis protects a client's position.",
+          "subject_pathway_json": "The subject follows the litigation lifecycle from pre-action steps and limitation, through pleadings, interim applications, disclosure, trial preparation and judgment, to appeals and enforcement.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Pre-Action Steps and Limitation",
+              "learning_objective": "Identify pre-action requirements and calculate limitation periods accurately.",
+              "description": "This topic covers legal notices, statutory pre-suit notices, pre-action protocols and the importance of preserving evidence. It explains limitation periods, when time starts to run, exclusion and extension of time, and the effect of acknowledgements. Learners practise building a deadline calendar and flagging limitation risks immediately to a supervisor.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing Pleadings",
+              "learning_objective": "Analyse plaints, written statements, complaints and replies to identify the issues in dispute.",
+              "description": "This topic covers the purpose and structure of pleadings, the requirement to plead material facts, specific denials, set-off and counterclaims, and the consequences of defective pleadings. Learners practise reading the opposing pleading to find admissions, inconsistencies and gaps that can be used in strategy and in framing issues.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interim Applications",
+              "learning_objective": "Explain the purpose and requirements of common interim applications.",
+              "description": "This topic covers applications for interim injunctions, attachment before judgment, appointment of receivers, summary judgment, striking out, amendment of pleadings and condonation of delay. Learners study the tests courts apply to each application and practise identifying which interim relief best protects a client while the main case is pending.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Disclosure, Discovery and Document Review",
+              "learning_objective": "Support disclosure and document review accurately and efficiently.",
+              "description": "This topic covers disclosure obligations, interrogatories, inspection, privilege review and production. It explains document review workflows, coding for relevance and privilege, and the use of review platforms. Learners practise applying review protocols consistently and escalating privileged or sensitive documents rather than producing them by mistake.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Trial Preparation and Hearings",
+              "learning_objective": "Prepare materials that support senior counsel at hearings and trial.",
+              "description": "This topic covers preparing hearing bundles, indexes, synopses, lists of dates, case law compilations, witness statements and examination outlines. It also covers attending hearings, taking accurate notes and reporting outcomes to the client. Learners understand the associate's supporting role and the need for accuracy under time pressure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Appeals, Review and Enforcement",
+              "learning_objective": "Identify appealable decisions, grounds of appeal and options for enforcing a judgment.",
+              "description": "This topic covers the difference between appeals, revisions, reviews and writ remedies, limitation for appeals, and common grounds such as errors of law, misappreciation of evidence and procedural irregularity. It also covers execution and enforcement of decrees and arbitral awards. Learners practise analysing a judgment for possible grounds of appeal.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Writing for Case Analysis",
+          "subject_description": "This subject teaches the writing skills associates need to communicate case analysis clearly to supervisors, clients and courts.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write clear legal research memoranda, case summaries, client advice notes and short submissions, adapt tone and detail to different audiences, and edit their work for accuracy and concision. They will be able to discuss a writing sample confidently in an interview and complete timed written exercises.",
+          "subject_pathway_json": "The subject covers principles of plain legal writing, the research memorandum, case summaries and case notes, client advice letters, written submissions, and editing and proofreading.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Principles of Plain Legal Writing",
+              "learning_objective": "Apply plain language principles to produce clear and precise legal documents.",
+              "description": "This topic covers short sentences, active voice, defined terms used consistently, avoiding unnecessary jargon and Latin, and organising content with headings. Learners practise rewriting dense paragraphs into clear prose without losing legal precision. The topic explains why clarity reduces risk and helps busy readers make decisions quickly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Legal Research Memorandum",
+              "learning_objective": "Write an objective research memorandum that answers a defined legal question.",
+              "description": "This topic covers the standard memo structure: question presented, brief answer, facts, discussion and conclusion. Learners practise writing objective analysis that presents favourable and unfavourable authority, states assumptions, and gives a clear answer. The topic also covers adding a short executive summary for senior readers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case Summaries and Case Notes",
+              "learning_objective": "Write concise case summaries and analytical case notes for internal knowledge use.",
+              "description": "This topic distinguishes a case summary, which records facts, issues and holdings, from a case note, which also evaluates reasoning and impact. Learners practise producing a one-paragraph summary and a one-page case note on a recent judgment, including its practical implications for clients in the relevant sector.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Client Advice Notes",
+              "learning_objective": "Draft client-facing advice that explains legal analysis in practical, accessible terms.",
+              "description": "This topic covers leading with the answer, explaining options and risks in plain language, recommending next steps and stating key assumptions and limitations. Learners practise adapting tone for corporate clients and individuals. The topic stresses that client advice is usually reviewed and signed off by a supervising lawyer.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Written Submissions and Synopses",
+              "learning_objective": "Draft persuasive written submissions and hearing synopses that support oral arguments.",
+              "description": "This topic covers structuring submissions by issue, stating propositions clearly, supporting each with authority and pinpoint citations, and answering the opponent's arguments. Learners practise preparing a list of dates and a short synopsis within page limits. The topic also covers the duty not to mislead the court.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Editing, Proofreading and Citation Checks",
+              "learning_objective": "Review legal documents for accuracy, consistency and correct citation before submission.",
+              "description": "This topic covers checking facts against source documents, verifying quotations and pinpoint citations, confirming that authorities are still good law, and ensuring consistent defined terms, dates and figures. Learners practise using checklists and fresh-eyes review. The topic stresses that small errors damage credibility with supervisors and courts.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Professional Ethics and Risk-Aware Practice",
+          "subject_description": "This subject covers the professional duties and risk controls that govern how an associate analyses and handles cases.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain duties of confidentiality and privilege, identify conflicts of interest, describe duties of candour to the court, recognise when to escalate concerns, and apply good practices in data protection and file management. They will be able to answer ethics scenario questions in interviews with sound, well-reasoned judgment.",
+          "subject_pathway_json": "The subject covers confidentiality and legal professional privilege, conflicts of interest, duties to the court, supervision and escalation, data protection and information security, and ethics scenarios.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Confidentiality and Legal Professional Privilege",
+              "learning_objective": "Distinguish the duty of confidentiality from legal professional privilege and explain how each is protected.",
+              "description": "This topic covers the broad duty to keep client information confidential and the narrower rules on legal advice privilege and litigation privilege. Learners study how privilege can be waived accidentally, for example through careless forwarding of emails, and the practical steps that protect it, such as labelling and restricting distribution.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Conflicts of Interest",
+              "learning_objective": "Identify actual and potential conflicts of interest and explain the conflict-check process.",
+              "description": "This topic covers conflicts between current clients, between current and former clients, and between a lawyer's personal interests and a client's interests. Learners study conflict-check procedures at the start of a matter and when new parties appear. They practise identifying when to stop work and escalate to a supervisor.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Duties to the Court and Candour",
+              "learning_objective": "Explain an advocate's duties to the court, including candour and the duty not to mislead.",
+              "description": "This topic covers the duty not to mislead the court on facts or law, the duty to disclose adverse binding authority where professional rules require it, and the prohibition on fabricating evidence. Learners study how these duties are balanced against the duty to the client, and why they override client instructions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Supervision, Escalation and Professional Judgment",
+              "learning_objective": "Recognise when and how to escalate legal, ethical or deadline concerns to a supervisor.",
+              "description": "This topic covers working within the limits of one's experience, asking for clarification early, reporting mistakes promptly and escalating ethical concerns through proper channels. Learners practise drafting short escalation emails that state the issue, the risk, the options and a recommendation. The topic stresses that early escalation protects the client and the firm.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Protection and Information Security",
+              "learning_objective": "Apply data protection and information security practices to client files.",
+              "description": "This topic covers handling personal data lawfully, minimising data shared, secure storage, access controls, encrypted transfer, clean-desk practices and safe use of personal devices. Learners study how breaches occur through phishing, misdirected emails and lost devices, and the importance of reporting incidents immediately under firm policy and applicable data protection law.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ethics Scenario Analysis",
+              "learning_objective": "Evaluate common ethical dilemmas faced by junior lawyers and justify a course of action.",
+              "description": "This topic covers scenarios such as discovering an adverse document, being asked to backdate a document, receiving privileged material by mistake, or noticing a missed deadline. Learners practise identifying the duties involved, the options available and the correct course of action, and explaining their reasoning clearly in interview answers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Technology and AI in Case Analysis",
+          "subject_description": "This subject introduces the technology that modern associates use to research, review and manage cases, and the risks of using it carelessly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the main legal technology tools, use document review and case management platforms sensibly, apply generative AI responsibly with human verification, and recognise confidentiality and accuracy risks. They will be able to discuss technology competence and responsible AI use credibly in interviews.",
+          "subject_pathway_json": "The subject covers legal research platforms and analytics, e-discovery and technology-assisted review, case and matter management, generative AI in legal work, and the risks and verification duties that apply.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Legal Research Platforms and Analytics",
+              "learning_objective": "Describe how research platforms and litigation analytics support case analysis.",
+              "description": "This topic covers advanced search features, citators, annotated statutes, practice guides and alerting services. It also introduces litigation analytics that summarise data about judges, courts, case durations and outcomes. Learners study how analytics can inform, but not replace, legal judgment, and the limits of data drawn from incomplete records.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "E-Discovery and Technology-Assisted Review",
+              "learning_objective": "Explain how e-discovery tools and technology-assisted review handle large document sets.",
+              "description": "This topic covers data collection, processing, de-duplication, keyword and concept searching, predictive coding and quality control sampling. Learners study the associate's role in training review models, applying coding protocols consistently and documenting the review process so that it can be defended if challenged.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case and Matter Management Systems",
+              "learning_objective": "Use matter management tools to track deadlines, documents and tasks reliably.",
+              "description": "This topic covers docketing and court-date tracking, document management systems with version control, time recording and task allocation. Learners practise setting reminders for limitation and filing deadlines, naming files consistently and keeping matter records complete so that colleagues can pick up the file easily.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Generative AI in Legal Work",
+              "learning_objective": "Apply generative AI tools responsibly for drafting, summarising and research support.",
+              "description": "This topic covers practical uses of generative AI, such as first drafts, summarising long documents and brainstorming issues. It explains firm policies on approved tools, prompt design and keeping client data out of unapproved systems. Learners practise treating AI output as a draft that must be checked against primary sources.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "AI Risks, Hallucinations and Verification Duties",
+              "learning_objective": "Evaluate the accuracy and confidentiality risks of AI tools and apply verification safeguards.",
+              "description": "This topic covers fabricated citations and misstatements of law produced by AI, biased or outdated outputs, and confidentiality risks when client data is entered into external tools. Learners study reported instances in several jurisdictions where courts criticised or sanctioned lawyers for filing AI-generated fake citations, and the professional duty to verify every authority personally.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Preparation: Technical Case Analysis Questions",
+          "subject_description": "This subject converts the knowledge from earlier subjects into confident answers to the technical questions asked in Legal Associate interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to answer common conceptual questions on legal reasoning and procedure, discuss landmark judgments in their area of interest, analyse a hypothetical case under time pressure, explain recent legal developments, and complete written case-analysis tests. They will be able to show structured thinking and accurate legal knowledge throughout the technical interview.",
+          "subject_pathway_json": "The subject covers conceptual questions, landmark judgment discussions, timed hypothetical analysis, recent developments, written tests and practice-area specific questions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Common Conceptual Questions",
+              "learning_objective": "Answer frequently asked conceptual questions on precedent, interpretation, evidence and procedure accurately and concisely.",
+              "description": "This topic covers typical questions such as the difference between ratio and obiter, how to check whether a case is still good law, what IRAC is, how limitation works and the difference between burden and standard of proof. Learners practise giving short, accurate answers with a brief example, and avoiding long recitations.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Landmark Judgments",
+              "learning_objective": "Present a clear and accurate summary and critique of landmark judgments in a chosen practice area.",
+              "description": "This topic teaches preparing three to five landmark judgments relevant to the practice areas the learner is applying for. For each, learners prepare the facts, issue, holding, reasoning, significance and a personal view on whether it was rightly decided. They practise answering follow-up questions about later cases that applied or distinguished it.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Timed Hypothetical Case Analysis",
+              "learning_objective": "Analyse an unseen hypothetical case and present structured findings within a strict time limit.",
+              "description": "This topic covers a repeatable method for timed exercises: read the facts, list the issues, apply element-based analysis, consider threshold issues, assess remedies and give a recommendation. Learners practise with five, fifteen and thirty minute exercises and learn to manage time, state assumptions and prioritise the most important issues.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recent Legal Developments",
+              "learning_objective": "Explain significant recent legislative and judicial developments relevant to the firm's practice.",
+              "description": "This topic covers tracking new statutes, major amendments, important judgments and regulatory changes through official sources, legal news and firm publications. Learners practise explaining one or two developments in their area of interest, why they matter to clients, and what practical steps clients may need to take.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Written Case Analysis Tests",
+              "learning_objective": "Produce a clear written analysis of a case problem under examination conditions.",
+              "description": "This topic covers typical written tests such as drafting a short research memo, summarising a judgment or answering a problem question. Learners practise planning before writing, using headings, applying IRAC or CREAC, citing authority accurately and leaving time to proofread. The topic also covers common reasons candidates lose marks.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Practice-Area Specific Questions",
+              "learning_objective": "Answer case analysis questions tailored to litigation, corporate, intellectual property and other practice areas.",
+              "description": "This topic covers how case analysis differs by practice area: dispute strategy in litigation, due diligence findings in corporate work, infringement analysis in intellectual property, and regulatory compliance in financial services. Learners prepare core concepts and one example scenario for each practice area relevant to their applications.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Preparation: Behavioural, Situational and Mock Interviews",
+          "subject_description": "This subject prepares learners for the behavioural and situational parts of Legal Associate interviews and brings all skills together through mock interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to present their academic and internship experience persuasively, answer behavioural questions using the STAR method, handle situational and ethics questions, discuss their writing sample, research the firm, ask insightful questions and perform confidently in full mock interviews. They will be able to show both legal ability and professional maturity.",
+          "subject_pathway_json": "The subject covers self-presentation, the STAR method, situational and ethics questions, discussing writing samples and internships, firm research, questions for the interviewer, and complete mock interviews with feedback.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Case Analysis"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Self-Introduction and Career Motivation",
+              "learning_objective": "Deliver a concise self-introduction and explain motivation for the role and practice area.",
+              "description": "This topic covers structuring a ninety-second introduction that links education, moot courts, internships, research and interests to the role. Learners practise answering why law, why this practice area and why this firm with specific, honest reasons. The topic warns against generic answers that could apply to any firm.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions Using STAR",
+              "learning_objective": "Answer behavioural questions using the Situation, Task, Action and Result method.",
+              "description": "This topic covers common behavioural questions about teamwork, handling pressure, meeting deadlines, learning from mistakes and attention to detail. Learners prepare five to seven STAR stories from internships, moot courts and academic projects. They practise keeping answers focused on their own actions and measurable results.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Situational and Ethics Questions",
+              "learning_objective": "Respond to situational and ethical questions with reasoned, professional judgment.",
+              "description": "This topic covers questions such as what to do with conflicting instructions from two partners, how to handle a missed deadline, or how to respond to a client asking for an unethical step. Learners practise identifying the issue, the duties involved and the escalation path, and then stating a clear course of action.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Internships and Writing Samples",
+              "learning_objective": "Discuss internship work and writing samples in depth and defend analytical choices.",
+              "description": "This topic covers selecting a strong writing sample, removing confidential details, and preparing to explain its structure, research method and conclusions. Learners practise describing internship tasks in terms of the case analysis skills used and answering probing questions about why they reached particular conclusions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Researching the Firm and Interviewers",
+              "learning_objective": "Research a firm's practice areas, notable matters and culture to tailor interview answers.",
+              "description": "This topic covers using firm websites, legal directories, published articles, deal and case announcements, and professional networking profiles to understand the firm. Learners practise linking their interests to the firm's work and preparing to mention recent matters or publications accurately and appropriately.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questions for the Interviewer",
+              "learning_objective": "Prepare thoughtful questions that show genuine interest and understanding of the role.",
+              "description": "This topic covers asking about training and supervision, the type of work given to first-year associates, feedback practices, practice group structure and career progression. Learners practise avoiding questions already answered on the firm's website and timing questions about compensation appropriately.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mock Interviews and Feedback",
+              "learning_objective": "Perform complete mock interviews and use structured feedback to improve performance.",
+              "description": "This topic covers running full mock interviews that combine introductions, technical case analysis, a timed hypothetical, behavioural questions and closing questions. Learners use rubrics to rate clarity, structure, legal accuracy and professionalism. They practise reflecting on feedback, refining weak answers and repeating mocks until performance is consistent.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Case Analysis",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Case Analysis"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,1611 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Communication Skills Interview Prep Guide for Fresh Graduates in Cross-Industry",
+      "proficiency_pathway_description": "A sequenced interview-preparation pathway that helps fresh graduates in any field develop and demonstrate the communication skills employers assess during the hiring process, from first impressions to post-interview follow-up.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, fresh graduates will be able to communicate clearly, confidently and professionally in every stage of the hiring process. They will deliver structured self-introductions, use effective verbal and non-verbal communication, listen actively, answer behavioural and HR questions using frameworks such as STAR, stay composed under pressure, perform well in virtual interviews, group discussions and panels, write professional hiring documents and emails, respond appropriately to inappropriate questions, ask insightful questions, and manage follow-ups, offers and rejections with professionalism.",
+      "proficiency_pathway_pathway_json": "The pathway begins with the foundations of professional communication and a personal baseline, then builds self-introduction skills, spoken clarity, body language and active listening. Learners next apply these skills to behavioural and HR questions, high-pressure situations, virtual formats, group discussions and panels, and written communication. The pathway closes with etiquette and inclusive communication, closing the interview, and post-interview communication. Subjects included: Foundations of Professional Communication for Interviews; Self-Introduction and Personal Branding; Verbal Communication and Speaking Clarity; Non-Verbal Communication and Body Language; Active Listening and Understanding Questions; Structuring Answers to Behavioural Questions; Answering Common HR and Personal Interview Questions; Communicating Under Pressure; Virtual and Telephonic Interview Communication; Group Discussions and Panel Interviews; Written Communication in the Hiring Process; Professional Etiquette, Inclusivity and Handling Inappropriate Questions; Asking Questions and Closing the Interview; Post-Interview Communication and Offer Conversations.",
+      "no_of_subjects": "14",
+      "subjects": [
+        {
+          "subject_name": "Foundations of Professional Communication for Interviews",
+          "subject_description": "This subject introduces the core principles of communication that interviewers evaluate in every hiring conversation, regardless of industry or role.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will understand what communication skills mean in a professional hiring context, why employers rank them among the most valued graduate skills, and how interviewers assess clarity, structure, listening, tone and confidence. They will be able to describe the communication process, recognise common barriers, and identify their own strengths and gaps through a structured self-assessment before moving on to applied interview practice.",
+          "subject_pathway_json": "This subject builds the conceptual base for the pathway. It covers the communication process model, the reasons employers prioritise communication, the specific criteria interviewers use, the barriers that distort messages, the difference between formal and informal registers, and a personal baseline self-assessment.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Employers Prioritise Communication Skills",
+              "learning_objective": "Explain why communication consistently appears among the top skills employers seek in fresh graduates and how it influences hiring decisions.",
+              "description": "This topic explains employer skill surveys, the link between communication and teamwork, client handling and leadership potential, and why technically equal candidates are often separated by how well they communicate. It also covers how communication is assessed implicitly in every interview answer, not only in questions labelled as communication questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Communication Process Model",
+              "learning_objective": "Describe the sender, message, channel, receiver, feedback and noise elements and relate each to an interview conversation.",
+              "description": "This topic covers the classic communication process model, encoding and decoding of messages, the role of feedback loops, and how noise such as nervousness, jargon, poor audio or assumptions distorts meaning. Learners map each element to a typical interview exchange to see where misunderstandings arise.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "How Interviewers Evaluate Communication",
+              "learning_objective": "Identify the specific criteria interviewers use to rate a candidate's communication during an interview.",
+              "description": "This topic explains common evaluation rubrics covering clarity, conciseness, structure, relevance, listening, vocabulary, tone, confidence, body language and engagement. It describes how competency-based scoring sheets work, what distinguishes an average answer from a strong one, and why rambling, vague or memorised answers lower scores.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Barriers to Effective Communication",
+              "learning_objective": "Recognise physical, psychological, language and cultural barriers that can weaken a candidate's message in an interview.",
+              "description": "This topic covers anxiety, overthinking, filler words, jargon, mother-tongue influence, assumptions, selective listening, poor environment and technology issues. It discusses how each barrier appears in interviews and introduces simple strategies such as pausing, plain language and clarification questions to reduce their impact.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Formal Versus Informal Communication Registers",
+              "learning_objective": "Distinguish professional from casual language and choose the appropriate register for interviews and recruiter interactions.",
+              "description": "This topic explains tone, word choice, greetings, forms of address, slang, abbreviations and humour in professional settings. It contrasts campus or social media language with interview language and shows how to stay professional yet warm and natural without sounding stiff or scripted.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Personal Communication Self-Assessment",
+              "learning_objective": "Assess one's current communication strengths and weaknesses using a structured checklist and recorded practice.",
+              "description": "This topic guides learners through recording a short self-introduction, reviewing it against a rubric for pace, clarity, fillers, eye contact and structure, and gathering feedback from peers or mentors. Learners create a personal improvement plan with measurable goals that they track throughout the pathway.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Self-Introduction and Personal Branding",
+          "subject_description": "This subject teaches graduates to introduce themselves clearly and memorably, beginning with the near-universal opening question, Tell me about yourself.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to craft and deliver a concise, structured and authentic self-introduction tailored to a specific role. They will identify their key strengths, connect academic projects, internships and activities to employer needs, build a short personal pitch, and adapt its length and emphasis for different interview formats, interviewers and organisations without sounding memorised.",
+          "subject_pathway_json": "This subject covers the purpose of the opening question, the present-past-future structure, identifying a personal value proposition, linking experience to the role, delivering an elevator pitch, adapting for context and avoiding common mistakes.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Purpose of 'Tell Me About Yourself'",
+              "learning_objective": "Explain what interviewers want to learn from the opening self-introduction question.",
+              "description": "This topic explains that the question tests structure, relevance, confidence and self-awareness rather than life history. It covers how first impressions are formed in the opening minutes, how the answer sets the agenda for follow-up questions, and why personal details unrelated to the job should usually be left out.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Present-Past-Future Answer Structure",
+              "learning_objective": "Apply the present-past-future structure to organise a self-introduction of sixty to ninety seconds.",
+              "description": "This topic teaches opening with current status such as degree and specialisation, moving to relevant past experiences such as projects, internships and achievements, and ending with future goals that connect to the role. Learners practise transitions, timing and an ending that invites natural follow-up questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Identifying Your Personal Value Proposition",
+              "learning_objective": "Analyse one's skills, experiences and traits to identify three strengths most relevant to a target role.",
+              "description": "This topic covers reading job descriptions to extract required competencies, mapping personal evidence to each, distinguishing transferable from technical skills, and choosing a few strengths supported by concrete examples. It also explains why specific evidence is more persuasive than generic adjectives such as hardworking or passionate.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Linking Academic and Extracurricular Experience to the Role",
+              "learning_objective": "Explain how projects, internships, clubs and volunteering demonstrate skills that employers value.",
+              "description": "This topic shows how to translate academic and campus activities into workplace language, quantify outcomes where possible, highlight teamwork, leadership and problem solving, and avoid listing activities without explaining their relevance. It covers handling limited experience honestly and confidently.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Crafting and Delivering an Elevator Pitch",
+              "learning_objective": "Create a thirty-second personal pitch suitable for career fairs, networking and quick introductions.",
+              "description": "This topic covers the hook, core message and call to action of an elevator pitch, keeping language simple and memorable, rehearsing aloud without memorising word for word, and delivering it with steady eye contact and open posture. Learners refine their pitch through peer feedback cycles.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Adapting the Introduction for Context",
+              "learning_objective": "Adapt a self-introduction for HR, technical, managerial, panel and virtual interviewers.",
+              "description": "This topic explains how emphasis shifts by interviewer type, how to shorten or extend the answer based on cues, how to tailor content to company values and culture, and how to adjust delivery for video or phone formats. It also covers introductions in group discussions and assessment centres.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Self-Introduction Mistakes",
+              "learning_objective": "Evaluate sample self-introductions and identify errors that weaken first impressions.",
+              "description": "This topic reviews mistakes such as repeating the resume line by line, oversharing personal or family details, speaking too long, sounding rehearsed, using negative statements, and lacking a clear ending. Learners critique sample answers and rewrite weak versions into strong ones.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Verbal Communication and Speaking Clarity",
+          "subject_description": "This subject develops the spoken delivery skills that make answers clear, confident and easy to follow in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to speak with appropriate pace, volume, pronunciation and intonation, reduce filler words, choose precise vocabulary, and express ideas concisely. They will understand how vocal delivery shapes perceived confidence and will practise techniques such as purposeful pausing and signposting so that interviewers can easily follow and remember their answers.",
+          "subject_pathway_json": "This subject covers clarity and conciseness, pace and pausing, voice modulation, pronunciation and neutral accent clarity, eliminating fillers, vocabulary and grammar, and signposting language.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Clarity and Conciseness in Spoken Answers",
+              "learning_objective": "Apply techniques to express ideas clearly and concisely without losing essential detail.",
+              "description": "This topic covers leading with the main point, using short sentences, avoiding unnecessary qualifiers, and keeping most answers between one and two minutes. It explains the bottom-line-up-front principle and shows how to trim rambling answers while preserving evidence and examples.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pace, Pausing and Breathing",
+              "learning_objective": "Use controlled pace, deliberate pauses and breathing to sound calm and confident.",
+              "description": "This topic explains ideal speaking rates, how nervousness speeds up speech, using pauses before answering and between key ideas, and diaphragmatic breathing to steady the voice. Learners practise reading and impromptu speaking while monitoring their pace through recordings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Voice Modulation, Tone and Volume",
+              "learning_objective": "Demonstrate variation in pitch, tone and volume to convey enthusiasm and emphasis.",
+              "description": "This topic covers monotone delivery and its effect on engagement, stressing key words, matching tone to content, projecting adequately in person and online, and sounding positive without exaggeration. It includes exercises for warming up the voice before an interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pronunciation and Accent Clarity",
+              "learning_objective": "Improve intelligibility by pronouncing commonly used professional words clearly.",
+              "description": "This topic focuses on being understood rather than changing one's accent. It covers commonly mispronounced words, syllable stress, mother-tongue influence, clear word endings, and checking pronunciation with dictionaries. It emphasises that diverse accents are normal and clarity is the goal.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Eliminating Filler Words and Verbal Tics",
+              "learning_objective": "Reduce fillers such as um, like, basically and you know through awareness and replacement techniques.",
+              "description": "This topic explains why fillers appear, how they reduce perceived confidence, and methods to reduce them, including recording and counting, replacing fillers with pauses, slowing down and preparing key phrases. Learners track filler counts across practice sessions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Vocabulary, Grammar and Professional Phrasing",
+              "learning_objective": "Use accurate grammar and appropriate professional vocabulary in spoken answers.",
+              "description": "This topic covers common spoken grammar errors, choosing action verbs to describe achievements, avoiding slang and excessive jargon, using precise rather than vague words, and building a personal bank of professional phrases for describing skills, results and teamwork.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Signposting and Verbal Structuring",
+              "learning_objective": "Use signposting phrases to guide the interviewer through multi-part answers.",
+              "description": "This topic teaches phrases such as there are two reasons, first, as a result and to summarise, which help listeners follow complex answers. It covers previewing an answer's structure, transitioning between points and closing with a brief summary.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Non-Verbal Communication and Body Language",
+          "subject_description": "This subject explains how posture, gestures, facial expressions, eye contact and appearance communicate confidence and professionalism.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to recognise and manage the non-verbal signals they send during interviews, including posture, eye contact, facial expressions, gestures and handshakes. They will align body language with spoken messages, manage nervous habits, present themselves appropriately for the setting, and read interviewers' non-verbal cues to adjust their answers in real time.",
+          "subject_pathway_json": "This subject covers the role of non-verbal communication, first impressions and greetings, posture, eye contact, facial expressions, gestures, nervous habits, professional appearance and reading interviewer cues.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Role of Non-Verbal Communication",
+              "learning_objective": "Explain how non-verbal signals influence an interviewer's perception alongside spoken words.",
+              "description": "This topic discusses how body language, tone and words work together, why mismatched signals reduce credibility, and common misconceptions about popular statistics on non-verbal communication. It introduces the main non-verbal channels and their relevance in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "First Impressions, Greetings and Handshakes",
+              "learning_objective": "Demonstrate a confident and courteous entry, greeting and introduction.",
+              "description": "This topic covers arriving on time, greeting reception staff respectfully, entering the room, waiting to be offered a seat, culturally appropriate greetings, a firm but not crushing handshake where customary, smiling and introducing oneself. It also covers respectful alternatives where handshakes are not the norm.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Posture and Seating",
+              "learning_objective": "Apply upright, open and relaxed posture while seated and standing.",
+              "description": "This topic explains sitting upright with slight forward lean to show engagement, avoiding slouching, crossed arms or excessive leaning back, keeping feet grounded, and maintaining posture during virtual calls. It links posture to both perceived and felt confidence.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Eye Contact and Facial Expressions",
+              "learning_objective": "Maintain natural eye contact and expressions that convey interest and sincerity.",
+              "description": "This topic covers comfortable eye contact patterns, distributing eye contact across panel members, looking at the camera online, genuine smiling, and keeping expressions consistent with content. It acknowledges cultural differences in eye contact norms.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Gestures and Managing Nervous Habits",
+              "learning_objective": "Use purposeful hand gestures and reduce distracting nervous behaviours.",
+              "description": "This topic covers open-palm and descriptive gestures, keeping gestures within a comfortable zone, and identifying habits such as fidgeting, pen clicking, touching the face, leg bouncing and playing with hair. Learners use video recordings to spot and replace these habits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Appearance and Grooming",
+              "learning_objective": "Select attire and grooming appropriate to the organisation and interview format.",
+              "description": "This topic explains researching company dress norms, business formal versus business casual, neat grooming, comfortable and well-fitting clothing, minimal distractions, and preparing appearance for video interviews including camera framing. It notes respect for cultural and religious dress.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading Interviewer Non-Verbal Cues",
+              "learning_objective": "Analyse interviewer body language to adjust answer length and focus.",
+              "description": "This topic covers recognising signs of interest, confusion, impatience or a wish to move on, such as nodding, note taking, glancing at the clock or leaning back. It explains how to respond by summarising, clarifying or asking whether more detail is wanted, while avoiding over-interpretation.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Active Listening and Understanding Questions",
+          "subject_description": "This subject builds the listening skills that help candidates understand exactly what is being asked and respond relevantly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to listen attentively, identify the intent behind interview questions, ask clarifying questions when needed, and use paraphrasing to confirm understanding. They will avoid interrupting, recognise multi-part questions, and handle follow-up and probing questions with relevant, focused answers that show they have genuinely understood the interviewer.",
+          "subject_pathway_json": "This subject covers active listening principles, decoding question intent, clarifying questions, paraphrasing, handling multi-part questions, responding to follow-up probes and avoiding interruptions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Principles of Active Listening",
+              "learning_objective": "Explain the components of active listening and why they matter in interviews.",
+              "description": "This topic covers attending, understanding, remembering and responding, the difference between hearing and listening, showing attention through verbal and non-verbal acknowledgement, and avoiding mentally preparing an answer while the interviewer is still speaking.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Decoding the Intent Behind Questions",
+              "learning_objective": "Analyse interview questions to identify the competency or concern being tested.",
+              "description": "This topic explains that questions such as describe a conflict or what is your weakness test specific competencies like teamwork, self-awareness or honesty. Learners classify common questions by intent and practise choosing examples that address the underlying concern.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asking Clarifying Questions",
+              "learning_objective": "Apply polite clarifying questions when a question is ambiguous or unclear.",
+              "description": "This topic covers when clarification is appropriate, phrasing such as could you clarify whether you mean, confirming scope before answering, and avoiding overuse. It explains that thoughtful clarification signals maturity rather than weakness.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Paraphrasing and Summarising",
+              "learning_objective": "Use paraphrasing to confirm understanding and summarising to close answers.",
+              "description": "This topic teaches restating the question in one's own words, checking assumptions, and summarising key points at the end of long answers or discussions. It shows how these techniques buy thinking time and demonstrate attentiveness.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Multi-Part Questions",
+              "learning_objective": "Structure responses to questions that contain several parts without missing any.",
+              "description": "This topic covers noting each part mentally or on paper, announcing the structure of the answer, addressing parts in order, and checking whether all parts were covered. It includes practice with layered behavioural and situational questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responding to Follow-Up and Probing Questions",
+              "learning_objective": "Respond confidently and consistently when interviewers probe deeper into an answer.",
+              "description": "This topic explains why interviewers probe for depth and authenticity, how to add specific detail about one's own role, decisions and results, how to stay consistent with earlier answers, and how to honestly acknowledge the limits of one's involvement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Structuring Answers to Behavioural Questions",
+          "subject_description": "This subject teaches proven frameworks, especially STAR, for answering behavioural and competency-based interview questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply the STAR method and related frameworks to construct clear, evidence-based answers to behavioural questions. They will build a bank of personal stories mapped to core competencies, emphasise their individual actions and measurable results, include reflection and learning, and adapt one story to answer several different competency questions.",
+          "subject_pathway_json": "This subject covers behavioural interviewing principles, the STAR method, STAR variations such as CAR and STARL, building a story bank, quantifying results, emphasising individual contribution, and adapting stories across competencies.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Behavioural Interviewing Principles",
+              "learning_objective": "Explain why employers use behavioural questions and what they predict.",
+              "description": "This topic covers the idea that past behaviour predicts future performance, common competency frameworks including teamwork, leadership, problem solving, adaptability and integrity, and recognising behavioural prompts such as tell me about a time or give an example of.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The STAR Method",
+              "learning_objective": "Apply Situation, Task, Action and Result to structure a complete behavioural answer.",
+              "description": "This topic explains each STAR component, recommended time spent on each part with the greatest weight on actions, common errors such as long situations and missing results, and practice converting unstructured stories into STAR answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "STAR Variations: CAR, PAR and STARL",
+              "learning_objective": "Compare STAR with alternative frameworks and select the most suitable for a question.",
+              "description": "This topic covers Challenge-Action-Result, Problem-Action-Result and STAR plus Learning, explains when a shorter or reflective structure is more effective, and shows how adding a learning element demonstrates growth and self-awareness.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Personal Story Bank",
+              "learning_objective": "Create a bank of eight to ten personal stories mapped to common competencies.",
+              "description": "This topic guides learners to mine academic projects, internships, part-time jobs, sports, clubs, volunteering and personal challenges for stories, then map each to competencies such as conflict, failure, leadership, initiative and deadlines, using a simple matrix.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Quantifying Results and Impact",
+              "learning_objective": "Express outcomes with measurable or concrete evidence wherever possible.",
+              "description": "This topic covers using numbers, percentages, timeframes, grades, feedback received and recognition to show impact, and describing qualitative outcomes when numbers are unavailable. It stresses honesty and avoiding exaggerated claims that cannot survive probing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Emphasising Individual Contribution in Team Stories",
+              "learning_objective": "Distinguish personal actions from team actions when describing group achievements.",
+              "description": "This topic explains the difference between using I and we, crediting teammates while clearly stating one's own decisions and actions, and avoiding both overclaiming and underselling. Learners revise team stories to highlight personal contribution.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Adapting One Story to Multiple Questions",
+              "learning_objective": "Adapt a single experience to answer different competency questions by changing emphasis.",
+              "description": "This topic shows how a project story can highlight leadership, conflict resolution, time management or learning depending on the question, and how to avoid reusing the same story too often in a single interview.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Answering Common HR and Personal Interview Questions",
+          "subject_description": "This subject prepares graduates for frequently asked HR questions about motivation, strengths, weaknesses, goals and fit.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to answer the most common HR and personal interview questions honestly, positively and with relevant evidence. They will research employers to explain their motivation, discuss strengths and weaknesses with self-awareness, describe realistic career goals, address gaps or low grades constructively, and respond to questions on salary expectations and relocation professionally.",
+          "subject_pathway_json": "This subject covers why this company and role, strengths, weaknesses, career goals, handling academic gaps or setbacks, failure and conflict questions, salary and relocation questions, and why should we hire you.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why This Company and Why This Role",
+              "learning_objective": "Explain one's motivation for a specific employer and role using researched evidence.",
+              "description": "This topic covers researching company mission, products, values, recent news and culture, linking these to personal interests and skills, and avoiding generic answers about reputation or salary. Learners prepare tailored motivation statements for target employers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Strengths",
+              "learning_objective": "Present relevant strengths with supporting examples.",
+              "description": "This topic covers selecting strengths that match the role, proving each with a short example, avoiding clichés, and balancing confidence with humility. It also covers variations such as what would your friends or professors say about you.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Weaknesses Honestly",
+              "learning_objective": "Describe a genuine development area along with concrete steps taken to improve.",
+              "description": "This topic explains why disguised strengths such as I am a perfectionist are viewed poorly, how to choose a real but non-critical weakness, and how to describe improvement actions and progress. It emphasises self-awareness and a growth mindset.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Career Goals and Five-Year Plans",
+              "learning_objective": "Articulate realistic short-term and long-term career goals aligned with the role.",
+              "description": "This topic covers expressing commitment to learning and growth, connecting goals to the organisation's career paths, avoiding answers that suggest quickly leaving, and handling uncertainty honestly while showing direction and ambition.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Addressing Gaps, Low Grades and Setbacks",
+              "learning_objective": "Explain academic gaps, backlogs, low grades or career breaks constructively and truthfully.",
+              "description": "This topic covers brief factual explanations, focusing on what was learned and how performance improved, avoiding blame or excessive detail, and maintaining a confident tone. It notes that candidates need not disclose private personal or medical details.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Failure, Mistake and Conflict Questions",
+              "learning_objective": "Respond to questions about failure, mistakes and disagreements with accountability and learning.",
+              "description": "This topic covers selecting appropriate examples, taking ownership without self-criticism, describing corrective action and lessons learned, and discussing conflict respectfully without criticising teammates, professors or previous supervisors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Salary Expectations, Relocation and Flexibility",
+              "learning_objective": "Respond professionally to questions on compensation, location, shifts and bonds.",
+              "description": "This topic covers researching typical fresher salary ranges, giving a researched range or deferring politely, discussing relocation and shift preferences honestly, and asking about service agreements or bonds respectfully. It encourages truthful answers that candidates can honour.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Why Should We Hire You",
+              "learning_objective": "Create a concise closing argument summarising one's fit for the role.",
+              "description": "This topic teaches combining two or three key strengths, supporting evidence and enthusiasm for the role into a short persuasive answer, avoiding comparisons with other candidates, and aligning the answer with the job description.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Communicating Under Pressure",
+          "subject_description": "This subject helps graduates stay composed and communicate effectively when facing stress, difficult questions or unexpected situations.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to manage interview anxiety, buy thinking time gracefully, respond honestly when they do not know an answer, handle stress and curveball questions, and recover from mistakes during the interview. They will apply preparation and mindset techniques that help them remain calm, think clearly and communicate confidently even under pressure.",
+          "subject_pathway_json": "This subject covers managing interview anxiety, buying thinking time, answering when you do not know, stress interviews, brain teasers and curveball questions, and recovering from mistakes.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding and Managing Interview Anxiety",
+              "learning_objective": "Apply evidence-based techniques to reduce anxiety before and during interviews.",
+              "description": "This topic covers the physical signs of anxiety, reframing nervousness as excitement, breathing techniques, visualisation, thorough preparation, mock interviews and pre-interview routines. It also discusses getting adequate rest and arriving early to reduce avoidable stress.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Buying Thinking Time Gracefully",
+              "learning_objective": "Use pauses and bridging phrases to gather thoughts before answering.",
+              "description": "This topic covers phrases such as that is a good question, let me think about that for a moment, repeating or paraphrasing the question, and asking to take brief notes. It explains that a short considered pause is better than an immediate unfocused answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering When You Do Not Know",
+              "learning_objective": "Respond honestly and constructively to questions beyond one's current knowledge.",
+              "description": "This topic explains why bluffing damages credibility, how to acknowledge gaps honestly, share related knowledge, describe how one would find the answer, and show eagerness to learn. Learners practise phrasing for technical and general knowledge gaps.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Stress Interviews",
+              "learning_objective": "Analyse the purpose of stress interview techniques and respond with composure.",
+              "description": "This topic covers rapid questioning, deliberate silence, challenging an answer and apparent disinterest, explains that these test composure, and shows how to stay polite, steady and logical. It distinguishes legitimate stress techniques from disrespectful or inappropriate conduct.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Curveball, Hypothetical and Brain-Teaser Questions",
+              "learning_objective": "Apply a think-aloud approach to unusual and hypothetical questions.",
+              "description": "This topic covers questions such as describe yourself in three words or how would you handle an unexpected situation, explains that interviewers assess reasoning and creativity, and teaches stating assumptions, structuring reasoning aloud and reaching a sensible conclusion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recovering From Mistakes During the Interview",
+              "learning_objective": "Demonstrate recovery after a stumble, error or weak answer.",
+              "description": "This topic covers correcting a factual error calmly, asking to revisit an earlier answer, moving on without dwelling, and maintaining positive body language. It shows that graceful recovery can leave a stronger impression than a perfect but stiff performance.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Virtual and Telephonic Interview Communication",
+          "subject_description": "This subject prepares graduates for video and phone interviews, which are now a standard stage in graduate hiring.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to prepare their technology and environment for virtual interviews, present themselves effectively on camera, communicate clearly by voice alone in telephone interviews, handle technical glitches professionally, and perform confidently in asynchronous recorded video interviews. They will understand the etiquette and communication adjustments that remote formats require.",
+          "subject_pathway_json": "This subject covers technology and environment setup, on-camera presence, telephone interview communication, asynchronous recorded interviews, handling technical issues and virtual etiquette.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Preparing Technology and Environment",
+              "learning_objective": "Apply a checklist to prepare device, internet, audio, lighting and background.",
+              "description": "This topic covers testing the platform in advance, stable internet, headphones and microphone quality, front-facing lighting, a neutral background, silencing notifications, charging devices and informing household members to reduce interruptions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "On-Camera Presence and Delivery",
+              "learning_objective": "Demonstrate camera eye contact, framing, expressions and energy suited to video.",
+              "description": "This topic covers looking at the camera lens, eye-level camera placement, head-and-shoulders framing, slightly increased expressiveness, avoiding reading from the screen, and managing audio delay by pausing before answering.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Telephone Interview Communication",
+              "learning_objective": "Communicate clearly and warmly using voice alone during phone screens.",
+              "description": "This topic covers choosing a quiet location, standing or smiling to energise the voice, verbal acknowledgements in place of nodding, keeping notes nearby without rustling, confirming the interviewer's name, and avoiding long silences.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asynchronous Recorded Video Interviews",
+              "learning_objective": "Perform effectively in one-way recorded interviews with timed responses.",
+              "description": "This topic explains how recorded interview platforms work, using preparation time, keeping within time limits, structured answers, speaking to the camera as to a person, and practising with timers to build comfort with the format.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Technical Problems Professionally",
+              "learning_objective": "Respond calmly and courteously to disconnections, audio failures and other glitches.",
+              "description": "This topic covers keeping a backup phone number, informing the interviewer of issues, reconnecting quickly, requesting repetition of missed questions, and sending a brief follow-up message if the call drops, all while remaining composed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Virtual Interview Etiquette",
+              "learning_objective": "Follow professional etiquette before, during and after online interviews.",
+              "description": "This topic covers joining a few minutes early, using a professional display name, muting when appropriate, avoiding multitasking, not reading from scripts, using chat appropriately and ending the call courteously.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Group Discussions and Panel Interviews",
+          "subject_description": "This subject develops the collaborative and multi-audience communication skills tested in group discussions, panel interviews and assessment centres.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to participate effectively in group discussions by initiating, contributing, building on others' ideas and summarising. They will handle disagreements respectfully, include quieter participants, and manage dominant speakers. In panel interviews they will engage every panel member, and in assessment centre activities they will demonstrate teamwork and leadership through communication.",
+          "subject_pathway_json": "This subject covers group discussion formats and evaluation, initiating and summarising, contributing and building on ideas, respectful disagreement, managing group dynamics, panel interview communication and assessment centre exercises.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Group Discussion Formats and Evaluation Criteria",
+              "learning_objective": "Explain common group discussion formats and how assessors evaluate participants.",
+              "description": "This topic covers topic-based, case-based and abstract discussions, typical durations, and criteria such as content, communication, listening, leadership, teamwork and composure. It clarifies that speaking the most is not the same as performing well.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Initiating and Summarising a Discussion",
+              "learning_objective": "Apply techniques to open a discussion with direction and close it with a balanced summary.",
+              "description": "This topic covers defining the topic, proposing a structure, using a relevant fact or question to open, and summarising key viewpoints neutrally at the end. It explains the risks of initiating without preparation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Contributing and Building on Others' Ideas",
+              "learning_objective": "Make relevant, well-supported contributions that advance the discussion.",
+              "description": "This topic covers entering the discussion politely, supporting points with examples or data, acknowledging and extending others' ideas, using bridging phrases, and keeping contributions brief and relevant.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Disagreeing Respectfully",
+              "learning_objective": "Demonstrate disagreement that focuses on ideas, not people, while maintaining harmony.",
+              "description": "This topic covers phrases such as I see your point, however, presenting counter-evidence calmly, avoiding interruptions and personal remarks, and finding common ground. It shows how respectful disagreement demonstrates maturity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Group Dynamics",
+              "learning_objective": "Apply strategies to include quieter members and manage dominant participants.",
+              "description": "This topic covers inviting quieter participants to contribute, steering back off-topic discussions, responding to aggressive speakers calmly, and keeping track of time, all of which demonstrate leadership without dominating.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating in Panel Interviews",
+              "learning_objective": "Engage multiple interviewers effectively during a panel interview.",
+              "description": "This topic covers greeting each panellist, addressing the questioner while including others through eye contact, understanding different panellist roles, remembering names, and closing with thanks to the whole panel.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Assessment Centre Exercises",
+              "learning_objective": "Apply communication skills in role plays, presentations, case studies and team tasks.",
+              "description": "This topic explains common assessment centre activities, how assessors observe behaviour across exercises, preparing short presentations, staying in role during simulations, and contributing to team tasks while remaining courteous to all participants and staff.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Written Communication in the Hiring Process",
+          "subject_description": "This subject covers the written communication that surrounds interviews, from resumes and cover letters to emails and online profiles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write clear, error-free and professional documents and messages throughout the hiring process. They will tailor resumes and cover letters to roles, write effective recruiter emails, maintain a consistent professional online profile, and complete written assessments such as essays or email-writing tests with appropriate structure, tone and accuracy.",
+          "subject_pathway_json": "This subject covers resume writing, cover letters, professional email etiquette, online professional profiles, written assessment tests and proofreading.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Writing a Clear, Targeted Resume",
+              "learning_objective": "Create a concise resume that communicates relevant skills and achievements.",
+              "description": "This topic covers resume structure for fresh graduates, action verbs, quantified achievements, tailoring keywords to job descriptions, applicant tracking system friendly formatting, consistency and truthful content that the candidate can discuss confidently in interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Effective Cover Letters",
+              "learning_objective": "Create a tailored cover letter that connects personal strengths to an employer's needs.",
+              "description": "This topic covers the opening, body and closing structure, researching the company, avoiding generic templates, showing enthusiasm and fit, keeping length to one page and using a professional tone.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Email Etiquette",
+              "learning_objective": "Apply professional conventions when emailing recruiters and interviewers.",
+              "description": "This topic covers subject lines, salutations, concise body text, signatures, professional email addresses, response times, scheduling and rescheduling requests, and attaching documents correctly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Online Presence",
+              "learning_objective": "Evaluate and improve one's professional networking profile and public online presence.",
+              "description": "This topic covers writing a profile headline and summary, aligning the profile with the resume, presenting projects and recommendations, networking messages to alumni and recruiters, and reviewing public social media content for professionalism.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Written Assessment Tests",
+              "learning_objective": "Apply structure and clarity in essay writing, email writing and précis tests.",
+              "description": "This topic covers typical written tests in graduate recruitment, planning before writing, organising introduction, body and conclusion, managing time, adhering to word limits and checking grammar and tone.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Proofreading and Accuracy",
+              "learning_objective": "Evaluate written work for spelling, grammar, tone and formatting errors.",
+              "description": "This topic covers proofreading techniques such as reading aloud, checking names and company details, using spelling tools carefully, and asking a peer to review. It explains how small errors can create strong negative impressions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Professional Etiquette, Inclusivity and Handling Inappropriate Questions",
+          "subject_description": "This subject covers respectful, inclusive and legally aware communication, including how to respond to questions interviewers should not ask.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to communicate respectfully across cultures and backgrounds, use inclusive language, and maintain professional etiquette throughout the hiring process. They will recognise interview questions that may be inappropriate or unlawful in many jurisdictions, such as those about religion, marital status or pregnancy, and respond politely by redirecting to job-related qualifications.",
+          "subject_pathway_json": "This subject covers interview etiquette, cross-cultural communication, inclusive language, recognising inappropriate questions, responding to them professionally, and honesty and ethics in interview communication.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Interview Etiquette and Courtesy",
+              "learning_objective": "Apply professional courtesy in every interaction from scheduling to departure.",
+              "description": "This topic covers punctuality, respecting all staff, switching off phones, not interrupting, thanking interviewers, and maintaining professional behaviour in waiting areas and informal settings such as lunches or campus pre-placement talks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cross-Cultural Communication",
+              "learning_objective": "Explain how cultural differences affect communication styles in interviews.",
+              "description": "This topic covers direct versus indirect communication, attitudes to self-promotion, eye contact and greetings norms, time orientation, and adapting respectfully to interviewers from different cultures or global organisations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Inclusive and Respectful Language",
+              "learning_objective": "Use inclusive language that respects gender, disability, culture and other identities.",
+              "description": "This topic covers gender-neutral terms, person-first or identity-first language, avoiding stereotypes and assumptions, and speaking respectfully about former classmates, colleagues and competitors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recognising Inappropriate or Unlawful Questions",
+              "learning_objective": "Identify interview questions that commonly fall outside job-related inquiry under equal-opportunity principles.",
+              "description": "This topic explains that many jurisdictions restrict questions on religion, caste, marital status, pregnancy or family plans, age, disability, sexual orientation and national origin when unrelated to the job. It notes that laws vary by country and recommends checking local regulations or official guidance.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responding to Inappropriate Questions Professionally",
+              "learning_objective": "Apply polite strategies to decline, redirect or address inappropriate questions.",
+              "description": "This topic covers options such as answering the job-related concern behind a question, politely redirecting, or courteously declining. It explains staying calm, documenting concerning incidents, and reporting them to campus placement cells or the company's HR channels when appropriate.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Honesty and Ethics in Interview Communication",
+              "learning_objective": "Evaluate the risks of exaggeration and misrepresentation in interviews and applications.",
+              "description": "This topic covers why fabricated experience, inflated grades or false claims can lead to rejection or termination after background verification, how to present limited experience truthfully, and the importance of keeping commitments such as accepted offers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Asking Questions and Closing the Interview",
+          "subject_description": "This subject teaches graduates to ask thoughtful questions and close interviews with a confident, memorable finish.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to prepare insightful questions for interviewers, avoid questions that create a poor impression, and close the interview by summarising their fit and expressing genuine interest. They will clarify next steps in the process and leave a positive final impression through professional language and body language.",
+          "subject_pathway_json": "This subject covers the purpose of candidate questions, preparing good questions, questions to avoid, the closing statement, clarifying next steps and the final impression.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Candidates Should Ask Questions",
+              "learning_objective": "Explain how candidate questions demonstrate interest, research and critical thinking.",
+              "description": "This topic explains that do you have any questions for us is an evaluation opportunity, why saying no questions can signal disinterest, and how good questions also help the candidate evaluate whether the role and organisation suit them.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparing Insightful Questions",
+              "learning_objective": "Create tailored questions about the role, team, training and culture.",
+              "description": "This topic covers question categories including role expectations, success measures, training for freshers, team structure, growth paths and culture, and adapting questions to HR, technical or managerial interviewers. Learners prepare a list of five to seven questions per employer.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questions to Avoid",
+              "learning_objective": "Evaluate candidate questions and identify those likely to create a poor impression.",
+              "description": "This topic covers avoiding questions answered on the company website, questions focused only on leave or perks early in the process, and questions that sound presumptuous. It explains appropriate timing for discussing compensation and benefits.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delivering a Strong Closing Statement",
+              "learning_objective": "Create a brief closing statement that reinforces fit and enthusiasm.",
+              "description": "This topic covers summarising key strengths in two or three sentences, adding a point not yet covered, expressing interest in the role, and thanking the interviewer, without sounding pushy or rehearsed.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Clarifying Next Steps and Final Impressions",
+              "learning_objective": "Apply polite language to confirm the timeline and leave a positive final impression.",
+              "description": "This topic covers asking about next steps and timelines, confirming contact details, a courteous exit with handshake or greeting, thanking reception staff, and maintaining professionalism until fully out of the building or off the call.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Post-Interview Communication and Offer Conversations",
+          "subject_description": "This subject covers what to communicate after the interview, including follow-ups, offers, negotiations, rejections and feedback.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write timely thank-you and follow-up messages, respond professionally to offers, discuss offer terms respectfully, decline offers courteously, handle rejection with grace, and request feedback that supports improvement. They will reflect systematically on each interview to strengthen communication for future opportunities.",
+          "subject_pathway_json": "This subject covers thank-you notes, follow-up messages, responding to offers, discussing offer terms, declining offers, handling rejection and requesting feedback, and post-interview reflection.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Communication Skills"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Writing Thank-You Messages",
+              "learning_objective": "Create a concise, personalised thank-you message within a day of the interview.",
+              "description": "This topic covers the purpose of thank-you notes, appropriate channels, referencing a specific discussion point, reaffirming interest, keeping it brief and proofreading names and titles carefully.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Following Up on Application Status",
+              "learning_objective": "Apply polite follow-up practices when decisions are delayed.",
+              "description": "This topic covers appropriate waiting periods, respectful follow-up wording, contacting the right person, avoiding excessive messaging, and staying professional when responses are slow.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responding to and Discussing Job Offers",
+              "learning_objective": "Apply professional communication when accepting, clarifying or discussing an offer.",
+              "description": "This topic covers acknowledging offers promptly, asking for written details, clarifying compensation components, joining date, location and bonds, requesting decision time politely, and understanding that fresher offers often have limited room for negotiation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Declining Offers Courteously",
+              "learning_objective": "Create a respectful message declining an offer while preserving the relationship.",
+              "description": "This topic covers prompt communication, expressing gratitude, giving a brief reason if appropriate, avoiding negative remarks, and understanding campus placement policies and the professional impact of reneging on accepted offers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Rejection and Requesting Feedback",
+              "learning_objective": "Respond to rejection gracefully and request constructive feedback.",
+              "description": "This topic covers acknowledging rejection politely, asking for specific feedback, accepting that feedback may not always be provided, maintaining resilience, and keeping the door open for future opportunities with the employer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Post-Interview Reflection and Continuous Improvement",
+              "learning_objective": "Evaluate one's interview performance and plan targeted communication improvements.",
+              "description": "This topic covers recording questions asked soon after each interview, rating answers against the pathway rubric, identifying patterns across interviews, updating the story bank and practising weak areas through mock interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Communication Skills",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Communication Skills"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

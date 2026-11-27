@@ -1,0 +1,201 @@
+{
+  "no_of_proficiency_pathways": 1,
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "UPSC Current Affairs - August 2026(NO Embeddings)",
+      "proficiency_pathway_description": "A complete, sequenced current affairs pathway for the month of August 2026, designed for candidates preparing for the UPSC Civil Services Preliminary Examination, General Studies Paper 1. It opens with a headline map and a calendar of important days, then moves through Indian polity and governance, the economy and external sector, the active wars and geopolitical crises of the month, India's neighbourhood and diplomacy, defence and internal security, science and technology, environment and climate, social issues and public health, state affairs, agriculture, culture and heritage, persons in the news, and reports, indices and sport.",
+      "proficiency_pathway_course_category": "UPSC",
+      "proficiency_pathway_prompt_category": "upsc_currentaffairs",
+      "proficiency_pathway_certification_name": "UPSC",
+      "proficiency_pathway_learning_objective": "By the end of this pathway the learner will be able to recall every consequential national and international development of August 2026 with its date, actors and institutions, explain the constitutional, economic, scientific and environmental concepts each development engages, analyse continuing storylines such as the Iran war, the Gaza peace process and the Russo-Ukrainian war across their causes and consequences, and evaluate India's policy responses in energy security, trade, diplomacy and welfare. The learner will be able to answer factual, conceptual and analytical prelims questions on the month with accuracy and speed.",
+      "proficiency_pathway_pathway_json": "The pathway begins with Important Headlines in Aug 2026 and Important Days and Events in Aug 2026 as orientation subjects. It then covers India's Eightieth Independence Day and the Viksit Bharat 2047 Agenda, the Monsoon Session of Parliament and the New Legislative Framework, the Supreme Court of India's landmark hearings and judicial developments, Union Cabinet Decisions and Flagship Schemes, the Indian Economy covering monetary policy, prices, growth and the financial sector, and the External Sector, Trade Negotiations and Global Economic Realignment. It then addresses the active conflicts of the month through The 2026 Iran War and the Strait of Hormuz Crisis, The Gaza War and West Asian Realignment, and The Russo-Ukrainian War in August 2026. Regional coverage follows through India's Neighbourhood, the Indus Waters Treaty Arbitration and India-Pakistan Relations, India's Diplomacy, Summits and Strategic Partnerships, and Africa and Latin America. Thematic subjects complete the pathway: Defence, Internal Security and Strategic Capability; Science, Technology and Space; Environment, Ecology and Climate Extremes; Social Issues, Public Health and Human Development; Regional and State Affairs; Agriculture, Rural Development and Food Security; Art, History, Culture and Heritage; Persons in News, Appointments, Awards and Obituaries; and Reports, Indices, Surveys and Sports.",
+      "no_of_subjects": 2,
+      "indicator_status": "complete",
+      "subjects": [
+        {
+          "subject_name": "Important Headlines in Aug 2026(NO Embeddings)",
+          "subject_description": "A rapid orientation subject that fixes the master headline set of August 2026 in the learner's memory before deeper study. It covers the escalation of the 2026 Iran war and the Strait of Hormuz crisis, the Gaza peace plan, the Russo-Ukrainian war, the catastrophic Nepal-Tibet floods, India's 80th Independence Day agenda, the close of the Monsoon Session of Parliament, the Union Cabinet's mega scheme approvals, the RBI's August policy, the Indus Waters Treaty arbitration award, the Mecca Joint Defence Agreement, the Bangladesh presidential election, the Sudan and Ebola emergencies, and the Bishkek SCO Summit.",
+          "course_pathway_course_category": "UPSC",
+          "course_pathway_prompt_category": "upsc_currentaffairs",
+          "course_certification_name": "UPSC",
+          "subject_learning_objective": "By the end of this subject the learner will be able to recall and state, in one or two sentences each, the defining national and international headlines of August 2026, identify the actors, dates and institutions associated with each headline, and explain why each event was consequential enough to shape the month. The learner will be able to use this headline map as a retrieval scaffold for every later subject in the pathway and to answer factual prelims questions on the month at speed.",
+          "subject_pathway_json": "This subject anchors the month through capsule treatment of the Iran war and Hormuz crisis, the Gaza peace plan and Board of Peace, the Russo-Ukrainian war, the Nepal-Tibet glacial flood disaster, the 80th Independence Day address, the Monsoon Session legislative output, Cabinet scheme approvals, RBI monetary policy, the Permanent Court of Arbitration ruling on the Indus Waters Treaty, the Mecca Joint Defence Agreement, Bangladesh's presidential election, the Sudanese civil war, the DRC Ebola epidemic, India-US trade talks, and the Bishkek SCO Summit.",
+          "no_of_topics": 2,
+          "indicator_status": "complete",
+          "tags": [
+            "UPSC",
+            "Current Affairs",
+            "IAS Study"
+          ],
+          "topics": [
+            {
+              "topic_name": "Escalation of the 2026 Iran War and the Strait of Hormuz Crisis(NO Embeddings)",
+              "learning_objective": "Recall the principal developments of the Iran war during August 2026, including attacks on shipping, the Iran-Oman understanding on shipping coordinates and the announcement of new United States sanctions.",
+              "description": "August 2026 saw the 2026 Iran war, which began on 28 February 2026, continue to disrupt the Strait of Hormuz. Tankers including the Bermuda-flagged Gaslog Shanghai were struck, Iranian drones entered Kuwaiti airspace, and President Trump cancelled a planned strike citing ceasefire progress. Iran and Oman reached an understanding on geographic coordinates for shipping routes on 5 August, while the United States Treasury announced Operation Economic Outcast, a sanctions campaign to isolate Iran, driving the rial to a record low.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "year_of_occurrence": {
+                    "start_range": "2026",
+                    "end_range": "2026"
+                  },
+                  "key_people": [
+                    "Donald Trump",
+                    "Abbas Araghchi",
+                    "Scott Bessent"
+                  ],
+                  "key_organizations": [
+                    "United States Treasury Department",
+                    "International Energy Agency"
+                  ],
+                  "key_countries": [
+                    "Iran",
+                    "United States",
+                    "Oman",
+                    "Kuwait",
+                    "Qatar",
+                    "India"
+                  ],
+                  "key_events": [
+                    "2026 Iran war",
+                    "2026 Strait of Hormuz crisis",
+                    "Operation Economic Outcast"
+                  ],
+                  "topic_catgegory": "International Relations",
+                  "news_paper_reference": "The Hindu",
+                  "date_of_occurance": "2026-08-01 to 2026-08-31"
+                }
+              ]
+            },
+            {
+              "topic_name": "The Gaza Peace Plan, Hamas Disarmament and the Board of Peace(NO Embeddings)",
+              "learning_objective": "Recall the state of the Gaza war in August 2026, including the disarmament commitment, continuing Israeli strikes and the assembly of an International Stabilization Force.",
+              "description": "Through August 2026 a Board of Peace official reported that Hamas would disarm, while Israel maintained it would not withdraw until disarmament was complete. Israeli airstrikes continued in Gaza City and central Gaza, the United Nations reported civilian and child deaths in violation of the ceasefire framework, and a mass funeral was held for 112 bodies recovered in Sabra. Uganda approved sending troops to Gaza as part of the International Stabilization Force, signalling the operationalisation of the peace architecture.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "year_of_occurrence": {
+                    "start_range": "2026",
+                    "end_range": "2026"
+                  },
+                  "key_people": [
+                    "Benjamin Netanyahu",
+                    "Donald Trump"
+                  ],
+                  "key_organizations": [
+                    "Hamas",
+                    "Board of Peace",
+                    "Israel Defense Forces",
+                    "United Nations",
+                    "International Stabilization Force"
+                  ],
+                  "key_countries": [
+                    "Israel",
+                    "Palestine",
+                    "United States",
+                    "Uganda",
+                    "Qatar",
+                    "Egypt"
+                  ],
+                  "key_events": [
+                    "Gaza war",
+                    "Gaza peace plan"
+                  ],
+                  "topic_catgegory": "International Relations",
+                  "news_paper_reference": "The Indian Express",
+                  "date_of_occurance": "2026-08-01 to 2026-08-31"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Supreme Court of India: Landmark Hearings and Judicial Developments(NO Embeddings)",
+          "subject_description": "A subject on the Supreme Court's August 2026 docket and institutional developments. It covers the Jantar Mantar protest cases and the High-Powered Enquiry Committee, the nine-judge reference on the definition of industry under the Industrial Disputes Act, the modification of the practice requirement for civil judge recruitment, the West Bengal Special Intensive Revision appeals, the challenge to the Digital Personal Data Protection Act's effect on the Right to Information, the Transgender Persons Act amendment hearing, the Yamuna floodplain judgment, directions on elephant corridors, directions to curb black money in elections, the retirement of Justice Sanjay Karol and the state of pendency.",
+          "course_pathway_course_category": "UPSC",
+          "course_pathway_prompt_category": "upsc_currentaffairs",
+          "course_certification_name": "UPSC",
+          "subject_learning_objective": "By the end of this subject the learner will be able to describe each significant Supreme Court proceeding of August 2026, identify the constitutional and statutory provisions engaged, explain the doctrinal test applied in each, evaluate the Court's use of Article 142 and its approach to environmental liability and electoral integrity, and connect the judicial developments to the legislative changes of the same month, particularly the increase in the sanctioned strength of the Court.",
+          "subject_pathway_json": "This subject covers the Jantar Mantar protest litigation and pellet gun protocol, the High-Powered Enquiry Committee of 18 August, the nine-judge reference on industry and the Bangalore Water Supply triple test, civil judge eligibility and the practice requirement, the West Bengal SIR appeals, the DPDP Act versus RTI challenge, the Transgender Persons Act amendment, Vyakti Vikas Kendra India versus Manoj Misra on the Yamuna floodplain, elephant corridor directions, election finance directions, the Special Lok Adalat under Samadhan Samaroh 2026, judicial appointments and pendency data.",
+          "no_of_topics": 2,
+          "indicator_status": "complete",
+          "tags": [
+            "UPSC",
+            "Current Affairs",
+            "IAS Study"
+          ],
+          "topics": [
+            {
+              "topic_name": "The Jantar Mantar Protest Cases and Article 142(NO Embeddings)",
+              "learning_objective": "Analyse the Supreme Court's handling of the Jantar Mantar protest litigation and its use of Article 142.",
+              "description": "A bench led by Chief Justice Surya Kant heard petitions challenging the use of pellet guns, electric batons and tear gas against student protesters at Jantar Mantar. The Court suggested that Article 142 could be used to quash first information reports involving students and directed the development of a protocol for the use of metallic pellets rather than imposing a blanket prohibition. The proceedings engaged Article 19(1)(a) and 19(1)(b) freedoms, the doctrine of proportionality and standards on the use of force in crowd control.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "year_of_occurrence": {
+                    "start_range": "2026",
+                    "end_range": "2026"
+                  },
+                  "key_people": [
+                    "Surya Kant"
+                  ],
+                  "key_organizations": [
+                    "Supreme Court of India",
+                    "Delhi Police",
+                    "National Human Rights Commission"
+                  ],
+                  "key_countries": [
+                    "India"
+                  ],
+                  "key_events": [
+                    "Jantar Mantar protests",
+                    "Jantar Mantar protest cases"
+                  ],
+                  "topic_catgegory": "Judicial Landmark Decisions",
+                  "news_paper_reference": "Supreme Court Observer",
+                  "date_of_occurance": "2026-08"
+                }
+              ]
+            },
+            {
+              "topic_name": "The High-Powered Enquiry Committee on Police Excess(NO Embeddings)",
+              "learning_objective": "Understand the constitution and mandate of the High-Powered Enquiry Committee established on 18 August 2026.",
+              "description": "On 18 August 2026 the Supreme Court constituted a High-Powered Enquiry Committee to examine allegations of police excess and sexual violence arising from the Jantar Mantar protests. The step follows a line of authority from D. K. Basu on custodial safeguards and Prakash Singh on police reform, and engages the accountability architecture of the National Human Rights Commission, Police Complaints Authorities and the Bharatiya Nagarik Suraksha Sanhita provisions on custodial death and mandatory magisterial inquiry.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "year_of_occurrence": {
+                    "start_range": "2026",
+                    "end_range": "2026"
+                  },
+                  "key_people": [
+                    "Surya Kant"
+                  ],
+                  "key_organizations": [
+                    "Supreme Court of India",
+                    "National Human Rights Commission",
+                    "Ministry of Home Affairs"
+                  ],
+                  "key_countries": [
+                    "India"
+                  ],
+                  "key_events": [
+                    "High-Powered Enquiry Committee 2026"
+                  ],
+                  "topic_catgegory": "Judicial Landmark Decisions",
+                  "news_paper_reference": "Supreme Court Observer",
+                  "date_of_occurance": "2026-08-18"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "UPSC",
+        "Current Affairs",
+        "IAS Study"
+      ]
+    }
+  ]
+}

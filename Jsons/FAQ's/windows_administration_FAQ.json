@@ -1,0 +1,2099 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Windows Administration Interview Questions for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for IT Support Engineer interviews in the Information Technology industry with a focus on Windows Administration. It moves from Windows operating system fundamentals through installation, command-line tools, accounts and permissions, networking, Active Directory, Group Policy, DNS and DHCP, server roles, patching, security, performance troubleshooting, backup and recovery, PowerShell automation, Microsoft 365 and Intune, IT service management, and finally structured interview practice, so that each subject builds on the knowledge established by the previous one.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain how the Windows client and server operating systems work, install and configure Windows devices, and manage users, groups, permissions, and shares. They will be able to configure and troubleshoot Windows networking, administer Active Directory, Group Policy, DNS, and DHCP, and support file, print, and remote desktop services. They will apply patching, endpoint security, monitoring, backup, and recovery practices, automate routine tasks with PowerShell, and support Microsoft 365, Entra ID, and Intune. Finally, they will follow ITIL-based support processes, communicate professionally with users, and answer technical, scenario-based, practical, and behavioural interview questions with structured and confident responses.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that a fresh graduate first understands how Windows works, then learns to manage a single computer, then a network of domain-joined computers and servers, then cloud-managed endpoints, and finally the service processes and interview techniques that demonstrate competence. The pathway includes the following 18 subjects in learning order: (1) Windows Operating System Fundamentals and Architecture; (2) Windows Installation, Deployment, Activation, and Drivers; (3) Windows Command Line and Built-in Administrative Tools; (4) User Accounts, Groups, and Local Security Policy; (5) NTFS File System, Permissions, and File Sharing; (6) Windows Networking Fundamentals and Troubleshooting; (7) Active Directory Domain Services Fundamentals; (8) Group Policy Management; (9) DNS and DHCP Services on Windows Server; (10) Windows Server Roles: File, Print, and Remote Desktop Services; (11) Patch Management and Windows Update; (12) Windows Security: Defender, Firewall, BitLocker, and Hardening; (13) Performance Monitoring and System Troubleshooting; (14) Backup, Recovery, and Boot Troubleshooting; (15) PowerShell Scripting for Windows Administration; (16) Microsoft 365, Entra ID, and Intune Endpoint Management; (17) IT Service Management, Ticketing, and Support Communication; (18) Interview Readiness: Scenario-Based Troubleshooting and Behavioural Questions.",
+      "no_of_subjects": "18",
+      "subjects": [
+        {
+          "subject_name": "Windows Operating System Fundamentals and Architecture",
+          "subject_description": "This subject builds the foundational understanding of how the Windows client and server operating systems are structured, versioned, and operated, which interviewers use to judge whether a fresh graduate can reason about any Windows problem.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the Windows product family and editions, explain the difference between user mode and kernel mode, identify the purpose of core system processes and services, describe the role and structure of the Windows Registry, and explain the boot process at a high level. They will confidently answer foundational interview questions that test whether they understand how Windows works beneath the graphical interface.",
+          "subject_pathway_json": "The learner progresses from Windows editions and lifecycle, through OS architecture, processes and services, the Registry, file system layout and environment variables, to the boot sequence, so each concept builds on the one before.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Windows Editions, Versions, and Lifecycle",
+              "learning_objective": "Learners will be able to distinguish Windows client and server editions and explain how servicing channels and support lifecycles affect enterprise support decisions.",
+              "description": "This topic covers Windows 10 and Windows 11 editions such as Home, Pro, Enterprise, and Education, and Windows Server 2019, 2022, and 2025 editions including Standard and Datacenter. It explains feature differences such as domain join, BitLocker, and Group Policy availability. It introduces the Modern Lifecycle Policy, General Availability Channel, Long-Term Servicing Channel, end-of-support implications, and 32-bit versus 64-bit architecture. Learners also review how to check the installed version using winver and System Information.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Windows Architecture: User Mode and Kernel Mode",
+              "learning_objective": "Learners will be able to explain the layered Windows architecture and describe why separating user mode from kernel mode improves stability and security.",
+              "description": "This topic explains the Windows NT architecture, including the hardware abstraction layer, kernel, executive services, device drivers, and subsystem DLLs. It describes the distinction between user mode and kernel mode, protected memory, and why a faulty kernel-mode driver can crash the system while a faulty application usually cannot. It also introduces virtual memory, the page file, and the relationship between processes, threads, and handles at an interview-appropriate depth.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core System Processes and Windows Services",
+              "learning_objective": "Learners will be able to identify critical Windows processes and manage Windows services, including their startup types, dependencies, and recovery options.",
+              "description": "This topic introduces essential processes such as System, smss.exe, csrss.exe, wininit.exe, winlogon.exe, services.exe, lsass.exe, svchost.exe, and explorer.exe, and explains what each one does. It covers the Services console, service startup types including Automatic, Automatic Delayed Start, Manual, and Disabled, service accounts such as LocalSystem, LocalService, and NetworkService, service dependencies, and recovery actions. Learners also discuss how to spot suspicious processes that imitate legitimate names.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Windows Registry",
+              "learning_objective": "Learners will be able to describe the structure of the Windows Registry and explain how to safely view, back up, and modify registry settings.",
+              "description": "This topic covers the purpose of the Registry as a hierarchical configuration database and its root keys, including HKEY_LOCAL_MACHINE, HKEY_CURRENT_USER, HKEY_CLASSES_ROOT, HKEY_USERS, and HKEY_CURRENT_CONFIG. It explains hives, keys, values, and data types such as REG_SZ, REG_DWORD, and REG_MULTI_SZ. It covers using Registry Editor, exporting keys before changes, the risks of incorrect edits, and common support scenarios such as startup entries under Run keys and policy-driven settings.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "File System Layout, User Profiles, and Environment Variables",
+              "learning_objective": "Learners will be able to locate important Windows system folders and user profile data and explain how environment variables influence program behaviour.",
+              "description": "This topic explains the purpose of key folders such as Windows, System32, SysWOW64, Program Files, Program Files (x86), ProgramData, and the Users directory. It describes user profile structure, AppData Local, Roaming, and LocalLow, and how corrupted profiles cause login problems. It introduces system and user environment variables such as PATH, TEMP, USERPROFILE, and COMPUTERNAME, and explains how an incorrect PATH entry causes commands or applications to fail.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Windows Boot Process",
+              "learning_objective": "Learners will be able to describe each stage of the Windows boot process and relate boot failures to the stage in which they occur.",
+              "description": "This topic walks through the boot sequence from firmware initialisation, comparing BIOS with MBR and UEFI with GPT, through Windows Boot Manager, the Boot Configuration Data store, winload.efi, kernel initialisation, Session Manager, and user logon. It introduces Secure Boot and Trusted Platform Module, Fast Startup, and the difference between shutdown, restart, and hibernate. Learners connect symptoms such as missing boot device errors to the specific stage responsible.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Windows Installation, Deployment, Activation, and Drivers",
+          "subject_description": "This subject covers how Windows is installed, upgraded, imaged, activated, and kept working with correct drivers, which are daily tasks for IT Support Engineers handling new hires and hardware refreshes.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to plan and perform a clean Windows installation, explain disk partition styles, describe in-place upgrades and image-based deployment tools, explain activation and licensing models, and manage device drivers using Device Manager. They will answer interview questions about preparing machines for end users and resolving installation, activation, and driver problems in a structured manner.",
+          "subject_pathway_json": "The learner moves from hardware requirements and installation media, to partitioning, upgrade and deployment methods, activation and licensing, driver management, and finally initial device setup and joining a workgroup or domain.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Hardware Requirements and Installation Media",
+              "learning_objective": "Learners will be able to verify hardware compatibility for Windows 11 and prepare bootable installation media.",
+              "description": "This topic covers Windows 11 minimum requirements including a compatible 64-bit processor, 4 GB RAM, 64 GB storage, UEFI with Secure Boot, and TPM 2.0. It explains the PC Health Check tool, creating bootable USB media with the Media Creation Tool, ISO files, and changing boot order in firmware settings. It also introduces common pre-installation checks such as backing up user data and confirming licence availability.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Clean Installation and Disk Partitioning",
+              "learning_objective": "Learners will be able to perform a clean installation of Windows and explain the partitions Windows creates on MBR and GPT disks.",
+              "description": "This topic walks through the Windows Setup wizard, selecting editions, choosing custom installation, and deleting or creating partitions. It explains MBR versus GPT partition styles and their limits, EFI System Partition, Microsoft Reserved Partition, Recovery partition, and the primary Windows partition. It introduces Disk Management and the diskpart utility for basic disk tasks, and the difference between basic and dynamic disks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "In-Place Upgrades and Migrating User Data",
+              "learning_objective": "Learners will be able to compare in-place upgrades with clean installations and describe safe methods to migrate user data and settings.",
+              "description": "This topic explains upgrade paths between Windows versions, what an in-place upgrade preserves, rollback options within the allowed window, and the Windows.old folder. It introduces the User State Migration Tool, OneDrive Known Folder Move, and manual profile migration. It also covers checking application compatibility, documenting installed software, and communicating downtime to users before an upgrade.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Image-Based Deployment Concepts",
+              "learning_objective": "Learners will be able to explain how organisations deploy Windows at scale using images, Sysprep, and deployment services.",
+              "description": "This topic introduces reference images, generalising an image with Sysprep, and the purpose of answer files for unattended installation. It explains Windows Deployment Services with PXE boot, Microsoft Deployment Toolkit, Configuration Manager task sequences, and modern provisioning with Windows Autopilot. Learners compare thick and thin images and discuss why consistent images reduce support tickets.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Windows Activation and Licensing",
+              "learning_objective": "Learners will be able to describe Windows activation methods and troubleshoot common activation errors.",
+              "description": "This topic covers retail, OEM, and volume licensing, digital licences linked to hardware or Microsoft accounts, Multiple Activation Key, Key Management Service, and Active Directory-based activation. It explains subscription activation for Enterprise editions, checking activation status in Settings, and using slmgr options such as /dli and /xpr to view licence details. It also covers typical activation error causes like unreachable KMS hosts and hardware changes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Device Drivers and Device Manager",
+              "learning_objective": "Learners will be able to install, update, roll back, and troubleshoot device drivers using Device Manager and related tools.",
+              "description": "This topic explains what drivers do, signed versus unsigned drivers, and driver sources such as Windows Update and manufacturer support sites. It covers Device Manager status icons, error codes such as Code 10 and Code 43, updating, rolling back, disabling, and uninstalling drivers, and showing hidden devices. It introduces pnputil for listing driver packages and explains how faulty drivers lead to blue screens.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Post-Installation Setup and Joining a Domain",
+              "learning_objective": "Learners will be able to complete post-installation configuration and join a Windows computer to a workgroup or Active Directory domain.",
+              "description": "This topic covers renaming the computer, setting time zone and regional settings, installing updates and baseline applications, and configuring local administrator accounts. It explains workgroups versus domains, the prerequisites for joining a domain such as correct DNS configuration and network connectivity, the System Properties join process, required credentials, and verifying successful join. It also introduces Microsoft Entra join for cloud-managed devices.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Windows Command Line and Built-in Administrative Tools",
+          "subject_description": "This subject equips learners with the command-line utilities and management consoles that IT Support Engineers use to inspect, repair, and manage Windows systems quickly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to navigate the file system from Command Prompt, use essential diagnostic and repair commands, operate Microsoft Management Console snap-ins, use Task Manager and System Configuration, write simple batch scripts, and run commands with elevated privileges. They will answer interview questions that ask which tool or command they would use in a specific support situation and why.",
+          "subject_pathway_json": "The learner starts with Command Prompt navigation, then system information commands, repair utilities, management consoles, process and startup tools, remote administration tools, and finally automating repeated tasks with batch scripts.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Command Prompt Basics and File Operations",
+              "learning_objective": "Learners will be able to navigate directories and manage files and folders from the Command Prompt, including running it with administrative privileges.",
+              "description": "This topic covers opening Command Prompt normally and as administrator, navigation with cd and dir, and file operations with copy, xcopy, robocopy, move, del, mkdir, rmdir, and ren. It explains wildcards, relative and absolute paths, redirection with greater-than symbols, piping with findstr, and the help switch. It also introduces the difference between Command Prompt, Windows Terminal, and PowerShell.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "System Information Commands",
+              "learning_objective": "Learners will be able to collect system, hardware, and user information quickly using built-in commands.",
+              "description": "This topic covers systeminfo, hostname, whoami with groups option, ver, set, wmic alternatives through PowerShell CIM cmdlets, msinfo32, and dxdiag. It explains how to find uptime, installed hotfixes, BIOS version, serial number, and logged-on user, and how to export the output to a text file for a ticket. Learners practise choosing the quickest command for typical help desk requests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "System Repair Utilities: SFC, DISM, and CHKDSK",
+              "learning_objective": "Learners will be able to use System File Checker, DISM, and CHKDSK in the correct order to repair system files and disk errors.",
+              "description": "This topic explains sfc /scannow and how it verifies protected system files, DISM with /Online /Cleanup-Image /CheckHealth, /ScanHealth, and /RestoreHealth to repair the component store, and chkdsk with /f and /r to fix file system errors and bad sectors. It covers reading CBS logs, why DISM is run before SFC when SFC fails, scheduling chkdsk at reboot, and common interview scenarios about corrupted system files.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Microsoft Management Console and Administrative Snap-ins",
+              "learning_objective": "Learners will be able to open and use key MMC snap-ins and explain when each console is appropriate.",
+              "description": "This topic introduces Computer Management, Event Viewer, Services, Device Manager, Disk Management, Local Users and Groups, Task Scheduler, Shared Folders, and Performance Monitor. It covers launching them using shortcuts such as compmgmt.msc, services.msc, eventvwr.msc, devmgmt.msc, and diskmgmt.msc, building a custom MMC console, and connecting a snap-in to a remote computer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Task Manager, System Configuration, and Startup Management",
+              "learning_objective": "Learners will be able to use Task Manager and System Configuration to manage processes, startup programs, and boot options.",
+              "description": "This topic covers Task Manager tabs including Processes, Performance, App history, Startup apps, Users, Details, and Services, ending unresponsive tasks, and identifying resource-heavy processes. It explains msconfig for selective startup, clean boot troubleshooting, and boot options such as Safe Mode. It also introduces tasklist and taskkill commands for command-line process management and Task Scheduler for scheduled jobs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Remote Administration Tools",
+              "learning_objective": "Learners will be able to choose and use appropriate tools to support users and administer computers remotely.",
+              "description": "This topic covers Remote Desktop Connection, Quick Assist, Remote Assistance, Remote Server Administration Tools, Windows Admin Center, and PowerShell Remoting at a conceptual level. It explains required firewall rules and permissions, Network Level Authentication, obtaining user consent before remote sessions, and common connection failures. Learners discuss which tool suits end-user help versus server administration.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Simple Batch Scripts",
+              "learning_objective": "Learners will be able to write and debug simple batch scripts that automate repetitive support tasks.",
+              "description": "This topic covers creating .bat and .cmd files, echo off, variables with set, command-line arguments, if and goto statements, for loops over files, error checking with errorlevel, and pausing for output. Example tasks include clearing temporary folders, mapping network drives with net use, and collecting diagnostic output into a log file. It also covers common mistakes such as unquoted paths with spaces.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "User Accounts, Groups, and Local Security Policy",
+          "subject_description": "This subject explains how Windows identifies users and controls what they can do, covering local accounts, groups, User Account Control, passwords, and local security policy that IT Support Engineers manage daily.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to create and manage local user accounts and groups, explain built-in accounts and security identifiers, describe User Account Control and the principle of least privilege, configure password and lockout policies, assign user rights, and troubleshoot common sign-in problems. They will answer interview questions about account management, password resets, and safely granting administrative access.",
+          "subject_pathway_json": "The learner progresses from account types, to built-in accounts and SIDs, groups, UAC and least privilege, password and lockout policies, user rights assignment, and finally sign-in troubleshooting.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Local, Microsoft, Domain, and Entra ID Accounts",
+              "learning_objective": "Learners will be able to distinguish between local, Microsoft, domain, and Microsoft Entra ID accounts and explain where each account is authenticated.",
+              "description": "This topic explains how local accounts are stored in the Security Accounts Manager database, how Microsoft accounts authenticate online, how domain accounts authenticate against domain controllers, and how Entra ID accounts authenticate in the cloud. It covers account naming formats such as DOMAIN\\user and user@domain, cached credentials for offline sign-in, and choosing the correct account type for a business device.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Built-in Accounts and Security Identifiers",
+              "learning_objective": "Learners will be able to identify built-in Windows accounts and explain how security identifiers uniquely represent accounts and groups.",
+              "description": "This topic covers the built-in Administrator account, Guest account, DefaultAccount, and system accounts such as SYSTEM, LOCAL SERVICE, and NETWORK SERVICE. It explains the structure of a security identifier, well-known SIDs, why renaming an account keeps its SID, why orphaned SIDs appear in permissions after deletion, and why cloned images need unique machine identity. Learners use whoami /user to view a SID.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Local Users and Groups",
+              "learning_objective": "Learners will be able to create, modify, disable, and delete local users and manage membership of local groups.",
+              "description": "This topic covers Local Users and Groups console, Settings app account pages, and the net user and net localgroup commands. It explains built-in groups such as Administrators, Users, Remote Desktop Users, Backup Operators, and Power Users, and the effect of group membership on permissions. It covers disabling rather than deleting departing user accounts, resetting passwords, and forcing a password change at next sign-in.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "User Account Control and the Principle of Least Privilege",
+              "learning_objective": "Learners will be able to explain how User Account Control works and justify why users should not run with permanent administrative rights.",
+              "description": "This topic explains UAC elevation prompts, split tokens for administrator accounts, consent versus credential prompts, the secure desktop, and UAC slider levels. It discusses least privilege, standard user accounts, just-in-time elevation, and the security risks of disabling UAC or granting local administrator rights broadly. It introduces Local Administrator Password Solution for managing unique local admin passwords across computers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Password, Account Lockout, and Audit Policies",
+              "learning_objective": "Learners will be able to configure password and account lockout policies and explain how they reduce the risk of credential attacks.",
+              "description": "This topic covers Local Security Policy, secpol.msc, password history, maximum and minimum password age, minimum length, complexity requirements, and lockout threshold, duration, and reset counter settings. It explains current guidance favouring longer passphrases and multi-factor authentication over frequent forced changes. It introduces audit policies for logon events and how to view them later in the Security log.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "User Rights Assignment and Security Options",
+              "learning_objective": "Learners will be able to interpret user rights assignments and key security options and explain their impact on access.",
+              "description": "This topic explains user rights such as Allow log on locally, Allow log on through Remote Desktop Services, Deny log on locally, Log on as a service, Shut down the system, and Change the system time. It covers security options such as interactive logon messages, last signed-in user display, and anonymous access restrictions. Learners analyse why a user may be unable to log on remotely despite correct credentials.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting Sign-in and Profile Problems",
+              "learning_objective": "Learners will be able to diagnose and resolve common sign-in failures, account lockouts, and corrupted user profile issues.",
+              "description": "This topic covers forgotten passwords, Caps Lock and keyboard layout issues, expired and locked accounts, trust relationship failures between workstation and domain, time skew affecting Kerberos, and temporary profile errors. It explains checking the Security event log for logon failure codes, resetting the computer account, rebuilding a user profile safely, and documenting the root cause in the ticket.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "NTFS File System, Permissions, and File Sharing",
+          "subject_description": "This subject explains how Windows stores files and controls access to them locally and over the network, one of the most frequently tested areas in IT support interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to compare Windows file systems, explain NTFS features, configure NTFS permissions and inheritance, distinguish share permissions from NTFS permissions and calculate effective access, create and map network shares, and troubleshoot access denied problems. They will answer interview scenarios that require reasoning through combined permissions and explaining the correct resolution clearly.",
+          "subject_pathway_json": "The learner progresses from file system types and NTFS features, to NTFS permissions, inheritance and ownership, share permissions and effective access, creating and mapping shares, and finally troubleshooting file access.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "File Systems: NTFS, FAT32, exFAT, and ReFS",
+              "learning_objective": "Learners will be able to compare Windows file systems and select the appropriate file system for a given storage scenario.",
+              "description": "This topic compares NTFS, FAT32, exFAT, and ReFS by maximum file size, volume size, permissions support, journaling, and compatibility. It explains why NTFS is used for system volumes, why FAT32 cannot store files larger than 4 GB, why exFAT suits removable drives, and where ReFS is used on servers. It also covers formatting drives, allocation unit size, and converting FAT32 to NTFS.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "NTFS Features: Compression, Encryption, Quotas, and Shadow Copies",
+              "learning_objective": "Learners will be able to describe advanced NTFS features and explain how each supports storage efficiency, security, or recovery.",
+              "description": "This topic covers NTFS journaling, file compression, Encrypting File System and its dependency on user certificates, disk quotas, alternate data streams, hard links, and symbolic links. It introduces Volume Shadow Copy Service and Previous Versions for user self-service restore. Learners discuss when to use EFS versus BitLocker and the data recovery risk of lost EFS certificates.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "NTFS Permissions: Standard and Advanced",
+              "learning_objective": "Learners will be able to assign NTFS permissions correctly and explain the effect of each standard and advanced permission.",
+              "description": "This topic covers standard permissions including Full Control, Modify, Read and Execute, List Folder Contents, Read, and Write, and how they map to advanced special permissions. It explains access control lists, access control entries, explicit Allow and Deny entries, and assigning permissions to groups rather than individuals. It introduces icacls for viewing and backing up permissions from the command line.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Permission Inheritance and Ownership",
+              "learning_objective": "Learners will be able to manage permission inheritance and ownership and predict how copying or moving files affects permissions.",
+              "description": "This topic explains inherited versus explicit permissions, disabling inheritance and converting or removing inherited entries, and the propagation of permissions to child objects. It covers file and folder ownership, taking ownership as an administrator, and the CREATOR OWNER principal. It explains how permissions behave when files are copied or moved within the same volume or to a different volume.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Share Permissions and Effective Access",
+              "learning_objective": "Learners will be able to calculate effective access when share permissions and NTFS permissions are combined.",
+              "description": "This topic contrasts share permissions Full Control, Change, and Read with NTFS permissions, and explains that the most restrictive combination applies over the network while only NTFS applies locally. It covers explicit Deny precedence, cumulative group permissions, the Effective Access tab, and the common best practice of granting broad share permissions while controlling access with NTFS. Learners work through scenario calculations typical of interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating Shares and Mapping Network Drives",
+              "learning_objective": "Learners will be able to create shared folders and connect users to them using UNC paths and mapped network drives.",
+              "description": "This topic covers sharing folders through Advanced Sharing and Computer Management, hidden shares with a dollar suffix, administrative shares such as C$ and ADMIN$, and UNC paths. It explains mapping drives in File Explorer, with net use, and through Group Policy Preferences, along with persistent connections and stored credentials in Credential Manager. It introduces SMB protocol versions and why SMBv1 should be disabled.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting File Access Problems",
+              "learning_objective": "Learners will be able to diagnose access denied, missing share, and slow file access problems using a structured method.",
+              "description": "This topic covers verifying group membership and the need to sign out after group changes, checking share and NTFS permissions, effective access, explicit Deny entries, network connectivity and name resolution to the file server, Credential Manager conflicts, and offline files. It explains file locks held by other users, viewing open files in Shared Folders, and enabling auditing to trace who deleted or changed a file.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Windows Networking Fundamentals and Troubleshooting",
+          "subject_description": "This subject gives learners the networking knowledge required to connect Windows computers and resolve the connectivity problems that make up a large share of support tickets.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the OSI and TCP/IP models, configure IPv4 and IPv6 settings, explain subnetting, default gateways, and DNS client behaviour, use Windows network diagnostic commands, manage wireless and VPN connections, and apply a layered method to troubleshoot connectivity. They will answer interview questions such as what to do when a user cannot reach the internet.",
+          "subject_pathway_json": "The learner moves from network models and addressing, to subnetting, Windows network configuration, name resolution on the client, diagnostic commands, wireless and VPN connectivity, and finally a structured troubleshooting workflow.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "OSI and TCP/IP Models and Common Ports",
+              "learning_objective": "Learners will be able to describe the OSI and TCP/IP models and identify common protocols and port numbers used in Windows environments.",
+              "description": "This topic explains the seven OSI layers and the four TCP/IP layers, the difference between TCP and UDP, and well-known ports including HTTP 80, HTTPS 443, DNS 53, DHCP 67 and 68, SMB 445, RDP 3389, LDAP 389, Kerberos 88, and SMTP 25. It shows how mapping a symptom to a layer guides troubleshooting, and introduces MAC addresses, ARP, and switches versus routers.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IPv4 Addressing, Subnetting, and Gateways",
+              "learning_objective": "Learners will be able to calculate subnet details and explain how subnet masks and default gateways determine whether traffic is local or routed.",
+              "description": "This topic covers IPv4 address classes, private address ranges, CIDR notation, subnet masks, network and broadcast addresses, and usable host counts. It explains the role of the default gateway, APIPA addresses in the 169.254 range and what they indicate, static versus dynamic addressing, and an introduction to IPv6 address types such as link-local and global unicast. Learners practise quick subnetting questions common in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Configuring Network Settings in Windows",
+              "learning_objective": "Learners will be able to configure network adapters, IP settings, DNS servers, and network profiles on a Windows computer.",
+              "description": "This topic covers Network and Sharing Center, Settings network pages, ncpa.cpl, adapter properties, configuring static IP, subnet mask, gateway, and DNS servers, and enabling or disabling adapters. It explains Public, Private, and Domain network profiles and their effect on firewall rules and network discovery, proxy settings, metered connections, and resetting the network stack from Settings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Name Resolution on the Windows Client",
+              "learning_objective": "Learners will be able to explain the order in which a Windows client resolves names and fix common name resolution problems.",
+              "description": "This topic explains the DNS client resolver cache, the hosts file, DNS suffixes and search lists, LLMNR and NetBIOS fallback, and the difference between a fully qualified domain name and a short name. It covers clearing the cache with ipconfig /flushdns, registering with ipconfig /registerdns, and diagnosing failures with nslookup. Learners analyse why a site opens by IP address but not by name.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Network Diagnostic Commands",
+              "learning_objective": "Learners will be able to use Windows network diagnostic commands and interpret their output to locate a fault.",
+              "description": "This topic covers ipconfig with /all, /release, and /renew, ping, tracert, pathping, nslookup, netstat with common switches, arp -a, route print, getmac, and netsh commands for resetting Winsock and the TCP/IP stack. It also introduces the PowerShell equivalents Test-NetConnection and Resolve-DnsName. Learners interpret results such as request timed out, destination host unreachable, and non-authoritative answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wireless and VPN Connectivity",
+              "learning_objective": "Learners will be able to configure and troubleshoot Wi-Fi and VPN connections on Windows devices.",
+              "description": "This topic covers wireless standards, WPA2 and WPA3 security, enterprise Wi-Fi with 802.1X and certificates, saved profiles and forgetting networks, and netsh wlan show commands including generating a WLAN report. It explains VPN types such as IKEv2, SSTP, and SSL VPN clients, split tunnelling, and common VPN failures caused by credentials, certificates, time skew, or blocked ports.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structured Network Troubleshooting Workflow",
+              "learning_objective": "Learners will be able to apply a layered, repeatable method to troubleshoot a user's network connectivity problem.",
+              "description": "This topic presents a bottom-up approach starting with physical checks of cables, lights, and Wi-Fi status, then adapter status, IP configuration and APIPA detection, pinging loopback, own address, gateway, and an external IP, then name resolution, proxy, and firewall checks. It covers identifying whether one user or many are affected, documenting findings, and escalating to the network team with evidence.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Active Directory Domain Services Fundamentals",
+          "subject_description": "This subject introduces Active Directory Domain Services, the identity backbone of most corporate Windows environments, and the daily account administration tasks expected from IT Support Engineers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain Active Directory logical and physical structure, describe domain controllers, global catalog, FSMO roles, and replication, manage users, groups, computers, and organisational units, explain group scopes and types, describe Kerberos authentication, and handle common account requests such as unlocks and password resets. They will answer interview questions about AD concepts and routine administration confidently.",
+          "subject_pathway_json": "The learner progresses from directory concepts and logical structure, to domain controllers and roles, organisational units, user and computer administration, groups, authentication, and finally delegation and common support tasks.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Active Directory Concepts and Logical Structure",
+              "learning_objective": "Learners will be able to explain the logical components of Active Directory and how they relate to each other.",
+              "description": "This topic explains what a directory service is, objects and attributes, the schema, and the logical hierarchy of forests, trees, domains, and organisational units. It covers trust relationships between domains, distinguished names, user principal names, and the role of LDAP. Learners compare a workgroup with a domain and explain the administrative and security benefits of centralised identity.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Domain Controllers, Global Catalog, FSMO Roles, and Sites",
+              "learning_objective": "Learners will be able to describe the physical components of Active Directory and the purpose of each FSMO role.",
+              "description": "This topic covers domain controllers and the NTDS.dit database, SYSVOL, read-only domain controllers, the global catalog, and multi-master replication. It explains the five FSMO roles: Schema Master, Domain Naming Master, RID Master, PDC Emulator, and Infrastructure Master, including the PDC Emulator role in time synchronisation and password changes. It introduces sites, subnets, site links, and checking roles with netdom query fsmo.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Organisational Units and Directory Design",
+              "learning_objective": "Learners will be able to create and organise organisational units and explain why OU design matters for delegation and Group Policy.",
+              "description": "This topic explains the difference between containers and organisational units, the default Users and Computers containers, designing OUs by location, department, or object type, and protection from accidental deletion. It shows how OU placement determines which Group Policy Objects apply and who can manage objects. Learners use Active Directory Users and Computers and Active Directory Administrative Center to manage OUs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing User and Computer Accounts",
+              "learning_objective": "Learners will be able to create, modify, disable, unlock, move, and reset user and computer accounts in Active Directory.",
+              "description": "This topic covers creating users with templates, key attributes such as logon name, display name, department, and manager, account options like password never expires, account expiry, and logon hours. It explains unlocking accounts, resetting passwords, enabling and disabling accounts, moving objects between OUs, resetting computer accounts, and using the Active Directory Recycle Bin to restore deleted objects. It covers onboarding and offboarding checklists.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Automating Account Administration with PowerShell",
+              "learning_objective": "Learners will be able to write PowerShell commands and short scripts using the ActiveDirectory module to query and manage accounts in bulk.",
+              "description": "This topic covers importing the ActiveDirectory module and using Get-ADUser with filters and properties, New-ADUser, Set-ADUser, Unlock-ADAccount, Set-ADAccountPassword, Disable-ADAccount, Search-ADAccount for locked or inactive accounts, and Add-ADGroupMember. It demonstrates bulk user creation from a CSV file with Import-Csv and ForEach-Object, and exporting reports with Export-Csv, along with safe testing using the WhatIf parameter.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Group Types, Scopes, and Nesting Strategy",
+              "learning_objective": "Learners will be able to distinguish group types and scopes and apply a nesting strategy to grant access efficiently.",
+              "description": "This topic covers security versus distribution groups, domain local, global, and universal scopes, and which members each scope can contain. It explains the AGDLP strategy of placing accounts in global groups, global groups in domain local groups, and assigning permissions to domain local groups. It discusses why users must sign out and in for new group membership to apply and how token size can grow with excessive nesting.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Authentication with Kerberos and NTLM",
+              "learning_objective": "Learners will be able to explain how Kerberos authentication works in a domain and identify common causes of authentication failure.",
+              "description": "This topic explains the Kerberos flow involving the Key Distribution Center, ticket-granting tickets, and service tickets, and why it requires accurate time synchronisation within five minutes by default. It covers service principal names, NTLM as a fallback protocol and its weaknesses, viewing tickets with klist, and purging tickets. Learners analyse failures caused by clock skew, duplicate SPNs, and DNS misconfiguration.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delegation of Control and Common Help Desk Tasks",
+              "learning_objective": "Learners will be able to describe how administrative tasks are delegated in Active Directory and perform common help desk account requests safely.",
+              "description": "This topic covers the Delegation of Control Wizard, granting help desk staff permission to reset passwords and unlock accounts in specific OUs, privileged groups such as Domain Admins and Enterprise Admins, and why their membership must be minimised. It explains verifying user identity before resets, logging changes in tickets, and investigating the source of repeated lockouts using event ID 4740 on the PDC Emulator.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Group Policy Management",
+          "subject_description": "This subject explains how Group Policy centrally configures and secures Windows computers and users in a domain and how support engineers troubleshoot policies that do not apply.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain Group Policy Objects and their processing order, link and scope policies using OUs, security filtering, and WMI filtering, configure common computer and user settings, use Group Policy Preferences, apply policies on demand and analyse results with gpresult, and troubleshoot policy application failures. They will answer interview questions on why a policy is not applying to a user or computer.",
+          "subject_pathway_json": "The learner moves from GPO concepts and storage, to processing order and precedence, scoping and filtering, common policy settings, preferences, and finally reporting and troubleshooting.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Group Policy Concepts and Components",
+              "learning_objective": "Learners will be able to describe Group Policy Objects, their storage locations, and the difference between computer and user configuration.",
+              "description": "This topic explains what Group Policy is, local Group Policy versus domain-based GPOs, the Group Policy Container in Active Directory and the Group Policy Template in SYSVOL, and the Group Policy Management Console and Editor. It covers Computer Configuration versus User Configuration, Policies versus Preferences, administrative templates, the Central Store, and the Default Domain Policy and Default Domain Controllers Policy.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Processing Order, Inheritance, and Precedence",
+              "learning_objective": "Learners will be able to predict the resulting policy when multiple GPOs apply, using processing order, inheritance, enforcement, and blocking.",
+              "description": "This topic explains LSDOU processing order of Local, Site, Domain, and OU, how the last applied setting wins, link order within a container, Block Inheritance, Enforced links, and the effect of disabling a link versus disabling part of a GPO. It covers background refresh intervals, synchronous versus asynchronous processing, and settings that require a restart or logon. Learners resolve precedence puzzles typical of interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scoping with Security Filtering, WMI Filters, and Loopback",
+              "learning_objective": "Learners will be able to target Group Policy Objects precisely using security filtering, WMI filters, and loopback processing.",
+              "description": "This topic covers the default Authenticated Users filter, filtering by security group, the requirement that computers retain read permission on GPOs, WMI filters for targeting operating system versions or hardware, and item-level targeting in Preferences. It explains loopback processing in Merge and Replace modes for kiosks, shared computers, and Remote Desktop Session Hosts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Computer and User Policy Settings",
+              "learning_objective": "Learners will be able to configure commonly used Group Policy settings for security, desktop control, and software.",
+              "description": "This topic covers password and lockout policies at domain level, audit policy, Windows Firewall settings, restricting Control Panel access, desktop wallpaper and screen lock timeout, removable storage restrictions, folder redirection, logon scripts, software installation through MSI packages, and Windows Update settings. Learners match business requirements to the correct policy path in the editor.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Group Policy Preferences",
+              "learning_objective": "Learners will be able to use Group Policy Preferences to deploy drive maps, printers, shortcuts, and registry settings.",
+              "description": "This topic explains how Preferences differ from Policies, since users can change preferred settings, and the actions Create, Replace, Update, and Delete. It covers mapped drives, printers, shortcuts, files, scheduled tasks, environment variables, and registry items, along with item-level targeting by group, OU, or IP range. It also explains why passwords must never be stored in preferences.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Applying, Reporting, and Troubleshooting Group Policy",
+              "learning_objective": "Learners will be able to force policy updates, generate result reports, and diagnose why a policy fails to apply.",
+              "description": "This topic covers gpupdate with /force, gpresult with /r and /h, Resultant Set of Policy, Group Policy Results and Modeling wizards, and the Group Policy operational event log. It explains common failure causes such as object placed in the wrong OU, security filtering, WMI filter mismatch, slow link detection, SYSVOL replication problems, DNS failures, and settings requiring a restart. Learners follow a step-by-step troubleshooting checklist.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "DNS and DHCP Services on Windows Server",
+          "subject_description": "This subject covers the two infrastructure services that every Windows network depends on, DNS for name resolution and DHCP for automatic addressing, and how support engineers diagnose problems with each.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain DNS hierarchy and query resolution, describe zone types and record types, explain the dependency of Active Directory on DNS, describe the DHCP lease process, configure scopes, options, exclusions, and reservations, and troubleshoot common DNS and DHCP failures. They will answer interview questions such as explaining DORA or why a client receives an APIPA address.",
+          "subject_pathway_json": "The learner progresses from DNS concepts and record types, to Windows DNS zones and AD integration, DHCP concepts and configuration, high availability, and finally troubleshooting both services.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "DNS Hierarchy and Query Resolution",
+              "learning_objective": "Learners will be able to explain the DNS namespace hierarchy and the steps in recursive and iterative name resolution.",
+              "description": "This topic explains the root, top-level domains, second-level domains, and subdomains, fully qualified domain names, authoritative servers, recursive and iterative queries, caching and time to live, and forwarders and root hints. It traces a query from a Windows client through its configured DNS server to authoritative servers. Learners distinguish between resolver cache issues and server-side problems.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DNS Zones and Record Types",
+              "learning_objective": "Learners will be able to identify DNS zone types and select the correct record type for a given requirement.",
+              "description": "This topic covers forward and reverse lookup zones, primary, secondary, stub, and Active Directory-integrated zones, zone transfers, and conditional forwarders. It explains A, AAAA, CNAME, MX, PTR, NS, SOA, SRV, and TXT records, dynamic DNS registration, secure dynamic updates, and aging and scavenging of stale records. Learners use DNS Manager to view and create records.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Active Directory Dependency on DNS",
+              "learning_objective": "Learners will be able to explain why Active Directory requires DNS and diagnose domain problems caused by incorrect DNS configuration.",
+              "description": "This topic explains how clients locate domain controllers through SRV records in the _msdcs zone, why domain-joined clients must use internal DNS servers rather than public resolvers, and how wrong DNS settings cause domain join failures, slow logons, and Group Policy failures. It introduces nltest /dsgetdc, dcdiag /test:dns, and registering domain controller records with the Netlogon service.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DHCP Lease Process and Scope Configuration",
+              "learning_objective": "Learners will be able to explain the DHCP lease process and configure scopes, exclusions, reservations, and options.",
+              "description": "This topic explains the DORA process of Discover, Offer, Request, and Acknowledge, lease duration and renewal at fifty and eighty-seven and a half percent of the lease, and DHCP relay agents across subnets. It covers authorising a DHCP server in Active Directory, creating scopes, exclusion ranges, reservations by MAC address, and options such as router 003, DNS servers 006, and domain name 015.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DHCP High Availability and Monitoring",
+              "learning_objective": "Learners will be able to describe DHCP high availability options and monitor scope utilisation to prevent address exhaustion.",
+              "description": "This topic covers DHCP failover in load balance and hot standby modes, split scopes as a legacy approach, superscopes, monitoring address utilisation and statistics, DHCP audit logs, and policies for conditional assignment. It discusses the impact of short versus long lease durations in guest Wi-Fi and office networks, and conflict detection to avoid duplicate addresses.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting DNS and DHCP Problems",
+              "learning_objective": "Learners will be able to diagnose and resolve common DNS and DHCP failures using a systematic approach.",
+              "description": "This topic covers clients receiving APIPA addresses due to unreachable or exhausted DHCP servers, rogue DHCP servers, missing relay configuration, IP conflicts, stale or incorrect DNS records, missing PTR records, cached negative responses, and forwarder failures. It explains using ipconfig, nslookup, Resolve-DnsName, DHCP and DNS event logs, and scope statistics to isolate the root cause.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Windows Server Roles: File, Print, and Remote Desktop Services",
+          "subject_description": "This subject introduces common Windows Server roles that IT Support Engineers support, including Server Manager, file services, print services, Remote Desktop Services, and basic virtualisation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to add roles and features using Server Manager, describe Server Core and Windows Admin Center, configure file server features such as DFS and quotas, deploy and troubleshoot network printers, explain Remote Desktop Services components and licensing, and describe Hyper-V virtualisation basics. They will answer interview questions about everyday server-side support tasks with clear, accurate explanations.",
+          "subject_pathway_json": "The learner moves from server management tools, to file services, distributed file system, print services, Remote Desktop Services, and finally Hyper-V virtualisation fundamentals.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Server Manager, Roles, Features, and Server Core",
+              "learning_objective": "Learners will be able to add and remove roles and features and explain when to use Server Core instead of Desktop Experience.",
+              "description": "This topic covers Server Manager dashboard, adding servers to manage, the Add Roles and Features wizard, the difference between roles, role services, and features, and Server Core versus Desktop Experience installations with their security and resource benefits. It introduces sconfig for Server Core configuration and Windows Admin Center as a browser-based management tool.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "File Server Resource Manager and Storage Management",
+              "learning_objective": "Learners will be able to configure quotas, file screens, and storage reports on a Windows file server.",
+              "description": "This topic covers File Server Resource Manager hard and soft quotas, quota templates, file screening to block file types, storage reports, and access-based enumeration. It introduces Storage Spaces, basic RAID levels 0, 1, 5, and 10 and their trade-offs, extending volumes, and monitoring free disk space. Learners discuss how to handle a full shared drive request.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Distributed File System Namespaces and Replication",
+              "learning_objective": "Learners will be able to explain how DFS Namespaces and DFS Replication provide unified paths and redundant file shares.",
+              "description": "This topic explains domain-based and standalone namespaces, folder targets, referrals and site-aware access, and how DFS hides server names from users. It covers DFS Replication groups, replicated folders, staging, conflict handling, and why DFS-R is not a backup. Learners analyse why users at a branch site receive a distant folder target.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Print Services and Printer Troubleshooting",
+              "learning_objective": "Learners will be able to deploy shared printers and resolve common printing problems on clients and print servers.",
+              "description": "This topic covers the Print Management console, print server role, printer drivers and Type 3 versus Type 4 drivers, ports including Standard TCP/IP ports, sharing and publishing printers, and deploying printers via Group Policy. It explains the Print Spooler service, clearing a stuck queue by stopping the spooler and deleting spool files, driver conflicts, and security updates affecting driver installation rights.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Remote Desktop Services Fundamentals",
+              "learning_objective": "Learners will be able to describe Remote Desktop Services components and troubleshoot common remote desktop connection problems.",
+              "description": "This topic covers enabling Remote Desktop on clients and servers, the Remote Desktop Users group, Network Level Authentication, and RDS roles including Session Host, Connection Broker, Gateway, Web Access, and Licensing. It explains RDS Client Access Licences, session limits, RemoteApp, and troubleshooting connection failures caused by firewall rules, user rights, licensing grace periods, and certificate warnings.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hyper-V and Virtualisation Basics",
+              "learning_objective": "Learners will be able to explain virtualisation concepts and perform basic virtual machine tasks in Hyper-V.",
+              "description": "This topic explains Type 1 and Type 2 hypervisors, Hyper-V requirements, Generation 1 versus Generation 2 virtual machines, virtual switches of external, internal, and private types, virtual hard disk formats VHD and VHDX, dynamic versus fixed disks, checkpoints and why they are not backups, and integration services. It briefly compares Hyper-V with VMware and cloud virtual machines.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Patch Management and Windows Update",
+          "subject_description": "This subject covers how Windows systems are kept up to date and secure through Windows Update, WSUS, and modern update management, and how to troubleshoot update failures.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain update types and the monthly release cycle, configure Windows Update settings, describe WSUS and Windows Update for Business, plan update rings and maintenance windows, troubleshoot failed updates, and roll back problematic updates safely. They will answer interview questions about why patching matters, how organisations test updates, and what to do when an update fails or breaks an application.",
+          "subject_pathway_json": "The learner progresses from update types and release cadence, to client settings, centralised update management, update rings and change control, and finally troubleshooting and rollback.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Update Types and Release Cadence",
+              "learning_objective": "Learners will be able to classify Windows update types and explain the monthly and annual release cadence.",
+              "description": "This topic covers quality updates, security updates, cumulative updates, out-of-band updates, feature updates, driver updates, and servicing stack updates. It explains Patch Tuesday on the second Tuesday of each month, optional preview releases, annual feature updates, and Knowledge Base article numbering. Learners explain why delaying critical security patches increases exposure to known exploits.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Configuring Windows Update on Clients",
+              "learning_objective": "Learners will be able to configure Windows Update settings including active hours, deferrals, and restart behaviour.",
+              "description": "This topic covers the Windows Update page in Settings, active hours, pausing updates, restart scheduling and notifications, optional updates, delivery optimisation, and viewing update history. It explains how Group Policy or Intune settings override local options and display the message that some settings are managed by your organisation. Learners plan settings that balance user productivity with security.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "WSUS and Windows Update for Business",
+              "learning_objective": "Learners will be able to compare WSUS, Configuration Manager, and Windows Update for Business for centralised update management.",
+              "description": "This topic explains Windows Server Update Services architecture, synchronisation with Microsoft Update, product and classification selection, computer groups with server-side or client-side targeting, update approval and declining, and reporting. It introduces Configuration Manager software updates and Windows Update for Business policies managed through Intune, including deferrals and deadlines. Learners compare on-premises and cloud-based approaches.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Update Rings, Testing, and Change Management",
+              "learning_objective": "Learners will be able to design an update ring strategy and explain how change management reduces the risk of patch deployment.",
+              "description": "This topic covers pilot, early adopter, and broad deployment rings, testing updates with representative hardware and business applications, maintenance windows for servers, communication to users, and documenting changes in a change request. It explains standard, normal, and emergency changes and backout plans. Learners evaluate trade-offs between patch speed and stability.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting Failed Updates and Rollback",
+              "learning_objective": "Learners will be able to diagnose failed Windows updates and safely remove or roll back problematic updates.",
+              "description": "This topic covers interpreting update error codes, insufficient disk space, pending reboots, corrupted update cache, and servicing stack problems. It explains the Windows Update troubleshooter, resetting the SoftwareDistribution and catroot2 folders by stopping related services, running DISM and SFC, reviewing logs with Get-WindowsUpdateLog, uninstalling an update from update history or with wusa, and rolling back feature updates.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Windows Security: Defender, Firewall, BitLocker, and Hardening",
+          "subject_description": "This subject covers the built-in Windows security controls that IT Support Engineers configure and support, and how they respond to common security incidents at the first-line level.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to configure Microsoft Defender Antivirus and interpret detections, manage Windows Defender Firewall rules and profiles, deploy BitLocker and recover encrypted drives, explain Windows Hello and multi-factor authentication, apply basic hardening practices, and follow first-response steps for malware and phishing incidents. They will answer interview questions on protecting endpoints while respecting company security policy.",
+          "subject_pathway_json": "The learner moves from threat awareness, to antivirus, firewall, disk encryption, authentication, application control and hardening, and finally first-line incident response.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Common Threats and the Security Mindset",
+              "learning_objective": "Learners will be able to identify common endpoint threats and explain the CIA triad and defence-in-depth principles.",
+              "description": "This topic covers confidentiality, integrity, and availability, and threats such as viruses, worms, trojans, ransomware, spyware, phishing, social engineering, credential theft, and unpatched vulnerabilities. It explains defence in depth, least privilege, and zero trust at a conceptual level, and the support engineer's role in recognising and reporting suspicious activity rather than investigating beyond their authority.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Microsoft Defender Antivirus and Windows Security",
+              "learning_objective": "Learners will be able to configure Microsoft Defender Antivirus and respond to detections using the Windows Security app.",
+              "description": "This topic covers the Windows Security app, real-time protection, cloud-delivered protection, tamper protection, quick, full, custom, and offline scans, protection history, quarantine and restore, exclusions and their risks, and controlled folder access against ransomware. It introduces Microsoft Defender for Endpoint as the enterprise extension with centralised alerts. Learners discuss when an exclusion request should be refused.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Windows Defender Firewall",
+              "learning_objective": "Learners will be able to manage firewall profiles and create inbound and outbound rules for applications and ports.",
+              "description": "This topic covers Domain, Private, and Public firewall profiles, the default deny inbound behaviour, Windows Defender Firewall with Advanced Security, creating rules by program, port, predefined service, or custom scope, enabling rules for Remote Desktop and file sharing, and firewall logging. It explains managing firewall settings centrally with Group Policy and why disabling the firewall to fix a problem is unacceptable.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "BitLocker Drive Encryption",
+              "learning_objective": "Learners will be able to enable BitLocker, manage protectors, and recover access using a recovery key.",
+              "description": "This topic explains full-volume encryption, TPM requirements, protectors such as TPM-only, TPM with PIN, and recovery passwords, BitLocker To Go for removable drives, and Device Encryption on supported editions. It covers backing up recovery keys to Active Directory, Entra ID, or a Microsoft account, situations that trigger recovery mode such as firmware changes, suspending BitLocker before BIOS updates, and using manage-bde to check status.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Windows Hello, MFA, and Credential Protection",
+              "learning_objective": "Learners will be able to explain modern authentication options on Windows and how they protect user credentials.",
+              "description": "This topic covers Windows Hello PIN, facial recognition, and fingerprint, why a PIN is device-bound, Windows Hello for Business, multi-factor authentication with authenticator apps and FIDO2 keys, Credential Manager, Credential Guard, and screen locking policies. Learners explain to users why passwords should never be shared, including with IT staff, and how to handle MFA device replacement requests.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Application Control and Endpoint Hardening",
+              "learning_objective": "Learners will be able to describe hardening measures that reduce the attack surface of Windows endpoints.",
+              "description": "This topic covers removing unnecessary software and services, AppLocker and Windows Defender Application Control for allowlisting, SmartScreen, Attack Surface Reduction rules, disabling legacy protocols such as SMBv1, removing local administrator rights, Secure Boot, and applying security baselines from Microsoft and the Center for Internet Security. Learners evaluate the trade-off between security and user convenience.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "First-Line Response to Malware and Phishing Incidents",
+              "learning_objective": "Learners will be able to follow a safe first-response procedure when a user reports malware or a suspected phishing email.",
+              "description": "This topic covers isolating the affected device from the network, not powering off unless instructed so that evidence is preserved, gathering details from the user, escalating to the security team according to the incident process, resetting compromised passwords and revoking sessions when authorised, reporting phishing messages, and documenting actions with timestamps. It stresses following company policy and data protection obligations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Performance Monitoring and System Troubleshooting",
+          "subject_description": "This subject teaches learners to diagnose slow, unstable, or crashing Windows systems using built-in monitoring tools, event logs, and a structured troubleshooting methodology.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply a structured troubleshooting methodology, analyse Event Viewer logs and key event IDs, monitor resources with Task Manager, Resource Monitor, and Performance Monitor, diagnose slow performance, investigate application crashes and blue screen errors, and use Reliability Monitor and clean boot. They will answer scenario-based interview questions by explaining a logical diagnosis path rather than guessing fixes.",
+          "subject_pathway_json": "The learner starts with a troubleshooting methodology, then event logs, real-time and long-term performance monitoring, slow system diagnosis, application failures, and finally system crashes and blue screens.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Structured Troubleshooting Methodology",
+              "learning_objective": "Learners will be able to apply a repeatable troubleshooting methodology to any Windows support problem.",
+              "description": "This topic presents the CompTIA troubleshooting steps: identify the problem, establish a theory of probable cause, test the theory, establish a plan of action, implement or escalate, verify full functionality, and document findings. It covers asking effective questions, identifying recent changes, reproducing the issue, changing one thing at a time, and knowing when to escalate. Learners use this structure to answer scenario questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Event Viewer and Key Event IDs",
+              "learning_objective": "Learners will be able to navigate Event Viewer, filter logs, and interpret commonly referenced event IDs.",
+              "description": "This topic covers Application, Security, Setup, System, and Forwarded Events logs, Applications and Services logs, event levels, filtering by source and ID, custom views, and event subscriptions. It explains key event IDs such as 4624 and 4625 for logon success and failure, 4740 for lockout, 6005 and 6006 for event log start and stop, 41 for unexpected Kernel-Power shutdown, 1074 for planned shutdowns, and 7036 for service state changes.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Task Manager and Resource Monitor",
+              "learning_objective": "Learners will be able to identify processes and resources responsible for performance problems using Task Manager and Resource Monitor.",
+              "description": "This topic covers CPU, memory, disk, network, and GPU graphs, sorting processes by resource use, the Details tab with process IDs, and Resource Monitor views for disk activity per file, network connections per process, memory hard faults, and handle searches to find which process is locking a file. Learners interpret high disk active time, memory commit, and sustained CPU usage.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Performance Monitor, Data Collector Sets, and Reliability Monitor",
+              "learning_objective": "Learners will be able to collect performance data over time and use reliability history to correlate problems with system changes.",
+              "description": "This topic covers Performance Monitor counters such as Processor % Processor Time, Memory Available MBytes, Pages/sec, PhysicalDisk Avg. Disk Queue Length, and Network Interface Bytes Total/sec. It explains creating data collector sets, establishing baselines, generating system diagnostics reports, and using Reliability Monitor to correlate application failures, Windows failures, and software installations on a timeline.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Diagnosing a Slow Computer",
+              "learning_objective": "Learners will be able to systematically diagnose and resolve slow startup and poor performance on a Windows computer.",
+              "description": "This topic covers checking startup apps and services, low free disk space, insufficient RAM and page file use, failing hard drives and SMART status, malware, outdated drivers, background updates, thermal throttling, power plans, and browser extensions. It explains Disk Cleanup and Storage Sense, measuring boot time from event logs, and when to recommend hardware upgrades such as an SSD or more RAM.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Application Crashes, Hangs, and Compatibility",
+              "learning_objective": "Learners will be able to troubleshoot applications that crash, hang, or fail to install on Windows.",
+              "description": "This topic covers Application Error event 1000 and Application Hang event 1002, faulting module names, repairing or resetting apps, reinstalling Microsoft 365 Apps, missing Visual C++ redistributables or .NET versions, compatibility mode, running as administrator only when justified, Windows Installer errors and verbose MSI logs, and identifying conflicts using a clean boot.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Blue Screen Errors and System Crashes",
+              "learning_objective": "Learners will be able to investigate blue screen errors and unexpected restarts and determine their likely cause.",
+              "description": "This topic explains stop codes such as CRITICAL_PROCESS_DIED, IRQL_NOT_LESS_OR_EQUAL, PAGE_FAULT_IN_NONPAGED_AREA, and MEMORY_MANAGEMENT, configuring complete, kernel, and small memory dumps, locating minidump files, and analysing them with WinDbg or BlueScreenView at a basic level. It covers testing memory with Windows Memory Diagnostic, checking recent driver changes, overheating, and power supply problems.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Backup, Recovery, and Boot Troubleshooting",
+          "subject_description": "This subject covers protecting data and restoring Windows systems when they fail to boot or become unstable, essential competencies for minimising downtime and data loss.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain backup types and the 3-2-1 rule, configure File History, System Restore, and Windows Server Backup, use the Windows Recovery Environment and Safe Mode, repair boot configuration problems, and choose between reset, reinstall, and restore. They will answer interview questions about recovering a computer that will not boot and protecting user data before major changes.",
+          "subject_pathway_json": "The learner progresses from backup concepts, to client-side backup and restore tools, server backup, recovery environment and Safe Mode, boot repair, and finally reset and reimage decisions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Backup Concepts and Strategies",
+              "learning_objective": "Learners will be able to compare backup types and explain how RPO, RTO, and the 3-2-1 rule guide a backup strategy.",
+              "description": "This topic covers full, incremental, and differential backups, image-level versus file-level backups, the 3-2-1 rule of three copies on two media with one offsite, immutable and offline backups for ransomware protection, recovery point objective, recovery time objective, retention policies, and the importance of regularly testing restores. Learners explain why replication and sync services are not substitutes for backups.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "File History, System Restore, and OneDrive Recovery",
+              "learning_objective": "Learners will be able to configure client-side protection features and restore files or system state for users.",
+              "description": "This topic covers File History configuration and restoring earlier versions, Previous Versions from shadow copies, System Restore and restore points created before installs and updates, what System Restore does and does not change, and OneDrive version history, recycle bin, and Restore your OneDrive feature. Learners choose the right recovery option for accidentally deleted or overwritten files.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Windows Server Backup",
+              "learning_objective": "Learners will be able to describe how to back up and restore Windows servers using Windows Server Backup.",
+              "description": "This topic covers installing the Windows Server Backup feature, scheduling backups, backup targets, full server, bare-metal recovery, system state backups for domain controllers, and volume or file-level backups. It explains restoring files, applications, and system state, authoritative versus non-authoritative restore at a conceptual level, and the role of enterprise backup products and cloud backup services.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Windows Recovery Environment and Safe Mode",
+              "learning_objective": "Learners will be able to access the Windows Recovery Environment and Safe Mode and select the appropriate recovery tool.",
+              "description": "This topic covers entering WinRE through Shift plus Restart, automatic repair after failed boots, or installation media, and its options including Startup Repair, System Restore, Uninstall Updates, System Image Recovery, Command Prompt, and UEFI firmware settings. It explains Safe Mode, Safe Mode with Networking, and Safe Mode with Command Prompt, and when each helps isolate driver or software problems.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Repairing Boot Configuration Problems",
+              "learning_objective": "Learners will be able to diagnose and repair common boot failures using recovery command-line tools.",
+              "description": "This topic covers symptoms such as BOOTMGR is missing, inaccessible boot device, and automatic repair loops, and repair commands including bootrec with /fixmbr, /fixboot, /scanos, and /rebuildbcd, bcdboot to recreate boot files, bcdedit to view the boot store, and offline sfc and DISM. It also covers checking disk health with chkdsk and BitLocker recovery key prompts during repair.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reset, Reinstall, or Reimage Decisions",
+              "learning_objective": "Learners will be able to evaluate when to reset, reinstall, or reimage a computer versus continuing troubleshooting.",
+              "description": "This topic covers Reset this PC with Keep my files and Remove everything options, cloud download versus local reinstall, repair installs that keep apps and data, and reimaging through deployment tools. It explains time-boxing troubleshooting, ensuring data is backed up, considering licensing and application reinstall effort, and communicating expected downtime to the user and manager.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "PowerShell Scripting for Windows Administration",
+          "subject_description": "This subject develops practical PowerShell skills that let IT Support Engineers automate repetitive tasks, gather information at scale, and stand out in technical interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use cmdlets, the help system, and the object pipeline, write scripts with variables, conditions, loops, and functions, handle errors, manage files, services, processes, and the registry, run commands remotely, and schedule scripts safely under execution policy. They will be ready to write short scripts during interviews and explain what each line does.",
+          "subject_pathway_json": "The learner progresses from PowerShell basics and discovery, to the object pipeline, scripting constructs, functions and error handling, system administration tasks, remoting, and finally running scripts securely on a schedule.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "PowerShell Basics, Cmdlets, and the Help System",
+              "learning_objective": "Learners will be able to discover and run PowerShell cmdlets using verb-noun naming, the help system, and aliases.",
+              "description": "This topic covers Windows PowerShell 5.1 versus PowerShell 7, the console and Visual Studio Code, verb-noun cmdlet naming, parameters and parameter sets, Get-Command, Get-Help with -Examples, Update-Help, Get-Member, aliases such as ls and dir, tab completion, and providers and drives including the registry and certificate drives. Short snippets demonstrate finding and running the right cmdlet.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "The Object Pipeline: Filtering, Sorting, and Formatting",
+              "learning_objective": "Learners will be able to build pipelines that filter, sort, select, and export objects to produce useful reports.",
+              "description": "This topic explains that PowerShell passes objects rather than text, and covers Where-Object, Sort-Object, Select-Object with calculated properties, Group-Object, Measure-Object, Format-Table, Format-List, and why formatting cmdlets belong at the end. It covers exporting with Export-Csv, ConvertTo-Html, and Out-File. Example pipelines list stopped automatic services and the top memory-consuming processes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Variables, Data Types, Conditions, and Loops",
+              "learning_objective": "Learners will be able to write scripts that use variables, arrays, hash tables, conditional logic, and loops.",
+              "description": "This topic covers variables and automatic variables such as $_ and $PSItem, strings with interpolation, arrays and hash tables, comparison operators like -eq, -like, -match, and -contains, if, elseif, else, and switch statements, and foreach, ForEach-Object, for, while, and do loops. Learners write a script that checks free disk space on each drive and reports drives below a threshold.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Functions, Parameters, and Error Handling",
+              "learning_objective": "Learners will be able to write reusable functions with parameters and handle errors robustly in scripts.",
+              "description": "This topic covers defining functions, param blocks with types, mandatory and default parameters, CmdletBinding for advanced functions, comment-based help, and returning objects. It explains terminating versus non-terminating errors, -ErrorAction Stop, try, catch, and finally blocks, the $Error variable, and Write-Verbose, Write-Warning, and Write-Error. Learners refactor a fragile script into a robust function.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Files, Services, Processes, Registry, and Event Logs",
+              "learning_objective": "Learners will be able to write PowerShell scripts that perform common system administration tasks.",
+              "description": "This topic covers Get-ChildItem, Copy-Item, Remove-Item, and Test-Path for files, Get-Service, Restart-Service, and Set-Service for services, Get-Process and Stop-Process, Get-ItemProperty and Set-ItemProperty for registry values, Get-CimInstance for hardware and operating system information, and Get-WinEvent with filter hash tables. Learners script cleanup of old log files and restart of a failed service with logging.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "PowerShell Remoting and Working with Multiple Computers",
+              "learning_objective": "Learners will be able to run commands on remote computers using PowerShell Remoting and collect results centrally.",
+              "description": "This topic covers WinRM and Enable-PSRemoting, Invoke-Command with -ComputerName and script blocks, Enter-PSSession for interactive sessions, persistent sessions with New-PSSession, passing local variables with $using, credentials with Get-Credential, and the double-hop limitation. Learners write a script that queries uptime and pending reboot status across a list of computers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Execution Policy, Script Signing, and Scheduling Scripts",
+              "learning_objective": "Learners will be able to run scripts securely and schedule them to execute automatically.",
+              "description": "This topic covers execution policies including Restricted, RemoteSigned, AllSigned, and Bypass, their scopes, why execution policy is not a security boundary, code signing concepts, and unblocking downloaded files. It explains scheduling scripts with Task Scheduler or Register-ScheduledTask, running under service accounts, logging with Start-Transcript, and never storing plain-text passwords in scripts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Microsoft 365, Entra ID, and Intune Endpoint Management",
+          "subject_description": "This subject introduces the cloud services that increasingly complement on-premises Windows administration, which fresh IT Support Engineers are expected to support from their first day.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe Microsoft 365 services and licensing, manage users and groups in the Microsoft 365 admin center and Entra ID, explain hybrid identity, describe device enrollment and policies in Microsoft Intune, troubleshoot Outlook, Teams, and OneDrive issues, and explain conditional access at a conceptual level. They will answer interview questions that span both on-premises and cloud administration.",
+          "subject_pathway_json": "The learner moves from Microsoft 365 services and licensing, to cloud identity and hybrid sync, device management with Intune, conditional access, and finally troubleshooting common Microsoft 365 applications.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Microsoft 365 Services and Licensing",
+              "learning_objective": "Learners will be able to describe core Microsoft 365 services and explain how licences enable features for users.",
+              "description": "This topic covers Exchange Online, SharePoint Online, OneDrive for Business, Microsoft Teams, Microsoft 365 Apps, and plans such as Business Basic, Business Standard, Business Premium, E3, and E5. It explains assigning and removing licences, group-based licensing, the Microsoft 365 admin center, service health, and message center notifications. Learners check service health before troubleshooting a widespread outage.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "User and Group Management in Entra ID",
+              "learning_objective": "Learners will be able to manage cloud users, groups, passwords, and MFA settings in Microsoft Entra ID and the Microsoft 365 admin center.",
+              "description": "This topic covers creating and deleting users, restoring deleted users within the retention period, resetting passwords, self-service password reset, MFA registration, Microsoft 365 groups, security groups, distribution lists, shared mailboxes, and administrative roles such as Global Administrator, User Administrator, and Helpdesk Administrator. It explains why least privilege applies to admin roles.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hybrid Identity and Directory Synchronisation",
+              "learning_objective": "Learners will be able to explain how on-premises Active Directory synchronises with Entra ID and diagnose common sync problems.",
+              "description": "This topic covers Microsoft Entra Connect Sync and Cloud Sync, password hash synchronisation, pass-through authentication, federation, source of authority and why synced users must be edited on-premises, UPN suffix alignment, sync cycles and intervals, and hybrid Entra joined devices. Learners analyse why a change made in AD has not appeared in Microsoft 365.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Device Management with Microsoft Intune",
+              "learning_objective": "Learners will be able to describe how Intune enrolls and manages Windows devices with compliance and configuration policies.",
+              "description": "This topic covers mobile device management concepts, enrollment methods including Autopilot, automatic enrollment, and bring-your-own-device, configuration profiles, compliance policies, application deployment, Windows Update rings, remote actions such as wipe, retire, sync, and restart, and checking device status in the Intune admin center and the Access work or school settings page on the device.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Conditional Access and Zero Trust Concepts",
+              "learning_objective": "Learners will be able to explain how conditional access policies control sign-in and identify why a user might be blocked.",
+              "description": "This topic covers zero trust principles of verifying explicitly, least privilege, and assuming breach, conditional access signals such as user, location, device compliance, application, and sign-in risk, and controls such as require MFA, require compliant device, or block access. It explains reviewing Entra sign-in logs to identify the policy responsible for a blocked sign-in and escalating rather than bypassing policies.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting Outlook, Teams, and OneDrive",
+              "learning_objective": "Learners will be able to resolve common Microsoft 365 application problems reported by end users.",
+              "description": "This topic covers Outlook profile recreation, cached mode and OST rebuilds, Autodiscover issues, mailbox size limits, Teams cache clearing, sign-in loops and audio or video device settings, OneDrive sync errors, file path length and invalid character issues, sync conflicts, and Known Folder Move. It introduces the Microsoft Support and Recovery Assistant and repairing Microsoft 365 Apps through Quick and Online Repair.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "IT Service Management, Ticketing, and Support Communication",
+          "subject_description": "This subject covers the processes and communication skills that turn technical knowledge into excellent support, which interviewers assess as closely as technical ability for fresh graduates.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain ITIL concepts including incidents, service requests, problems, and changes, prioritise tickets using impact and urgency, follow SLAs and escalation paths, write clear ticket notes and knowledge base articles, communicate with non-technical users empathetically, and protect data and privacy during support work. They will answer interview questions about handling difficult users, priorities, and professional conduct.",
+          "subject_pathway_json": "The learner moves from ITIL concepts, to ticket prioritisation and SLAs, the ticket lifecycle and documentation, asset management, customer communication, and finally professional ethics and data protection.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "ITIL Fundamentals for Support Engineers",
+              "learning_objective": "Learners will be able to explain core ITIL practices and distinguish incidents, service requests, problems, and changes.",
+              "description": "This topic covers the service desk function, incident management focused on restoring service quickly, service request fulfilment, problem management focused on root cause, known errors and workarounds, and change enablement. It explains configuration items and the configuration management database, and the support tier model from Level 1 to Level 3 with vendor escalation. Learners classify sample tickets correctly.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prioritisation, SLAs, and Escalation",
+              "learning_objective": "Learners will be able to prioritise tickets using impact and urgency and manage service level commitments.",
+              "description": "This topic covers the impact and urgency priority matrix, priority levels P1 to P4, major incidents, service level agreements, operational level agreements, response versus resolution time, SLA breach risks, functional and hierarchical escalation, and when to escalate with sufficient evidence. Learners evaluate scenarios such as a CEO's printer issue versus a department-wide outage.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ticket Lifecycle, Documentation, and Knowledge Base",
+              "learning_objective": "Learners will be able to manage a ticket through its lifecycle and write clear notes and knowledge base articles.",
+              "description": "This topic covers logging, categorising, prioritising, assigning, working, resolving, and closing tickets, using tools such as ServiceNow, Jira Service Management, and Freshservice. It explains writing concise, factual work notes, customer-facing updates, resolution summaries, and reusable knowledge base articles with symptoms, cause, and steps. Learners rewrite a vague ticket note into a professional one.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IT Asset Management and Onboarding and Offboarding",
+              "learning_objective": "Learners will be able to describe IT asset lifecycle tasks and execute onboarding and offboarding procedures.",
+              "description": "This topic covers hardware and software asset inventory, asset tags, licence compliance, device lifecycle from procurement to secure disposal, and data wiping standards. It explains onboarding steps such as account creation, licence assignment, device preparation, and access provisioning, and offboarding steps such as disabling accounts, revoking access, converting mailboxes, recovering devices, and retaining data per policy.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Customer Communication and Handling Difficult Users",
+              "learning_objective": "Learners will be able to communicate technical information clearly and manage frustrated users professionally.",
+              "description": "This topic covers active listening, empathy statements, avoiding jargon, setting realistic expectations, giving status updates, phone, chat, and email etiquette, and confirming resolution with the user. It explains de-escalation techniques for angry users, saying no politely when requests violate policy, and handling VIP users consistently. Learners practise explaining a technical issue to a non-technical manager.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Ethics, Privacy, and Data Protection",
+              "learning_objective": "Learners will be able to apply ethical and legally compliant behaviour when accessing user systems and data.",
+              "description": "This topic covers confidentiality of user data, accessing files or mailboxes only with authorisation and a business need, obtaining consent before remote sessions, never asking for user passwords, handling personal data under laws such as India's Digital Personal Data Protection Act 2023 and the EU GDPR at an awareness level, acceptable use policies, and reporting policy violations through proper channels.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness: Scenario-Based Troubleshooting and Behavioural Questions",
+          "subject_description": "This capstone subject brings together all prior subjects to prepare fresh graduates for the actual interview process, including technical scenarios, practical tests, behavioural questions, and presenting their projects.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to answer common Windows administration interview questions concisely, reason aloud through scenario-based troubleshooting questions, perform practical lab tasks under observation, answer behavioural questions using the STAR method, present home lab and certification experience convincingly, and evaluate their own readiness. They will walk into IT Support Engineer interviews with structured, confident, and honest answers.",
+          "subject_pathway_json": "The learner moves from understanding the interview process, to rapid-fire technical questions, scenario-based troubleshooting, practical tests, building a home lab portfolio, behavioural answers, and finally a mock interview and self-assessment.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Windows Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The IT Support Interview Process",
+              "learning_objective": "Learners will be able to describe typical interview stages for IT Support Engineer roles and prepare for each stage.",
+              "description": "This topic covers resume screening and keyword alignment with job descriptions, aptitude and online technical tests, telephonic screening, technical rounds, practical or lab assessments, managerial and HR rounds, and shift and on-call expectations common in support roles. It explains researching the company, understanding whether it is a managed service provider or in-house IT team, and preparing questions to ask the interviewer.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Rapid-Fire Windows Administration Questions",
+              "learning_objective": "Learners will be able to answer frequently asked Windows administration questions accurately and concisely.",
+              "description": "This topic covers commonly asked questions such as the difference between a workgroup and a domain, what DNS and DHCP do, explaining DORA, FSMO roles, NTFS versus share permissions, what an APIPA address indicates, the purpose of Group Policy, Safe Mode use cases, and the meaning of common ports. It teaches answering in two to three precise sentences with an example.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scenario-Based Troubleshooting Questions",
+              "learning_objective": "Learners will be able to reason aloud through realistic support scenarios using a structured troubleshooting approach.",
+              "description": "This topic covers scenarios such as a user cannot access the internet, a user is locked out repeatedly, a shared drive shows access denied, a computer is very slow, Outlook keeps asking for a password, a printer queue is stuck, a laptop shows a BitLocker recovery screen, and a Group Policy is not applying. Learners practise gathering information, forming hypotheses, testing, and explaining escalation points.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Practical and Lab-Based Assessments",
+              "learning_objective": "Learners will be able to perform common administrative tasks confidently during practical interview assessments.",
+              "description": "This topic covers tasks often requested in practical rounds, such as creating a user and adding them to a group in Active Directory, resetting a password, creating a share with correct permissions, configuring a static IP, checking event logs for a failure, creating a GPO to map a drive, and writing a short PowerShell one-liner. It explains narrating actions clearly and verifying results before declaring completion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Home Lab and Presenting Certifications",
+              "learning_objective": "Learners will be able to build a Windows home lab and present lab work and certifications as evidence of skills.",
+              "description": "This topic covers using Hyper-V or VirtualBox with evaluation editions of Windows Server and Windows client to build a domain with DNS, DHCP, file shares, and Group Policy. It explains documenting lab projects on a resume or GitHub, and relevant certifications such as CompTIA A+, Microsoft 365 Certified: Endpoint Administrator Associate, and Microsoft Certified: Windows Server Hybrid Administrator Associate. Learners prepare a two-minute lab walkthrough.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions and the STAR Method",
+              "learning_objective": "Learners will be able to answer behavioural and HR questions using the STAR method with relevant examples.",
+              "description": "This topic covers the Situation, Task, Action, and Result structure, and common questions such as tell me about yourself, describe a time you solved a difficult problem, handled a frustrated person, worked under pressure, made a mistake, or learned a new technology quickly. It explains drawing examples from college projects, internships, and lab work, honestly admitting gaps, and discussing salary expectations and shift flexibility professionally.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mock Interview and Readiness Self-Assessment",
+              "learning_objective": "Learners will be able to evaluate their own interview readiness through a mock interview and create an improvement plan.",
+              "description": "This topic covers conducting a full mock interview combining rapid-fire, scenario, practical, and behavioural questions, recording answers, and assessing them against criteria such as accuracy, structure, clarity, and confidence. It explains identifying weak subjects from this pathway, creating a focused revision plan, practising saying I do not know but here is how I would find out, and preparing a final checklist for interview day.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Windows Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Windows Administration"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

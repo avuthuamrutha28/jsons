@@ -1,0 +1,1551 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Customer Service Interview Prep Guide for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for IT Support Engineer interviews in the Information Technology industry, with a strong emphasis on customer service. It combines the technical foundations interviewers test with the communication, empathy, process and professional skills that distinguish successful support engineers, and finishes with behavioural preparation, role-plays and mock interviews.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain the IT Support Engineer role and service desk structures, apply customer service principles such as empathy, ownership and expectation management, and communicate technical information clearly across phone, chat, email and in person. They will use ITIL concepts, ticketing systems and knowledge bases correctly, apply a structured troubleshooting method to hardware, operating system, software and networking issues, and handle accounts and data securely and lawfully. They will de-escalate difficult interactions, understand support metrics, and confidently answer technical, behavioural and situational interview questions through structured practice and mock interviews.",
+      "proficiency_pathway_pathway_json": "The pathway is sequenced from role understanding and customer service foundations, through process, tools and technical knowledge, to advanced interpersonal skills and interview practice, so that each subject builds on the previous one. It includes the following subjects: (1) IT Support Role and Service Desk Fundamentals; (2) Customer Service Principles in IT Support; (3) Communication Skills for Technical Support; (4) IT Service Management, ITIL and SLAs; (5) Ticketing, Documentation and Knowledge Management; (6) Troubleshooting Methodology and Customer-Centric Problem Solving; (7) Hardware, Operating System and Software Support Essentials; (8) Networking Fundamentals for Support Engineers; (9) Accounts, Access, Security Awareness and Data Privacy; (10) Remote Support Tools and Support Channels; (11) Handling Difficult Customers, Conflict and Escalations; (12) Support Metrics, Quality and Continuous Improvement; (13) Behavioural and Situational Interview Preparation; (14) Technical and Role-Play Interview Practice.",
+      "no_of_subjects": "14",
+      "subjects": [
+        {
+          "subject_name": "IT Support Role and Service Desk Fundamentals",
+          "subject_description": "This subject introduces the IT Support Engineer role, the structure of a service desk, support tiers, and the career context interviewers expect fresh graduates to understand.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the responsibilities of an IT Support Engineer, explain how a service desk is organised into support tiers, and articulate how customer service sits at the centre of the role. They will be able to answer common opening interview questions about why they want the role, what a typical day looks like, and how support contributes to business productivity, using accurate terminology and confident, well-structured answers.",
+          "subject_pathway_json": "This subject builds the foundation for the pathway by covering the IT Support Engineer job role, service desk models, L1/L2/L3 support tiers, internal and external customers, the business value of support, and the career progression interviewers commonly ask about.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Role and Responsibilities of an IT Support Engineer",
+              "learning_objective": "Learners will explain the core duties of an IT Support Engineer and relate each duty to customer outcomes in an interview answer.",
+              "description": "This topic covers the daily responsibilities of an IT Support Engineer, including logging and resolving tickets, installing and configuring hardware and software, managing user accounts, supporting end users by phone, chat, email and in person, and documenting solutions. It explains how technical work and customer service combine, why ownership of an issue matters, and how support engineers protect productivity. Learners practise answering the question \"What does an IT Support Engineer do?\" with specific, outcome-focused examples.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Service Desk Models and Structures",
+              "learning_objective": "Learners will distinguish between help desk, service desk, centralised, local, virtual and follow-the-sun models and describe where each is used.",
+              "description": "This topic explains the difference between a help desk and a service desk, and describes centralised, local, virtual and follow-the-sun service desk models. It covers single point of contact, the relationship between the service desk and other IT teams, in-house versus outsourced and managed service provider environments, and how shift work and global coverage affect customer experience. Learners prepare to discuss which model a prospective employer uses and what that means for their daily work.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Support Tiers and Escalation Levels",
+              "learning_objective": "Learners will describe L0, L1, L2 and L3 support levels and explain when and why issues move between tiers.",
+              "description": "This topic describes self-service (L0), first-line (L1), second-line (L2) and third-line or vendor (L3) support. It explains the scope of each tier, functional versus hierarchical escalation, shift-left strategies that move resolution closer to the user, and the responsibilities a fresh graduate typically holds at L1. Learners practise interview answers that show they understand their boundaries, know when to escalate, and continue to own communication with the customer after escalation.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Internal and External Customers in IT Support",
+              "learning_objective": "Learners will identify the different customer groups an IT Support Engineer serves and adapt their service approach to each.",
+              "description": "This topic defines internal customers such as employees, executives and other departments, and external customers such as clients and product users. It explains stakeholders, VIP support policies, service catalogues, and how expectations differ between groups. It covers why every user interaction affects the reputation of the IT department, and how to balance fairness with prioritisation. Learners prepare answers explaining how they would serve a senior executive and a new joiner with equal professionalism.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Business Value and Impact of IT Support",
+              "learning_objective": "Learners will explain how IT support reduces downtime, protects revenue and improves employee experience.",
+              "description": "This topic explains the business impact of IT support, including cost of downtime, productivity loss, employee experience, customer retention and brand perception. It introduces the idea of IT as a service provider, the link between support quality and business continuity, and how support data informs improvement decisions. Learners practise connecting technical actions to business outcomes so that interview answers show commercial awareness rather than only technical knowledge.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Career Path and Motivation for the Role",
+              "learning_objective": "Learners will construct a credible answer explaining their motivation for IT support and their intended career growth.",
+              "description": "This topic covers typical career paths from IT Support Engineer into system administration, networking, cloud, cybersecurity, service management and team leadership. It discusses entry-level certifications such as CompTIA A+, ITIL Foundation and vendor fundamentals, and how continuous learning is valued. Learners build honest, specific answers to \"Why do you want to work in IT support?\" and \"Where do you see yourself in five years?\" that link motivation to customer service.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Customer Service Principles in IT Support",
+          "subject_description": "This subject teaches the core principles of customer service applied to technical support, including empathy, ownership, expectation management and service mindset.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the principles of excellent customer service and apply them to IT support situations. They will demonstrate a service mindset, show empathy, take ownership of issues, manage customer expectations, and maintain professionalism. In interviews they will give examples showing how they put the user first while still following process, and explain why customer experience is as important as technical resolution.",
+          "subject_pathway_json": "This subject covers the customer service foundation of IT support: service mindset, empathy, ownership, expectation setting, professionalism and etiquette, customer experience versus customer satisfaction, and the moments of truth that shape how users perceive IT.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Service Mindset and Customer-First Attitude",
+              "learning_objective": "Learners will explain what a service mindset is and demonstrate it through interview examples.",
+              "description": "This topic defines a service mindset as consistently treating users as partners whose productivity matters. It covers patience, a positive attitude, reliability, willingness to help beyond the immediate request, and treating every ticket as a person rather than a number. It explains the difference between being helpful and being merely compliant. Learners prepare examples from college projects, internships or part-time jobs that show a customer-first attitude.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Empathy and Emotional Intelligence",
+              "learning_objective": "Learners will apply empathy and emotional intelligence to understand and respond to frustrated users.",
+              "description": "This topic explains empathy, sympathy and emotional intelligence, including self-awareness, self-regulation, social awareness and relationship management. It covers recognising emotional cues, acknowledging the impact of an issue on the user, empathy statements that sound genuine rather than scripted, and avoiding blame. Learners practise responding to a user who has lost work due to a system failure, showing understanding before moving to troubleshooting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ownership and Accountability",
+              "learning_objective": "Learners will demonstrate ownership of customer issues from first contact through to confirmed resolution.",
+              "description": "This topic covers the principle of owning an issue until it is resolved, including following up, keeping the customer informed after escalation, closing the loop, and admitting mistakes honestly. It contrasts ownership with passing the problem on. It explains accountability for commitments such as callback times. Learners prepare an interview answer describing a time they took responsibility for a problem and saw it through.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Setting and Managing Customer Expectations",
+              "learning_objective": "Learners will set realistic expectations about timelines, outcomes and next steps in support interactions.",
+              "description": "This topic explains how to set clear expectations about what will happen, who will do it, and when. It covers under-promising and over-delivering, communicating SLA targets, explaining delays transparently, offering workarounds, and confirming agreement. It discusses the risks of vague promises and how unmet expectations drive dissatisfaction more than the original issue. Learners practise phrasing expectation-setting statements for common support scenarios.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professionalism and Support Etiquette",
+              "learning_objective": "Learners will describe and apply professional etiquette across phone, chat, email and desk-side support.",
+              "description": "This topic covers professional conduct in IT support, including greeting and closing standards, using the customer's name, respecting time, appropriate language, avoiding jargon, punctuality for desk-side visits, respecting personal workspaces and devices, and maintaining composure. It also covers dress code, cultural sensitivity, inclusive language and professional boundaries. Learners prepare to explain how they would present themselves on their first day supporting users.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Customer Experience versus Customer Satisfaction",
+              "learning_objective": "Learners will differentiate customer experience from customer satisfaction and analyse the moments that shape user perception of IT.",
+              "description": "This topic distinguishes customer experience, the overall journey of interactions, from customer satisfaction, a measure of a single interaction. It introduces moments of truth, first impressions, effort reduction, consistency across channels and the emotional memory of a support experience. It explains why a technically correct fix can still create a poor experience. Learners analyse sample support journeys and identify where experience could be improved.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Communication Skills for Technical Support",
+          "subject_description": "This subject develops the verbal, written and listening skills needed to communicate technical information clearly to non-technical users.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to communicate clearly and confidently with users of varying technical ability. They will apply active listening, ask effective questions, explain technical concepts in plain language, write professional emails and chat messages, and adapt tone to each channel. In interviews they will demonstrate these skills directly, for example by explaining a technical concept to a non-technical interviewer or role-playing a support call.",
+          "subject_pathway_json": "This subject covers active listening, questioning techniques, explaining technical concepts simply, phone etiquette, written communication for email and chat, and tone adaptation across channels and audiences.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Active Listening Techniques",
+              "learning_objective": "Learners will apply active listening techniques to accurately capture user problems.",
+              "description": "This topic explains active listening, including giving full attention, avoiding interruptions, verbal acknowledgements, paraphrasing, summarising, and confirming understanding before acting. It covers barriers to listening such as assumptions, multitasking and premature troubleshooting. It explains how listening reduces repeat contacts and misdiagnosis. Learners practise paraphrasing a user's description of an issue and confirming the problem statement back to them.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Effective Questioning Techniques",
+              "learning_objective": "Learners will use open, closed and probing questions to gather complete diagnostic information.",
+              "description": "This topic covers open questions to understand context, closed questions to confirm specific facts, probing and funnel questioning, and the five Ws and how. It explains typical diagnostic questions such as when the issue started, what changed, who is affected and what error appears. It covers avoiding leading questions and asking in a non-judgemental way. Learners practise building a questioning sequence for a user who reports that the internet is not working.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Technical Concepts to Non-Technical Users",
+              "learning_objective": "Learners will explain technical concepts in plain language using analogies and step-by-step guidance.",
+              "description": "This topic covers translating jargon into plain language, using analogies, checking understanding, breaking instructions into small steps, and avoiding condescension. It explains how to judge a user's technical level and adjust explanations accordingly. It also covers explaining what caused an issue and how to prevent it. Learners practise explaining concepts such as DNS, VPN, cache or phishing as if to a non-technical interviewer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Telephone Support Communication",
+              "learning_objective": "Learners will conduct a structured, professional support call from greeting to closure.",
+              "description": "This topic covers the structure of a support call: greeting, identification and verification, problem capture, troubleshooting, resolution, summary and closure. It explains voice tone, pace, clarity, using hold and transfer correctly, handling silence during troubleshooting, and narrating actions during remote work. It covers call control and politely redirecting off-topic conversations. Learners role-play a full support call that could be used in an interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Written Communication for Email and Chat Support",
+              "learning_objective": "Learners will write clear, professional and well-structured support emails, chat replies and ticket updates.",
+              "description": "This topic covers writing support emails with clear subject lines, greeting, summary, steps and next actions, and concise chat responses with appropriate response times. It explains formatting numbered steps, avoiding ambiguity, proofreading, using templates without sounding robotic, and writing ticket updates that customers can understand. It also covers handling multiple concurrent chats. Learners draft sample replies for common requests such as a password reset or delayed hardware delivery.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Adapting Tone and Style Across Channels and Audiences",
+              "learning_objective": "Learners will evaluate and adapt communication tone for different channels, users and situations.",
+              "description": "This topic explains how tone, formality and detail differ across phone, chat, email, self-service portals and face-to-face support. It covers communicating with executives, new users, technical colleagues and users with accessibility needs, and adapting to cultural and language differences. It discusses positive language, avoiding negative phrasing, and managing tone in written messages where emotion is hard to read. Learners evaluate sample messages and rewrite them for a different audience.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "IT Service Management, ITIL and SLAs",
+          "subject_description": "This subject introduces IT Service Management concepts, ITIL 4 practices and service level agreements that govern how IT support is delivered.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain IT Service Management and the ITIL 4 practices most relevant to the service desk. They will distinguish incidents, service requests, problems and changes, describe prioritisation using impact and urgency, and explain how SLAs, OLAs and underpinning contracts shape customer commitments. In interviews they will use ITIL vocabulary accurately and show how process supports good customer service rather than replacing it.",
+          "subject_pathway_json": "This subject covers ITSM and ITIL 4 foundations, the service desk practice, incident versus request versus problem versus change, priority matrices, SLAs and OLAs, and major incident awareness.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Introduction to IT Service Management and ITIL 4",
+              "learning_objective": "Learners will describe IT Service Management and the key concepts of the ITIL 4 framework.",
+              "description": "This topic explains IT Service Management as delivering IT as valuable services. It introduces ITIL 4, the service value system, service value chain, guiding principles such as focus on value and keep it simple, and the four dimensions of service management. It briefly mentions other frameworks such as COBIT and ISO/IEC 20000. Learners prepare to answer \"What is ITIL and why is it used?\" in clear, non-academic language.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Incidents, Service Requests, Problems and Changes",
+              "learning_objective": "Learners will classify support contacts as incidents, service requests, problems or changes.",
+              "description": "This topic defines an incident as an unplanned interruption or reduction in service quality, a service request as a user request for something standard, a problem as the underlying cause of one or more incidents, and a change as an addition, modification or removal. It explains known errors, workarounds and the relationships between these practices. Learners classify sample tickets and explain their reasoning, a common interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Incident Management Lifecycle",
+              "learning_objective": "Learners will describe the stages of the incident management lifecycle from logging to closure.",
+              "description": "This topic covers identification, logging, categorisation, prioritisation, initial diagnosis, escalation, investigation, resolution, recovery and closure. It explains the importance of restoring service quickly, user confirmation before closure, and communicating at every stage. It covers incident models for recurring issues and how the service desk coordinates with resolver groups. Learners walk through an incident from first call to closure as they would in an interview.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prioritisation Using Impact and Urgency",
+              "learning_objective": "Learners will apply an impact and urgency matrix to assign ticket priority.",
+              "description": "This topic explains impact as the scope of business effect and urgency as how quickly resolution is needed, and how they combine in a priority matrix from P1 to P4 or P5. It covers VIP considerations, business-critical services, workload balancing and avoiding priority inflation. It explains how to communicate priority decisions to users who feel their issue should be higher. Learners prioritise a queue of sample tickets and justify the order.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Service Level Agreements, OLAs and Underpinning Contracts",
+              "learning_objective": "Learners will explain SLAs, OLAs and underpinning contracts and how they affect customer commitments.",
+              "description": "This topic defines service level agreements between IT and customers, operational level agreements between internal teams, and underpinning contracts with vendors. It covers response time versus resolution time, business hours versus calendar hours, SLA breaches, pausing SLA clocks appropriately, and reporting. It explains why ethical SLA practice matters and why closing tickets prematurely damages trust. Learners answer how they would act when an SLA is about to be breached.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Major Incidents and Communication During Outages",
+              "learning_objective": "Learners will describe the service desk's role in major incidents and draft clear outage communications.",
+              "description": "This topic explains what makes an incident major, the major incident process, the role of the incident manager, and how the service desk handles high contact volumes. It covers status page updates, broadcast messages, linking related tickets to a parent incident, consistent messaging, and post-incident reviews. It explains how calm, honest communication protects trust during outages. Learners draft an outage notification and a user-facing update script.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Ticketing, Documentation and Knowledge Management",
+          "subject_description": "This subject covers the tools and habits for recording, tracking and sharing support work, including ticketing systems and knowledge bases.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use ticketing systems effectively, write accurate and complete ticket notes, and contribute to a knowledge base. They will explain the purpose of each ticket field, write documentation that a colleague or customer can follow, and apply knowledge-centred service principles. In interviews they will describe how good documentation improves first contact resolution, handovers and customer experience.",
+          "subject_pathway_json": "This subject covers ticketing tools such as ServiceNow, Jira Service Management, Zendesk and Freshservice, ticket lifecycle and fields, writing quality ticket notes, knowledge base articles, Knowledge-Centred Service, and asset and configuration records.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Ticketing Systems and Common Tools",
+              "learning_objective": "Learners will describe the purpose and core features of ticketing systems used in IT support.",
+              "description": "This topic explains why ticketing systems are used, including tracking, accountability, reporting and audit. It introduces common tools such as ServiceNow, Jira Service Management, Zendesk, Freshservice and ManageEngine ServiceDesk Plus. It covers queues, assignment groups, self-service portals, email-to-ticket, automation rules and notifications. Learners prepare to discuss any ticketing tool they have used and how quickly they could learn a new one.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ticket Lifecycle and Fields",
+              "learning_objective": "Learners will explain the ticket lifecycle and correctly complete key ticket fields.",
+              "description": "This topic covers ticket states such as new, assigned, in progress, pending or on hold, resolved and closed. It explains fields including caller, category, subcategory, configuration item, impact, urgency, priority, assignment group, short description, work notes and customer-visible comments. It covers reopening rules and why accurate categorisation matters for reporting and routing. Learners complete sample tickets using correct fields and states.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Quality Ticket Notes",
+              "learning_objective": "Learners will write clear, factual and complete ticket notes that support handover and audit.",
+              "description": "This topic explains how to write ticket notes that record symptoms, error messages, steps taken, results, next actions and customer communication. It distinguishes internal work notes from customer-visible comments and covers objective, professional language. It explains why notes must allow another engineer to continue without re-asking the customer. Learners rewrite poor ticket notes into high-quality notes, an exercise often used in assessments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Knowledge Base Articles and Self-Service Content",
+              "learning_objective": "Learners will create a knowledge base article that a user or colleague can follow independently.",
+              "description": "This topic covers the structure of a knowledge article: title, symptoms, environment, cause, resolution steps, screenshots and related links. It explains writing for the intended audience, user-facing versus internal articles, keeping articles current, and measuring article usefulness. It covers how self-service reduces ticket volume and empowers users. Learners write a short knowledge article for a common issue such as mapping a network drive.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Knowledge-Centred Service Principles",
+              "learning_objective": "Learners will explain Knowledge-Centred Service and how it improves support efficiency.",
+              "description": "This topic introduces Knowledge-Centred Service, the practice of capturing, structuring, reusing and improving knowledge as part of resolving issues. It covers the solve loop and evolve loop, searching early, reusing articles, flagging outdated content and creating content in the workflow. It explains how KCS improves first contact resolution and consistency. Learners prepare to describe how they would use and contribute to a knowledge base in their first months.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asset and Configuration Records",
+              "learning_objective": "Learners will explain how asset and configuration records support troubleshooting and customer service.",
+              "description": "This topic explains IT asset management and configuration management, including the configuration management database, configuration items, relationships, asset tags, warranty information and lifecycle stages from procurement to disposal. It covers why accurate records speed up diagnosis, support audits and protect data during disposal. Learners explain how they would use asset information when a user reports a faulty laptop.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Troubleshooting Methodology and Customer-Centric Problem Solving",
+          "subject_description": "This subject teaches a structured troubleshooting method and shows how to keep the customer informed and involved while solving problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply a structured troubleshooting methodology to technical problems while maintaining excellent customer communication. They will gather information, form and test hypotheses, isolate root causes, implement and verify fixes, and document outcomes. They will balance quick workarounds against permanent fixes. In interviews they will walk through their problem-solving approach for unfamiliar scenarios logically and calmly.",
+          "subject_pathway_json": "This subject covers the CompTIA troubleshooting methodology, information gathering, isolation techniques, workarounds versus permanent fixes, verifying resolution with the customer, and handling problems the engineer does not know how to solve.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Structured Troubleshooting Methodology",
+              "learning_objective": "Learners will apply a step-by-step troubleshooting methodology to a support problem.",
+              "description": "This topic covers the widely taught troubleshooting steps: identify the problem, establish a theory of probable cause, test the theory, establish a plan of action, implement the solution, verify full functionality and implement preventive measures, and document findings. It explains questioning the obvious, considering multiple approaches and following company policy. Learners apply the method to an interview scenario such as a printer that will not print.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Information Gathering and Problem Definition",
+              "learning_objective": "Learners will gather symptoms and context to define a problem accurately before attempting fixes.",
+              "description": "This topic explains how to define the problem precisely, including symptoms, scope, frequency, recent changes, error messages, affected users and business impact. It covers reproducing issues, checking logs, using screenshots, checking known issues and searching the knowledge base. It explains why a clear problem statement prevents wasted effort and customer frustration. Learners convert a vague complaint into a precise problem statement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Isolation and Root Cause Analysis Techniques",
+              "learning_objective": "Learners will analyse problems using isolation techniques and simple root cause analysis methods.",
+              "description": "This topic covers divide-and-conquer, top-down and bottom-up approaches, swapping known-good components, testing with another user or device, and the OSI model as a troubleshooting aid. It introduces root cause analysis tools such as the five whys and fishbone diagrams. It explains distinguishing symptoms from causes. Learners analyse a scenario where several users report slow application performance and isolate the likely cause.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Workarounds versus Permanent Fixes",
+              "learning_objective": "Learners will evaluate when to provide a workaround and when to pursue a permanent fix.",
+              "description": "This topic explains the value of restoring the user quickly with a workaround, the risks of workarounds that bypass security or policy, and when to raise a problem record for a permanent fix. It covers communicating clearly that a solution is temporary and what happens next. Learners evaluate scenarios and justify whether to apply a workaround, escalate, or both.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Verifying Resolution and Closing the Loop",
+              "learning_objective": "Learners will verify fixes with the customer and close tickets with clear confirmation and prevention advice.",
+              "description": "This topic covers testing the fix in the user's real workflow, asking the user to confirm resolution, explaining what was done in plain language, offering prevention tips, and closing tickets only with confirmation or according to policy. It explains follow-up for intermittent issues and satisfaction surveys. Learners practise a closing conversation that leaves the user confident and informed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Problems You Cannot Immediately Solve",
+              "learning_objective": "Learners will respond professionally and honestly when they do not know the answer to a technical problem.",
+              "description": "This topic covers honest communication when an answer is unknown, using the knowledge base, asking colleagues, researching vendor documentation, escalating correctly, and keeping the customer updated. It explains how interviewers use unfamiliar questions to test attitude and approach. Learners practise answering \"What would you do if you could not fix a user's problem?\" with a structured, customer-focused response.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Hardware, Operating System and Software Support Essentials",
+          "subject_description": "This subject covers the endpoint, operating system and application knowledge most frequently tested in IT support interviews for fresh graduates.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain computer hardware components, common hardware faults, Windows, macOS and Linux basics, mobile device support, software installation and Microsoft 365 support. They will describe how to diagnose common endpoint issues and how to communicate the impact and next steps to users. In interviews they will confidently answer foundational technical questions while showing customer awareness.",
+          "subject_pathway_json": "This subject covers PC hardware and peripherals, Windows administration basics, macOS and Linux fundamentals, mobile devices, software installation and licensing, Microsoft 365 and email clients, and printer support.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Computer Hardware Components and Common Faults",
+              "learning_objective": "Learners will identify computer hardware components and diagnose common hardware faults.",
+              "description": "This topic covers CPU, RAM, storage types including HDD, SSD and NVMe, motherboard, power supply, graphics, ports and peripherals. It explains common faults such as no power, no display, overheating, failing drives, beep codes, and loose connections. It covers BIOS and UEFI basics, POST, warranty and replacement processes, and safe handling including ESD precautions. Learners answer typical interview questions such as \"A laptop will not turn on — what do you check?\"",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Windows Operating System Support",
+              "learning_objective": "Learners will describe common Windows support tasks and the built-in tools used to perform them.",
+              "description": "This topic covers Windows editions, user profiles, Control Panel and Settings, Task Manager, Event Viewer, Device Manager, Disk Management, Services, System Restore, Safe Mode, Windows Update, drivers, and common utilities such as ipconfig, ping, sfc and chkdsk. It explains blue screen errors, slow performance, profile corruption and boot issues. Learners explain how they would troubleshoot a slow Windows laptop for a frustrated user.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "macOS and Linux Fundamentals for Support",
+              "learning_objective": "Learners will describe basic support tasks on macOS and Linux endpoints.",
+              "description": "This topic introduces macOS System Settings, Finder, Activity Monitor, Disk Utility, Keychain and Time Machine, and Linux basics including distributions, file system hierarchy, users and permissions, package managers and common terminal commands. It explains how support differs across platforms and the importance of mixed-environment awareness. Learners prepare to answer basic cross-platform questions and to admit gaps while showing willingness to learn.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mobile Device Support",
+              "learning_objective": "Learners will explain how to support smartphones and tablets in a corporate environment.",
+              "description": "This topic covers iOS and Android basics, corporate email and app configuration, mobile device management tools such as Microsoft Intune, bring-your-own-device policies, enrolment, remote wipe, lost or stolen device procedures, and multi-factor authentication apps. It explains respecting user privacy on personal devices. Learners answer how they would help a user who cannot receive company email on a new phone.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Software Installation, Updates and Licensing",
+              "learning_objective": "Learners will describe how software is installed, updated and licensed in a managed environment.",
+              "description": "This topic covers manual and automated software deployment, software centres and self-service catalogues, patching and update management, compatibility checks, administrator rights, approved software lists, licence types and compliance, and the legal risk of unlicensed software. It explains handling requests for unapproved software politely while following policy. Learners practise declining a non-standard software request while offering a compliant alternative.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Microsoft 365, Email and Collaboration Tool Support",
+              "learning_objective": "Learners will troubleshoot common issues in email clients and collaboration tools.",
+              "description": "This topic covers Outlook profiles, mailbox size limits, shared mailboxes, calendar delegation, Teams audio and video issues, OneDrive and SharePoint sync problems, and Google Workspace equivalents. It explains common causes such as cached credentials, network issues and licence assignment. Learners explain how they would help a user whose Outlook is not receiving email, combining technical steps with clear communication.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Printer and Peripheral Support",
+              "learning_objective": "Learners will troubleshoot common printer and peripheral issues.",
+              "description": "This topic covers local and network printers, print queues, print spoolers, drivers, mapping printers, paper jams, scanning to email, and peripherals such as docking stations, monitors, headsets, keyboards and webcams. It explains a logical approach to peripheral faults and when to engage vendors. Learners answer the classic interview question about troubleshooting a printer that will not print.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Networking Fundamentals for Support Engineers",
+          "subject_description": "This subject covers the networking concepts that IT support interviews commonly test and that underpin many user connectivity issues.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the OSI and TCP/IP models, IP addressing, DHCP, DNS, common ports, wired and wireless networking, and VPN connectivity. They will troubleshoot basic connectivity issues using standard command-line tools and explain findings to users in simple terms. In interviews they will answer foundational networking questions accurately and walk through a structured approach to \"no internet\" scenarios.",
+          "subject_pathway_json": "This subject covers network models, IP addressing and subnetting basics, DHCP and DNS, common ports and protocols, Wi-Fi and wired troubleshooting, VPN and remote connectivity, and network troubleshooting commands.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "OSI and TCP/IP Models",
+              "learning_objective": "Learners will explain the layers of the OSI and TCP/IP models and use them to describe network issues.",
+              "description": "This topic explains the seven OSI layers and four TCP/IP layers, the function of each, and example protocols and devices at each layer. It shows how the model helps structure troubleshooting from physical connections upward. Learners prepare to explain the OSI model briefly and to map a user issue, such as an unplugged cable or DNS failure, to the correct layer.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IP Addressing, Subnetting Basics and DHCP",
+              "learning_objective": "Learners will explain IPv4 and IPv6 addressing, subnet masks, default gateways and DHCP.",
+              "description": "This topic covers IPv4 structure, private and public addresses, subnet masks and CIDR notation at a basic level, default gateway, APIPA addresses, an introduction to IPv6, static versus dynamic addressing, and the DHCP process including lease renewal. It explains how address issues cause connectivity failures. Learners interpret a sample ipconfig output and identify why a user has no network access.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DNS and Name Resolution",
+              "learning_objective": "Learners will explain how DNS works and troubleshoot common name resolution problems.",
+              "description": "This topic explains domain names, DNS servers, record types such as A, AAAA, CNAME and MX, the resolution process, DNS caching, and the hosts file. It covers symptoms of DNS failure such as websites not loading while IP addresses respond, and tools such as nslookup and flushing the DNS cache. Learners explain DNS to a non-technical user and describe a DNS troubleshooting sequence.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Ports, Protocols and Network Devices",
+              "learning_objective": "Learners will identify common ports, protocols and network devices used in business environments.",
+              "description": "This topic covers protocols including HTTP, HTTPS, FTP, SSH, RDP, SMTP, IMAP, POP3, DNS and DHCP with their well-known ports. It explains routers, switches, access points, firewalls, proxies and load balancers, and the difference between TCP and UDP. Learners prepare for rapid-fire interview questions on ports and devices and explain why a firewall rule might block a user's application.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wired, Wireless and VPN Connectivity Troubleshooting",
+              "learning_objective": "Learners will troubleshoot wired, wireless and VPN connectivity issues for end users.",
+              "description": "This topic covers cable and port checks, network adapter status, Wi-Fi standards, SSIDs, signal strength, interference, authentication methods, captive portals, and VPN client issues such as credentials, certificates and split tunnelling. It explains supporting remote workers on home networks while setting clear boundaries about personal equipment. Learners walk through supporting a remote user who cannot connect to the VPN.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Network Troubleshooting Commands and Tools",
+              "learning_objective": "Learners will select and interpret basic network troubleshooting commands to diagnose connectivity issues.",
+              "description": "This topic covers ipconfig and ifconfig, ping, tracert and traceroute, nslookup, netstat, pathping, and speed tests, along with what their output means. It explains a logical sequence of tests from the local machine to the gateway, DNS and external sites. It covers explaining results to users without jargon. Learners analyse sample outputs and decide the most likely cause of a reported issue.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Accounts, Access, Security Awareness and Data Privacy",
+          "subject_description": "This subject covers identity and access tasks, security practices and the legal and ethical responsibilities an IT Support Engineer holds when handling user accounts and data.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to perform and explain identity and access support tasks securely, verify caller identity, recognise social engineering, respond to suspected security incidents, and handle personal data in line with privacy law and company policy. In interviews they will show that they balance helpfulness with security, never bypass controls to please a customer, and understand the legal risks of mishandling data.",
+          "subject_pathway_json": "This subject covers Active Directory and Entra ID basics, password resets and MFA, caller identity verification, social engineering and phishing, security incident first response, data privacy laws such as India's DPDP Act and GDPR, and acceptable use and confidentiality.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Active Directory, Entra ID and Account Management",
+              "learning_objective": "Learners will describe common account management tasks in directory services.",
+              "description": "This topic introduces Active Directory, domains, organisational units, users, groups and Group Policy, and cloud identity with Microsoft Entra ID. It covers creating accounts, unlocking accounts, joiner-mover-leaver processes, group membership, shared resources and the principle of least privilege. It explains why access requests need approval. Learners explain how they would handle a request to grant a user access to a shared folder.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Password Resets, MFA and Caller Identity Verification",
+              "learning_objective": "Learners will apply secure procedures for password resets, MFA issues and verifying user identity.",
+              "description": "This topic covers identity verification methods, call-back procedures, self-service password reset, password policies, multi-factor authentication methods, lost MFA devices, and why helpdesk staff must never ask for or share passwords. It explains handling users who are impatient with verification, explaining that the steps protect them. Learners role-play a password reset where the caller cannot pass verification.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Social Engineering and Phishing Awareness",
+              "learning_objective": "Learners will recognise social engineering tactics and respond appropriately to suspicious requests.",
+              "description": "This topic covers phishing, spear phishing, vishing, smishing, pretexting, tailgating and impersonation of executives or IT staff, including attacks that target help desks directly. It explains red flags such as urgency, authority pressure and unusual requests, and the correct reporting process. Learners analyse a scenario where a caller claiming to be a senior manager demands an urgent password reset and explain their response.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "First Response to Security Incidents",
+              "learning_objective": "Learners will describe the service desk's first response actions when a security incident is suspected.",
+              "description": "This topic covers recognising possible malware, ransomware, compromised accounts and data leaks, and first response steps such as isolating the device from the network, preserving evidence, not attempting unauthorised fixes, and escalating to the security team. It explains calm communication with a worried user and confidentiality. Learners outline what they would do if a user reports clicking a suspicious link.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Privacy, Confidentiality and Legal Compliance",
+              "learning_objective": "Learners will explain their legal and ethical responsibilities when accessing and handling user data.",
+              "description": "This topic introduces data protection principles under India's Digital Personal Data Protection Act 2023, the EU GDPR, and sector requirements, along with the Information Technology Act 2000. It covers consent for remote access, handling personal data on devices, confidentiality agreements, data minimisation, secure disposal and reporting breaches. Learners explain why they would seek permission before viewing a user's files. This topic offers general awareness, not legal advice.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Acceptable Use Policies and Ethical Conduct",
+              "learning_objective": "Learners will apply acceptable use policies and ethical principles to support situations.",
+              "description": "This topic covers acceptable use policies, privileged access responsibilities, avoiding misuse of administrator rights, conflicts of interest, honesty in reporting, and handling requests that violate policy, such as accessing another employee's mailbox without authorisation. It explains how to say no respectfully while escalating appropriately. Learners answer ethical scenario questions commonly asked in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Remote Support Tools and Support Channels",
+          "subject_description": "This subject covers the tools and channels used to deliver support remotely and across multiple contact methods.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe common remote support tools, conduct remote sessions with proper consent and transparency, and manage support across phone, email, chat, self-service and desk-side channels. They will explain omnichannel support and how to deliver a consistent experience. In interviews they will show awareness of tools used in modern hybrid workplaces and of good remote support etiquette.",
+          "subject_pathway_json": "This subject covers remote desktop and remote assistance tools, remote session etiquette and consent, multichannel and omnichannel support, chatbots and AI-assisted support, desk-side and on-site visits, and supporting hybrid and remote workers.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Remote Support and Remote Desktop Tools",
+              "learning_objective": "Learners will describe common remote support tools and their appropriate uses.",
+              "description": "This topic covers Remote Desktop Protocol, Windows Quick Assist, TeamViewer, AnyDesk, BeyondTrust, ConnectWise, and remote management and monitoring platforms. It explains attended versus unattended access, session recording, security features and why only approved tools should be used. Learners prepare to discuss remote tools they know and how they would quickly learn the tool a company uses.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Remote Session Etiquette and Consent",
+              "learning_objective": "Learners will conduct remote sessions with clear consent, transparency and respect for user privacy.",
+              "description": "This topic covers asking permission before connecting, explaining what will be done, asking users to close confidential documents, narrating actions, avoiding personal files, handing back control, and ending sessions properly. It explains why consent and transparency build trust and support legal compliance. Learners practise a script for opening and closing a remote session.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multichannel and Omnichannel Support",
+              "learning_objective": "Learners will compare support channels and explain how omnichannel support creates a consistent experience.",
+              "description": "This topic covers phone, email, live chat, messaging platforms, self-service portals, walk-up desks and social channels. It explains the strengths and limitations of each, channel selection by issue type, continuity of context across channels, and avoiding repeated questions. Learners compare channels and recommend the most suitable one for scenarios such as an urgent outage versus a routine access request.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Chatbots, Automation and AI-Assisted Support",
+              "learning_objective": "Learners will explain how chatbots, automation and AI tools support service desks and where human judgement remains essential.",
+              "description": "This topic covers virtual agents, automated ticket routing, password reset automation, AI-suggested answers, knowledge search and sentiment detection. It explains benefits such as faster response and 24/7 availability, and limitations including accuracy, privacy and the need for human empathy in complex cases. It covers responsible use of AI tools with company data. Learners prepare to discuss how they would work alongside automation.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Desk-Side and On-Site Support",
+              "learning_objective": "Learners will deliver professional desk-side and on-site support visits.",
+              "description": "This topic covers scheduling and confirming visits, punctuality, carrying the right equipment, respecting workspace and confidentiality, safe handling of hardware, health and safety awareness, explaining work while minimising disruption, and confirming satisfaction before leaving. It covers walk-up tech bars and equipment handovers. Learners describe how they would handle a desk-side visit to replace a faulty monitor for a busy user.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Supporting Hybrid and Remote Workers",
+              "learning_objective": "Learners will explain the specific challenges of supporting hybrid and remote workers and how to address them.",
+              "description": "This topic covers home network limitations, device shipping and provisioning, onboarding remote employees, time zone differences, collaboration tool issues, security risks of home environments and public Wi-Fi, and building rapport without face-to-face contact. It explains setting boundaries on supporting personal equipment. Learners explain how they would support a new remote employee on their first day.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Handling Difficult Customers, Conflict and Escalations",
+          "subject_description": "This subject prepares learners to manage challenging interactions, de-escalate conflict and escalate issues professionally.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to recognise the causes of customer frustration, apply de-escalation techniques, deliver bad news constructively, say no while offering alternatives, and escalate issues appropriately. They will remain calm under pressure and protect their own wellbeing. In interviews they will give structured examples of handling difficult people and answer situational questions about angry users, repeated issues and conflicting priorities.",
+          "subject_pathway_json": "This subject covers understanding customer frustration, de-escalation techniques, handling angry, demanding or abusive users, delivering bad news, saying no positively, escalation etiquette, managing complaints and service recovery, and stress management.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding the Causes of Customer Frustration",
+              "learning_objective": "Learners will analyse common causes of user frustration in IT support interactions.",
+              "description": "This topic covers the causes of frustration including lost productivity, deadlines, repeated issues, long waits, being transferred, jargon, feeling unheard and previous poor experiences. It explains how frustration is usually directed at the situation rather than the engineer. Learners analyse sample interactions and identify the underlying cause of each user's emotion, which helps them respond with empathy rather than defensiveness.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "De-escalation Techniques",
+              "learning_objective": "Learners will apply proven de-escalation techniques to calm upset users.",
+              "description": "This topic covers staying calm, letting the user speak, acknowledging feelings, apologising for the experience, using the user's name, lowering voice and pace, focusing on what can be done, and models such as HEARD (hear, empathise, apologise, resolve, diagnose) and LAST (listen, apologise, solve, thank). It explains phrases to use and avoid. Learners role-play de-escalating an angry user whose laptop failed before a presentation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Demanding, Repeat and Abusive Customers",
+              "learning_objective": "Learners will respond appropriately to demanding, repeat-contact and abusive users while following policy.",
+              "description": "This topic covers users who demand immediate service, repeat callers with unresolved issues, users who request policy exceptions, and abusive behaviour. It explains setting boundaries respectfully, consistent fairness, involving a supervisor, documenting interactions, and company policies on abusive contacts. Learners answer interview questions such as \"How would you handle a user who shouts at you?\" with calm, policy-aware responses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delivering Bad News and Saying No Positively",
+              "learning_objective": "Learners will deliver unwelcome news and decline requests while maintaining the relationship.",
+              "description": "This topic covers communicating delays, data loss, policy refusals and hardware unavailability honestly. It explains positive language, focusing on alternatives, explaining the reason behind a policy, and offering next steps. It covers the difference between \"I can't\" and \"Here's what I can do\". Learners practise telling a user that their deleted files cannot be recovered and that a requested software title is not approved.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Escalation Etiquette and Collaboration with Resolver Teams",
+              "learning_objective": "Learners will escalate issues correctly and collaborate effectively with other teams.",
+              "description": "This topic covers when to escalate, information to include in an escalation, warm versus cold handovers, following up with resolver teams, respecting other teams' processes, and keeping the customer informed throughout. It explains managerial escalation for urgent business impact and how to escalate without blaming. Learners write an escalation note and explain to a user what will happen next.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Complaints Handling and Service Recovery",
+              "learning_objective": "Learners will evaluate complaints and plan service recovery actions that restore trust.",
+              "description": "This topic explains the service recovery paradox, complaint handling steps, root cause of complaints, apologising sincerely, putting things right, following up and using complaints to improve service. It covers formal complaint processes and documentation. Learners evaluate a scenario where a ticket was closed without fixing the issue and design a recovery plan that restores the user's confidence.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stress Management and Resilience",
+              "learning_objective": "Learners will describe strategies to manage stress and maintain resilience in high-volume support roles.",
+              "description": "This topic covers sources of stress in support roles such as high ticket volume, difficult calls, shift work and outages. It explains resilience strategies including short resets between calls, peer support, prioritisation, time management, healthy boundaries and seeking help from supervisors. It covers not taking criticism personally. Learners prepare an honest answer to \"How do you handle pressure?\" with practical examples.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Support Metrics, Quality and Continuous Improvement",
+          "subject_description": "This subject explains how IT support performance and customer satisfaction are measured and improved.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain key service desk metrics, interpret customer satisfaction results, understand quality assurance practices, and suggest improvements based on data and feedback. They will explain how metrics should be balanced so that speed does not come at the expense of quality. In interviews they will discuss metrics confidently and show a continuous improvement mindset.",
+          "subject_pathway_json": "This subject covers service desk KPIs, CSAT, NPS and CES, first contact resolution, quality assurance and call monitoring, using feedback to improve, and continual improvement practices.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Key Service Desk Metrics and KPIs",
+              "learning_objective": "Learners will explain common service desk metrics and what each measures.",
+              "description": "This topic covers first response time, average handle time, mean time to resolve, first contact resolution, ticket backlog, reopen rate, SLA compliance, abandonment rate and escalation rate. It explains how metrics are used for planning, and the risks of gaming metrics such as closing tickets prematurely. Learners prepare to explain which metrics they think matter most and why.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Customer Satisfaction Measures: CSAT, NPS and CES",
+              "learning_objective": "Learners will distinguish CSAT, NPS and Customer Effort Score and interpret simple results.",
+              "description": "This topic explains customer satisfaction score surveys, Net Promoter Score, Customer Effort Score, survey timing, response rates, and interpreting comments. It covers why low effort strongly predicts loyalty, and how to respond to negative feedback constructively. Learners interpret sample survey results and identify what they reveal about service quality.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "First Contact Resolution and Shift-Left",
+              "learning_objective": "Learners will explain first contact resolution and identify ways to increase it.",
+              "description": "This topic explains first contact resolution, why it strongly influences satisfaction and cost, and strategies to improve it, including better knowledge, broader L1 permissions, training, remote tools and self-service. It explains the shift-left approach of resolving issues at the lowest appropriate level. Learners suggest practical ways a new engineer can raise their own first contact resolution rate.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Quality Assurance and Call Monitoring",
+              "learning_objective": "Learners will describe quality assurance practices and how engineers can use quality feedback.",
+              "description": "This topic covers ticket audits, call and chat monitoring, quality scorecards, calibration sessions, coaching, and criteria such as greeting, verification, accuracy, empathy, documentation and closure. It explains receiving feedback openly and using it for development. Learners answer \"How do you respond to negative feedback from a manager?\" with a growth-focused example.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Continual Improvement and Feedback Loops",
+              "learning_objective": "Learners will propose service improvements using data, feedback and trend analysis.",
+              "description": "This topic covers the ITIL continual improvement model, identifying trends in recurring tickets, suggesting knowledge articles or automation, proposing process changes, and measuring results. It explains how even junior engineers can contribute ideas. Learners create a short improvement proposal based on a sample ticket trend, such as frequent password lockouts.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Behavioural and Situational Interview Preparation",
+          "subject_description": "This subject prepares fresh graduates to answer behavioural, situational and HR interview questions for IT support roles with structured, authentic examples.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to prepare and deliver structured answers to behavioural, situational and HR questions using the STAR method. They will build a bank of personal examples from education, projects, internships and part-time work that demonstrate customer service, teamwork, problem solving and learning agility. They will answer questions about strengths, weaknesses and shift work honestly, and ask insightful questions of the interviewer.",
+          "subject_pathway_json": "This subject covers the IT support interview process, the STAR method, building a personal example bank, common behavioural questions, situational and customer service scenarios, HR questions, and questions to ask the interviewer.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The IT Support Interview Process",
+              "learning_objective": "Learners will describe the typical stages of an IT support hiring process and prepare for each.",
+              "description": "This topic covers application screening, aptitude and technical tests, telephone screens, technical interviews, role-play exercises, HR interviews and offer discussions. It explains researching the company, understanding the job description, virtual interview etiquette, and preparing a short self-introduction. Learners build a preparation checklist covering each stage of the process.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The STAR Method for Structured Answers",
+              "learning_objective": "Learners will apply the STAR method to structure clear behavioural answers.",
+              "description": "This topic explains Situation, Task, Action and Result, keeping answers concise, focusing on personal actions using \"I\" rather than \"we\", quantifying results where possible, and adding reflection or learning. It covers common mistakes such as rambling or vague results. Learners convert unstructured stories into well-formed STAR answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Personal Example Bank",
+              "learning_objective": "Learners will create a bank of personal examples that demonstrate key IT support competencies.",
+              "description": "This topic guides learners to collect examples from college projects, internships, labs, volunteer work, part-time customer-facing jobs and helping friends or family with technology. It maps examples to competencies including customer service, communication, teamwork, problem solving, handling pressure, learning quickly and integrity. Learners create a personal example bank they can adapt to many questions.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Behavioural Questions",
+              "learning_objective": "Learners will deliver strong answers to common behavioural questions for IT support roles.",
+              "description": "This topic covers questions such as describing a time you helped someone with a technical problem, dealt with a difficult person, worked under pressure, made a mistake, learned something quickly, worked in a team or went beyond expectations. It explains what interviewers are assessing in each. Learners practise answers using their example bank and the STAR method.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Situational and Customer Service Scenario Questions",
+              "learning_objective": "Learners will evaluate customer service scenarios and give reasoned, process-aware responses.",
+              "description": "This topic covers hypothetical questions such as handling two urgent requests at once, a VIP demanding priority, a user asking for admin rights, an issue you cannot fix, a colleague giving wrong information, or an angry user during an outage. It explains balancing empathy, policy, security and prioritisation. Learners evaluate each scenario and explain the reasoning behind their chosen response.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "HR Questions, Strengths, Weaknesses and Shift Flexibility",
+              "learning_objective": "Learners will answer HR questions honestly and professionally.",
+              "description": "This topic covers \"Tell me about yourself\", strengths and weaknesses, why this company, salary expectations at a general level, willingness to work shifts, weekends or on-call, relocation, and handling questions about gaps or lack of experience. It explains honest, positive framing and awareness that some personal questions may be inappropriate or unlawful to ask. Learners prepare concise, authentic HR answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questions to Ask the Interviewer",
+              "learning_objective": "Learners will create thoughtful questions to ask interviewers that show interest and customer focus.",
+              "description": "This topic covers questions about team structure, ticketing tools, training and onboarding, typical tickets, how success is measured, customer satisfaction practices, career growth and certification support. It explains which questions to avoid early in the process. Learners create a shortlist of questions tailored to a specific role and company.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Technical and Role-Play Interview Practice",
+          "subject_description": "This subject consolidates the pathway through technical question practice, live role-play scenarios and mock interviews for IT support roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to answer rapid technical questions accurately, perform convincing support call role-plays, explain their troubleshooting approach aloud, and complete a full mock interview. They will evaluate their own performance against an interviewer's criteria and identify areas to improve. By the end, they will be ready to demonstrate both technical competence and excellent customer service in a real interview.",
+          "subject_pathway_json": "This subject covers rapid-fire technical questions, thinking aloud during troubleshooting questions, support call role-play exercises, written ticket and email exercises, full mock interviews with self-evaluation, and post-interview follow-up.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Customer Service"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Rapid-Fire Technical Fundamentals Questions",
+              "learning_objective": "Learners will recall and explain core technical facts frequently asked in IT support interviews.",
+              "description": "This topic covers short-answer questions on hardware components, operating systems, ports, DNS, DHCP, IP addressing, Active Directory, RAID levels, backups, malware types, cloud basics and ticketing terminology. It explains answering concisely, giving a simple example, and admitting gaps honestly. Learners complete a practice set of rapid questions and review weak areas.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Thinking Aloud in Troubleshooting Questions",
+              "learning_objective": "Learners will apply a structured think-aloud approach to scenario-based technical questions.",
+              "description": "This topic explains how to answer questions such as \"A user cannot access a shared drive — what do you do?\" by clarifying the problem, stating assumptions, working logically through layers, mentioning customer communication and escalation, and summarising. It covers staying calm with unfamiliar scenarios. Learners practise thinking aloud through several common scenarios.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Support Call Role-Play Exercises",
+              "learning_objective": "Learners will perform realistic support call role-plays that demonstrate technical and customer service skills together.",
+              "description": "This topic covers role-play exercises used by employers, such as a password reset, a slow computer, a VPN failure and an angry executive. It explains assessment criteria including greeting, verification, listening, questioning, empathy, troubleshooting logic, expectation setting and closure. Learners perform role-plays with a partner and gather feedback against these criteria.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Written Ticket and Email Exercises",
+              "learning_objective": "Learners will complete written exercises that test ticket documentation and customer email skills.",
+              "description": "This topic covers assessment tasks such as writing ticket notes from a call transcript, drafting an update email for a delayed request, writing an outage notification and classifying and prioritising a queue of tickets. It explains accuracy, clarity, tone and completeness as marking criteria. Learners create written responses and compare them with model answers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Full Mock Interview and Self-Evaluation",
+              "learning_objective": "Learners will complete a full mock interview and evaluate their performance against interviewer criteria.",
+              "description": "This topic combines introduction, technical, behavioural, situational and role-play components into a timed mock interview. It explains self-evaluation using a scorecard covering technical accuracy, communication, customer focus, structure, confidence and body language. Learners identify strengths and an improvement plan for their remaining preparation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Post-Interview Follow-Up and Continuous Preparation",
+              "learning_objective": "Learners will plan professional follow-up after interviews and continue preparation for future opportunities.",
+              "description": "This topic covers thank-you emails, reflecting on questions asked, requesting feedback, handling rejection constructively, responding to offers professionally and continuing to build skills through home labs, certifications and practice. Learners create a follow-up template and a personal development plan for the weeks after an interview.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Customer Service",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Customer Service"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,2797 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Object-Oriented Programming Interview Questions for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for Software Programmer interviews in the Information Technology industry with a focus on Object-Oriented Programming. It progresses from OOP foundations and the mechanics of classes, objects and constructors, through the four pillars, object relationships and object contracts, to exceptions, generics, design principles, design patterns, UML-based analysis and design, and classic low-level design problems, and finishes with cross-language OOP, concurrency-aware object design and interview communication skills.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "On completing this pathway, learners will be able to explain object-oriented concepts precisely using definitions, analogies and code. They will be able to write classes, constructors, inheritance hierarchies, interfaces and polymorphic code that follow language rules, and predict the output of tricky code involving initialisation order, binding, equality and exceptions. They will be able to apply encapsulation, immutability, object contracts, generics, SOLID and other design principles, implement common creational, structural and behavioural design patterns, model systems with UML, and design and code complete solutions to classic low-level design problems. They will also be able to compare OOP across Java, C++, Python and JavaScript, design thread-safe objects, and communicate design decisions and trade-offs confidently in interviews.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that each subject builds on the previous ones, moving from concepts to mechanics, then to design principles and patterns, and finally to applied design and interview performance. The exhaustive set of subjects included in the pathway is: 1. Programming Paradigms and OOP Foundations; 2. Classes and Objects; 3. Constructors and Object Lifecycle; 4. Encapsulation and Access Control; 5. Static Members, Constants and Immutability; 6. Inheritance; 7. Polymorphism; 8. Abstraction: Abstract Classes and Interfaces; 9. Object Relationships; 10. Object Contracts and Core Object Methods; 11. Exception Handling in Object-Oriented Design; 12. Generics and Type-Safe Object-Oriented Design; 13. SOLID Principles; 14. Design Principles and Code Quality; 15. Creational Design Patterns; 16. Structural Design Patterns; 17. Behavioural Design Patterns; 18. Object-Oriented Analysis and Design with UML; 19. Low-Level Design Interview Problems; 20. OOP Across Popular Languages; 21. Object Design for Concurrency; 22. Answering OOP Interview Questions.",
+      "no_of_subjects": "22",
+      "subjects": [
+        {
+          "subject_name": "Programming Paradigms and OOP Foundations",
+          "subject_description": "This subject introduces the major programming paradigms and positions object-oriented programming among them. It explains why OOP emerged, what an object is, and the four pillars that interviewers expect every fresher to articulate clearly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the main programming paradigms, contrast procedural and object-oriented approaches, and explain the four pillars of OOP with real-world analogies. They will be able to define objects in terms of state, behaviour and identity, describe how objects collaborate through messages, and discuss the strengths and limitations of OOP confidently in an interview.",
+          "subject_pathway_json": "This subject builds the conceptual vocabulary of OOP. It covers programming paradigms, procedural versus object-oriented thinking, the history and motivation of OOP, the four pillars, objects as state, behaviour and identity, message passing, class-based versus prototype-based models, and the benefits and limitations of the paradigm.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Programming Paradigms Overview",
+              "learning_objective": "Explain the major programming paradigms and identify where object-oriented programming fits among them.",
+              "description": "This topic surveys imperative, procedural, object-oriented, functional, declarative and event-driven paradigms. It explains how each paradigm organises code and data, gives examples of languages that support each style, and describes multi-paradigm languages such as Java, Python, C++ and Kotlin. Learners see why interviewers ask about paradigms and how to answer concisely.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Procedural vs Object-Oriented Programming",
+              "learning_objective": "Compare procedural and object-oriented programming and justify when each approach is more suitable.",
+              "description": "This topic contrasts function-centric procedural design with object-centric design. It covers data and behaviour separation versus bundling, global state, top-down versus bottom-up design, reusability, maintainability and scalability. Learners analyse a small problem modelled both ways and practise answering the classic interview question on the differences between C and Java style programming.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "History and Motivation of OOP",
+              "learning_objective": "Recall the origins of object-oriented programming and the software problems it was designed to solve.",
+              "description": "This topic traces OOP from Simula and Smalltalk to C++, Java, C# and Python. It explains the software crisis, the need for modularity, reuse and managing complexity, and how modelling real-world entities as objects addressed those needs. Learners gain context that helps them give rounded answers to opening interview questions.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Four Pillars of OOP",
+              "learning_objective": "Explain encapsulation, abstraction, inheritance and polymorphism using clear definitions and real-world analogies.",
+              "description": "This topic introduces the four pillars of OOP and how they relate to each other. It gives concise definitions, everyday analogies such as a car, a bank account and a remote control, and common misconceptions. Learners practise a crisp two-minute answer to the question of what OOP is, which is asked in almost every fresher interview.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Objects as State, Behaviour and Identity",
+              "learning_objective": "Describe an object in terms of its state, behaviour and identity and distinguish a class from an object.",
+              "description": "This topic explains that an object holds state in fields, exposes behaviour through methods and has a unique identity independent of its state. It clarifies the class as a blueprint and the object as an instance, discusses object identity versus equality at a conceptual level, and uses examples such as students, accounts and orders.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Message Passing and Object Collaboration",
+              "learning_objective": "Explain how objects collaborate by sending messages and how responsibilities are distributed among them.",
+              "description": "This topic describes method invocation as message passing, the roles of sender and receiver, and how a system emerges from collaborating objects. It introduces responsibilities, collaborators and the idea that objects should ask other objects to do work rather than manipulate their data. Learners connect this to later topics on design principles.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Class-Based vs Prototype-Based OOP",
+              "learning_objective": "Differentiate class-based and prototype-based object models and name languages that use each.",
+              "description": "This topic compares class-based languages such as Java, C++ and Python with prototype-based languages such as JavaScript. It explains prototypes, delegation of property lookups, and how ES6 classes are syntactic sugar over prototypes. Learners understand why an interviewer may ask whether JavaScript is truly object-oriented and how to answer.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Benefits and Limitations of OOP",
+              "learning_objective": "Evaluate the advantages and drawbacks of object-oriented programming for different kinds of software.",
+              "description": "This topic weighs modularity, reuse, maintainability, extensibility and natural modelling against overhead, deep hierarchies, over-engineering and difficulty with highly concurrent or data-oriented workloads. It discusses criticisms from functional programming advocates and situations where OOP is not the best fit. Learners practise balanced answers that show maturity.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Classes and Objects",
+          "subject_description": "This subject covers how classes are declared and how objects are created, referenced and compared. It focuses on the mechanics interviewers test through code tracing and output prediction questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write classes with fields and methods, instantiate and use objects, and explain how reference variables relate to objects in memory. They will be able to use the this reference, reason about default values, object identity and equality, predict the effect of passing object references to methods, and write nested, inner and anonymous classes correctly.",
+          "subject_pathway_json": "This subject develops practical command of classes and objects. It covers class definition, object creation, instance variables and default values, instance methods and the this reference, reference variables versus objects, identity and equality, pass-by-value semantics with references, nested and inner classes, and anonymous classes.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Defining a Class",
+              "learning_objective": "Write a class with fields, methods and appropriate naming conventions to model a real-world entity.",
+              "description": "This topic covers class declaration syntax, fields, methods, naming conventions and file organisation in Java, with brief equivalents in C++ and Python. Learners model entities such as Student, BankAccount and Book, decide which data and behaviour belong in the class, and avoid common mistakes such as public fields and unrelated responsibilities.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating and Using Objects",
+              "learning_objective": "Instantiate objects using the new keyword and invoke their methods and fields correctly.",
+              "description": "This topic explains object creation with new, what happens in memory during instantiation, the dot operator for accessing members, and creating multiple independent objects from one class. It includes exercises that ask how many objects are created by a code fragment and how changes to one object affect others.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Instance Variables and Default Values",
+              "learning_objective": "Predict the default values of instance variables and distinguish them from local variables.",
+              "description": "This topic covers default values for numeric, boolean, char and reference fields, the requirement to initialise local variables, field scope versus local scope, and variable shadowing. Learners trace short programs and predict output, including cases where an uninitialised reference leads to a NullPointerException.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Instance Methods and the this Reference",
+              "learning_objective": "Use the this reference to access fields, resolve shadowing, chain methods and pass the current object.",
+              "description": "This topic explains instance methods, how they access object state, and the implicit this reference. It covers resolving name conflicts between parameters and fields, returning this for fluent method chaining, and passing this to other methods. Learners also see why this cannot be used in a static context.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Reference Variables vs Objects",
+              "learning_objective": "Analyse how reference variables point to objects and determine how many objects and references exist in a code fragment.",
+              "description": "This topic distinguishes stack-held references from heap-allocated objects, reference assignment, aliasing, null references and objects becoming unreachable. Learners solve classic interview puzzles that ask how many objects are created and which objects are eligible for garbage collection after a sequence of assignments.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Object Identity and Equality",
+              "learning_objective": "Differentiate reference equality from logical equality and predict the result of comparisons.",
+              "description": "This topic contrasts the == operator with the equals method, explains default equals behaviour inherited from Object, and shows comparisons involving String literals, the String pool and new String. Learners predict outputs of tricky comparison snippets, a frequent fresher interview question, and understand why logical equality must be explicitly defined.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Pass-by-Value with Object References",
+              "learning_objective": "Explain why Java is always pass-by-value and predict the effect of methods that modify or reassign object parameters.",
+              "description": "This topic explains that Java copies the reference value when passing objects, so a method can mutate the referenced object but cannot reassign the caller's variable. It contrasts this with C++ pass-by-reference and Python's pass-by-object-reference. Learners trace swap methods and mutation examples to predict output accurately.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Nested and Inner Classes",
+              "learning_objective": "Write static nested, inner, and local classes and explain when each is appropriate.",
+              "description": "This topic covers static nested classes, non-static inner classes, local classes and their access to enclosing members. It explains the hidden reference to the outer instance, instantiation syntax, memory leak risks, and typical uses such as builders, iterators and helper types. Learners practise reading and writing each kind correctly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Anonymous Classes",
+              "learning_objective": "Create anonymous classes to implement interfaces or extend classes inline and compare them with lambdas.",
+              "description": "This topic explains anonymous class syntax, capturing effectively final variables, implementing listeners and comparators inline, and limitations such as no constructors. It compares anonymous classes with lambda expressions, including differences in the meaning of this. Learners rewrite anonymous classes as lambdas where appropriate.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Constructors and Object Lifecycle",
+          "subject_description": "This subject explains how objects are initialised, how constructors are chained and ordered, and how objects are eventually cleaned up. It covers some of the most common output-prediction questions in fresher interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write default, parameterised, overloaded, copy and private constructors and chain them correctly. They will be able to predict the exact order in which static blocks, instance initialisers and constructors execute, explain the object lifecycle including garbage collection, and release resources safely using try-with-resources and equivalent idioms.",
+          "subject_pathway_json": "This subject covers object initialisation and cleanup. It includes default and parameterised constructors, constructor overloading, chaining with this() and super(), initialisation order, copy constructors and defensive copying, private constructors, the object lifecycle and garbage collection, and resource cleanup with destructors, finalizers and try-with-resources.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Constructor Basics and the Default Constructor",
+              "learning_objective": "Write constructors and explain when the compiler supplies a default constructor.",
+              "description": "This topic explains constructor syntax, the absence of a return type, the compiler-generated default constructor, and why defining any constructor removes it. Learners examine compilation errors caused by missing no-argument constructors, the difference between a constructor and a method with the class name, and initialising fields in constructors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Parameterised Constructors and Overloading",
+              "learning_objective": "Write overloaded parameterised constructors that initialise objects in different valid ways.",
+              "description": "This topic covers parameterised constructors, constructor overloading by parameter count and type, validation inside constructors, and choosing sensible defaults. Learners write classes with multiple constructors, recognise ambiguity errors, and understand when too many constructors signal the need for a builder or static factory method.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Constructor Chaining with this() and super()",
+              "learning_objective": "Chain constructors using this() and super() and predict the resulting execution sequence.",
+              "description": "This topic explains calling one constructor from another with this(), invoking parent constructors with super(), the rule that either call must be the first statement, and the implicit super() call. Learners trace multi-level chains to predict output and fix compilation errors caused by missing parent constructors.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Initialisation Order: Static Blocks, Instance Blocks and Constructors",
+              "learning_objective": "Predict the order of execution of static initialisers, instance initialisers, field initialisers and constructors.",
+              "description": "This topic covers static blocks running once at class loading, instance initialiser blocks, field initialisers in textual order, and constructors, including the order across parent and child classes. Learners solve output-prediction puzzles that combine these elements, a favourite question in Java fresher interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Copy Constructors and Defensive Copying",
+              "learning_objective": "Implement copy constructors that create independent copies and protect objects from external mutation.",
+              "description": "This topic explains copy constructors, shallow versus deep copying of fields, and defensive copying of mutable arguments and return values such as dates and lists. Learners write before-and-after code where a shared mutable reference causes bugs and fix it using defensive copies.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Private Constructors and Controlled Instantiation",
+              "learning_objective": "Use private constructors to prevent instantiation or to control how objects are created.",
+              "description": "This topic covers private constructors in utility classes, singletons and static factory methods. It explains the benefits of named factory methods, caching instances, and returning subtypes. Learners write a utility class that cannot be instantiated and a class exposing static factory methods instead of public constructors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Object Lifecycle and Garbage Collection",
+              "learning_objective": "Explain the stages of an object's lifecycle and how automatic garbage collection reclaims memory.",
+              "description": "This topic describes creation, use, unreachability and collection of objects. It explains heap and stack memory, reachability, garbage collection roots, generational collection at a high level, and why System.gc is only a request. It also contrasts automatic memory management with manual management in C++.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Destructors, Finalizers and Resource Cleanup",
+              "learning_objective": "Release resources deterministically using try-with-resources, AutoCloseable and equivalent idioms in other languages.",
+              "description": "This topic contrasts C++ destructors and RAII with Java's deprecated finalize method and Python's context managers. It explains why non-memory resources such as files and connections need explicit cleanup, and shows try-with-resources with AutoCloseable. Learners rewrite unsafe resource handling into correct, exception-safe code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Encapsulation and Access Control",
+          "subject_description": "This subject explains how objects protect their internal state and expose only what is necessary. It covers access modifiers, validated accessors and the design habits that keep classes robust.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain encapsulation and information hiding, apply access modifiers correctly, and write getters and setters that validate input and protect invariants. They will be able to refactor code to follow Tell, Don't Ask, distinguish encapsulation from abstraction, and identify and fix designs that leak mutable internal state.",
+          "subject_pathway_json": "This subject covers protection of object state. It includes the principle of encapsulation and information hiding, access modifiers, getters and setters with validation, Tell, Don't Ask, the difference between encapsulation and abstraction, packages and module boundaries, and pitfalls that break encapsulation.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Encapsulation and Information Hiding",
+              "learning_objective": "Explain encapsulation and information hiding and describe the benefits they provide.",
+              "description": "This topic defines encapsulation as bundling data with the methods that operate on it and information hiding as concealing implementation details. It explains benefits such as protecting invariants, reducing coupling and enabling change. Learners use analogies such as a capsule or an ATM to frame a strong interview answer.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Access Modifiers",
+              "learning_objective": "Apply public, protected, default and private access correctly and predict which accesses compile.",
+              "description": "This topic covers the four Java access levels, their visibility across classes, subclasses and packages, and comparable concepts in C++ and Python name mangling. Learners work through an access matrix and snippets that ask whether code compiles, and choose the most restrictive suitable modifier.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Getters, Setters and Validation",
+              "learning_objective": "Write accessor and mutator methods that enforce validation and preserve class invariants.",
+              "description": "This topic explains why fields should be private, how getters and setters control access, and how setters validate input and throw exceptions on invalid values. It discusses read-only properties, Python property decorators, and the criticism that blind getters and setters are not true encapsulation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Tell, Don't Ask",
+              "learning_objective": "Refactor code so that behaviour lives with the data it operates on rather than in callers.",
+              "description": "This topic explains the Tell, Don't Ask guideline, feature envy and anemic domain models. Learners refactor code that pulls data out of an object to make decisions into code that asks the object to perform the action, such as account.withdraw instead of checking and setting the balance externally.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Encapsulation vs Abstraction",
+              "learning_objective": "Differentiate encapsulation from abstraction with clear examples.",
+              "description": "This topic resolves a very common interview confusion. It explains abstraction as exposing essential behaviour and hiding complexity at the design level, and encapsulation as protecting data at the implementation level. Learners compare examples such as a TV remote and a class with private fields, and practise a concise answer.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Packages, Modules and Visibility Boundaries",
+              "learning_objective": "Explain how packages and modules organise code and enforce visibility at a larger scale.",
+              "description": "This topic covers packages and namespaces, package-private visibility, and the Java Platform Module System's exported packages. It explains how grouping related classes reduces coupling and how module boundaries hide implementation packages. Learners understand how encapsulation applies beyond individual classes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pitfalls that Break Encapsulation",
+              "learning_objective": "Identify and fix code that leaks internal mutable state or exposes implementation details.",
+              "description": "This topic covers returning internal mutable collections, accepting mutable arguments without copying, public fields, overly permissive setters and exposing internal types. Learners compare incorrect and corrected code using unmodifiable views, defensive copies and immutable types, and explain the impact of each pitfall.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Static Members, Constants and Immutability",
+          "subject_description": "This subject explains class-level members, the final keyword, enumerations and immutable object design. These topics frequently appear as both conceptual and code-tracing interview questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to declare and use static variables and methods, explain their restrictions, and decide between static and instance members. They will be able to apply the final keyword to variables, methods and classes, model constants with enumerations, design fully immutable classes, and explain why String and wrapper classes are immutable.",
+          "subject_pathway_json": "This subject covers class-level state and immutability. It includes static variables, static methods and their restrictions, choosing static versus instance members, the final keyword, constants and enumerations, designing immutable classes, and the immutability of String and wrapper classes.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Static Variables and Class-Level State",
+              "learning_objective": "Use static variables to share state across all instances and predict the resulting behaviour.",
+              "description": "This topic explains static fields, their single copy per class, memory placement, and typical uses such as counters and shared configuration. Learners trace programs that increment static and instance counters to predict output and understand the risks of shared mutable static state.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Static Methods and Their Restrictions",
+              "learning_objective": "Explain the restrictions on static methods and predict compilation errors and outputs involving them.",
+              "description": "This topic covers calling static methods via the class name, why static methods cannot access instance members or use this, why main is static, and why static methods cannot be overridden. Learners analyse snippets that fail to compile or that call static methods through references.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Static vs Instance Members",
+              "learning_objective": "Decide when a member should be static or instance-level based on design considerations.",
+              "description": "This topic discusses utility functions, factory methods and constants as good static candidates and per-object state as instance members. It explains testability concerns with static methods, global state problems and the overuse of static helpers. Learners justify design choices for sample class members.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The final Keyword",
+              "learning_objective": "Apply final to variables, parameters, methods and classes and explain the effect of each.",
+              "description": "This topic covers final local variables, blank final fields initialised in constructors, final references to mutable objects, final methods that cannot be overridden, and final classes that cannot be extended. It contrasts final, finally and finalize, a classic interview question, and compares const in C++.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Constants and Enumerations",
+              "learning_objective": "Model fixed sets of values using enumerations with fields, constructors and methods.",
+              "description": "This topic contrasts static final constants with enum types, explains type safety, enum constructors, fields, methods, values, valueOf, ordinal, switch on enums and enums implementing interfaces. Learners write a rich enum such as Planet or OrderStatus and explain why enums suit singletons and state machines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Designing Immutable Classes",
+              "learning_objective": "Create immutable classes by following the standard rules for immutability.",
+              "description": "This topic lists the rules: final class, private final fields, no setters, constructor-only initialisation, defensive copies of mutable fields and no leaking of internal references. It explains benefits for thread safety, caching and hash keys. Learners convert a mutable class into an immutable one and introduce with-style copy methods.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Immutability of String and Wrapper Classes",
+              "learning_objective": "Explain why String and wrapper classes are immutable and predict outputs involving them.",
+              "description": "This topic explains the String pool, security and hashing reasons for immutability, String versus StringBuilder and StringBuffer, and wrapper class caching for small Integer values. Learners predict outputs of concatenation, comparison and Integer caching snippets that are frequently asked in fresher interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Inheritance",
+          "subject_description": "This subject explains how classes reuse and specialise behaviour through inheritance. It covers syntax, types of inheritance, constructor behaviour across hierarchies, the diamond problem and the risks of misusing inheritance.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the IS-A relationship, implement single and multilevel inheritance, use super to access parent members and constructors, and predict constructor execution order in hierarchies. They will be able to explain the diamond problem and how languages resolve it, distinguish hiding from overriding, use protected members correctly, and recognise when inheritance makes designs fragile.",
+          "subject_pathway_json": "This subject covers inheritance end to end. It includes the IS-A relationship, implementing inheritance, types of inheritance, the super keyword, constructor execution in hierarchies, multiple inheritance and the diamond problem, method and field hiding, protected members across packages, and the fragile base class problem.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Inheritance and the IS-A Relationship",
+              "learning_objective": "Explain inheritance, the IS-A relationship and the terms superclass and subclass.",
+              "description": "This topic defines inheritance as deriving a new class from an existing one to reuse and specialise behaviour. It explains the IS-A test, generalisation and specialisation, and how inheritance supports polymorphism. Learners classify example relationships as appropriate or inappropriate uses of inheritance.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing Inheritance",
+              "learning_objective": "Implement subclasses that extend a parent class, inherit members and add specialised behaviour.",
+              "description": "This topic covers the extends keyword, inherited and non-inherited members, private members not being inherited directly, adding new fields and methods, and the Object class at the root of every hierarchy. Learners build a hierarchy such as Employee, Manager and Engineer and trace which members each class can access.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Types of Inheritance",
+              "learning_objective": "Describe single, multilevel, hierarchical, multiple and hybrid inheritance and which languages support each.",
+              "description": "This topic explains each inheritance type with diagrams and examples. It covers why Java and C# do not support multiple class inheritance but allow multiple interface implementation, and how C++ and Python support multiple inheritance. Learners answer the common question on inheritance types supported by Java.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The super Keyword",
+              "learning_objective": "Use super to call parent constructors, overridden methods and hidden fields.",
+              "description": "This topic covers super() for parent constructors, super.method() to extend rather than replace overridden behaviour, and super.field for hidden fields. It compares Python's super() and C++ base class qualification. Learners write subclasses that extend parent behaviour and trace the resulting output.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Constructor Execution in Inheritance Hierarchies",
+              "learning_objective": "Predict the order of constructor and initialiser execution across multilevel hierarchies.",
+              "description": "This topic explains that parent construction always precedes child construction, the implicit super() call, and the effect of calling overridable methods from constructors. Learners solve output-prediction problems involving three-level hierarchies with static and instance blocks, and fix errors caused by missing parent constructors.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Multiple Inheritance and the Diamond Problem",
+              "learning_objective": "Explain the diamond problem and show how different languages resolve it.",
+              "description": "This topic describes ambiguity when a class inherits the same member through two paths. It shows C++ virtual inheritance, Python method resolution order, and Java default method conflicts resolved by overriding and calling Interface.super.method(). Learners write code that triggers and resolves a default method conflict.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Method Hiding and Field Hiding",
+              "learning_objective": "Distinguish method hiding from overriding and predict outputs involving hidden fields and static methods.",
+              "description": "This topic explains that static methods are hidden rather than overridden and that fields are resolved by reference type, not object type. Learners trace code where a parent reference holds a child object and predict which field value and which static method are used, a common tricky interview question.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Protected Members and Inheritance Across Packages",
+              "learning_objective": "Apply protected access correctly in subclasses located in the same and different packages.",
+              "description": "This topic explains protected visibility within a package and through inheritance in other packages, including the subtle rule that access across packages must be through the subclass reference. Learners analyse which statements compile and decide when protected members are appropriate versus private members with protected accessors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "The Fragile Base Class Problem",
+              "learning_objective": "Evaluate the risks of inheritance and identify designs vulnerable to the fragile base class problem.",
+              "description": "This topic examines how changes in a parent class can silently break subclasses, using the classic InstrumentedHashSet example where overriding add and addAll double counts. It discusses deep hierarchies, tight coupling and designing for extension or prohibiting it. Learners compare the inheritance version with a composition-based fix.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Polymorphism",
+          "subject_description": "This subject covers compile-time and runtime polymorphism, the rules governing overloading and overriding, and how method calls are bound. It is one of the most heavily tested OOP areas in fresher interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the types of polymorphism, write overloaded and overridden methods that obey language rules, and predict which method is selected through overload resolution and dynamic dispatch. They will be able to use upcasting, downcasting and type checks safely, explain static versus dynamic binding and virtual functions, and describe operator overloading and duck typing.",
+          "subject_pathway_json": "This subject covers polymorphism comprehensively. It includes polymorphism concepts and types, method overloading, overload resolution rules, method overriding, overriding rules, dynamic method dispatch and upcasting, downcasting and type checks, virtual functions and vtables, static versus dynamic binding, and operator overloading and duck typing.",
+          "no_of_topics": "10",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Polymorphism Concepts and Types",
+              "learning_objective": "Explain polymorphism and distinguish compile-time, runtime, parametric and ad hoc polymorphism.",
+              "description": "This topic defines polymorphism as one interface with many forms. It explains compile-time polymorphism through overloading, runtime polymorphism through overriding, parametric polymorphism through generics, and subtype polymorphism. Learners use examples such as a draw method on shapes to give a clear interview answer.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Method Overloading",
+              "learning_objective": "Write overloaded methods that differ correctly in parameter lists.",
+              "description": "This topic explains overloading by number, type and order of parameters, why return type alone cannot overload, and overloading constructors and static methods. Learners write overloaded methods such as add and print and identify invalid overloads that cause compilation errors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Overload Resolution Rules",
+              "learning_objective": "Predict which overloaded method is invoked when widening, boxing and varargs are involved.",
+              "description": "This topic explains the phases of overload resolution: exact match, widening, boxing and unboxing, then varargs. It covers ambiguity errors, null arguments matching the most specific type, and char to int widening. Learners predict outputs of tricky overloading puzzles frequently used in written tests.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Method Overriding",
+              "learning_objective": "Override inherited methods to provide specialised behaviour and use the @Override annotation correctly.",
+              "description": "This topic explains overriding as redefining an inherited instance method with the same signature, the purpose of @Override, and calling the parent version with super. Learners implement overriding in a Shape or Payment hierarchy and identify mistakes such as accidentally overloading instead of overriding.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Overriding Rules",
+              "learning_objective": "Apply the rules on access modifiers, return types and exceptions when overriding methods.",
+              "description": "This topic covers the rules that an override cannot reduce visibility, may use covariant return types, cannot throw broader checked exceptions, and cannot override final, static or private methods. Learners analyse snippets to decide whether they compile and explain each rule's rationale.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dynamic Method Dispatch and Upcasting",
+              "learning_objective": "Predict runtime method selection when a parent reference refers to a child object.",
+              "description": "This topic explains upcasting, how the actual object type determines which overridden method runs, and how the reference type limits which methods can be called. Learners trace arrays of parent references holding various subclass objects and predict the output of polymorphic calls.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Downcasting and Type Checks",
+              "learning_objective": "Use instanceof and pattern matching to downcast safely and avoid ClassCastException.",
+              "description": "This topic explains explicit downcasting, ClassCastException, the instanceof operator, and Java pattern matching for instanceof. It discusses why frequent type checks indicate missing polymorphism. Learners write safe casting code and refactor a chain of instanceof checks into polymorphic methods.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Virtual Functions and vtables",
+              "learning_objective": "Explain how virtual functions and virtual method tables implement runtime polymorphism.",
+              "description": "This topic explains C++ virtual functions, pure virtual functions, virtual destructors and the vtable and vptr mechanism. It contrasts C++ where methods are non-virtual by default with Java where instance methods are virtual by default. Learners understand the internals often asked in C++-oriented interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Static vs Dynamic Binding",
+              "learning_objective": "Distinguish static and dynamic binding and predict which binding applies to a given call.",
+              "description": "This topic explains that private, static and final methods and fields are bound at compile time while overridable instance methods are bound at runtime. Learners trace programs mixing static methods, fields and overridden methods through parent references to predict output.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Operator Overloading and Duck Typing",
+              "learning_objective": "Implement operator overloading and explain duck typing in languages that support them.",
+              "description": "This topic shows operator overloading in C++ and Python through special methods such as __add__, __eq__ and __str__, and explains why Java does not support user-defined operator overloading. It introduces duck typing as polymorphism based on behaviour rather than declared type. Learners write a Vector class with overloaded operators.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Abstraction: Abstract Classes and Interfaces",
+          "subject_description": "This subject explains how abstraction is achieved through abstract classes and interfaces, how modern interface features work, and how to choose between them. It also introduces programming to interfaces.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain abstraction, write abstract classes and interfaces, and use default, static and private interface methods. They will be able to compare abstract classes and interfaces and choose appropriately, explain marker and functional interfaces, and refactor code to depend on interfaces rather than concrete implementations.",
+          "subject_pathway_json": "This subject covers abstraction mechanisms. It includes the concept of abstraction, abstract classes and methods, interfaces as contracts, default, static and private interface methods, abstract class versus interface, marker and functional interfaces, and programming to an interface rather than an implementation.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Concept of Abstraction",
+              "learning_objective": "Explain abstraction and how it reduces complexity by exposing only essential behaviour.",
+              "description": "This topic defines abstraction as modelling essential characteristics while hiding details, and explains levels of abstraction in software. It uses analogies such as driving a car without knowing engine internals and describes how abstract classes and interfaces realise abstraction in code. Learners craft a concise interview answer.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Abstract Classes and Abstract Methods",
+              "learning_objective": "Write abstract classes with abstract and concrete methods and implement them in subclasses.",
+              "description": "This topic covers the abstract keyword, abstract methods without bodies, concrete methods and constructors in abstract classes, the rule that abstract classes cannot be instantiated, and subclasses that must implement all abstract methods or be abstract. Learners build an abstract Shape or Employee class with concrete subclasses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Interfaces as Contracts",
+              "learning_objective": "Define and implement interfaces and implement multiple interfaces in one class.",
+              "description": "This topic explains interfaces as contracts of behaviour, implicitly public abstract methods, public static final constants, implementing multiple interfaces, and interface inheritance. Learners design interfaces such as Payable, Drawable and Comparable and implement them in unrelated classes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Default, Static and Private Interface Methods",
+              "learning_objective": "Use default, static and private methods in interfaces and resolve conflicts between defaults.",
+              "description": "This topic explains Java 8 default and static interface methods, Java 9 private interface methods, why default methods were introduced for interface evolution, and the rules for resolving conflicting defaults. Learners add a default method to an existing interface without breaking implementing classes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Abstract Class vs Interface",
+              "learning_objective": "Evaluate the differences between abstract classes and interfaces and choose the right one for a design.",
+              "description": "This topic compares state, constructors, access modifiers, multiple inheritance, versioning and intent of abstract classes and interfaces, and how differences have narrowed in modern Java. It provides decision guidelines such as using interfaces for capabilities and abstract classes for shared base implementation. Learners practise this very common interview question.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Marker and Functional Interfaces",
+              "learning_objective": "Explain marker and functional interfaces and implement functional interfaces using lambda expressions.",
+              "description": "This topic covers marker interfaces such as Serializable and Cloneable, their purpose and annotation alternatives, and functional interfaces with a single abstract method. It introduces @FunctionalInterface, built-in interfaces such as Predicate, Function and Supplier, and lambda expressions. Learners write lambdas implementing custom functional interfaces.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Programming to an Interface",
+              "learning_objective": "Refactor code to depend on interfaces rather than concrete classes to improve flexibility.",
+              "description": "This topic explains declaring variables, parameters and return types using interfaces such as List rather than ArrayList, and how this enables swapping implementations and testing with mocks. Learners refactor tightly coupled code into interface-based code and explain the benefits in an interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Object Relationships",
+          "subject_description": "This subject explains how classes relate to each other beyond inheritance. It covers association, aggregation, composition, dependency, delegation, and the cohesion and coupling that result from these choices.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to distinguish association, aggregation, composition and dependency with examples, implement composition and delegation in code, and justify favouring composition over inheritance. They will be able to evaluate designs for cohesion and coupling and explain these relationships clearly when asked to compare HAS-A and IS-A in an interview.",
+          "subject_pathway_json": "This subject covers relationships among classes. It includes association, aggregation, composition, dependency, composition over inheritance, delegation, and cohesion and coupling as measures of design quality.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Association",
+              "learning_objective": "Explain association and its multiplicity and directionality between classes.",
+              "description": "This topic defines association as a structural relationship where objects know about each other. It covers unidirectional and bidirectional associations, one-to-one, one-to-many and many-to-many multiplicity, and examples such as Teacher and Student. Learners represent associations in diagrams and describe them in words.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Aggregation",
+              "learning_objective": "Explain aggregation as a weak HAS-A relationship where parts can exist independently.",
+              "description": "This topic describes aggregation as a whole-part relationship in which the part has an independent lifecycle, such as a Department and its Professors. It explains how aggregation differs from plain association and composition and how it is shown in UML with a hollow diamond. Learners classify example relationships.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Composition",
+              "learning_objective": "Implement composition where the whole owns its parts and controls their lifecycle.",
+              "description": "This topic explains composition as a strong HAS-A relationship, such as a House and its Rooms or a Car and its Engine, where parts are created and destroyed with the whole. Learners implement composed classes, ensure parts are not shared, and contrast this with aggregation in code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dependency",
+              "learning_objective": "Explain dependency as a temporary using relationship between classes.",
+              "description": "This topic describes dependency where one class uses another temporarily, for example as a method parameter or local variable, without holding a long-term reference. It discusses why dependencies affect changeability and introduces how dependencies are made explicit through injection. Learners identify dependencies in sample designs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Composition over Inheritance",
+              "learning_objective": "Refactor inheritance-based designs into composition-based designs and justify the change.",
+              "description": "This topic explains why many designers prefer composition, covering flexibility, runtime behaviour changes, avoiding deep hierarchies and the fragile base class problem. Learners refactor a class explosion such as FlyingDuck and SwimmingDuck subclasses into composed behaviour objects and articulate the trade-offs in an interview.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Delegation",
+              "learning_objective": "Implement delegation by forwarding responsibilities to helper objects.",
+              "description": "This topic explains delegation as one object handing a task to another, how it underpins composition and several design patterns, and how Kotlin supports delegation natively. Learners implement a class that delegates to an internal collection or strategy object and compare it with inheritance-based reuse.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Cohesion and Coupling",
+              "learning_objective": "Analyse classes for cohesion and coupling and suggest improvements.",
+              "description": "This topic defines high cohesion as a class doing one focused job and low coupling as minimal dependency between classes. It describes types of coupling, signs of low cohesion, and how interfaces and dependency injection reduce coupling. Learners assess sample designs and explain why high cohesion with low coupling is desirable.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Object Contracts and Core Object Methods",
+          "subject_description": "This subject covers the methods every object inherits and the contracts that govern them. It focuses on equality, hashing, ordering and copying, which strongly influence behaviour in collections.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the methods of the root Object class and override toString, equals and hashCode in compliance with their contracts. They will be able to explain how violating these contracts breaks hash-based collections, implement natural and custom ordering, choose between shallow and deep copies, and use records for concise data classes.",
+          "subject_pathway_json": "This subject covers object contracts. It includes the Object class and its methods, toString, the equals contract, the hashCode contract and hash-based collections, Comparable and Comparator, cloning with shallow and deep copies, and records and data classes.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Object Class and Its Methods",
+              "learning_objective": "Recall the methods defined by the root Object class and their purposes.",
+              "description": "This topic lists the methods of java.lang.Object, including equals, hashCode, toString, getClass, clone, finalize, wait, notify and notifyAll. It explains why every class inherits them and which ones are commonly overridden. Learners also compare Python's object base class and its special methods.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Overriding toString",
+              "learning_objective": "Override toString to produce meaningful string representations of objects.",
+              "description": "This topic explains the default toString output of class name and hash code, why a readable representation helps logging and debugging, and how string concatenation and printing implicitly call toString. Learners write good toString implementations and compare Python's __str__ and __repr__.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "The equals Contract",
+              "learning_objective": "Implement equals correctly following reflexive, symmetric, transitive, consistent and non-null rules.",
+              "description": "This topic explains each property of the equals contract, the standard implementation pattern with identity check, null check, type check and field comparison, and the difficulty of preserving symmetry with inheritance. Learners write correct equals methods and identify broken ones such as overloading equals with the wrong parameter type.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "The hashCode Contract and Hash-Based Collections",
+              "learning_objective": "Explain the relationship between equals and hashCode and predict behaviour in HashMap and HashSet.",
+              "description": "This topic explains that equal objects must have equal hash codes, how HashMap uses hashCode and equals to store and find entries, and what goes wrong when only equals is overridden or keys are mutated. Learners predict outputs where duplicate objects appear in a HashSet and fix them.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Comparable and Comparator",
+              "learning_objective": "Implement natural ordering with Comparable and custom ordering with Comparator.",
+              "description": "This topic covers compareTo and compare contracts, consistency with equals, sorting collections, chaining comparators with comparing and thenComparing, and reversing order. Learners sort a list of Employee objects by multiple criteria and explain when to use each interface.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Object Cloning: Shallow vs Deep Copy",
+              "learning_objective": "Distinguish shallow and deep copies and implement copying correctly.",
+              "description": "This topic explains the Cloneable interface and clone method, why Cloneable is considered flawed, shallow copying of reference fields, and deep copying through copy constructors or serialisation. Learners trace code where a shallow copy shares a mutable list and implement a correct deep copy.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Records and Data Classes",
+              "learning_objective": "Use records and data classes to model immutable data carriers concisely.",
+              "description": "This topic introduces Java records with generated constructors, accessors, equals, hashCode and toString, compact constructors for validation, and limitations such as no extension. It compares Kotlin data classes and Python dataclasses. Learners convert a verbose value class into a record.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Exception Handling in Object-Oriented Design",
+          "subject_description": "This subject explains how errors are represented and handled as objects. It covers the exception hierarchy, handling constructs, custom exceptions, propagation and best practices.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the exception class hierarchy, distinguish checked from unchecked exceptions, and write correct try, catch and finally blocks including multi-catch. They will be able to create custom exception classes, propagate and chain exceptions while preserving causes, and identify and fix common exception handling anti-patterns.",
+          "subject_pathway_json": "This subject covers exceptions as objects. It includes the exception hierarchy, checked versus unchecked exceptions, try, catch, finally and multi-catch, custom exceptions, propagation and chaining, and best practices and anti-patterns.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Exception Class Hierarchy",
+              "learning_objective": "Explain the hierarchy of Throwable, Error, Exception and RuntimeException.",
+              "description": "This topic describes how exceptions are objects organised in an inheritance hierarchy, the difference between errors and exceptions, and common exceptions such as NullPointerException, ArrayIndexOutOfBoundsException and IOException. Learners see how the hierarchy enables catching related exceptions polymorphically.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Checked vs Unchecked Exceptions",
+              "learning_objective": "Distinguish checked and unchecked exceptions and decide which to use for a situation.",
+              "description": "This topic explains compile-time enforcement of checked exceptions, the throws clause, unchecked runtime exceptions representing programming errors, and the ongoing debate about checked exceptions. Learners classify scenarios and explain why languages such as C# and Python do not have checked exceptions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "try, catch, finally and Multi-Catch",
+              "learning_objective": "Write exception handling blocks and predict execution flow including finally behaviour.",
+              "description": "This topic covers try, catch and finally blocks, ordering catch clauses from specific to general, multi-catch syntax, and finally executing even after return. Learners predict outputs of tricky snippets where finally overrides a return value or where unreachable catch blocks cause compilation errors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating Custom Exceptions",
+              "learning_objective": "Create custom exception classes that convey domain-specific error information.",
+              "description": "This topic explains extending Exception or RuntimeException, providing constructors with messages and causes, adding fields for context, and naming conventions. Learners write exceptions such as InsufficientFundsException and use them in a banking class with appropriate throw and catch logic.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Exception Propagation and Chaining",
+              "learning_objective": "Trace exception propagation through the call stack and chain exceptions to preserve root causes.",
+              "description": "This topic explains how unhandled exceptions propagate up the call stack, the throw and throws keywords, rethrowing, wrapping low-level exceptions in higher-level ones and preserving the cause. Learners trace multi-method programs to predict output and stack traces.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Exception Handling Best Practices and Anti-Patterns",
+              "learning_objective": "Evaluate exception handling code and replace anti-patterns with sound practices.",
+              "description": "This topic covers anti-patterns such as swallowing exceptions, catching Exception or Throwable broadly, using exceptions for control flow and losing stack traces. It presents best practices including failing fast, meaningful messages, cleanup with try-with-resources and exception translation at layer boundaries. Learners refactor flawed code.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Generics and Type-Safe Object-Oriented Design",
+          "subject_description": "This subject explains parametric polymorphism through generics. It covers generic classes and methods, bounds, wildcards, type erasure and the interaction between generics and inheritance.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why generics improve type safety and reuse, write generic classes and methods, apply bounded type parameters, and use wildcards following the PECS guideline. They will be able to explain type erasure and its restrictions and reason about why generic types are invariant with respect to inheritance.",
+          "subject_pathway_json": "This subject covers generics in OO design. It includes the motivation for generics, generic classes and methods, bounded type parameters, wildcards and PECS, type erasure and its limitations, and generics and subtyping.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Generics",
+              "learning_objective": "Explain how generics provide compile-time type safety and code reuse.",
+              "description": "This topic contrasts raw collections requiring casts with generic collections, explains compile-time type checking, elimination of ClassCastException at runtime, and reusable algorithms. It compares Java generics with C++ templates at a conceptual level. Learners frame a clear answer to why generics were introduced.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Generic Classes and Methods",
+              "learning_objective": "Write generic classes and generic methods with type parameters.",
+              "description": "This topic covers declaring type parameters, naming conventions, generic constructors, generic static methods, type inference and the diamond operator. Learners implement a generic Box, Pair and a generic utility method such as swap or findMax.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Bounded Type Parameters",
+              "learning_objective": "Apply upper bounds and multiple bounds to restrict type parameters.",
+              "description": "This topic explains extends bounds on type parameters, multiple bounds with classes and interfaces, and calling bound-specific methods. Learners write a generic method that computes the maximum of Comparable elements and a numeric sum restricted to Number subtypes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Wildcards and PECS",
+              "learning_objective": "Use upper-bounded, lower-bounded and unbounded wildcards following the PECS guideline.",
+              "description": "This topic explains the question mark wildcard, extends for producers that are read from, super for consumers that are written to, and unbounded wildcards. Learners analyse which operations compile on wildcard collections and write a copy method using producer extends, consumer super.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Type Erasure and Its Limitations",
+              "learning_objective": "Explain type erasure and identify operations that are not allowed with generic types.",
+              "description": "This topic explains that generic type information is removed at compile time, bridge methods, and restrictions such as no instantiation of type parameters, no generic arrays, no primitive type arguments and no instanceof with parameterised types. Learners identify code that fails to compile due to erasure.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Generics and Subtyping",
+              "learning_objective": "Explain why generic types are invariant and how to design APIs that accept related types.",
+              "description": "This topic explains why a List of Dog is not a List of Animal even though Dog extends Animal, the type safety reasons behind invariance, and contrasts it with covariant arrays and ArrayStoreException. Learners analyse failing assignments and fix them using wildcards.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SOLID Principles",
+          "subject_description": "This subject explains the five SOLID principles of object-oriented design and the dependency injection techniques that support them. Interviewers often ask freshers to explain and identify violations of these principles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain each SOLID principle with clear definitions and examples, refactor code that violates a principle into compliant code, and apply dependency injection and inversion of control. They will be able to review a code sample, identify which principles it violates, and justify proposed improvements during an interview.",
+          "subject_pathway_json": "This subject covers SOLID principles. It includes an introduction to SOLID, the Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation and Dependency Inversion principles, dependency injection and inversion of control, and identifying SOLID violations in code.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Introduction to SOLID",
+              "learning_objective": "Explain what SOLID stands for and why the principles matter for maintainable software.",
+              "description": "This topic introduces the SOLID acronym, its origin with Robert C. Martin, and the goals of maintainability, flexibility and testability. It explains how SOLID relates to the four pillars and to design patterns. Learners memorise the five principles and their one-line summaries for interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Single Responsibility Principle",
+              "learning_objective": "Refactor classes so that each has a single reason to change.",
+              "description": "This topic explains responsibility as a reason to change, signs of violation such as god classes and mixed concerns like persistence and business logic, and how to split classes. Learners refactor a class that calculates, prints and saves invoices into focused classes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Open-Closed Principle",
+              "learning_objective": "Design classes that are open for extension but closed for modification.",
+              "description": "This topic explains extending behaviour without editing existing code, using abstraction and polymorphism to replace switch or if-else chains on type. Learners refactor a discount or area calculator that uses type checks into an extensible design using interfaces.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Liskov Substitution Principle",
+              "learning_objective": "Analyse whether subclasses can substitute their parent classes without breaking correctness.",
+              "description": "This topic explains behavioural subtyping, preconditions and postconditions, and classic violations such as Square extending Rectangle and Penguin extending Bird with fly. Learners identify violations in code and redesign the hierarchy to satisfy substitutability.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Interface Segregation Principle",
+              "learning_objective": "Split large interfaces into focused ones so clients depend only on methods they use.",
+              "description": "This topic explains fat interfaces, forced empty or throwing implementations, and role interfaces. Learners refactor a Worker or MultiFunctionPrinter interface into smaller interfaces and explain how segregation reduces coupling.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dependency Inversion Principle",
+              "learning_objective": "Apply dependency inversion so that high-level modules depend on abstractions.",
+              "description": "This topic explains that high-level and low-level modules should depend on abstractions and that abstractions should not depend on details. Learners refactor a NotificationService that directly creates an EmailSender into one depending on a MessageSender interface, and distinguish DIP from dependency injection.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dependency Injection and Inversion of Control",
+              "learning_objective": "Implement constructor, setter and interface-based dependency injection and explain inversion of control.",
+              "description": "This topic explains dependency injection types, why constructor injection is preferred, inversion of control containers such as Spring at a conceptual level, and the impact on testability. Learners rewrite a class with hard-coded dependencies to use constructor injection and test it with a fake.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Identifying SOLID Violations in Code",
+              "learning_objective": "Evaluate code samples, identify SOLID violations and propose corrected designs.",
+              "description": "This topic presents mixed code samples containing multiple violations and walks through a systematic review approach. Learners identify which principles are broken, explain the consequences, propose refactorings, and practise discussing trade-offs, including when strict adherence would be over-engineering.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Design Principles and Code Quality",
+          "subject_description": "This subject covers widely cited design principles beyond SOLID and the practices for recognising and improving poor object-oriented code. It prepares learners for code review and refactoring discussions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain DRY, KISS, YAGNI, the Law of Demeter, Design by Contract and GRASP principles. They will be able to identify common code smells in object-oriented code, apply standard refactoring techniques safely, and write classes that are easy to unit test using dependency injection and test doubles.",
+          "subject_pathway_json": "This subject covers broader design quality. It includes DRY, KISS and YAGNI, the Law of Demeter, Design by Contract, GRASP principles, common code smells, refactoring techniques, and writing testable object-oriented code.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "DRY, KISS and YAGNI",
+              "learning_objective": "Explain DRY, KISS and YAGNI and how they guide everyday design decisions.",
+              "description": "This topic explains Don't Repeat Yourself, Keep It Simple, and You Aren't Gonna Need It, with examples of duplication, unnecessary complexity and speculative generality. It discusses tensions, such as premature abstraction while pursuing DRY. Learners give balanced interview answers about applying these principles.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Law of Demeter",
+              "learning_objective": "Refactor code to follow the Law of Demeter and avoid long chains of method calls.",
+              "description": "This topic explains the principle of least knowledge, which objects a method may call, and why train wreck chains such as a.getB().getC().doX() increase coupling. Learners refactor chained calls by adding delegating methods and discuss exceptions such as fluent builders and streams.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Design by Contract",
+              "learning_objective": "Explain preconditions, postconditions and class invariants as contracts between objects.",
+              "description": "This topic introduces Design by Contract from Eiffel, describes preconditions, postconditions and invariants, and shows how assertions, validation and documentation express contracts in Java and Python. It links contracts to the Liskov Substitution Principle. Learners describe the contract for sample methods.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "GRASP Principles",
+              "learning_objective": "Explain GRASP responsibility assignment patterns such as Information Expert, Creator and Controller.",
+              "description": "This topic covers the nine GRASP principles: Information Expert, Creator, Controller, Low Coupling, High Cohesion, Polymorphism, Pure Fabrication, Indirection and Protected Variations. Learners apply them to decide which class should own a responsibility in a simple point-of-sale or library scenario.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Code Smells in OO Code",
+              "learning_objective": "Identify code smells that indicate poor object-oriented design.",
+              "description": "This topic covers smells such as long method, large class, god object, feature envy, data class, primitive obsession, switch statements on type, refused bequest, shotgun surgery and duplicated code. Learners examine code samples, name the smells present and explain the design problems they signal.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Refactoring Techniques for OO Code",
+              "learning_objective": "Apply refactoring techniques to improve design without changing behaviour.",
+              "description": "This topic covers Extract Method, Extract Class, Move Method, Replace Conditional with Polymorphism, Introduce Parameter Object, Encapsulate Field and Replace Inheritance with Delegation. It stresses refactoring in small steps backed by tests. Learners perform before-and-after refactorings on a sample class.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Testable OO Code",
+              "learning_objective": "Write classes that are easy to unit test using dependency injection and test doubles.",
+              "description": "This topic explains obstacles to testability such as hidden dependencies, static calls, singletons and new inside methods. It introduces unit tests with JUnit, test doubles including stubs, fakes and mocks, and the role of interfaces. Learners refactor a hard-to-test class and write a unit test for it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Creational Design Patterns",
+          "subject_description": "This subject introduces design patterns and covers the creational patterns that control how objects are instantiated. Singleton, Factory and Builder are among the most frequently asked patterns in fresher interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain what design patterns are and the Gang of Four categories, and implement Singleton including thread-safe variants, Factory Method, Abstract Factory, Builder and Prototype. They will be able to explain the problem each pattern solves, its trade-offs, and choose the appropriate creational pattern for a given scenario.",
+          "subject_pathway_json": "This subject covers creational patterns. It includes an introduction to design patterns and the GoF catalogue, Singleton, Factory Method, Abstract Factory, Builder, Prototype, and the Object Pool pattern with guidance on choosing among creational patterns.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Introduction to Design Patterns",
+              "learning_objective": "Recall what design patterns are and the creational, structural and behavioural categories.",
+              "description": "This topic defines design patterns as reusable solutions to recurring design problems, introduces the Gang of Four book, the elements of a pattern description, and the three categories. It explains benefits such as shared vocabulary and risks such as pattern overuse. Learners list the main patterns in each category.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Singleton Pattern",
+              "learning_objective": "Implement the Singleton pattern including lazy, thread-safe and enum-based variants.",
+              "description": "This topic covers eager and lazy initialisation, synchronized access, double-checked locking with volatile, the initialisation-on-demand holder idiom and enum singletons. It explains how reflection, cloning and serialisation can break singletons and criticisms such as hidden global state. Learners write and compare variants.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Factory Method Pattern",
+              "learning_objective": "Implement the Factory Method pattern to delegate object creation to subclasses or factory methods.",
+              "description": "This topic distinguishes the simple factory idiom from the GoF Factory Method, explains creator and product roles, and shows how it supports the Open-Closed Principle. Learners implement a NotificationFactory or ShapeFactory and explain how adding a new product type affects the code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Abstract Factory Pattern",
+              "learning_objective": "Implement the Abstract Factory pattern to create families of related objects.",
+              "description": "This topic explains abstract factories that produce consistent families of products, such as UI widgets for different operating systems or database components for different vendors. Learners implement a two-family example and contrast Abstract Factory with Factory Method.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Builder Pattern",
+              "learning_objective": "Implement the Builder pattern to construct complex objects step by step.",
+              "description": "This topic explains the telescoping constructor problem, the Builder with a static nested class and fluent methods, validation in build, and producing immutable objects. Learners implement a builder for a User or Pizza class and compare it with Lombok-style and Python keyword argument alternatives.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Prototype Pattern",
+              "learning_objective": "Implement the Prototype pattern to create objects by copying existing instances.",
+              "description": "This topic explains creating new objects by cloning prototypes, prototype registries, and when copying is cheaper or simpler than construction. It revisits shallow and deep copying concerns. Learners implement a prototype-based document or game-character example using copy constructors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Object Pool and Choosing Creational Patterns",
+              "learning_objective": "Evaluate creational patterns, including Object Pool, and select the right one for a scenario.",
+              "description": "This topic introduces the Object Pool pattern used for expensive resources such as database connections and threads, and compares all creational patterns by intent, complexity and typical use. Learners decide which pattern fits scenarios presented in interview-style questions and justify their choices.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Structural Design Patterns",
+          "subject_description": "This subject covers structural patterns that compose classes and objects into larger structures while keeping them flexible. Learners implement each pattern and compare similar ones.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to implement the Adapter, Decorator, Facade, Proxy, Composite, Bridge and Flyweight patterns and explain the problem each solves. They will be able to compare structurally similar patterns such as Adapter, Decorator and Proxy, and recognise these patterns in standard libraries and frameworks.",
+          "subject_pathway_json": "This subject covers structural patterns. It includes Adapter, Decorator, Facade, Proxy, Composite, Bridge and Flyweight, followed by a comparison of structural patterns and how to choose among them.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Adapter Pattern",
+              "learning_objective": "Implement the Adapter pattern to make incompatible interfaces work together.",
+              "description": "This topic explains object and class adapters, target, adaptee and adapter roles, and real examples such as InputStreamReader and Arrays.asList. Learners implement an adapter that lets a legacy payment gateway work with a new PaymentProcessor interface.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Decorator Pattern",
+              "learning_objective": "Implement the Decorator pattern to add responsibilities to objects dynamically.",
+              "description": "This topic explains wrapping objects to add behaviour without subclassing, the component and decorator roles, stacking decorators, and examples such as Java I/O streams. Learners implement a coffee or text-formatting example and compare decorators with inheritance-based extension.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Facade Pattern",
+              "learning_objective": "Implement the Facade pattern to provide a simplified interface to a complex subsystem.",
+              "description": "This topic explains how a facade hides subsystem complexity, reduces coupling and provides a convenient entry point, with examples such as a home theatre or order placement service. Learners implement a facade over several subsystem classes and discuss risks of a facade becoming a god object.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Proxy Pattern",
+              "learning_objective": "Implement the Proxy pattern for lazy loading, access control and logging.",
+              "description": "This topic covers virtual, protection, remote and caching proxies, and how frameworks use dynamic proxies for features such as transactions. Learners implement a lazy-loading image proxy and an access-control proxy, and explain how proxies differ from decorators.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Composite Pattern",
+              "learning_objective": "Implement the Composite pattern to treat individual objects and compositions uniformly.",
+              "description": "This topic explains tree structures of leaf and composite nodes sharing a common interface, with examples such as file systems, organisation charts and UI components. Learners implement a file system where files and folders both report their size recursively.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Bridge Pattern",
+              "learning_objective": "Implement the Bridge pattern to separate an abstraction from its implementation.",
+              "description": "This topic explains how Bridge avoids a combinatorial explosion of subclasses by splitting two independent dimensions of variation, such as shapes and rendering APIs or remotes and devices. Learners implement a bridge example and contrast it with Adapter.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Flyweight Pattern",
+              "learning_objective": "Implement the Flyweight pattern to share common state among many fine-grained objects.",
+              "description": "This topic explains intrinsic and extrinsic state, flyweight factories and caching, and real examples such as Integer caching and character glyphs in text editors. Learners implement a flyweight for game objects such as trees in a forest and estimate memory savings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Comparing Structural Patterns",
+              "learning_objective": "Evaluate structural patterns and distinguish those with similar structures but different intents.",
+              "description": "This topic compares Adapter, Decorator, Proxy and Facade, which all wrap objects, and Composite and Bridge, which organise structure, by intent and typical use. Learners resolve interview questions asking for the difference between pairs of patterns and choose patterns for given scenarios.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Behavioural Design Patterns",
+          "subject_description": "This subject covers behavioural patterns that manage communication and responsibility among objects. Strategy, Observer and Template Method are particularly common in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to implement the Strategy, Observer, Command, Template Method, Iterator, State, Chain of Responsibility and Visitor patterns and explain the problem each solves. They will be able to recognise these patterns in libraries and frameworks, compare patterns with similar structures, and choose a suitable behavioural pattern for a given design problem.",
+          "subject_pathway_json": "This subject covers behavioural patterns. It includes Strategy, Observer, Command, Template Method, Iterator, State, Chain of Responsibility and Visitor, followed by guidance on choosing among behavioural patterns.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Strategy Pattern",
+              "learning_objective": "Implement the Strategy pattern to make algorithms interchangeable at runtime.",
+              "description": "This topic explains encapsulating algorithms behind a common interface, injecting strategies into a context, and replacing conditionals with polymorphism. It shows Comparator as a strategy and lambdas as lightweight strategies. Learners implement payment or sorting strategies selectable at runtime.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Observer Pattern",
+              "learning_objective": "Implement the Observer pattern to notify dependent objects of state changes.",
+              "description": "This topic explains subjects and observers, subscription and notification, push versus pull models, and uses in event listeners and publish-subscribe systems. Learners implement a stock ticker or weather station and discuss memory leaks from forgotten observers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Command Pattern",
+              "learning_objective": "Implement the Command pattern to encapsulate requests as objects.",
+              "description": "This topic explains command, invoker and receiver roles, queuing and logging requests, and implementing undo and redo. Learners implement a remote control or text editor with undoable commands and relate the pattern to Runnable and task queues.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Template Method Pattern",
+              "learning_objective": "Implement the Template Method pattern to define an algorithm skeleton with customisable steps.",
+              "description": "This topic explains defining an algorithm in a base class with abstract or hook methods overridden by subclasses, making the template method final, and the Hollywood principle. Learners implement a data-processing or game-turn example and compare Template Method with Strategy.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Iterator Pattern",
+              "learning_objective": "Implement the Iterator pattern to traverse a collection without exposing its structure.",
+              "description": "This topic explains Iterator and Iterable interfaces, implementing a custom iterator, the enhanced for loop, fail-fast behaviour and ConcurrentModificationException, and Python iterators and generators. Learners implement an iterable custom collection such as a range or linked list.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "State Pattern",
+              "learning_objective": "Implement the State pattern to change an object's behaviour when its internal state changes.",
+              "description": "This topic explains replacing state-based conditionals with state objects, context and state roles, and state transitions. Learners implement a vending machine or order lifecycle using state classes and compare State with Strategy.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Chain of Responsibility Pattern",
+              "learning_objective": "Implement the Chain of Responsibility pattern to pass requests along a chain of handlers.",
+              "description": "This topic explains linking handlers so each can process or forward a request, decoupling senders from receivers, and examples such as servlet filters, middleware and approval workflows. Learners implement a leave-approval or logging chain.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Visitor Pattern",
+              "learning_objective": "Implement the Visitor pattern to add operations to object structures without modifying them.",
+              "description": "This topic explains double dispatch, element and visitor roles, and the trade-off between adding operations easily and adding element types with difficulty. Learners implement a visitor that computes tax or export formats over a set of item classes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing Behavioural Patterns",
+              "learning_objective": "Evaluate behavioural patterns and select the most suitable one for a design problem.",
+              "description": "This topic compares behavioural patterns by intent, including Strategy versus State, Template Method versus Strategy, and Observer versus Mediator, and introduces Mediator and Memento briefly. Learners select patterns for interview scenarios and explain the reasoning and trade-offs.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Object-Oriented Analysis and Design with UML",
+          "subject_description": "This subject covers how requirements are analysed and turned into an object-oriented design using UML. It prepares learners to sketch and read diagrams during design interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the object-oriented analysis and design process, identify candidate classes and responsibilities from requirements, and draw use case, class, sequence, state and activity diagrams. They will be able to read UML notation for relationships and multiplicity and translate a class diagram into working code.",
+          "subject_pathway_json": "This subject covers OOAD with UML. It includes the OOAD process, identifying classes from requirements, use case diagrams, class diagrams, sequence diagrams, state and activity diagrams, and translating UML class diagrams into code.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The OOAD Process",
+              "learning_objective": "Explain the stages of object-oriented analysis and design.",
+              "description": "This topic describes gathering requirements, identifying actors and use cases, building a domain model, assigning responsibilities and refining into a design model. It relates OOAD to iterative development and agile practices. Learners understand the flow expected when solving design questions in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Identifying Classes and Responsibilities",
+              "learning_objective": "Apply noun and verb analysis and CRC cards to identify classes, attributes and responsibilities.",
+              "description": "This topic explains extracting candidate classes from nouns and behaviours from verbs, filtering irrelevant candidates, and using Class-Responsibility-Collaborator cards. Learners analyse a short requirement statement for a library or ride-booking system and produce a candidate class list with responsibilities.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Use Case Diagrams",
+              "learning_objective": "Draw use case diagrams that capture actors, use cases and their relationships.",
+              "description": "This topic covers actors, use cases, system boundaries, associations, and include, extend and generalisation relationships. Learners draw a use case diagram for an ATM or online shopping system and explain how use cases guide class identification.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Class Diagrams",
+              "learning_objective": "Draw and interpret class diagrams with attributes, operations, visibility, relationships and multiplicity.",
+              "description": "This topic covers UML class notation, visibility symbols, association, aggregation, composition, inheritance, realisation and dependency notations, and multiplicity. Learners draw a class diagram for a library system and read existing diagrams to explain the relationships they show.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sequence Diagrams",
+              "learning_objective": "Draw sequence diagrams showing interactions between objects over time.",
+              "description": "This topic covers lifelines, synchronous and asynchronous messages, return messages, activation bars, and combined fragments for loops and alternatives. Learners draw a sequence diagram for placing an order or withdrawing cash and connect messages to class methods.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "State and Activity Diagrams",
+              "learning_objective": "Explain state machine and activity diagrams and when each is useful.",
+              "description": "This topic covers states, transitions, events, guards and actions in state diagrams, and actions, decisions, forks, joins and swimlanes in activity diagrams. Learners interpret a state diagram for an order lifecycle and an activity diagram for a login flow.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Translating UML Class Diagrams into Code",
+              "learning_objective": "Implement classes and relationships in code from a UML class diagram.",
+              "description": "This topic maps UML elements to code: classes to classes, attributes to fields, operations to methods, inheritance to extends, realisation to implements, and associations and compositions to fields and collections. Learners implement a small diagram completely and check that multiplicities and ownership are respected.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Low-Level Design Interview Problems",
+          "subject_description": "This subject applies all prior OOP knowledge to classic low-level design problems asked in interviews. Learners practise a structured approach and produce working class designs and code.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to follow a structured approach to low-level design questions, clarifying requirements, identifying entities, defining relationships and applying principles and patterns. They will be able to design and implement solutions for classic problems such as a parking lot, library system, elevator, vending machine, board games and ATM, and extend their designs for new requirements.",
+          "subject_pathway_json": "This subject covers low-level design practice. It includes a structured LLD interview approach, designing a parking lot, library management system, elevator system, vending machine, board games such as Tic-Tac-Toe and Snake and Ladder, an ATM and bank account system, and extending designs for new requirements.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Low-Level Design Interview Approach",
+              "learning_objective": "Explain a step-by-step approach for solving low-level design questions in interviews.",
+              "description": "This topic presents a repeatable approach: clarify requirements and scope, identify entities and actors, define relationships, design interfaces and classes, apply SOLID and patterns, walk through key flows, and discuss extensions. It covers time management, communicating assumptions and common evaluation criteria used by interviewers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Design a Parking Lot",
+              "learning_objective": "Create a complete object-oriented design and implementation for a parking lot system.",
+              "description": "This topic covers requirements such as multiple floors, spot types, vehicle types, ticketing, fees and payment. Learners identify classes including ParkingLot, Floor, Spot, Vehicle, Ticket and FeeStrategy, apply Strategy and Factory patterns, implement core flows in code, and discuss concurrency for spot allocation.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Design a Library Management System",
+              "learning_objective": "Create an object-oriented design and implementation for a library management system.",
+              "description": "This topic covers books and copies, members, borrowing and returning, reservations, due dates and fines. Learners model Book, BookItem, Member, Librarian, Loan and Catalog, use enums for statuses, implement search and checkout flows, and apply Observer for reservation notifications.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Design an Elevator System",
+              "learning_objective": "Create an object-oriented design and implementation for an elevator control system.",
+              "description": "This topic covers multiple elevators, requests from floors and cabins, direction, scheduling algorithms and states. Learners model Elevator, Request, Controller and Scheduler, apply the State and Strategy patterns for movement and scheduling, implement request handling in code, and discuss optimisation trade-offs.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Design a Vending Machine",
+              "learning_objective": "Create an object-oriented design and implementation for a vending machine.",
+              "description": "This topic covers product inventory, coin and note handling, selection, dispensing, change return and refunds. Learners model the machine with the State pattern for idle, has-money, dispensing and out-of-stock states, implement the transitions in code, and handle edge cases such as insufficient change.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Design Board Games: Tic-Tac-Toe and Snake and Ladder",
+              "learning_objective": "Create object-oriented designs and implementations for simple board games.",
+              "description": "This topic covers modelling Board, Cell, Player, Piece, Dice, Game and move validation, turn management and win detection. Learners implement Tic-Tac-Toe with an extensible board size and Snake and Ladder with configurable snakes and ladders, keeping game rules separated from input and output.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Design an ATM and Bank Account System",
+              "learning_objective": "Create an object-oriented design and implementation for an ATM and bank account system.",
+              "description": "This topic covers card authentication, balance enquiry, withdrawal, deposit, transfer, cash dispenser denominations and transaction records. Learners model Account types, Card, ATM, Transaction and CashDispenser, apply Chain of Responsibility for note dispensing and State for ATM sessions, and implement the main flows.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Extending a Design for New Requirements",
+              "learning_objective": "Evaluate an existing design's flexibility and extend it to meet new requirements with minimal changes.",
+              "description": "This topic simulates interviewer follow-ups such as adding electric vehicle charging spots, a new payment method or a new game rule. Learners assess which classes must change, apply the Open-Closed Principle and patterns to add features cleanly, and implement the extension in code.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "OOP Across Popular Languages",
+          "subject_description": "This subject compares how object-oriented features are expressed in Java, C++, Python and JavaScript. It helps learners answer language-specific OOP questions and transfer concepts between languages.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write classes, inheritance, interfaces and polymorphism in Java, C++, Python and JavaScript using idiomatic syntax. They will be able to explain language-specific features such as virtual functions and friend classes in C++, special methods and method resolution order in Python, and prototypes in JavaScript, and compare OOP support across these languages.",
+          "subject_pathway_json": "This subject covers OOP in multiple languages. It includes OOP in Java, OOP in C++, OOP in Python, OOP in JavaScript, and a comparison of OOP features across languages.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "OOP in Java",
+              "learning_objective": "Apply Java's object-oriented features idiomatically and explain Java-specific OOP rules.",
+              "description": "This topic summarises Java's class model, single class inheritance with multiple interfaces, virtual-by-default methods, access modifiers, packages, records, sealed classes and why Java is not considered purely object-oriented because of primitives and static members. Learners write a compact example using these features.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "OOP in C++",
+              "learning_objective": "Apply C++ object-oriented features including virtual functions, multiple inheritance and friend classes.",
+              "description": "This topic covers C++ classes and structs, access specifiers, constructors and destructors, virtual and pure virtual functions, abstract classes, virtual destructors, multiple and virtual inheritance, friend functions and classes, and operator overloading. Learners write a polymorphic hierarchy in C++ and explain object slicing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "OOP in Python",
+              "learning_objective": "Apply Python's object-oriented features including special methods, properties and multiple inheritance.",
+              "description": "This topic covers classes, self, __init__, instance and class attributes, class and static methods, name mangling conventions, properties, special methods, abstract base classes, multiple inheritance with method resolution order and super, and duck typing. Learners write an idiomatic Python class hierarchy.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "OOP in JavaScript",
+              "learning_objective": "Apply JavaScript classes and prototypes and explain how inheritance works under the hood.",
+              "description": "This topic covers constructor functions, prototype chains, ES6 classes, extends and super, getters and setters, private fields with the hash prefix, static members and the behaviour of this. Learners write a class hierarchy in JavaScript and show its equivalent prototype-based form.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Comparing OOP Across Languages",
+              "learning_objective": "Analyse similarities and differences in OOP support across Java, C++, Python and JavaScript.",
+              "description": "This topic compares languages on inheritance models, access control, polymorphism defaults, interfaces, memory management, operator overloading and typing discipline. Learners answer questions such as whether Python supports encapsulation or why C++ needs virtual destructors, and explain trade-offs in each language's design.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Object Design for Concurrency",
+          "subject_description": "This subject introduces how object design interacts with multithreading. It covers thread safety of shared objects, synchronisation and the role of immutability, at the depth expected of fresh graduates.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain why shared mutable state causes race conditions, make object methods thread-safe using synchronisation and locks, and use immutable objects to share data safely. They will be able to describe concurrent collections and choose appropriate strategies for sharing objects among threads.",
+          "subject_pathway_json": "This subject covers concurrency-aware object design. It includes shared mutable state and thread safety, synchronising object methods, immutable objects for thread safety, and concurrent collections and safe object sharing.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Shared Mutable State and Thread Safety",
+              "learning_objective": "Explain how shared mutable objects lead to race conditions and visibility problems.",
+              "description": "This topic defines thread safety, race conditions, atomicity, visibility and the happens-before idea at a conceptual level. It explains why encapsulation helps confine state and why stateless objects are naturally thread-safe. Learners identify unsafe sharing in described scenarios such as a shared counter.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Synchronising Object Methods",
+              "learning_objective": "Apply synchronized methods, synchronized blocks and locks to protect object state.",
+              "description": "This topic covers intrinsic locks, synchronized methods versus blocks, locking on this versus private lock objects, the volatile keyword, atomic classes and ReentrantLock. Learners fix a race condition in a BankAccount or Counter class and explain the cost of over-synchronisation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Immutable Objects for Thread Safety",
+              "learning_objective": "Use immutable objects to share data safely between threads without locking.",
+              "description": "This topic explains why immutable objects are inherently thread-safe, safe publication through final fields, and copy-on-write approaches. Learners redesign a shared configuration object as immutable and replace mutation with creating new instances.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Concurrent Collections and Safe Object Sharing",
+              "learning_objective": "Explain concurrent collections and strategies for sharing objects safely among threads.",
+              "description": "This topic covers synchronised wrappers versus concurrent collections such as ConcurrentHashMap, CopyOnWriteArrayList and BlockingQueue, thread confinement and ThreadLocal. Learners choose appropriate collections and sharing strategies for scenarios such as a producer-consumer queue or a shared cache.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Answering OOP Interview Questions",
+          "subject_description": "This subject prepares learners to communicate OOP knowledge effectively in interviews. It covers conceptual questions, output prediction, live coding, project discussions and trade-off reasoning.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain OOP concepts with concise definitions and real-world examples, answer the most common conceptual questions, and solve output-prediction and tricky code questions systematically. They will be able to write object-oriented code live while thinking aloud, discuss OOP decisions in their own projects, and reason about design trade-offs confidently.",
+          "subject_pathway_json": "This subject covers interview performance on OOP. It includes explaining concepts with real-world examples, common conceptual questions, output prediction and tricky code questions, live coding of OOP designs, discussing OOP in resume projects, and thinking aloud about trade-offs.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Object-Oriented Programming"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Explaining OOP Concepts with Real-World Examples",
+              "learning_objective": "Explain OOP concepts using clear definitions followed by relatable real-world examples.",
+              "description": "This topic teaches an answer structure of definition, example, code reference and benefit. It provides examples such as a bank account for encapsulation, a remote for abstraction, vehicles for inheritance and payment methods for polymorphism. Learners practise concise answers and avoid vague or memorised-sounding responses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Conceptual OOP Interview Questions",
+              "learning_objective": "Recall accurate answers to frequently asked conceptual OOP interview questions.",
+              "description": "This topic compiles high-frequency questions such as differences between class and object, overloading and overriding, abstract class and interface, composition and inheritance, final, finally and finalize, and why multiple inheritance is not supported in Java. Learners rehearse precise, well-structured answers for each.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Output Prediction and Tricky Code Questions",
+              "learning_objective": "Analyse tricky OOP code snippets systematically to predict output or compilation errors.",
+              "description": "This topic covers a method for tracing code: identify reference and object types, apply binding rules, follow initialisation order and check compile-time rules. It includes puzzles on overriding with static methods, field hiding, constructor order, String equality and exceptions in finally. Learners solve and explain multiple snippets.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Live Coding of OOP Designs",
+              "learning_objective": "Write clean object-oriented code under time pressure during live or whiteboard interviews.",
+              "description": "This topic covers starting with interfaces and core classes, naming clearly, keeping methods small, handling edge cases and testing with a quick main method. Learners complete timed exercises such as implementing a shopping cart with discounts and narrate design decisions while coding.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing OOP in Resume Projects",
+              "learning_objective": "Create compelling explanations of the OOP design decisions in personal and academic projects.",
+              "description": "This topic helps learners describe their project's classes, relationships, patterns used and principles followed, along with challenges and improvements they would make. It covers preparing a short architecture summary and answering follow-up questions honestly without overstating contributions.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Thinking Aloud and Handling Trade-off Questions",
+              "learning_objective": "Evaluate design alternatives aloud and justify choices when interviewers probe trade-offs.",
+              "description": "This topic covers communicating assumptions, comparing alternatives such as inheritance versus composition or interface versus abstract class, acknowledging limitations, and responding to hints and pushback. Learners practise structured reasoning that demonstrates judgement rather than rote knowledge.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Object-Oriented Programming",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Object-Oriented Programming"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

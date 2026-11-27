@@ -1,0 +1,1810 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Troubleshooting Interview Questions for Fresh Graduates",
+      "proficiency_pathway_description": "A complete interview preparation pathway that equips fresh graduates with the troubleshooting knowledge, technical breadth and communication skills needed to succeed in interviews for entry-level IT Support Engineer roles. It moves from role fundamentals and structured troubleshooting methodology through hardware, operating systems, networking, identity, applications, devices, security, service management, documentation and scripting, and concludes with behavioural preparation and scenario-based mock interview practice.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain the responsibilities of an IT Support Engineer and apply a structured, evidence-based troubleshooting methodology to hardware, Windows, Linux, macOS, network, account, email, printer, mobile and security issues. They will be able to use standard diagnostic tools and commands, work within ITIL-based ticketing processes, document fixes clearly, and write simple automation scripts. Learners will also be able to communicate technical solutions to non-technical users, answer behavioural questions using the STAR method, and present clear, logical answers to scenario-based questions in technical and HR interview rounds.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that each subject builds on the previous one, starting with the role and mindset, then the troubleshooting method, then each technical domain from the device outward to the network, identity and applications, followed by security, service management, documentation and automation, and finally soft skills and integrated scenario practice. The subjects included are: 1. IT Support Role Fundamentals and the Troubleshooting Mindset, 2. Structured Troubleshooting Methodology, 3. Computer Hardware Fundamentals and Troubleshooting, 4. Windows Operating System Troubleshooting, 5. Linux and macOS Basics for Support, 6. Networking Fundamentals for Troubleshooting, 7. Network Troubleshooting Tools and Scenarios, 8. User Accounts, Active Directory and Access Management, 9. Email, Microsoft 365 and Business Application Support, 10. Printers, Peripherals and Mobile Device Support, 11. Security Fundamentals and Incident Troubleshooting, 12. IT Service Management, Ticketing and ITIL Basics, 13. Remote Support, Documentation and Knowledge Management, 14. Scripting and Automation for Support Tasks, 15. Customer Service, Communication and Behavioural Interview Skills, 16. Scenario-Based Troubleshooting Interview Practice.",
+      "no_of_subjects": "16",
+      "subjects": [
+        {
+          "subject_name": "IT Support Role Fundamentals and the Troubleshooting Mindset",
+          "subject_description": "Introduces what an IT Support Engineer does, how support tiers are organised, and the professional mindset interviewers look for in fresh graduates.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the responsibilities of an IT Support Engineer across L1, L2 and L3 tiers, explain how support teams interact with users and other IT functions, and articulate the curiosity, patience and logical thinking that define an effective troubleshooter. They will also be able to answer common opening interview questions about the role with confidence.",
+          "subject_pathway_json": "This subject establishes the foundation for the pathway by covering the role of an IT Support Engineer, the support tier model, common tools of the trade, the troubleshooting mindset, and the way interviewers evaluate fresh graduates for entry-level support positions.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Role and Responsibilities of an IT Support Engineer",
+              "learning_objective": "Describe the day-to-day duties of an IT Support Engineer and how the role adds value to an organisation.",
+              "description": "Covers core duties such as resolving hardware, software and network issues, installing and configuring systems, managing user accounts, maintaining asset records and documenting fixes. Explains how support engineers keep employees productive, reduce downtime and act as the first face of IT. Includes typical interview questions such as 'What does an IT support engineer do?' and how to answer them with concrete examples.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Support Tiers: L1, L2, L3 and Escalation Paths",
+              "learning_objective": "Explain the purpose of tiered support and when an issue should be escalated.",
+              "description": "Explains the service desk model with Level 1 handling password resets and basic issues, Level 2 handling deeper technical problems, and Level 3 involving engineers, vendors or developers. Discusses functional versus hierarchical escalation, escalation criteria such as time, impact and skill, and how to hand over a ticket with complete notes. Prepares learners for questions about when and how to escalate.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Environments and Tools Used by Support Teams",
+              "learning_objective": "Identify the typical systems, platforms and tools a support engineer works with.",
+              "description": "Surveys environments such as Windows desktops, Microsoft 365, Active Directory, Linux servers, printers and mobile devices. Introduces ticketing tools like ServiceNow, Jira Service Management and Freshservice, remote tools such as TeamViewer, AnyDesk and Remote Desktop, and monitoring and asset tools. Helps learners speak credibly about tools they have used in labs, internships or projects.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Troubleshooting Mindset",
+              "learning_objective": "Explain the attitudes and thinking habits that lead to effective troubleshooting.",
+              "description": "Describes curiosity, patience, systematic thinking, attention to detail, willingness to ask questions and comfort with not knowing the answer immediately. Covers avoiding assumptions, changing one variable at a time, checking the simple things first and learning from every ticket. Shows how to demonstrate this mindset in interviews through stories from college labs, projects or personal device repairs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering Opening Interview Questions for Support Roles",
+              "learning_objective": "Apply structured answers to common opening questions such as 'Tell me about yourself' and 'Why IT support?'.",
+              "description": "Covers crafting a concise self-introduction that links education, labs, certifications such as CompTIA A+ or Google IT Support, and soft skills to the role. Explains how to answer 'Why IT support?', 'What are your strengths?' and 'Where do you see yourself in five years?' honestly and with role-relevant examples. Highlights mistakes to avoid such as generic answers and overclaiming experience.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Structured Troubleshooting Methodology",
+          "subject_description": "Teaches the standard step-by-step troubleshooting process used across the IT industry and how to explain it clearly in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply the CompTIA six-step troubleshooting methodology, gather information through effective questioning, form and test hypotheses, and verify and document resolutions. They will be able to use approaches such as top-down, bottom-up and divide-and-conquer, perform basic root cause analysis, and walk an interviewer through their reasoning on an unfamiliar problem in a calm, logical manner.",
+          "subject_pathway_json": "This subject covers the industry-standard troubleshooting process from identifying the problem to documenting the fix, along with questioning techniques, troubleshooting approaches, root cause analysis and the skill of narrating a troubleshooting process aloud during an interview.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Six-Step Troubleshooting Methodology",
+              "learning_objective": "Recall and explain each step of the standard troubleshooting methodology.",
+              "description": "Covers the CompTIA model: identify the problem, establish a theory of probable cause, test the theory, establish a plan of action and implement it, verify full system functionality and apply preventive measures, and document findings. Explains why order matters, why backups should be considered before changes, and how to describe the process when asked 'How do you troubleshoot an issue?'.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Gathering Information and Questioning the User",
+              "learning_objective": "Apply open and closed questioning techniques to collect accurate symptoms from users.",
+              "description": "Explains how to ask what changed recently, when the issue started, whether it affects one user or many, and whether error messages appear. Covers open versus closed questions, reproducing the problem, checking logs and screenshots, and listening actively without blaming the user. Includes sample interview role-plays where the interviewer acts as a confused user.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Forming and Testing Hypotheses",
+              "learning_objective": "Apply hypothesis-driven reasoning to narrow down the probable cause of an issue.",
+              "description": "Covers listing possible causes, ranking them by likelihood and ease of testing, questioning the obvious, testing one change at a time and reverting changes that do not help. Discusses when to form a new theory or escalate. Uses examples such as a laptop that will not connect to Wi-Fi to show how hypotheses are tested and eliminated.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting Approaches: Top-Down, Bottom-Up and Divide-and-Conquer",
+              "learning_objective": "Compare common troubleshooting approaches and choose the right one for a scenario.",
+              "description": "Explains top-down troubleshooting starting from the application layer, bottom-up starting from physical connections, divide-and-conquer starting in the middle, follow-the-path, swap-known-good-component and comparing with a working configuration. Discusses when each approach is efficient and how the OSI model supports network troubleshooting. Prepares learners to justify their chosen approach in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Root Cause Analysis Basics",
+              "learning_objective": "Analyse recurring incidents to identify underlying root causes rather than symptoms.",
+              "description": "Introduces the difference between a workaround and a permanent fix, the Five Whys technique, fishbone diagrams, and the link between incidents and problem management. Explains how to spot patterns in repeated tickets and recommend preventive measures. Includes interview questions such as 'Tell me about a time you found the real cause of a recurring problem'.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Verifying Resolution and Documenting Fixes",
+              "learning_objective": "Apply verification and documentation practices to close tickets properly.",
+              "description": "Covers confirming the fix with the user, testing related functionality, checking that no new issues were introduced, and recording symptoms, cause, steps taken and outcome in the ticket. Explains why good documentation helps teammates, audits and knowledge base articles. Discusses obtaining user confirmation before closing and following up on intermittent issues.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Thinking Aloud: Explaining Your Troubleshooting in Interviews",
+              "learning_objective": "Evaluate and present your reasoning clearly when solving an unfamiliar scenario in an interview.",
+              "description": "Teaches how to narrate each step, state assumptions, ask clarifying questions, prioritise quick checks and admit unknowns while describing how you would find the answer. Covers structuring answers for open questions like 'A user says the internet is not working, what do you do?'. Highlights common mistakes such as jumping to reinstalling Windows or guessing without evidence.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Computer Hardware Fundamentals and Troubleshooting",
+          "subject_description": "Covers PC and laptop components, boot behaviour and the diagnosis of common hardware faults asked about in support interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to identify the main components of desktops and laptops, explain the boot process including POST, BIOS and UEFI, and diagnose common faults involving power, memory, storage, display, overheating and peripherals. They will apply safe handling practices, use diagnostic tools and beep codes, and describe step by step how they would resolve typical hardware scenarios presented in interviews.",
+          "subject_pathway_json": "This subject builds hardware knowledge from components and the boot process through to diagnosing power, memory, storage, display and thermal faults, finishing with laptop-specific issues and safety practices for hands-on work.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "PC and Laptop Components",
+              "learning_objective": "Identify the function of major computer components and how they interact.",
+              "description": "Covers motherboard, CPU, RAM, storage types such as HDD, SATA SSD and NVMe, power supply, GPU, expansion slots, ports and cooling. Explains form factors, common connectors such as USB-C, HDMI and DisplayPort, and how laptop components differ from desktops. Prepares learners for questions like 'What is the difference between RAM and storage?' and 'What does the PSU do?'.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Boot Process: POST, BIOS and UEFI",
+              "learning_objective": "Explain how a computer starts up and where boot failures can occur.",
+              "description": "Describes power-on, POST checks, BIOS versus UEFI firmware, boot order, MBR versus GPT partitioning, Secure Boot, and the handover to the operating system bootloader. Explains how to access firmware settings, reset CMOS and interpret beep codes or diagnostic LEDs. Links each stage to typical symptoms such as no display, boot loops or 'no bootable device' errors.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Diagnosing No Power and No Display Issues",
+              "learning_objective": "Apply a systematic process to troubleshoot a computer that will not power on or shows no display.",
+              "description": "Covers checking power cables, outlets, surge protectors and PSU switches, testing with a known-good adapter, drained laptop batteries, reseating RAM, checking monitor input source and cables, and testing an external display. Explains the difference between a dead system and a system that powers on without video. Includes an interview walkthrough of a 'computer will not turn on' call.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Memory and Storage Failures",
+              "learning_objective": "Analyse symptoms of failing RAM and storage devices and choose the right diagnostic tools.",
+              "description": "Explains symptoms such as random crashes, blue screens, slow performance, clicking drives and missing files. Covers Windows Memory Diagnostic, MemTest86, SMART status, CHKDSK, manufacturer disk tools, disk space issues and when to back up data before replacing a drive. Discusses RAID basics and data recovery escalation in support environments.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Overheating, Fans and Performance Problems",
+              "learning_objective": "Apply troubleshooting steps for overheating, noisy fans and hardware-related slowness.",
+              "description": "Covers dust build-up, blocked vents, failing fans, dried thermal paste, thermal throttling and monitoring temperatures with tools such as HWMonitor. Explains how overheating causes shutdowns and slowness, and how to distinguish hardware from software performance issues. Includes preventive maintenance advice and safe cleaning practices that interviewers expect support staff to know.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Laptop-Specific Hardware Issues",
+              "learning_objective": "Apply troubleshooting techniques to laptop batteries, keyboards, touchpads, hinges and docking stations.",
+              "description": "Covers battery health checks and swelling risks, charging port faults, function keys and Fn lock, disabled touchpads, external keyboard testing, display flicker from hinge cables, and docking station or USB-C hub problems including firmware and driver updates. Explains warranty processes and when to raise a vendor repair ticket rather than opening the device.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "ESD Safety and Hardware Handling Best Practices",
+              "learning_objective": "Explain safety procedures for handling computer hardware and disposing of components.",
+              "description": "Covers electrostatic discharge prevention using wrist straps and mats, powering down and unplugging, handling lithium batteries, lifting techniques, and safe disposal and e-waste regulations. Explains data sanitisation before disposal or reuse. Prepares learners for safety questions that show interviewers they will protect both equipment and themselves.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Windows Operating System Troubleshooting",
+          "subject_description": "Focuses on diagnosing and fixing the Windows desktop issues that make up most service desk tickets.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to install and configure Windows, use built-in tools such as Task Manager, Event Viewer, Device Manager and Services, and resolve boot failures, blue screens, slow performance, driver problems, update failures and application crashes. They will be able to use recovery options and command-line utilities such as SFC and DISM and explain their troubleshooting choices for Windows scenarios in interviews.",
+          "subject_pathway_json": "This subject progresses from Windows installation and core tools through boot, performance, driver, update and application troubleshooting, ending with recovery options and the command-line utilities support engineers use daily.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Windows Installation, Editions and Configuration",
+              "learning_objective": "Describe Windows editions, installation methods and key configuration settings.",
+              "description": "Covers Home versus Pro versus Enterprise features, clean install versus upgrade, imaging and deployment basics, activation, local versus Microsoft versus domain accounts, Settings and Control Panel, and user profiles. Explains why organisations use Pro or Enterprise for domain join, BitLocker and Group Policy. Prepares learners for questions about setting up a new user laptop.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Windows Diagnostic Tools",
+              "learning_objective": "Apply Task Manager, Event Viewer, Device Manager, Services and Resource Monitor to diagnose issues.",
+              "description": "Explains how to read CPU, memory and disk usage in Task Manager, manage startup apps, find errors and warnings in Event Viewer logs, identify devices with driver problems in Device Manager, start or stop services, and use Resource Monitor and Reliability Monitor. Includes interview questions such as 'Where would you look to find why an application crashed?'.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Boot Failures and Blue Screen Errors",
+              "learning_objective": "Analyse boot failures and blue screen stop codes to determine likely causes.",
+              "description": "Covers common stop codes, recent driver or update changes, minidump files, Startup Repair, Safe Mode, Last Known Good concepts, bootrec commands, and checking hardware such as RAM and disks. Explains how to approach an endless reboot loop or a system that stops at the logo. Shows how to explain the process logically in an interview scenario.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Slow Performance Troubleshooting",
+              "learning_objective": "Apply a structured process to diagnose and fix a slow Windows computer.",
+              "description": "Covers identifying resource-heavy processes, startup programs, low disk space, pending updates, malware, browser extensions, insufficient RAM and failing drives. Explains Disk Cleanup, Storage Sense, power plans, defragmentation versus SSD TRIM and when a hardware upgrade is justified. This is one of the most frequently asked interview scenarios for support roles.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Driver and Device Issues",
+              "learning_objective": "Apply driver management techniques to resolve device problems.",
+              "description": "Covers updating, rolling back, disabling and reinstalling drivers, using manufacturer support tools, unknown devices, signed driver requirements, and Windows Update driver delivery. Explains troubleshooting audio, webcam, Wi-Fi adapter and display driver issues. Discusses how to confirm whether a problem is hardware or driver related by testing on another system or in Safe Mode.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Windows Update Failures",
+              "learning_objective": "Analyse and resolve Windows Update errors.",
+              "description": "Covers update error codes, insufficient disk space, the Windows Update troubleshooter, resetting update components, clearing the SoftwareDistribution folder, pausing updates, uninstalling problematic updates and the role of WSUS or Intune in managed environments. Explains why patching matters for security and how to communicate update downtime to users.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Application Crashes and Installation Problems",
+              "learning_objective": "Apply troubleshooting steps to applications that fail to install, open or run correctly.",
+              "description": "Covers checking compatibility and system requirements, running as administrator, repairing or reinstalling, clearing caches and temporary files, Event Viewer application logs, missing runtimes such as .NET or Visual C++, permission issues and antivirus blocking. Explains testing with a new user profile to isolate profile corruption and when to escalate to the application vendor.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recovery Options and Command-Line Utilities",
+              "learning_objective": "Apply Windows recovery features and command-line repair tools appropriately.",
+              "description": "Covers System Restore, Reset this PC, recovery drives, WinRE, and command-line tools including sfc /scannow, DISM /RestoreHealth, chkdsk, ipconfig, gpupdate, gpresult, tasklist and taskkill. Explains what each tool does, when to use it and associated risks to user data. Prepares learners to answer 'What is the difference between SFC and DISM?'.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Linux and macOS Basics for Support",
+          "subject_description": "Gives fresh graduates enough Linux and macOS knowledge to handle mixed environments and answer basic interview questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to navigate Linux and macOS file systems, use essential terminal commands, manage users, permissions, processes and services, read logs, and install software using package managers. They will be able to troubleshoot common issues on both platforms such as permission errors, full disks, stuck processes and macOS application problems, and explain these steps in an interview setting.",
+          "subject_pathway_json": "This subject covers Linux fundamentals including commands, permissions, processes, logs and packages, followed by macOS support essentials, so learners can confidently support non-Windows systems.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Linux File System and Essential Commands",
+              "learning_objective": "Remember the Linux directory structure and essential navigation and file commands.",
+              "description": "Covers the root hierarchy including /etc, /var, /home and /tmp, and commands such as ls, cd, pwd, cp, mv, rm, mkdir, cat, less, grep, find, df, du and man. Explains absolute versus relative paths and hidden files. Prepares learners for basic Linux questions frequently asked even for desktop support roles.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Users, Groups and File Permissions",
+              "learning_objective": "Apply Linux permission concepts to resolve access denied errors.",
+              "description": "Explains users, groups, sudo, ownership, read-write-execute permission bits, numeric and symbolic notation with chmod, and changing ownership with chown. Covers diagnosing 'Permission denied' errors, adding users to groups and the risks of using chmod 777. Includes interview questions such as 'What does chmod 755 mean?'.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Processes, Services and System Logs",
+              "learning_objective": "Apply commands to inspect processes, manage services and read logs on Linux.",
+              "description": "Covers ps, top, htop, kill, systemctl status, start, stop and restart, enabling services at boot, journalctl, and log files under /var/log. Explains how to find what is consuming CPU or memory, restart a failed service, and check logs for error messages. Discusses how these skills apply to supporting internal Linux servers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Package Management and Software Installation",
+              "learning_objective": "Apply package managers to install, update and remove software on Linux.",
+              "description": "Covers apt on Debian and Ubuntu, dnf or yum on Red Hat-based systems, repositories, updating package lists, dependency errors and broken packages. Explains checking installed versions and why updates matter for security. Prepares learners to answer 'How would you install software on an Ubuntu machine?'.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "macOS Support Essentials",
+              "learning_objective": "Apply macOS tools and techniques to resolve common Mac user issues.",
+              "description": "Covers System Settings, Activity Monitor, Disk Utility First Aid, Console logs, Finder, Keychain, FileVault, Time Machine, macOS Recovery, Safe Mode, resetting NVRAM and SMC on applicable models, and force-quitting applications. Explains enrolling Macs with MDM and common issues such as login problems, full disks and printer setup.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Networking Fundamentals for Troubleshooting",
+          "subject_description": "Builds the networking knowledge required to understand and troubleshoot connectivity problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the OSI and TCP/IP models, IPv4 addressing and subnetting basics, DHCP, DNS, common ports and protocols, and the roles of switches, routers, firewalls and wireless access points. They will be able to relate each concept to real support symptoms and answer the networking theory questions that are a staple of IT support interviews.",
+          "subject_pathway_json": "This subject covers the networking concepts that underpin troubleshooting, from the OSI model and IP addressing to DHCP, DNS, ports, network devices, wireless and VPNs.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "OSI and TCP/IP Models",
+              "learning_objective": "Explain the layers of the OSI and TCP/IP models and use them to locate problems.",
+              "description": "Covers all seven OSI layers with examples of protocols and devices at each layer, mapping to the four-layer TCP/IP model, encapsulation, and how layered thinking helps isolate faults such as a cable problem versus a DNS problem. Prepares learners for the classic question 'Explain the OSI model' with practical examples.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IP Addressing and Subnetting Basics",
+              "learning_objective": "Apply IPv4 addressing concepts to identify configuration errors.",
+              "description": "Covers IPv4 structure, private versus public ranges, subnet masks, CIDR notation, default gateway, APIPA 169.254.x.x addresses, static versus dynamic addressing and an introduction to IPv6. Explains calculating the network range for common masks such as /24. Shows how an incorrect gateway or mask causes connectivity symptoms.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DHCP and How Devices Get Addresses",
+              "learning_objective": "Explain the DHCP process and troubleshoot address assignment failures.",
+              "description": "Covers the DORA process of Discover, Offer, Request and Acknowledge, scopes, leases, reservations, DHCP relay, and symptoms when DHCP fails such as APIPA addresses. Explains ipconfig /release and /renew and checking for exhausted scopes. Prepares learners to answer 'What happens when a computer gets a 169.254 address?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DNS and Name Resolution",
+              "learning_objective": "Analyse DNS resolution failures and distinguish them from general connectivity issues.",
+              "description": "Covers how DNS resolves names, record types such as A, AAAA, CNAME, MX and PTR, recursive and authoritative servers, caching, the hosts file and flushing the DNS cache. Explains the test of pinging an IP address versus a hostname to isolate DNS problems. 'It is always DNS' scenarios are common interview favourites.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Ports and Protocols",
+              "learning_objective": "Remember common network ports and protocols used in business environments.",
+              "description": "Covers HTTP 80, HTTPS 443, SSH 22, RDP 3389, DNS 53, DHCP 67 and 68, SMTP 25 and 587, IMAP 143 and 993, POP3 110 and 995, FTP 20 and 21, SMB 445, LDAP 389 and LDAPS 636. Explains TCP versus UDP and why blocked ports cause application failures. Interviewers frequently ask learners to list ports.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Network Devices: Switches, Routers, Firewalls and Access Points",
+              "learning_objective": "Explain the role of core network devices and how each can cause outages.",
+              "description": "Covers hubs versus switches, MAC addresses, VLAN basics, routers and routing, NAT, firewalls and rules, wireless access points, modems and the roles of each in a small office network. Explains how a failed switch port, misconfigured VLAN or firewall rule affects users. Prepares learners for 'What is the difference between a switch and a router?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wireless Networking and VPN Concepts",
+              "learning_objective": "Explain wireless standards, security and VPN connectivity used in modern workplaces.",
+              "description": "Covers Wi-Fi standards, 2.4 GHz versus 5 GHz bands, interference, signal strength, WPA2 and WPA3, enterprise authentication, captive portals, and VPN types including site-to-site and remote access. Explains common reasons remote workers cannot connect to a VPN such as credentials, MFA, client versions and home network conflicts.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Network Troubleshooting Tools and Scenarios",
+          "subject_description": "Applies networking theory to real connectivity problems using standard command-line and diagnostic tools.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use ping, ipconfig, tracert, nslookup, netstat and related tools to diagnose connectivity, resolve no-internet, slow network, Wi-Fi, VPN and shared drive issues, and test physical cabling. They will be able to explain a logical layer-by-layer approach to an interviewer and identify when to escalate network issues to the network team.",
+          "subject_pathway_json": "This subject teaches the diagnostic commands used by support engineers and applies them to the most common network scenarios, from a single user with no internet to wider outages, mapped drives and VPN problems.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Command-Line Network Diagnostic Tools",
+              "learning_objective": "Apply ping, ipconfig, tracert, nslookup, netstat and pathping to diagnose network problems.",
+              "description": "Explains what each tool shows, how to read output such as request timed out, destination host unreachable and high latency, using ipconfig /all to check IP, gateway and DNS settings, tracert to find where packets stop, nslookup to test DNS, and netstat to view connections. Includes Linux equivalents ip, traceroute and dig.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting 'No Internet Access' for a Single User",
+              "learning_objective": "Apply a layered process to restore internet access for one user.",
+              "description": "Walks through checking physical connection or Wi-Fi status, IP configuration, pinging the gateway, pinging a public IP, testing DNS resolution, checking proxy settings, browser issues and firewall or security software. Explains comparing with a colleague's working machine. This is the single most common scenario question in IT support interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting Wider Outages and Slow Networks",
+              "learning_objective": "Analyse whether a network issue is local, departmental or organisation-wide and respond appropriately.",
+              "description": "Covers identifying scope by checking how many users are affected, checking monitoring dashboards, bandwidth saturation, duplex mismatches, faulty switches, ISP outages and broadcast storms. Explains communicating with users during an outage, raising a major incident and escalating to network engineers with useful diagnostic data.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wi-Fi and Wireless Connectivity Issues",
+              "learning_objective": "Apply troubleshooting steps for wireless connection drops, weak signal and authentication failures.",
+              "description": "Covers forgetting and rejoining networks, checking adapter drivers and airplane mode, signal strength and interference, band selection, incorrect passwords or certificates for enterprise Wi-Fi, IP conflicts and access point capacity. Explains using netsh wlan show interfaces and wireless reports in Windows to gather evidence.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Shared Drives, Mapped Drives and Network Resources",
+              "learning_objective": "Apply troubleshooting steps when users cannot access file shares or mapped drives.",
+              "description": "Covers UNC paths, mapping drives with net use and Group Policy, share versus NTFS permissions, credential manager conflicts, SMB versions, offline files, DNS resolution of file servers and VPN dependency for remote users. Explains how to confirm whether the issue is permissions, connectivity or server availability.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "VPN and Remote Connectivity Troubleshooting",
+              "learning_objective": "Analyse remote access failures and resolve VPN connection issues for remote workers.",
+              "description": "Covers checking internet connectivity first, VPN client versions, credentials, MFA prompts, expired certificates, time synchronisation, IP range conflicts with home networks, split tunnelling and firewall blocks. Explains Remote Desktop connection errors and network level authentication. Prepares learners for the remote-worker scenarios now common in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Physical Layer and Cabling Troubleshooting",
+              "learning_objective": "Apply tools and techniques to diagnose cabling and physical connectivity problems.",
+              "description": "Covers Ethernet cable categories, straight-through and crossover cables, RJ45 connectors, link lights, cable testers, tone generators, patch panels, wall ports and switch port status. Explains how a damaged cable can cause intermittent drops or slow speeds. Includes when to involve facilities or cabling contractors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "User Accounts, Active Directory and Access Management",
+          "subject_description": "Covers identity and access tasks such as account creation, password resets, lockouts and permissions in Active Directory and Microsoft Entra ID.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain Active Directory structure, create and manage user and group accounts, resolve password and lockout issues, and troubleshoot permission and Group Policy problems. They will understand Microsoft Entra ID, MFA and onboarding and offboarding processes, follow identity verification practices, and answer interview questions on these everyday support tasks while respecting the principle of least privilege.",
+          "subject_pathway_json": "This subject covers the identity and access management work that dominates service desk queues, including Active Directory, password resets, lockouts, permissions, Group Policy, cloud identity and secure user lifecycle processes.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Active Directory Concepts",
+              "learning_objective": "Explain the structure and purpose of Active Directory.",
+              "description": "Covers domains, domain controllers, forests, trees, organisational units, users, computers, security and distribution groups, Kerberos authentication basics and replication. Explains joining a computer to a domain and why centralised identity matters. Prepares learners for questions such as 'What is Active Directory?' and 'What is an OU?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating and Managing User and Group Accounts",
+              "learning_objective": "Apply Active Directory Users and Computers to manage accounts and group memberships.",
+              "description": "Covers creating users, setting attributes, adding users to groups, disabling and enabling accounts, moving objects between OUs, resetting computer accounts and using naming conventions. Explains group scopes and role-based access. Discusses following approved requests and change control rather than acting on informal requests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Password Resets and Account Lockouts",
+              "learning_objective": "Apply secure procedures to reset passwords and resolve account lockouts.",
+              "description": "Covers verifying user identity before resets, temporary passwords and forced change at next logon, self-service password reset, password policies, and investigating repeated lockouts caused by stale credentials on phones, mapped drives or services. Explains lockout event IDs and tools like Account Lockout Status. Highlights social engineering risks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "NTFS and Share Permissions",
+              "learning_objective": "Analyse permission configurations to resolve access denied problems.",
+              "description": "Covers NTFS permissions, share permissions, inheritance, explicit versus inherited permissions, deny precedence, effective access and the most restrictive rule when both apply. Explains granting access through groups rather than individuals and the principle of least privilege. Includes interview scenarios where a user cannot open a folder.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Group Policy Basics and Troubleshooting",
+              "learning_objective": "Explain Group Policy and apply basic tools to troubleshoot policy application.",
+              "description": "Covers GPO purpose, linking to sites, domains and OUs, order of processing, user versus computer policies, gpupdate /force, gpresult /r and Resultant Set of Policy. Explains common issues such as policies not applying because of OU placement, security filtering or network problems. Prepares learners for basic Group Policy questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Microsoft Entra ID, MFA and Single Sign-On",
+              "learning_objective": "Explain cloud identity concepts and troubleshoot common MFA and sign-in issues.",
+              "description": "Covers Microsoft Entra ID formerly Azure AD, hybrid identity sync, single sign-on, conditional access basics, MFA methods such as authenticator apps and SMS, and issues such as a lost phone, MFA re-registration, sign-in logs and blocked sign-ins. Explains why MFA reduces account compromise risk.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "User Onboarding and Offboarding",
+              "learning_objective": "Apply checklists to provision and deprovision user access securely.",
+              "description": "Covers new starter setup including account, email, licences, groups, hardware and welcome instructions, and leaver processes including disabling accounts, revoking access, recovering devices, mailbox handling and data retention. Explains the security and compliance risks of incomplete offboarding and the importance of HR-approved requests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Email, Microsoft 365 and Business Application Support",
+          "subject_description": "Covers support for email clients, Microsoft 365 apps, browsers and common business software.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to troubleshoot Outlook and email delivery problems, support Microsoft 365 applications including Teams, OneDrive and SharePoint, resolve browser issues, and manage licences and software deployment. They will be able to diagnose application-level issues methodically, use admin portals at a basic level, and answer interview scenarios involving email and collaboration tools.",
+          "subject_pathway_json": "This subject focuses on application-layer support, covering email clients and delivery, Microsoft 365 collaboration tools, browsers, licensing and software deployment.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Email Fundamentals and Protocols",
+              "learning_objective": "Explain how email is sent, received and delivered.",
+              "description": "Covers SMTP, IMAP, POP3 and Exchange or Microsoft 365 mailboxes, MX records, spam filtering, SPF, DKIM and DMARC basics, mailbox size limits and shared mailboxes. Explains the difference between IMAP and POP3. Prepares learners to explain why an email might bounce or end up in junk.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Outlook Troubleshooting",
+              "learning_objective": "Apply troubleshooting steps to common Outlook client problems.",
+              "description": "Covers Outlook not opening, safe mode launch, disabling add-ins, repairing or recreating profiles, OST and PST files, cached mode, search indexing issues, calendar delegation, password prompts and sync problems with mobile devices. Explains using the Microsoft Support and Recovery Assistant. These are very common service desk tickets.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Email Delivery Problems",
+              "learning_objective": "Analyse bounce messages and message traces to resolve delivery issues.",
+              "description": "Covers reading non-delivery reports, full mailboxes, incorrect addresses, blocked senders, spam quarantine, attachment size limits, transport rules and using message trace in the Exchange admin centre. Explains when a delivery issue needs escalation to the messaging team. Includes interview scenarios such as 'A user is not receiving external emails'.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Microsoft Teams, OneDrive and SharePoint Support",
+              "learning_objective": "Apply troubleshooting steps to collaboration tool issues.",
+              "description": "Covers Teams sign-in, audio and video device settings, clearing the Teams cache, meeting join problems, OneDrive sync errors, file name and path limits, Known Folder Move, SharePoint permissions and version history for restoring files. Explains how these tools connect and how to guide users through self-fixes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Web Browser Troubleshooting",
+              "learning_objective": "Apply browser troubleshooting techniques to website and web application issues.",
+              "description": "Covers clearing cache and cookies, private browsing tests, disabling extensions, certificate warnings, proxy settings, pop-up blockers, compatibility modes, resetting browser settings and checking whether a site is down for everyone. Explains how to gather evidence for application owners when a web application fails.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Software Licensing and Deployment",
+              "learning_objective": "Explain licensing models and software deployment methods used in organisations.",
+              "description": "Covers per-user and per-device licences, subscriptions, Microsoft 365 licence assignment, activation errors, software approval processes, and deployment through tools such as Intune, SCCM or Configuration Manager and company portals. Explains why users should not install unapproved software and the compliance risks of unlicensed use.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Printers, Peripherals and Mobile Device Support",
+          "subject_description": "Covers troubleshooting of printers, scanners, peripherals and corporate mobile devices.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to troubleshoot local and network printers, print queues and spooler problems, resolve issues with monitors, docking stations, audio and USB peripherals, and support smartphones and tablets enrolled in mobile device management. They will be able to explain step by step how they would handle these frequent service desk requests in an interview.",
+          "subject_pathway_json": "This subject covers end-user devices beyond the PC, including printers, scanners, peripherals and mobile devices managed by the organisation.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Printer Types and Connectivity",
+              "learning_objective": "Describe printer technologies and connection methods.",
+              "description": "Covers laser, inkjet, thermal and multifunction printers, local USB versus network printers, print servers, IP printing, drivers, PCL versus PostScript, and cloud printing such as Universal Print. Explains how printers are added via Group Policy or print servers. Prepares learners for basic printer questions in interviews.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting Print Jobs and the Print Spooler",
+              "learning_objective": "Apply troubleshooting steps when documents fail to print.",
+              "description": "Covers checking printer status, paper and toner, offline printers, clearing stuck print queues, restarting the Print Spooler service, reinstalling drivers, IP address changes, permissions on shared printers and testing from another computer. Explains poor print quality issues such as streaks and smudges. 'The printer is not working' is a classic interview scenario.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Monitors, Docking Stations and Peripherals",
+              "learning_objective": "Apply troubleshooting techniques to displays and USB or Bluetooth peripherals.",
+              "description": "Covers multiple monitor configuration, resolution and scaling, cable and adapter issues, docking station firmware and drivers, USB power issues, Bluetooth pairing, keyboard and mouse problems, webcams and headsets. Explains testing with known-good devices and ports to isolate faults quickly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mobile Devices and MDM",
+              "learning_objective": "Apply mobile device support techniques for corporate smartphones and tablets.",
+              "description": "Covers enrolling devices in MDM tools such as Microsoft Intune, compliance policies, setting up corporate email on iOS and Android, app protection policies, remote wipe for lost devices, BYOD considerations, and troubleshooting sync, battery and connectivity issues. Explains privacy boundaries between corporate and personal data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Audio, Video and Conferencing Equipment",
+              "learning_objective": "Apply troubleshooting steps to meeting room and audio-visual issues.",
+              "description": "Covers selecting correct input and output devices, driver and privacy permissions for microphone and camera, meeting room displays, HDMI and wireless presentation systems, echo and feedback, and room booking system issues. Explains preparing rooms before important meetings and handling urgent issues calmly in front of senior users.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Security Fundamentals and Incident Troubleshooting",
+          "subject_description": "Prepares learners to recognise and respond to security threats as part of everyday support work.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to identify common malware types and phishing attacks, follow incident response procedures for compromised devices and accounts, apply endpoint protection and encryption tools, and support data backup and recovery. They will be able to describe security best practices and the support engineer's responsibilities within an organisation's security policy, answering interview questions with appropriate caution and escalation.",
+          "subject_pathway_json": "This subject covers the security responsibilities of a support engineer, including malware, phishing, incident response, endpoint protection, encryption, backups and policy compliance.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Security Fundamentals: CIA Triad and Least Privilege",
+              "learning_objective": "Explain core security principles that guide support decisions.",
+              "description": "Covers confidentiality, integrity and availability, authentication versus authorisation, least privilege, defence in depth, patch management and the risks of administrator rights on user devices. Explains how these principles apply to everyday tasks like granting access or installing software. Prepares learners for basic security questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recognising Malware and Phishing",
+              "learning_objective": "Analyse symptoms and messages to identify malware infections and phishing attempts.",
+              "description": "Covers viruses, worms, trojans, ransomware, spyware, adware and rootkits, symptoms such as pop-ups, browser redirects and encrypted files, and phishing indicators including suspicious senders, urgency, mismatched links and attachments. Explains social engineering methods such as vishing and pretexting targeted at help desks.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responding to a Suspected Compromise",
+              "learning_objective": "Apply incident response steps when a device or account may be compromised.",
+              "description": "Covers isolating the device from the network, not powering off without guidance, notifying the security team, preserving evidence, resetting passwords and revoking sessions, running scans, and reimaging if required. Explains the incident response lifecycle and why support staff should escalate rather than investigate alone. Includes ransomware interview scenarios.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Endpoint Protection, Firewalls and Encryption",
+              "learning_objective": "Explain endpoint security tools and troubleshoot common issues they cause.",
+              "description": "Covers antivirus and EDR such as Microsoft Defender, host firewalls, BitLocker and FileVault encryption, recovery key retrieval, application allow-listing, and false positives that block legitimate software. Explains how to request exclusions properly rather than disabling protection. Prepares learners for 'A user is locked out by BitLocker, what do you do?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Backup and Recovery",
+              "learning_objective": "Apply backup and restore concepts to recover lost user data.",
+              "description": "Covers full, incremental and differential backups, the 3-2-1 rule, cloud backup, OneDrive version history, recycle bin recovery, File History, shadow copies and restoring from server backups. Explains testing backups and setting expectations with users about recovery points. Includes the scenario of a user who accidentally deleted an important file.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Security Policies, Privacy and Compliance",
+              "learning_objective": "Explain the support engineer's role in upholding security policy and data protection law.",
+              "description": "Covers acceptable use policies, password policies, data classification, handling personal data under laws such as GDPR and India's Digital Personal Data Protection Act, confidentiality when accessing user devices, asking permission before remote sessions, and reporting incidents. Explains why ethics and discretion are critical for support staff.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "IT Service Management, Ticketing and ITIL Basics",
+          "subject_description": "Introduces ITIL concepts and ticketing practices that structure how support teams work.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain ITIL 4 core concepts, distinguish incidents, service requests, problems and changes, prioritise tickets using impact and urgency, work within SLAs, and write clear ticket notes. They will understand major incident handling and change management basics, and be able to answer interview questions about how they would manage a busy queue professionally.",
+          "subject_pathway_json": "This subject covers the service management framework and ticketing practices that govern support work, from ITIL basics to prioritisation, SLAs, major incidents and change control.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "ITIL 4 Fundamentals for Support Staff",
+              "learning_objective": "Explain the core ITIL concepts relevant to service desk work.",
+              "description": "Covers ITIL as a framework, the service value system, guiding principles such as focus on value and start where you are, and the service desk practice. Explains why organisations adopt ITIL and how it improves consistency. Prepares learners to answer 'What is ITIL?' at an entry level without overclaiming certification.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Incidents, Service Requests, Problems and Changes",
+              "learning_objective": "Compare the four main ticket types and classify example tickets correctly.",
+              "description": "Explains an incident as an unplanned interruption, a service request as a standard user request, a problem as the underlying cause of incidents, and a change as a modification to services. Covers known errors, workarounds and the relationships between these records. Interviewers often ask 'What is the difference between an incident and a problem?'.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ticket Prioritisation: Impact and Urgency",
+              "learning_objective": "Apply an impact and urgency matrix to prioritise tickets.",
+              "description": "Covers priority levels P1 to P4, assessing how many users and which business services are affected, VIP handling policies, and balancing a queue fairly. Explains how to handle multiple simultaneous requests and communicate realistic timelines. Includes the interview question 'You have five tickets at once, how do you decide which to work on first?'.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SLAs, KPIs and Service Desk Metrics",
+              "learning_objective": "Explain service level agreements and common service desk performance measures.",
+              "description": "Covers SLAs, OLAs, response versus resolution time, first contact resolution, mean time to resolve, customer satisfaction scores, ticket backlog and SLA breach consequences. Explains how individual engineers contribute to team metrics without sacrificing quality. Prepares learners to discuss working under time pressure.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Effective Ticket Notes",
+              "learning_objective": "Apply documentation standards to write clear, complete ticket updates.",
+              "description": "Covers recording user details, symptoms, error messages, steps taken, results, next actions and communication with the user in clear, professional language. Explains avoiding jargon in user-facing notes, never recording passwords, and writing notes a colleague could pick up without asking questions. Includes good versus poor ticket note examples.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Major Incident and Change Management Basics",
+              "learning_objective": "Explain how major incidents and changes are managed and the support engineer's role in each.",
+              "description": "Covers declaring a major incident, communication bridges, status updates, post-incident reviews, standard, normal and emergency changes, change advisory boards, maintenance windows and rollback plans. Explains why support staff must not make unapproved changes to production systems even when it seems quicker.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Remote Support, Documentation and Knowledge Management",
+          "subject_description": "Covers how to support users remotely and build reusable knowledge for the team.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use remote support tools securely, guide users effectively over phone and chat, write knowledge base articles and standard operating procedures, and maintain IT asset records. They will be able to explain how documentation improves first contact resolution and answer interview questions about supporting users they cannot see in person.",
+          "subject_pathway_json": "This subject covers remote assistance techniques, remote access tools, knowledge base writing and asset management, all essential for distributed and hybrid workplaces.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Remote Support Tools and Secure Access",
+              "learning_objective": "Apply remote support tools while following consent and security practices.",
+              "description": "Covers Remote Desktop, Quick Assist, TeamViewer, AnyDesk, ConnectWise and SCCM remote control, obtaining user consent, verifying identity, avoiding exposure of sensitive data on screen, ending sessions properly and the risks of tech support scams. Explains troubleshooting remote tool connectivity issues.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Guiding Users Over Phone and Chat",
+              "learning_objective": "Apply clear communication techniques to resolve issues without seeing the screen.",
+              "description": "Covers giving step-by-step instructions, confirming what the user sees, using simple language, asking users to read error messages exactly, checking understanding, managing chat sessions with multiple users and knowing when to switch to a remote session or desk visit. Includes interview role-play practice.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Knowledge Base Articles and SOPs",
+              "learning_objective": "Create clear knowledge base articles and standard operating procedures.",
+              "description": "Covers article structure including title, symptoms, cause, resolution steps and screenshots, writing separate user-facing and technician-facing articles, keeping content up to date, and Knowledge-Centred Service principles. Explains how good articles reduce repeat tickets and support self-service. Interviewers value candidates who document their work.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IT Asset and Inventory Management",
+              "learning_objective": "Explain asset management practices and why accurate inventory matters.",
+              "description": "Covers asset tags, configuration management databases, hardware lifecycle from procurement to disposal, tracking assignments to users, warranty records, software inventory and audits. Explains how asset data helps troubleshooting and security. Prepares learners for questions about managing laptop rollouts and returns.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Scripting and Automation for Support Tasks",
+          "subject_description": "Introduces basic PowerShell, Batch and Bash scripting so fresh graduates can automate repetitive support work.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to read and write simple PowerShell, Batch and Bash scripts that collect system information, manage users, clean up files and check network connectivity. They will understand variables, loops, conditions and error handling, test scripts safely before running them in production, and explain to interviewers how automation improves consistency and speed in support teams.",
+          "subject_pathway_json": "This subject introduces scripting for support engineers, beginning with PowerShell fundamentals and moving through practical automation scripts for system information, user management, cleanup and connectivity checks, with safe testing practices.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "PowerShell Fundamentals",
+              "learning_objective": "Apply basic PowerShell syntax including cmdlets, variables, pipelines and loops.",
+              "description": "Covers the verb-noun cmdlet structure, Get-Help and Get-Command, variables, objects and properties, the pipeline, Where-Object, Select-Object, foreach loops and if conditions. Learners write short snippets such as listing running services or stopped services. Explains execution policy and running PowerShell as administrator safely.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Scripting System Information Collection",
+              "learning_objective": "Create a script that gathers hardware, operating system and network details from a computer.",
+              "description": "Learners write a PowerShell script using Get-CimInstance, Get-ComputerInfo and Get-NetIPConfiguration to collect computer name, OS version, RAM, disk space and IP details and export them to a CSV or text file. Explains how such scripts speed up ticket triage and asset audits.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Automating User and Group Tasks",
+              "learning_objective": "Apply PowerShell Active Directory cmdlets to automate account administration.",
+              "description": "Learners write snippets using Get-ADUser, Unlock-ADAccount, Set-ADAccountPassword, Add-ADGroupMember and importing users from a CSV file with Import-Csv and a loop. Explains testing in a lab, using -WhatIf, logging changes and following approval processes before bulk changes in production.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Batch Scripts for Common Windows Tasks",
+              "learning_objective": "Apply Windows Batch scripting to automate simple repetitive tasks.",
+              "description": "Learners write .bat files that map network drives, clear temporary folders, flush DNS and renew IP addresses, using echo, variables, if statements and pause. Explains when Batch is still used in legacy environments and why PowerShell is preferred for new automation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Bash Scripting Basics for Linux Support",
+              "learning_objective": "Apply simple Bash scripting to check disk usage and service status on Linux.",
+              "description": "Learners write Bash scripts using variables, if conditions and loops to check whether disk usage exceeds a threshold with df, whether a service is running with systemctl, and to write results to a log file. Explains the shebang line, making scripts executable and scheduling with cron.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Network Connectivity Check Scripts",
+              "learning_objective": "Create a script that tests connectivity to a list of hosts and reports failures.",
+              "description": "Learners write a PowerShell script using Test-Connection or Test-NetConnection inside a loop over a list of hostnames or IP addresses and ports, printing reachable and unreachable results and saving them to a report. Explains how such scripts help quickly determine the scope of an outage.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Debugging Scripts and Safe Execution Practices",
+              "learning_objective": "Analyse script errors and apply safe testing and error-handling practices.",
+              "description": "Learners debug faulty snippets, compare incorrect and corrected versions, and add try-catch blocks, -ErrorAction and logging. Covers -WhatIf and -Confirm, testing in non-production environments, version control for scripts, avoiding hard-coded passwords and peer review before deployment.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Customer Service, Communication and Behavioural Interview Skills",
+          "subject_description": "Develops the soft skills and behavioural interview answers that often decide entry-level support hiring.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to communicate technical information to non-technical users, handle frustrated or difficult users with empathy, manage time across competing demands, and work effectively in teams. They will be able to structure behavioural answers using the STAR method, prepare stories from academic and personal experience, and demonstrate professionalism, integrity and a commitment to continuous learning during interviews.",
+          "subject_pathway_json": "This subject covers customer service skills and behavioural interview preparation, including communication, handling difficult users, prioritisation, teamwork, STAR answers and professional conduct.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Customer Service Principles in IT Support",
+              "learning_objective": "Explain the customer service principles that underpin a positive support experience.",
+              "description": "Covers empathy, active listening, ownership, setting expectations, timely updates, courtesy, and the impact of IT support on user productivity and satisfaction. Explains the difference between solving the ticket and helping the person. Prepares learners for 'What does good customer service mean in IT support?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Technical Issues to Non-Technical Users",
+              "learning_objective": "Apply plain-language communication to explain technical problems and fixes.",
+              "description": "Covers avoiding jargon, using analogies, checking understanding, adjusting to the user's level, and explaining what was done and how to prevent recurrence. Includes interview exercises such as 'Explain DNS to someone who is not technical' or 'Explain why a computer is slow'.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Difficult and Frustrated Users",
+              "learning_objective": "Apply de-escalation techniques when dealing with upset or demanding users.",
+              "description": "Covers staying calm, acknowledging feelings, not taking things personally, focusing on solutions, setting boundaries, handling senior executives professionally, and escalating to a supervisor when appropriate. Explains how to answer 'Tell me about a time you dealt with a difficult person' using examples from college, internships or part-time work.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Time Management and Multitasking",
+              "learning_objective": "Apply prioritisation and time management techniques under pressure.",
+              "description": "Covers managing a ticket queue, avoiding context-switching overload, using ticket priorities, communicating delays, balancing walk-up requests with queued work, and avoiding burnout. Explains how to discuss handling multiple urgent requests in interviews with a structured and realistic answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Teamwork and Knowledge Sharing",
+              "learning_objective": "Explain how support engineers collaborate within teams and across departments.",
+              "description": "Covers shift handovers, asking for help appropriately, sharing fixes, mentoring, working with network, server and application teams, and contributing to a positive team culture. Prepares learners for questions about group projects and conflicts within a team.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The STAR Method for Behavioural Questions",
+              "learning_objective": "Create structured STAR answers for common behavioural interview questions.",
+              "description": "Covers Situation, Task, Action and Result, choosing relevant stories from academic projects, lab work, internships, volunteering or personal tech help, quantifying results and reflecting on learning. Includes practice for questions such as 'Tell me about a problem you solved' and 'Describe a time you made a mistake'.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professionalism, Ethics and Continuous Learning",
+              "learning_objective": "Evaluate how to demonstrate professionalism, integrity and a learning mindset in interviews.",
+              "description": "Covers honesty about what you do not know, confidentiality, respecting user privacy, punctuality, appropriate attire, shift and on-call expectations, and discussing certifications such as CompTIA A+, Network+, Microsoft 365 Fundamentals and ITIL 4 Foundation. Explains how to present home labs and self-learning as evidence of motivation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Scenario-Based Troubleshooting Interview Practice",
+          "subject_description": "Brings all prior subjects together through realistic interview scenarios and mock interview preparation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to analyse realistic support scenarios end to end, apply the troubleshooting methodology across hardware, software, network, account and security issues, and present clear, logical answers under interview conditions. They will be able to handle technical rounds, practical tests and HR rounds, ask thoughtful questions of the interviewer, and evaluate their own performance to improve before real interviews.",
+          "subject_pathway_json": "This capstone subject integrates the full pathway through scenario practice covering common technical scenarios, practical assessments, mock interviews, interviewer questions and post-interview reflection.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Troubleshooting"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Classic Scenario: 'My Computer Is Slow'",
+              "learning_objective": "Analyse a slow computer scenario end to end and present a structured answer.",
+              "description": "Walks through clarifying questions, checking scope and recent changes, inspecting resource usage, startup items, disk space, updates, malware and hardware health, implementing fixes, verifying with the user and documenting. Shows model answers and common weak answers so learners can evaluate the difference.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Classic Scenario: 'I Cannot Log In'",
+              "learning_objective": "Analyse a login failure scenario covering accounts, passwords, network and device causes.",
+              "description": "Covers caps lock and keyboard layout, expired or locked accounts, domain trust issues, no network connection to the domain controller, cached credentials, MFA problems and corrupt profiles. Explains identity verification before any reset. Demonstrates how to present the answer logically under interview pressure.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Classic Scenario: 'Email and Internet Are Down for the Whole Office'",
+              "learning_objective": "Evaluate a widespread outage scenario and describe prioritisation, communication and escalation.",
+              "description": "Covers confirming scope, checking monitoring and ISP status, power and network equipment, raising a major incident, communicating with users and management, escalating with evidence and documenting the timeline. Explains how this differs from a single-user problem and what interviewers look for in the answer.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Classic Scenario: Suspicious Email and Possible Malware",
+              "learning_objective": "Evaluate a suspected phishing or malware scenario and respond according to security procedure.",
+              "description": "Covers asking whether the user clicked a link or entered credentials, isolating the device, reporting to security, resetting credentials, revoking sessions, scanning and reimaging if needed, and educating the user without blame. Shows how to balance speed with following incident response policy.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Practical and Hands-On Technical Assessments",
+              "learning_objective": "Apply troubleshooting skills in practical tests such as lab tasks, simulations and timed exercises.",
+              "description": "Covers typical practical tasks like building or repairing a PC, configuring IP settings, joining a domain, creating AD users, fixing a broken printer setup, and written or online multiple-choice tests. Explains how to prepare with home labs and virtual machines and how to stay composed if you get stuck.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mock Interview Practice and Self-Evaluation",
+              "learning_objective": "Evaluate your interview performance using mock interviews and structured feedback.",
+              "description": "Covers running mock technical and HR interviews with peers or mentors, recording answers, scoring against criteria such as structure, accuracy, clarity and confidence, and building a personal question bank. Explains reviewing gaps and refining weak answers before the real interview.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questions to Ask the Interviewer and Interview Follow-Up",
+              "learning_objective": "Create thoughtful questions for interviewers and professional follow-up communication.",
+              "description": "Covers asking about team structure, ticket volumes, tools used, shift patterns, training and certification support and growth paths into networking, systems or security. Explains discussing salary expectations professionally, writing a short thank-you email, and handling offers and rejections gracefully.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Troubleshooting",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Troubleshooting"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

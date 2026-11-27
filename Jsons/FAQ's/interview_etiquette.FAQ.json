@@ -1,0 +1,1688 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Interview Etiquette Interview Questions for Fresh Graduates in Cross-Industry",
+      "proficiency_pathway_description": "A complete, sequenced pathway that prepares fresh graduates from any discipline to demonstrate professional interview etiquette across industries. It moves from foundational concepts and preparation, through communication, appearance, arrival, non-verbal and verbal conduct, difficult and sensitive questions, closing, virtual formats, group and informal settings, ethics and candidate rights, to follow-up, offer handling and continuous improvement.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, fresh graduates will be able to conduct themselves with professional, courteous and culturally aware etiquette at every stage of the hiring process in any industry. They will be able to research employers and roles, communicate professionally in writing and by phone, choose appropriate attire, make strong first impressions, and control their body language and voice. They will be able to answer common and behavioural questions clearly and honestly, handle difficult, sensitive or inappropriate questions safely, ask thoughtful questions and close interviews well. They will also be able to perform effectively in virtual, group, panel, assessment centre and informal settings, act with integrity, protect their rights and data, handle offers and rejections responsibly, and continuously improve their interview performance.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that each subject builds on the previous one, moving from understanding to preparation, then to live interview conduct, specialised formats, ethics and follow-up. Learners begin with the foundations of etiquette, then learn to research and prepare, communicate professionally before the interview, and present an appropriate appearance. They then master arrival and first impressions, non-verbal communication, verbal answers, difficult and sensitive questions, and closing the interview. Next they apply etiquette to virtual and telephone interviews, group and panel formats, and informal or multi-round settings, before studying ethics and candidate rights, post-interview and offer etiquette, and finally confidence and continuous improvement. The subjects included are: 1. Foundations of Interview Etiquette; 2. Pre-Interview Research and Preparation; 3. Professional Communication Before the Interview; 4. Professional Appearance and Grooming; 5. Arrival, Greetings and First Impressions; 6. Body Language and Non-Verbal Communication; 7. Verbal Communication and Answering Questions; 8. Handling Difficult, Sensitive and Inappropriate Questions; 9. Asking Questions and Closing the Interview; 10. Virtual and Telephone Interview Etiquette; 11. Group Discussion, Panel and Assessment Centre Etiquette; 12. Informal, Meal and Multi-Round Interview Etiquette; 13. Ethics, Integrity and Candidate Rights; 14. Post-Interview Follow-Up and Offer Etiquette; 15. Interview Readiness, Confidence and Continuous Improvement.",
+      "no_of_subjects": "15",
+      "subjects": [
+        {
+          "subject_name": "Foundations of Interview Etiquette",
+          "subject_description": "Introduces what interview etiquette means, why it influences hiring decisions, and the professional mindset fresh graduates need before entering any interview in any industry.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to define interview etiquette, explain how first impressions and professional conduct influence hiring decisions, distinguish the common interview formats used across industries, and describe what employers typically expect from fresh graduates. Learners will also be able to adopt a professional mindset that treats every interaction with an employer, from the first email to the final handshake, as part of the evaluation.",
+          "subject_pathway_json": "This subject establishes the foundation for the entire pathway. It covers the meaning and scope of interview etiquette, the psychology of first impressions, the main interview formats and stages, employer expectations of entry-level candidates, and the shift from a student mindset to a professional one.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Meaning and Scope of Interview Etiquette",
+              "learning_objective": "Learners will be able to define interview etiquette and explain how it spans every stage of the hiring process, not only the interview conversation itself.",
+              "description": "This topic defines interview etiquette as the set of courteous, professional and culturally aware behaviours expected of candidates. It explains that etiquette covers written communication, punctuality, appearance, conduct with all staff, conversation, follow-up and offer handling. It distinguishes etiquette from technical competence and shows how both are assessed together. It also introduces the idea that every touchpoint with an employer, including recruiters, receptionists and automated systems, forms part of the overall impression a candidate creates.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Why Etiquette Matters to Employers",
+              "learning_objective": "Learners will be able to explain why recruiters treat etiquette as evidence of soft skills, cultural fit and workplace readiness.",
+              "description": "This topic explains how interviewers use etiquette as a proxy for reliability, respect, communication skill and emotional maturity. It covers how small lapses, such as lateness, interrupting or casual emails, can outweigh strong academic results. It discusses how fresh graduates, who often have limited work experience, are judged heavily on behaviour and attitude. It also introduces the concept of soft skills and employability, referencing commonly cited employer surveys that rank communication, teamwork and professionalism among the most valued graduate attributes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Psychology of First Impressions",
+              "learning_objective": "Learners will be able to describe how first impressions form and how biases such as the halo effect can shape interview outcomes.",
+              "description": "This topic explains that impressions form within the first few minutes of contact and are influenced by appearance, greeting, voice and body language. It introduces the halo and horn effects, confirmation bias and the primacy effect, showing how an early positive or negative signal can colour the rest of the interview. It explains how candidates can manage these effects ethically through preparation, warmth and consistency, while recognising that structured interviews are designed by many employers to reduce such biases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Interview Formats and Stages",
+              "learning_objective": "Learners will be able to distinguish the major interview formats and stages fresh graduates are likely to face across industries.",
+              "description": "This topic surveys the typical hiring funnel: application screening, online assessments, phone or video screening, technical or functional rounds, HR or behavioural rounds, group discussions, assessment centres, panel interviews and final or managerial rounds. It explains structured, unstructured, behavioural, situational, case-based and stress interview styles. It also covers campus placement drives, walk-in interviews and asynchronous video interviews, highlighting how etiquette expectations shift slightly with each format while core professional behaviours remain constant.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "What Employers Expect from Fresh Graduates",
+              "learning_objective": "Learners will be able to identify the attitudes and behaviours employers look for in entry-level candidates and relate them to their own profile.",
+              "description": "This topic outlines common employer expectations of fresh graduates, including eagerness to learn, coachability, reliability, basic business communication, teamwork, adaptability and a realistic understanding of entry-level work. It explains that employers rarely expect deep experience but do expect honesty about what the candidate knows. It encourages learners to map their academic projects, internships, volunteering and extracurricular activities to these expectations and to recognise gaps they should prepare to address respectfully during interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Shifting from Student to Professional Mindset",
+              "learning_objective": "Learners will be able to apply a professional mindset to all interactions with prospective employers.",
+              "description": "This topic contrasts student habits, such as informal messaging, flexible timekeeping and casual dress, with workplace norms of accountability, punctuality and formal communication. It covers ownership of commitments, respect for other people's time, ownership of mistakes and maintaining composure under scrutiny. It explains how to present oneself as a junior colleague rather than a student seeking approval. It also introduces self-awareness practices, such as reviewing one's own messages and social media through an employer's eyes, before beginning any job search.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Pre-Interview Research and Preparation",
+          "subject_description": "Covers how to research the organisation, role and interviewers, align personal strengths to the job, prepare documents, and rehearse effectively before the interview.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to research an organisation, its industry and the specific role in a structured way, analyse a job description to identify the competencies being assessed, and map their own experiences to those competencies. Learners will also be able to prepare a professional document set, plan interview logistics in advance, and rehearse answers through mock interviews so that they arrive confident and well informed.",
+          "subject_pathway_json": "This subject builds the preparation habits that make good etiquette possible. It covers company and industry research, job description analysis, self-assessment and story banking, preparing documents and a portfolio, planning logistics, and practising through mock interviews.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Researching the Organisation and Industry",
+              "learning_objective": "Learners will be able to gather and summarise relevant information about an employer and its industry from credible sources.",
+              "description": "This topic explains how to research an organisation's mission, values, products or services, customers, competitors, recent news, culture and leadership. It covers useful sources such as the company website, annual reports, press releases, professional networking profiles, employee review platforms and industry publications. It explains how to judge source credibility and avoid relying on rumours. It shows how to condense research into a one-page brief and how to use it respectfully during the interview without appearing to recite memorised facts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analysing the Job Description",
+              "learning_objective": "Learners will be able to analyse a job description to identify required skills, preferred qualifications and likely interview themes.",
+              "description": "This topic teaches learners to break a job description into responsibilities, essential skills, desirable skills, behavioural competencies and cultural signals. It explains how keywords hint at the questions interviewers may ask and the scenarios they may test. It covers distinguishing must-have requirements from wish-list items, interpreting common phrases such as fast-paced environment or self-starter, and noting unclear points that can become thoughtful questions to ask the interviewer later.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Assessment and Building a Story Bank",
+              "learning_objective": "Learners will be able to create a bank of real, concise examples that demonstrate their skills and match the competencies of the target role.",
+              "description": "This topic guides learners through a structured self-assessment of skills, values, strengths and development areas. It explains how to collect examples from academic projects, internships, part-time jobs, volunteering, sports and student societies. It shows how to organise these examples against competencies such as teamwork, leadership, problem solving and handling failure. It emphasises honesty and accuracy, warning against exaggerating or inventing experiences, since interviewers often probe details and inconsistencies damage credibility.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparing Documents and a Portfolio",
+              "learning_objective": "Learners will be able to assemble a complete, error-free set of documents and work samples to bring or share during an interview.",
+              "description": "This topic covers preparing printed copies of the resume, the interview call letter, identity proof, academic transcripts, certificates and reference details where requested. It explains how to organise a neat folder, prepare a digital portfolio or project links where relevant, and proofread every document. It also covers ensuring that the resume brought to the interview matches the version submitted, protecting personal data when sharing documents, and only carrying original certificates when the employer explicitly asks for them.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Planning Interview Logistics",
+              "learning_objective": "Learners will be able to plan travel, timing and contingencies so that they arrive on time and composed.",
+              "description": "This topic explains how to confirm the date, time, time zone, venue, contact person and interview format. It covers planning the route, estimating travel time with buffers, doing a trial run when feasible, and checking building access or security procedures. For virtual interviews it covers testing links and devices in advance. It also discusses preparing contingency plans for delays, such as saving the recruiter's contact details, and preparing clothes, documents and essentials the night before.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Practising with Mock Interviews",
+              "learning_objective": "Learners will be able to use mock interviews and self-recording to improve answers, delivery and conduct.",
+              "description": "This topic explains how to run mock interviews with career services, mentors, peers or recorded self-practice. It covers creating realistic conditions, using common question lists, timing answers and requesting specific feedback on content, clarity, body language and etiquette. It discusses reviewing recordings to spot filler words, nervous habits and weak eye contact. It also cautions against over-rehearsing to the point of sounding scripted, encouraging learners to practise key points rather than memorising answers word for word.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Professional Communication Before the Interview",
+          "subject_description": "Teaches professional written and spoken communication with recruiters and employers, from responding to interview invitations to managing an appropriate online presence.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to write clear, courteous and timely emails to recruiters, respond professionally to interview invitations, and confirm, reschedule or decline interviews without damaging relationships. Learners will also be able to handle unexpected recruiter calls, choose an appropriate tone across email, phone and messaging platforms, and review their online presence so that it supports a professional image.",
+          "subject_pathway_json": "This subject covers business email etiquette, responding to invitations, scheduling and rescheduling, phone call etiquette with recruiters, messaging platform norms, and auditing one's digital footprint before interviews.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Business Email Etiquette for Candidates",
+              "learning_objective": "Learners will be able to compose professional emails with an appropriate subject line, greeting, structure, tone and signature.",
+              "description": "This topic covers using a professional email address, writing specific subject lines, choosing correct salutations and names, and keeping messages concise and well structured. It explains formal versus semi-formal tone, avoiding slang, emojis and text abbreviations, and proofreading for spelling and grammar. It covers attaching files with clear names, adding a simple signature with contact details, replying within a reasonable time, and using reply-all and copying recipients appropriately. Sample templates illustrate common candidate emails.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responding to Interview Invitations",
+              "learning_objective": "Learners will be able to accept an interview invitation promptly and confirm all relevant details in writing.",
+              "description": "This topic explains how to acknowledge an invitation quickly, thank the sender, confirm the date, time, time zone, location or link, and note the names of interviewers if provided. It covers asking polite clarifying questions about format, duration, documents required or accessibility needs. It explains how to request reasonable adjustments for a disability or other need in a confident, factual way. It also covers saving calendar entries and replying from the same email thread to keep communication organised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Rescheduling and Declining Professionally",
+              "learning_objective": "Learners will be able to reschedule or withdraw from an interview courteously while preserving the relationship with the employer.",
+              "description": "This topic covers acceptable reasons for rescheduling, giving as much notice as possible, offering alternative time slots, and apologising without over-explaining. It explains how to withdraw from a process politely when a candidate accepts another offer or loses interest, and why silently not attending, often called ghosting, harms reputation and can affect future opportunities and campus placement relationships. It also covers what to do in a genuine last-minute emergency, including calling the recruiter directly and following up in writing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Telephone Etiquette with Recruiters",
+              "learning_objective": "Learners will be able to handle scheduled and unexpected recruiter calls with a professional manner and voice.",
+              "description": "This topic covers answering unknown numbers professionally during a job search, setting a neutral voicemail greeting, and politely asking to call back if the moment is unsuitable. It explains speaking clearly, confirming the caller's name and company, taking notes, and summarising next steps before ending a call. It covers avoiding background noise, eating or multitasking, and following up a call with a brief confirmation email. It also addresses verifying caller identity to avoid recruitment scams.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Messaging Platforms and Professional Networking Etiquette",
+              "learning_objective": "Learners will be able to use professional networking sites and messaging apps appropriately when communicating with recruiters and employees.",
+              "description": "This topic explains how to send connection requests with personalised notes, request informational conversations respectfully, and avoid spamming or pressuring employees for referrals. It covers when it is and is not appropriate to use instant messaging with recruiters, respecting working hours, and maintaining a formal tone even on informal platforms. It also explains how to thank people for their time, how to follow up without being persistent, and how to keep a record of contacts and conversations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Auditing Your Online Presence",
+              "learning_objective": "Learners will be able to evaluate their digital footprint and adjust it so that it supports a professional image.",
+              "description": "This topic explains that many employers review publicly available profiles where lawful and relevant. It guides learners to search their own names, review social media posts, photos and comments, and update privacy settings. It covers creating a consistent professional profile with an appropriate photo, accurate headline, education, skills and projects. It discusses aligning profile details with the resume, removing offensive or unprofessional content, and understanding that freedom of personal expression is balanced against how content may be perceived.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Professional Appearance and Grooming",
+          "subject_description": "Explains how to choose appropriate interview attire and grooming for different industries, cultures and interview formats while respecting personal and cultural identity.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to interpret common dress codes and choose interview attire suited to the industry, organisation and interview format. Learners will be able to apply basic grooming and hygiene standards, select appropriate accessories and items to carry, and dress appropriately for virtual interviews. Learners will also understand how to express cultural or religious identity confidently and how to request reasonable flexibility where needed.",
+          "subject_pathway_json": "This subject covers dress code categories, industry and company norms, grooming and hygiene, accessories and what to carry, inclusive and cultural attire, and dressing for video interviews.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding Dress Code Categories",
+              "learning_objective": "Learners will be able to distinguish formal business, business professional, business casual and smart casual dress codes.",
+              "description": "This topic defines the main dress code categories used by employers and explains typical clothing choices within each for different genders and body types. It covers neutral colours, fit, fabric, ironing and footwear. It explains the general guidance to dress slightly more formally than the everyday office norm, and how to interpret instructions such as come as you are or casual. It also highlights the importance of comfort, since ill-fitting clothes can affect confidence and body language.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Matching Attire to Industry and Company Culture",
+              "learning_objective": "Learners will be able to select appropriate interview attire by analysing the industry, company culture and role.",
+              "description": "This topic compares dress expectations across sectors such as banking, consulting, law, government, manufacturing, healthcare, hospitality, retail, technology start-ups and creative industries. It explains how to gather clues from the company website, social media, employee photos and recruiter guidance. It discusses that client-facing roles often expect more formal attire. It also covers asking the recruiter politely about dress code when unsure, and adapting attire for site visits, factory floors or outdoor assessments where safety requirements apply.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Grooming and Personal Hygiene",
+              "learning_objective": "Learners will be able to apply grooming and hygiene practices that present a neat, professional appearance.",
+              "description": "This topic covers clean and tidy hair, neat facial hair or a clean shave, clean nails, fresh breath and personal hygiene. It explains using fragrance sparingly or not at all because some people are sensitive to scents. It discusses minimal, natural make-up if worn, covering or minimising distractions where the candidate chooses, and preparing clothes and grooming the night before. It also emphasises that grooming standards should be applied without judgement of natural hair textures, skin tones or cultural styles.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Accessories and What to Carry",
+              "learning_objective": "Learners will be able to choose appropriate accessories and prepare an organised interview kit.",
+              "description": "This topic covers keeping jewellery, watches, belts and bags simple and unobtrusive. It explains what to carry: a professional folder with resume copies and requested documents, a pen and notepad, identity proof, the interview call letter, a charged phone switched to silent, water and any personal essentials. It discusses avoiding large backpacks, noisy accessories and items that may be restricted at security checks. It also covers carrying an umbrella or spare items for unexpected weather or delays.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Inclusive, Cultural and Religious Attire",
+              "learning_objective": "Learners will be able to present cultural or religious attire confidently and understand their right to request reasonable accommodation.",
+              "description": "This topic explains that traditional, cultural and religious attire, such as head coverings, turbans or national dress, can be entirely professional when neat and well chosen. It explains that many jurisdictions protect candidates from discrimination on grounds such as religion, race and sex, though specific laws vary by country. It covers gender-neutral approaches to professional dress and how to raise genuine safety-related dress requirements with the employer respectfully. It encourages learners to feel confident rather than apologetic about their identity.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Dressing for Video Interviews",
+              "learning_objective": "Learners will be able to choose attire and grooming that appear professional on camera.",
+              "description": "This topic explains dressing fully and professionally for video interviews, rather than only from the waist up, in case the candidate needs to stand. It covers choosing solid colours that contrast with the background, avoiding busy patterns that flicker on camera, and avoiding noisy jewellery that microphones pick up. It also discusses checking appearance on camera beforehand under the same lighting, and ensuring grooming standards are the same as for an in-person interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Arrival, Greetings and First Impressions",
+          "subject_description": "Focuses on punctuality, courteous conduct with all staff, culturally aware greetings, introductions and seating etiquette when arriving for an in-person interview.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to plan their arrival to be on time without being excessively early, conduct themselves courteously with security, reception and support staff, and greet interviewers using appropriate and culturally aware gestures. Learners will also be able to introduce themselves confidently, follow seating and waiting-area etiquette, and handle common arrival mishaps, such as running late, calmly and professionally.",
+          "subject_pathway_json": "This subject covers punctuality, interacting with reception and support staff, waiting-area conduct, greetings and handshakes across cultures, self-introduction, and seating and settling-in etiquette.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Punctuality and Arrival Timing",
+              "learning_objective": "Learners will be able to plan arrival timing and respond professionally if a delay occurs.",
+              "description": "This topic explains the common guidance of arriving at the venue early but checking in about ten to fifteen minutes before the scheduled time, so as not to inconvenience hosts. It covers using spare time to freshen up, review notes and calm nerves. It explains what to do if delayed: inform the recruiter immediately by phone, give an honest revised arrival time, apologise briefly on arrival and avoid lengthy excuses. It also covers respecting the employer's schedule if they need to rearrange.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Courtesy Towards Reception and Support Staff",
+              "learning_objective": "Learners will be able to interact respectfully with every person they meet during the interview visit.",
+              "description": "This topic emphasises that security guards, receptionists, assistants and other candidates may share impressions with the hiring team. It covers greeting staff politely, stating one's name, the interviewer's name and the appointment time, following visitor procedures and thanking people for help. It explains why rudeness, impatience or entitlement towards anyone can end a candidacy. It also discusses treating other candidates courteously and avoiding competitive or dismissive behaviour in shared waiting areas.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Waiting Area Conduct",
+              "learning_objective": "Learners will be able to conduct themselves professionally while waiting to be called for the interview.",
+              "description": "This topic covers sitting upright, keeping belongings tidy, keeping the phone silent and limiting its use, and avoiding loud calls, eating or chewing gum. It explains using waiting time productively, for example by reviewing notes or observing the office environment for cues about culture. It covers standing up when someone approaches to greet you, and avoiding gossip or negative comments about the company with other candidates, since conversations may be overheard.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Greetings and Handshakes Across Cultures",
+              "learning_objective": "Learners will be able to greet interviewers using appropriate gestures while respecting cultural and personal preferences.",
+              "description": "This topic covers the firm, brief handshake common in many business settings, with eye contact and a smile. It explains alternative greetings such as a namaste, a nod or a slight bow, and that some people do not shake hands for cultural, religious or health reasons. It recommends following the interviewer's lead, responding graciously to any greeting, and never taking offence. It also covers using titles and surnames until invited to use first names, and pronouncing names correctly.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Introducing Yourself Confidently",
+              "learning_objective": "Learners will be able to deliver a short, confident self-introduction at the start of the interview.",
+              "description": "This topic explains how to introduce oneself with full name, a warm greeting and a brief expression of thanks for the opportunity. It covers responding naturally to small talk about travel, weather or the building, keeping replies positive and concise. It explains the difference between this opening introduction and the longer tell me about yourself answer covered later. It also covers remembering and using interviewers' names, and introducing oneself to each panel member where appropriate.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Seating and Settling In",
+              "learning_objective": "Learners will be able to follow seating etiquette and settle into the interview professionally.",
+              "description": "This topic covers waiting to be offered a seat, sitting upright with an open posture, placing belongings neatly on the floor or a side chair rather than the interviewer's desk, and keeping documents ready. It explains accepting or politely declining offered refreshments, and handling drinks carefully. It covers asking permission before taking notes, and handing over a resume copy only when requested. It also covers adjusting calmly to unfamiliar settings such as large boardrooms or informal sofas.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Body Language and Non-Verbal Communication",
+          "subject_description": "Develops awareness and control of posture, eye contact, facial expression, gestures, voice and listening behaviour during interviews, including cultural variations.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to recognise how non-verbal signals influence an interviewer's perception, and consciously apply confident posture, appropriate eye contact, natural facial expressions and purposeful gestures. Learners will also be able to control vocal tone and pace, demonstrate active listening, interpret basic cues from interviewers, and reduce nervous habits, while respecting that norms vary across cultures and individuals.",
+          "subject_pathway_json": "This subject covers posture, eye contact, facial expression, gestures, paralanguage, active listening, reading interviewer cues, and managing nervous habits.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Posture and Personal Space",
+              "learning_objective": "Learners will be able to adopt a confident, open posture and respect personal space during the interview.",
+              "description": "This topic explains sitting upright with shoulders relaxed, leaning slightly forward to show engagement, keeping feet grounded and avoiding slouching or sprawling. It covers open versus closed postures such as crossed arms, and how they may be interpreted. It discusses respecting the interviewer's personal space and desk area. It also cautions that posture interpretations are general tendencies rather than rules, and that candidates with disabilities or medical needs should sit in whatever way is comfortable for them.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Eye Contact and Facial Expressions",
+              "learning_objective": "Learners will be able to use natural eye contact and facial expressions to convey confidence and warmth.",
+              "description": "This topic covers maintaining comfortable, steady eye contact without staring, distributing eye contact across panel members, and briefly looking away when thinking. It explains how a genuine smile at greeting and appropriate moments builds rapport. It discusses matching facial expressions to the seriousness of a topic and avoiding eye-rolling or visible frustration. It also notes that eye contact norms vary across cultures and neurotypes, and that candidates can explain or adapt their style without shame.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Gestures and Hand Movements",
+              "learning_objective": "Learners will be able to use purposeful gestures that support their message and avoid distracting movements.",
+              "description": "This topic explains using open palm and moderate hand gestures to emphasise points, keeping hands visible and relaxed when not speaking, and avoiding pointing, finger tapping, pen clicking, hair touching or fidgeting with jewellery. It discusses nodding to show understanding and mirroring the interviewer's energy subtly. It also covers how gestures carry different meanings in different cultures, encouraging restraint with symbolic gestures, and how to manage gestures when sitting at a table versus in an open chair.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Voice, Tone and Pace",
+              "learning_objective": "Learners will be able to control vocal volume, tone, pace and clarity to communicate confidently.",
+              "description": "This topic covers paralanguage, including speaking at a clear, audible volume, moderating speed, pausing for emphasis, and varying tone to avoid monotony. It explains reducing filler words such as um, like and you know, and avoiding upspeak that makes statements sound like questions. It discusses breathing techniques to steady the voice, adjusting for accents and room acoustics, and enunciating technical terms clearly. It also covers matching formality and energy to the interviewer while staying authentic.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Active Listening Behaviours",
+              "learning_objective": "Learners will be able to demonstrate active listening through verbal and non-verbal cues.",
+              "description": "This topic explains listening fully without interrupting, nodding, using brief acknowledgements, and pausing briefly before answering. It covers paraphrasing or clarifying questions when unsure, and referring back to points the interviewer made earlier to show attention. It discusses avoiding preparing an answer while the interviewer is still speaking, and not finishing the interviewer's sentences. It also explains how active listening helps candidates answer the actual question asked rather than a rehearsed one.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading Interviewer Cues",
+              "learning_objective": "Learners will be able to interpret common interviewer signals and adjust their responses appropriately.",
+              "description": "This topic covers recognising signals such as checking the time, leaning back, note-taking, follow-up questions or nodding, and adjusting answer length or depth in response. It explains that cues are ambiguous and should not be over-interpreted, since some interviewers intentionally keep a neutral expression. It discusses responding to a seemingly disengaged interviewer by being concise and asking whether more detail is helpful. It also covers staying composed if an interviewer appears sceptical or challenging.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Nervous Habits",
+              "learning_objective": "Learners will be able to identify their own nervous habits and apply techniques to reduce them.",
+              "description": "This topic helps learners identify personal nervous habits, such as fidgeting, foot tapping, rapid speech, nervous laughter or touching the face, through recorded practice and feedback. It covers practical techniques such as slow breathing, grounding the feet, holding a pen lightly, pausing before answers and keeping water nearby. It reframes nervousness as normal and often expected by interviewers. It also covers how to recover gracefully from a visible slip, for example by pausing and continuing calmly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Verbal Communication and Answering Questions",
+          "subject_description": "Teaches how to structure and deliver clear, honest, positive answers to common fresh-graduate interview questions using proven frameworks.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to answer common interview questions clearly and concisely, structure behavioural answers using the STAR method, and deliver compelling responses to questions about themselves, their strengths and weaknesses and their motivation. Learners will also be able to handle questions they cannot answer honestly, keep a positive tone when discussing past experiences, and use professional language appropriate to the setting.",
+          "subject_pathway_json": "This subject covers professional language and tone, answering tell me about yourself, the STAR method, strengths and weaknesses, motivation and career goals, handling unknown questions, and staying positive about past experiences.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Professional Language and Tone",
+              "learning_objective": "Learners will be able to use clear, professional language suited to a formal interview conversation.",
+              "description": "This topic covers choosing a respectful, confident tone, avoiding slang, profanity and overly casual phrases, and explaining jargon or acronyms when used. It discusses speaking in complete, concise sentences, balancing confidence with humility, and using inclusive language. It explains how to discuss team achievements fairly, using we for team work and I for one's own contribution. It also covers avoiding arrogant, defensive or overly self-deprecating statements.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering Tell Me About Yourself",
+              "learning_objective": "Learners will be able to create and deliver a concise, relevant personal introduction tailored to the role.",
+              "description": "This topic explains the purpose of the tell me about yourself question and a common present, past and future structure. It covers summarising education, relevant projects or internships, key strengths and the reason for interest in the role within about one to two minutes. It explains what to leave out, such as unrelated personal details and full life histories. It also covers tailoring the answer for different employers and delivering it naturally rather than reciting it word for word.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using the STAR Method for Behavioural Questions",
+              "learning_objective": "Learners will be able to structure behavioural answers using Situation, Task, Action and Result.",
+              "description": "This topic explains behavioural interviewing, based on the premise that past behaviour indicates future behaviour. It teaches the STAR framework: describe the situation, the task or goal, the specific actions taken personally, and the measurable or observable result, followed by a brief reflection on lessons learned. It covers common competency questions about teamwork, conflict, leadership, failure, deadlines and initiative. It explains keeping answers focused, typically within two minutes, and choosing examples from academic, internship or extracurricular experience.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Strengths and Weaknesses",
+              "learning_objective": "Learners will be able to present genuine strengths with evidence and discuss weaknesses honestly with improvement steps.",
+              "description": "This topic covers selecting strengths relevant to the role and supporting each with a short example. It explains answering weakness questions honestly by choosing a real but manageable development area and describing concrete steps being taken to improve. It warns against clichés such as being a perfectionist, against naming weaknesses that are core to the role, and against claiming to have no weaknesses. It also covers related questions about feedback received and how others would describe the candidate.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Motivation and Career Goals",
+              "learning_objective": "Learners will be able to articulate genuine motivation for the role and realistic career goals.",
+              "description": "This topic covers answering why do you want to work here, why this role and where do you see yourself in five years. It explains linking motivation to research about the organisation, the role's learning opportunities and the candidate's interests. It discusses giving realistic, growth-oriented goals that align with the role without implying an intention to leave soon. It also covers addressing questions about higher studies, relocation and changes of field honestly and diplomatically.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Questions You Cannot Answer",
+              "learning_objective": "Learners will be able to respond honestly and constructively when they do not know an answer.",
+              "description": "This topic explains that it is acceptable not to know everything as a fresh graduate. It covers pausing to think, asking for clarification, thinking aloud to show reasoning, sharing related knowledge, and honestly stating when one does not know while expressing how one would find out. It warns strongly against bluffing or inventing facts. It also covers recovering from a weak answer by returning to it later if appropriate, and maintaining composure for the rest of the interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Staying Positive About Past Experiences",
+              "learning_objective": "Learners will be able to discuss difficulties, failures and previous institutions or employers in a constructive way.",
+              "description": "This topic explains why criticising former professors, colleges, internship supervisors, teammates or employers creates a negative impression. It covers framing challenges factually, focusing on what was learned and how the candidate responded. It discusses explaining low grades, failed projects or short internships briefly and honestly without blaming others. It also covers maintaining confidentiality about previous employers' or clients' sensitive information when sharing examples.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Handling Difficult, Sensitive and Inappropriate Questions",
+          "subject_description": "Prepares learners to handle stress, curveball, salary and personal questions, and to recognise and respond safely to questions that may be inappropriate or unlawful.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to remain composed under stress-style or unexpected questions, explain academic or career gaps honestly, and handle salary expectation questions professionally. Learners will also be able to recognise questions that may be inappropriate or unlawful in many jurisdictions, choose a safe and diplomatic way to respond, and know where to seek advice or report concerns, while understanding that specific legal protections vary by country.",
+          "subject_pathway_json": "This subject covers stress and curveball questions, gaps and setbacks, salary expectations, recognising inappropriate or unlawful questions, responding to them safely, and handling uncomfortable behaviour or harassment.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Handling Stress and Curveball Questions",
+              "learning_objective": "Learners will be able to stay composed and reason clearly when faced with stressful or unexpected questions.",
+              "description": "This topic explains why some interviewers use stress techniques, brainteasers, estimation questions or deliberately challenging follow-ups to observe composure and reasoning. It covers pausing, breathing, asking clarifying questions, thinking aloud, stating assumptions and staying polite even when challenged. It discusses handling interruptions or disagreement without becoming defensive. It also explains that candidates may decline to continue if treatment becomes genuinely abusive, and should report such conduct appropriately.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Gaps, Backlogs and Setbacks",
+              "learning_objective": "Learners will be able to explain academic gaps, backlogs or career breaks honestly and briefly.",
+              "description": "This topic covers explaining gap years, repeated subjects, backlogs, delayed graduation or career breaks in a short, factual and positive way. It explains focusing on what the candidate did during the period, such as preparing for exams, caring for family, upskilling or recovering, and what they learned. It covers sharing only the level of personal detail the candidate is comfortable with, particularly regarding health or family matters, and ensuring the explanation is consistent with the resume.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Salary Expectations",
+              "learning_objective": "Learners will be able to respond to salary questions professionally using research on typical ranges.",
+              "description": "This topic explains how to research typical entry-level salary ranges using published campus placement reports, salary surveys and reputable job platforms. It covers responding with a researched range, expressing flexibility, or politely asking about the budgeted range first. It explains the difference between fixed pay, variable pay, benefits and total cost to company where applicable. It also notes that some jurisdictions restrict employers from asking about salary history, and that candidates are not obliged to share it where such laws apply.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recognising Inappropriate or Unlawful Questions",
+              "learning_objective": "Learners will be able to identify interview questions that may be inappropriate or unlawful under common equality and anti-discrimination principles.",
+              "description": "This topic explains that many jurisdictions prohibit hiring discrimination based on protected characteristics, which commonly include age, sex, gender identity, marital or family status, pregnancy, religion, race, caste, national origin, disability and sexual orientation. It gives examples of questions that may be inappropriate, such as plans to have children or religious practices. It stresses that laws differ by country and state, cites examples such as the UK Equality Act 2010 and US federal equal employment opportunity laws, and recommends checking local guidance.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responding Safely to Inappropriate Questions",
+              "learning_objective": "Learners will be able to choose a diplomatic and self-protective response to an inappropriate question.",
+              "description": "This topic outlines response options: answering if comfortable, redirecting to the underlying job-related concern, for example confirming availability for required travel, or politely declining to answer. It provides calm, non-confrontational phrasing for each option. It explains noting the question, the interviewer and the time afterwards, and considering whether the incident reflects the organisation's culture. It also covers seeking advice from career services, the employer's HR department or relevant regulatory bodies without giving formal legal advice.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Uncomfortable Behaviour and Harassment",
+              "learning_objective": "Learners will be able to recognise unacceptable interviewer behaviour and take safe, appropriate action.",
+              "description": "This topic covers recognising behaviours that cross professional boundaries, such as sexual comments, intimidation, requests to meet in private non-business settings, or demands for payment to secure a job. It explains prioritising personal safety, ending the interaction politely if needed, keeping records and reporting the matter to the employer's HR, the campus placement office or appropriate authorities. It reassures learners that raising genuine concerns is legitimate and that they are not responsible for an interviewer's misconduct.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Asking Questions and Closing the Interview",
+          "subject_description": "Covers asking thoughtful questions at the end of the interview, avoiding inappropriate questions, closing strongly and leaving the room professionally.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to prepare and ask thoughtful, well-timed questions that demonstrate genuine interest and research, avoid questions that create a poor impression, and deliver a brief closing statement that reinforces their fit for the role. Learners will also be able to clarify next steps, exit the interview courteously, and record useful notes immediately afterwards.",
+          "subject_pathway_json": "This subject covers why candidates should ask questions, preparing insightful questions, questions to avoid or time carefully, delivering a closing statement, clarifying next steps, and departing professionally.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Asking Questions Matters",
+              "learning_objective": "Learners will be able to explain how asking questions demonstrates interest and helps them evaluate the employer.",
+              "description": "This topic explains that the do you have any questions moment is part of the evaluation and that responding with no questions can signal low interest. It covers how questions help candidates assess the role, team, learning opportunities and culture, making the interview a two-way conversation. It also explains how to note questions that arise naturally during the interview and how to acknowledge politely when earlier discussion has already answered a prepared question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparing Insightful Questions",
+              "learning_objective": "Learners will be able to create relevant questions about the role, team, learning and culture.",
+              "description": "This topic provides categories of good questions: responsibilities in the first months, how success is measured, training and mentoring for graduates, team structure, challenges the team faces, company direction and the interviewer's own experience. It explains tailoring questions to the interviewer's role, for example asking a technical lead about projects and HR about development programmes. It covers preparing several questions and asking two or three, depending on time available.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questions to Avoid or Time Carefully",
+              "learning_objective": "Learners will be able to identify questions that may create a poor impression and decide when certain topics are appropriate.",
+              "description": "This topic covers avoiding questions already answered on the website, questions that sound self-centred early in the process, such as leave allowances or remote work before interest is shown, and questions that challenge the interviewer personally. It explains that salary, benefits and bond or service agreement details are legitimate concerns best raised at the appropriate stage, often with HR or at offer. It also covers avoiding questions about the interviewer's personal life or other candidates.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delivering a Closing Statement",
+              "learning_objective": "Learners will be able to deliver a brief, confident closing statement that reinforces their fit.",
+              "description": "This topic explains how to summarise in a few sentences why the candidate is interested in and suited to the role, linking back to key points discussed. It covers addressing any concern raised during the interview briefly, if appropriate. It discusses expressing enthusiasm sincerely without sounding desperate or pushy, and avoiding asking the interviewer directly whether one has got the job. It also covers adding relevant information the candidate forgot to mention earlier.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Clarifying Next Steps",
+              "learning_objective": "Learners will be able to politely ask about the timeline and next stages of the hiring process.",
+              "description": "This topic covers asking about the expected decision timeline, further rounds and the preferred contact person. It explains noting this information to plan follow-ups appropriately. It discusses confirming whether additional documents, references or assessments are needed. It also explains how to respond if the interviewer cannot share a timeline, and how to avoid pressuring the interviewer for immediate feedback or a decision.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Departing Professionally and Taking Notes",
+              "learning_objective": "Learners will be able to exit the interview courteously and record useful notes immediately afterwards.",
+              "description": "This topic covers thanking each interviewer by name, offering a handshake or appropriate greeting, gathering belongings calmly, pushing in the chair and thanking reception staff on the way out. It explains maintaining professional behaviour until fully out of the building, including in lifts, car parks and online, since people may still observe. It also covers writing notes immediately afterwards on questions asked, names, answers given and impressions, to support follow-up and future preparation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Virtual and Telephone Interview Etiquette",
+          "subject_description": "Teaches the specific etiquette, technical preparation and conduct required for live video, telephone and recorded asynchronous interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to prepare their technology, environment and lighting for a video interview, conduct themselves professionally on camera, and handle telephone interviews with a clear and engaging voice. Learners will also be able to complete asynchronous recorded video interviews and online assessments with integrity, and manage technical problems calmly and professionally when they occur.",
+          "subject_pathway_json": "This subject covers technology setup and testing, environment and background, on-camera presence, telephone interview conduct, asynchronous video interviews, online assessment integrity, and handling technical problems.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Technology Setup and Testing",
+              "learning_objective": "Learners will be able to set up and test devices, software and connectivity before a virtual interview.",
+              "description": "This topic covers checking the video platform in advance, installing updates, using a professional display name, testing the camera, microphone, speakers or headphones, and confirming internet stability. It explains charging devices, closing unnecessary applications and notifications, keeping a backup device or mobile hotspot ready, and saving the interviewer's phone number. It also covers joining a few minutes early and waiting patiently in the virtual lobby.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Environment, Lighting and Background",
+              "learning_objective": "Learners will be able to prepare a quiet, well-lit and distraction-free space for a video interview.",
+              "description": "This topic covers choosing a quiet, private room, informing household members, silencing pets and devices, and placing a do not disturb sign. It explains facing a natural or soft light source, avoiding strong backlighting, positioning the camera at eye level and framing head and shoulders. It covers using a tidy, neutral background or a subtle, professional virtual background or blur. It also covers alternatives, such as campus career centre rooms, when home conditions are not suitable.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "On-Camera Presence and Conduct",
+              "learning_objective": "Learners will be able to demonstrate engagement and professionalism on camera.",
+              "description": "This topic explains looking at the camera when speaking to simulate eye contact, nodding to show listening, and keeping gestures within frame. It covers muting when not speaking in panels, avoiding talking over others despite audio lag, and pausing briefly before answering. It discusses not reading from screens or notes obviously, not eating, and keeping the camera on unless asked otherwise. It also covers asking permission before screen sharing and closing private tabs beforehand.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Telephone Interview Etiquette",
+              "learning_objective": "Learners will be able to conduct telephone interviews with clear communication and preparation.",
+              "description": "This topic covers choosing a quiet location with strong signal, using a headset, keeping the resume, job description and notes in front of you, and having water available. It explains answering with a professional greeting, smiling while speaking to warm the voice, standing to improve energy and avoiding speakerphone. It discusses compensating for missing visual cues by giving verbal acknowledgements and confirming understanding. It also covers summarising and thanking the interviewer at the end.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asynchronous and Recorded Video Interviews",
+              "learning_objective": "Learners will be able to complete one-way recorded video interviews effectively and professionally.",
+              "description": "This topic explains how recorded video interview platforms work, including timed preparation and response windows and limited retakes. It covers reading instructions carefully, practising with sample questions where offered, speaking directly to the camera, and structuring answers concisely. It discusses that some platforms use automated analysis and that candidates may ask the employer how recordings are assessed and stored. It also covers requesting adjustments where a candidate has accessibility needs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Integrity in Online Interviews and Assessments",
+              "learning_objective": "Learners will be able to understand and follow the integrity rules of online interviews and assessments.",
+              "description": "This topic explains common proctoring practices, such as webcam monitoring, screen recording and browser lockdowns, and why rules exist. It covers not using unauthorised help, other people, hidden notes or AI tools to answer questions in real time unless explicitly permitted, and the consequences of misconduct, including disqualification and offer withdrawal. It encourages candidates to ask in advance what resources are allowed and to disclose honestly if something unexpected occurs during an assessment.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Technical Problems Gracefully",
+              "learning_objective": "Learners will be able to manage technical failures during virtual interviews calmly and professionally.",
+              "description": "This topic covers recognising common problems such as frozen video, audio lag, dropped calls and platform crashes. It explains staying calm, informing the interviewer briefly, using chat or phone to communicate, rejoining quickly and offering to switch to phone if needed. It discusses repeating or summarising an answer that may have been missed. It also covers sending a short follow-up email if a session ends abruptly, and requesting a reschedule professionally if the issue cannot be resolved.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Group Discussion, Panel and Assessment Centre Etiquette",
+          "subject_description": "Covers etiquette and effective conduct in group discussions, panel interviews, assessment centres, case interviews and campus placement drives.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to participate constructively in group discussions by contributing ideas, listening and including others, and to engage every member of an interview panel. Learners will also be able to conduct themselves professionally across assessment centre activities, approach case interviews with structured thinking, and follow the specific etiquette and rules of campus placement drives and pre-placement talks.",
+          "subject_pathway_json": "This subject covers group discussion conduct, collaborative behaviour, panel interview etiquette, assessment centre activities, case interview etiquette, and campus placement drive norms.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Group Discussion Fundamentals",
+              "learning_objective": "Learners will be able to explain how group discussions are assessed and contribute effectively to them.",
+              "description": "This topic explains the purpose of group discussions in graduate hiring and the common criteria assessed, including content knowledge, communication, leadership, listening, teamwork and logical reasoning. It covers topic types such as current affairs, abstract and case-based topics. It explains initiating, contributing quality points with examples, building on others' ideas, and summarising. It also covers the importance of balanced participation rather than speaking the most.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collaborative Behaviour in Group Settings",
+              "learning_objective": "Learners will be able to demonstrate respectful, inclusive and collaborative behaviour in group exercises.",
+              "description": "This topic covers avoiding interruptions, shouting or dominating, and disagreeing politely by acknowledging others' points before offering a different view. It explains inviting quieter participants to speak, managing time, steering a derailed discussion back on track and handling aggressive participants calmly. It discusses using inclusive language and avoiding personal remarks. It also explains that assessors observe behaviour throughout, including during preparation and breaks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Panel Interview Etiquette",
+              "learning_objective": "Learners will be able to engage effectively with multiple interviewers during a panel interview.",
+              "description": "This topic covers greeting each panel member, noting names and roles, addressing answers mainly to the questioner while making eye contact with others, and not ignoring junior panel members. It explains handling rapid follow-up questions from different people, staying calm with contrasting interviewer styles and tailoring depth to each panellist's area. It also covers thanking each member individually at the close and sending follow-up thanks to the panel through the coordinator if direct contact details are unavailable.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Assessment Centre Conduct",
+              "learning_objective": "Learners will be able to conduct themselves professionally across a full day of assessment centre activities.",
+              "description": "This topic explains common assessment centre activities, such as presentations, in-tray or e-tray exercises, role plays, written tasks, psychometric tests and group tasks. It covers following instructions precisely, managing time, staying consistent across activities and maintaining professional behaviour during breaks, lunches and informal networking. It discusses treating other candidates as colleagues rather than rivals. It also covers recovering from a weak activity, since overall performance is usually assessed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case Interview Etiquette",
+              "learning_objective": "Learners will be able to approach case and problem-solving interviews with structured, communicative behaviour.",
+              "description": "This topic explains the purpose of case interviews in consulting, finance, product and strategy roles. It covers listening carefully, restating the problem, asking clarifying questions, requesting a moment to structure thoughts, explaining a framework, thinking aloud and summarising a recommendation. It discusses handling numbers carefully, accepting hints graciously, correcting one's own errors openly and remaining collaborative rather than defensive when the interviewer challenges assumptions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Campus Placement Drive Etiquette",
+              "learning_objective": "Learners will be able to follow the rules and professional norms of campus placement processes.",
+              "description": "This topic covers attending pre-placement talks attentively, asking relevant questions and not leaving early. It explains following placement office policies, such as eligibility rules, one-offer policies and reporting times, and the consequences of breaching them. It discusses respecting the recruiters' schedule, being patient with long waiting times, dressing appropriately, and representing the institution well. It also covers not sharing confidential test content and treating classmates competing for the same roles respectfully.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Informal, Meal and Multi-Round Interview Etiquette",
+          "subject_description": "Explains etiquette for less formal parts of the hiring process, including meal interviews, office tours, informal conversations and meetings with future teammates.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to recognise that informal interactions are still part of the evaluation, apply dining etiquette during meal interviews, and behave appropriately during office tours, coffee chats and social events. Learners will also be able to maintain consistent energy and messaging across multiple interview rounds, and interact professionally with prospective peers and managers.",
+          "subject_pathway_json": "This subject covers informal conversations as evaluations, meal interview etiquette, ordering and dietary needs, office tours and site visits, meeting future teammates, and consistency across multiple rounds.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Informal Conversations as Evaluation",
+              "learning_objective": "Learners will be able to explain why informal interactions are part of the assessment and behave accordingly.",
+              "description": "This topic explains that coffee chats, lift conversations, lunches and networking evenings are frequently observed by recruiters. It covers maintaining professional language, avoiding oversharing personal problems, avoiding controversial topics such as politics unless directly relevant, and staying positive. It discusses balancing friendliness with professionalism and treating every person as a potential evaluator. It also covers maintaining composure if a host shares casual or confidential comments.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Meal Interview Etiquette",
+              "learning_objective": "Learners will be able to apply dining etiquette appropriately during a meal interview.",
+              "description": "This topic covers waiting for the host to sit and start, placing the napkin on the lap, using cutlery correctly, eating small bites, not speaking with a full mouth and keeping phones away. It explains that the focus is conversation rather than food. It discusses being courteous to waiting staff and handling spills calmly. It also covers the general guidance to avoid alcohol or drink very moderately, and to allow the host to pay since they invited the candidate.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ordering and Dietary Requirements",
+              "learning_objective": "Learners will be able to choose suitable food and communicate dietary needs gracefully.",
+              "description": "This topic covers choosing moderately priced, easy-to-eat dishes, avoiding messy food and following the host's lead on courses. It explains that dietary choices or requirements based on religion, culture, ethics, allergies or health are legitimate, and can be communicated briefly and without apology. It discusses informing organisers in advance where possible. It also covers politely declining food or drink without lengthy explanation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Office Tours and Site Visits",
+              "learning_objective": "Learners will be able to behave professionally during office tours, factory visits and site visits.",
+              "description": "This topic covers showing curiosity by asking relevant questions, greeting employees introduced during the tour and respecting workspaces. It explains following safety rules, wearing protective equipment where required, and not touching equipment without permission. It discusses respecting confidentiality, including not photographing premises or screens without permission. It also covers observing the environment for cultural cues that can inform later questions and the candidate's own decision.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Meeting Future Teammates",
+              "learning_objective": "Learners will be able to interact respectfully and authentically with potential peers and managers.",
+              "description": "This topic explains that peer interviews or team meetings assess collaboration and culture fit. It covers showing respect regardless of the person's seniority, asking about day-to-day work and team practices, and showing genuine interest in colleagues. It discusses not being overly casual with peers simply because they seem relaxed, and avoiding comments that criticise the company or interviewers. It also covers asking teammates honest questions about learning and support for graduates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Consistency Across Multiple Rounds",
+              "learning_objective": "Learners will be able to maintain consistent messaging, energy and conduct across a multi-round process.",
+              "description": "This topic explains that interviewers often compare notes, so answers and facts should be consistent across rounds. It covers reviewing notes before each round, adapting examples to new interviewers without contradicting earlier claims, and managing energy across long or multi-day processes. It discusses following up appropriately between rounds and preparing for increasing seniority of interviewers. It also covers handling repeated questions patiently, as different interviewers may need the same information.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Ethics, Integrity and Candidate Rights",
+          "subject_description": "Addresses honesty, confidentiality, responsible use of AI tools, data privacy, background checks and recognising recruitment fraud during the job search.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to explain why honesty in applications and interviews is essential, protect confidential information from past experiences, and use AI tools responsibly during preparation without misrepresenting their abilities. Learners will also understand their general rights regarding personal data and background checks, and will be able to recognise and avoid common recruitment scams, while recognising that specific laws vary by jurisdiction.",
+          "subject_pathway_json": "This subject covers honesty in applications and interviews, confidentiality, responsible AI use, personal data and privacy, background verification, and recognising recruitment fraud.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Honesty in Resumes and Interviews",
+              "learning_objective": "Learners will be able to explain the consequences of misrepresentation and present their profile truthfully.",
+              "description": "This topic explains why exaggerating grades, skills, titles, projects or certifications is unethical and risky, since employers commonly verify information and misrepresentation can lead to rejection, offer withdrawal or dismissal after joining. It covers presenting genuine achievements confidently without inflating them, describing team contributions accurately and being honest about skill levels. It also covers correcting an inaccurate statement promptly if one realises a mistake during the process.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Maintaining Confidentiality",
+              "learning_objective": "Learners will be able to share examples from past experiences without disclosing confidential information.",
+              "description": "This topic explains obligations not to disclose confidential information from internships, part-time jobs, research projects or competitions, including client names, source code, financial data or unreleased products, especially where non-disclosure agreements apply. It covers anonymising examples and describing work at a suitable level of detail. It also explains respecting the confidentiality of the interview itself, including not sharing test questions or interviewer details publicly where asked not to.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responsible Use of AI Tools",
+              "learning_objective": "Learners will be able to use AI tools ethically for preparation while ensuring all submitted work and answers genuinely represent their own abilities.",
+              "description": "This topic explains acceptable uses of AI tools, such as generating practice questions, reviewing grammar and simulating mock interviews. It covers checking employer policies on AI use in applications, cover letters, take-home tasks and assessments. It explains why using AI or other people to answer live interview questions is a form of misrepresentation and may breach assessment rules. It also covers reviewing AI-generated content for accuracy and authenticity before using it.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Personal Data and Privacy",
+              "learning_objective": "Learners will be able to protect their personal data and understand general candidate privacy rights.",
+              "description": "This topic explains which personal data is typically required at each stage and which sensitive data, such as bank details or identity numbers, should be shared only after verifying a genuine offer or onboarding process. It introduces data protection regimes such as the EU General Data Protection Regulation and India's Digital Personal Data Protection Act 2023 as examples, noting that rights vary by jurisdiction. It covers asking how data will be used, stored and retained.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Background Verification and References",
+              "learning_objective": "Learners will be able to prepare for background checks and manage references professionally.",
+              "description": "This topic explains common background verification checks, such as education, identity, previous employment and address verification, and that candidates are often asked for consent before checks. It covers ensuring documents are accurate and consistent. It explains choosing appropriate referees such as professors, internship supervisors or mentors, asking their permission in advance, briefing them on the role and thanking them afterwards. It also covers responding honestly if a discrepancy is raised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recognising Recruitment Fraud",
+              "learning_objective": "Learners will be able to identify warning signs of fake job offers and protect themselves from recruitment scams.",
+              "description": "This topic covers common warning signs, such as requests for registration or training fees, offers without interviews, unofficial email domains, pressure to act immediately, unusually high pay and requests for sensitive financial details. It explains verifying employers through official websites, the campus placement office and official contact channels. It also covers reporting suspected fraud to the impersonated company, the placement office or national cybercrime authorities, and never paying money to secure a job.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Post-Interview Follow-Up and Offer Etiquette",
+          "subject_description": "Teaches professional follow-up after interviews and courteous, responsible handling of rejections, offers, negotiations, acceptance and declines.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to write a timely, personalised thank-you message, follow up on hiring decisions at appropriate intervals, and respond to rejection gracefully. Learners will also be able to evaluate offers carefully, negotiate respectfully where appropriate, accept or decline offers professionally, and understand the ethical and practical consequences of reneging on accepted offers.",
+          "subject_pathway_json": "This subject covers thank-you messages, follow-up timing, handling rejection, evaluating offers, respectful negotiation, accepting and declining offers, and the consequences of reneging.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Writing Thank-You Messages",
+              "learning_objective": "Learners will be able to compose a concise, personalised thank-you message after an interview.",
+              "description": "This topic explains sending a thank-you email, typically within one working day, to the interviewers or recruiter. It covers addressing each person correctly, referencing a specific discussion point, briefly reaffirming interest and fit, and keeping the message short and error-free. It discusses when a handwritten note may be appropriate and when to send thanks through the coordinator. It also cautions against sending generic copied messages to every panel member.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Following Up on Hiring Decisions",
+              "learning_objective": "Learners will be able to follow up on application status politely at appropriate times.",
+              "description": "This topic covers waiting until the communicated decision date has passed before following up, and then sending a brief, polite enquiry. It explains spacing further follow-ups reasonably and avoiding repeated calls or messages that may appear pushy. It discusses informing the employer courteously if another offer creates a deadline, and asking whether a decision timeline can be shared. It also covers keeping a tracker of applications, contacts and follow-up dates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Rejection Gracefully",
+              "learning_objective": "Learners will be able to respond to rejection professionally and use it as a learning opportunity.",
+              "description": "This topic covers acknowledging a rejection with a brief thank-you message, expressing continued interest in future opportunities and politely requesting feedback, while accepting that many employers cannot provide it. It explains avoiding arguing, emotional responses or negative public posts. It discusses maintaining the relationship, since recruiters may consider candidates for future roles. It also covers reflecting constructively on the experience and seeking support from mentors or career services.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Evaluating a Job Offer",
+              "learning_objective": "Learners will be able to analyse a job offer by examining its terms, conditions and fit with their goals.",
+              "description": "This topic explains reviewing the offer letter carefully, including role, location, start date, compensation structure, probation, benefits, working hours, training, service agreements or bonds, and conditions such as background checks. It covers asking clarifying questions politely, requesting the offer in writing and asking for reasonable time to decide. It discusses comparing offers on learning, growth and culture, not salary alone, and seeking advice from mentors or qualified professionals for complex contractual terms.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Negotiating Respectfully",
+              "learning_objective": "Learners will be able to approach offer negotiation respectfully and realistically as a fresh graduate.",
+              "description": "This topic explains that some graduate offers are standardised and not negotiable, while others allow discussion of salary, start date, location or relocation support. It covers researching market ranges, expressing appreciation and enthusiasm first, making a clear, reasonable and evidence-based request, and accepting the outcome gracefully. It discusses avoiding ultimatums, bluffing about competing offers and negotiating after accepting. It also covers negotiating by email or phone professionally.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Accepting and Declining Offers",
+              "learning_objective": "Learners will be able to accept or decline a job offer formally and courteously.",
+              "description": "This topic covers responding within the stated deadline, accepting in writing with thanks and confirmation of key terms, and completing onboarding requirements promptly. It explains declining an offer politely and promptly, giving a brief reason if comfortable, thanking the employer and leaving the door open for the future. It discusses informing other employers when withdrawing from their processes. It also covers following campus placement policies on accepting offers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Consequences of Reneging on Offers",
+              "learning_objective": "Learners will be able to evaluate the ethical, reputational and contractual consequences of withdrawing after accepting an offer.",
+              "description": "This topic explains that withdrawing after formally accepting an offer can harm the employer, other candidates, the candidate's reputation and future relationships, and may breach institutional placement rules. It covers checking whether contracts include notice periods, bonds or repayment clauses, and seeking qualified advice when uncertain. It explains how to communicate unavoidable withdrawals as early, honestly and respectfully as possible, and why careful decision-making before accepting is the best prevention.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness, Confidence and Continuous Improvement",
+          "subject_description": "Helps learners manage interview anxiety, build authentic confidence, reflect on each interview and create a personal improvement plan for future interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to apply practical techniques to manage interview anxiety, build authentic confidence through preparation and self-awareness, and maintain wellbeing during an extended job search. Learners will also be able to reflect systematically on each interview, gather and act on feedback, and create a personal interview etiquette checklist and improvement plan that they can use throughout their career.",
+          "subject_pathway_json": "This subject consolidates the pathway. It covers managing anxiety, building authentic confidence, maintaining resilience during the job search, structured post-interview reflection, using feedback, and creating a personal etiquette checklist and improvement plan.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Interview Etiquette"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Managing Interview Anxiety",
+              "learning_objective": "Learners will be able to apply practical techniques to manage anxiety before and during interviews.",
+              "description": "This topic explains why interview anxiety is common and how mild nervousness can improve focus. It covers techniques such as thorough preparation, slow diaphragmatic breathing, positive self-talk, visualisation, sleep, nutrition and arriving early. It discusses reframing the interview as a two-way conversation. It also encourages learners experiencing persistent or severe anxiety to seek support from campus counselling services or a qualified professional, and to request reasonable adjustments where relevant.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Authentic Confidence",
+              "learning_objective": "Learners will be able to project genuine confidence grounded in preparation and self-knowledge.",
+              "description": "This topic distinguishes confidence from arrogance and explains how preparation, a strong story bank and practice create genuine self-assurance. It covers recognising one's achievements, addressing imposter feelings common among graduates, and presenting oneself authentically rather than imitating others. It discusses balancing self-promotion with humility. It also covers using power posture before entering the room and positive pre-interview routines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resilience During the Job Search",
+              "learning_objective": "Learners will be able to maintain motivation and wellbeing across a long job search.",
+              "description": "This topic explains that multiple rejections are normal for fresh graduates and do not define personal worth. It covers setting realistic weekly goals, balancing applications with skill development, celebrating progress, maintaining routines, staying connected with peers and mentors, and taking breaks. It discusses avoiding unhealthy comparisons on social media. It also covers recognising signs of burnout and seeking support from family, friends, career services or counsellors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structured Post-Interview Reflection",
+              "learning_objective": "Learners will be able to analyse their own interview performance using a structured reflection process.",
+              "description": "This topic introduces a reflection framework covering what went well, what could improve, questions asked, answers that worked or struggled, etiquette lapses, body language and logistics. It explains recording reflections in an interview journal soon after each interview. It covers identifying recurring patterns across several interviews and distinguishing controllable factors from those outside the candidate's control, such as internal hiring decisions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Seeking and Using Feedback",
+              "learning_objective": "Learners will be able to request feedback appropriately and turn it into specific improvement actions.",
+              "description": "This topic covers politely requesting feedback from recruiters after a decision, and seeking input from mentors, career services and peers through mock interviews. It explains receiving feedback openly without defensiveness, asking clarifying questions and thanking the person. It discusses evaluating feedback, distinguishing one-off comments from recurring themes, and converting feedback into specific, measurable practice goals.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating a Personal Etiquette Checklist and Improvement Plan",
+              "learning_objective": "Learners will be able to design a personal interview etiquette checklist and an improvement plan covering every stage of the hiring process.",
+              "description": "This topic guides learners to consolidate the pathway into a personal checklist covering research, communication, appearance, arrival, body language, answers, closing, virtual conduct, ethics and follow-up. It explains tailoring the checklist to their target industries and personal development areas. It covers setting improvement goals, scheduling practice and reviewing the plan after each interview. It also explains how the same etiquette habits continue to matter in internal interviews, promotions and client meetings throughout a career.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Interview Etiquette",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Interview Etiquette"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

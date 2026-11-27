@@ -1,0 +1,2294 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Linux Administration Prep Guide for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "A complete interview-preparation pathway that equips fresh graduates with the Linux administration knowledge and practical reasoning expected of entry-level DevOps Engineers. It progresses from Linux fundamentals and the command line through permissions, users, text processing, processes, packages, systemd, storage, networking, SSH, Bash scripting, scheduling and logging, performance troubleshooting, security, container internals and automation, and concludes with interview strategy, scenario practice and professional conduct.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain Linux architecture and administer Linux servers confidently from the command line. They will manage files, permissions, users, processes, packages, services, storage and networking, and will secure remote access with SSH. They will write robust Bash scripts to automate routine tasks, schedule jobs and manage logs, and troubleshoot performance and connectivity problems with a structured method. They will apply security hardening practices, explain how Linux features underpin containers and cloud infrastructure, and describe configuration management with Ansible and Terraform. Finally, they will answer technical, scenario-based and behavioural interview questions clearly, honestly and professionally.",
+      "proficiency_pathway_pathway_json": "This pathway prepares fresh graduates for DevOps Engineer interviews in the Information Technology industry by building Linux Administration competence in the order it should be learned, starting with foundational concepts and ending with interview readiness. The subjects included are: 1. Linux Fundamentals and System Architecture; 2. Command Line Essentials and File Management; 3. File Permissions, Ownership and Access Control; 4. User, Group and Privilege Management; 5. Text Processing, Pipes and I/O Redirection; 6. Process and Job Management; 7. Package and Software Management; 8. Boot Process, systemd and Service Management; 9. Storage, Filesystems and Logical Volume Management; 10. Linux Networking Fundamentals and Troubleshooting; 11. Remote Access and Secure Shell; 12. Shell Scripting with Bash; 13. Task Scheduling and Log Management; 14. System Monitoring and Performance Troubleshooting; 15. Linux Security and Hardening; 16. Linux Internals for Containers and Cloud Infrastructure; 17. Configuration Management and Infrastructure Automation; 18. Interview Readiness: Scenarios, Communication and Professional Conduct.",
+      "no_of_subjects": "18",
+      "subjects": [
+        {
+          "subject_name": "Linux Fundamentals and System Architecture",
+          "subject_description": "This subject introduces what Linux is, how it is structured and why it is the dominant operating system for servers, cloud platforms and DevOps tooling.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the history and philosophy of Linux, describe the roles of the kernel, shell and user space, compare major distribution families, and justify why DevOps teams standardise on Linux. They will answer common opening interview questions about Linux architecture confidently and accurately using correct terminology.",
+          "subject_pathway_json": "The subject begins with the origins of Unix and Linux, moves to kernel and user-space architecture, then covers distributions, the shell, the Filesystem Hierarchy Standard and the place of Linux in DevOps workflows. Topics in sequence: 1. History and Philosophy of Unix and Linux; 2. Linux Architecture: Kernel, Shell and User Space; 3. Linux Distributions and Their Families; 4. Shells and the Command-Line Interface; 5. The Filesystem Hierarchy Standard; 6. Role of Linux in DevOps and Cloud Environments.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "History and Philosophy of Unix and Linux",
+              "learning_objective": "Explain how Linux evolved from Unix and describe the design principles that still shape Linux administration.",
+              "description": "This topic covers the origins of Unix at Bell Labs, the GNU project, Linus Torvalds and the Linux kernel, and open-source licensing under the GPL. It explains the Unix philosophy of small tools that do one thing well, everything treated as a file, and composing tools with pipes. Learners also see why these principles make Linux well suited to automation, which is a frequent opening question in DevOps interviews.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Linux Architecture: Kernel, Shell and User Space",
+              "learning_objective": "Describe the layered architecture of Linux and explain how applications interact with hardware through the kernel.",
+              "description": "This topic explains the hardware layer, the kernel and its responsibilities such as process scheduling, memory management, device drivers and filesystems, and the user space containing libraries, shells and applications. It introduces system calls as the interface between user space and kernel space, kernel modules, and the difference between monolithic and microkernel designs. Learners practise answering questions such as what the kernel does and what happens when a program runs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Linux Distributions and Their Families",
+              "learning_objective": "Compare the major Linux distribution families and select an appropriate distribution for a given server use case.",
+              "description": "This topic covers the Debian family including Ubuntu, the Red Hat family including RHEL, CentOS Stream, Rocky Linux and AlmaLinux, and others such as SUSE, Alpine and Amazon Linux. It explains differences in package formats, release cycles, long-term support, enterprise subscriptions and default tooling. Learners understand why Alpine is popular for container images and why RHEL-compatible distributions dominate enterprises.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Shells and the Command-Line Interface",
+              "learning_objective": "Explain what a shell is, distinguish common shells and describe how the shell interprets a typed command.",
+              "description": "This topic introduces the terminal, console and shell, and compares sh, Bash, Zsh and others. It explains login versus non-login and interactive versus non-interactive shells, startup files such as .bashrc and .bash_profile, the PATH variable, built-in versus external commands, and how the shell locates and executes programs. It also covers command history, tab completion, aliases and getting help with man, info and --help.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Filesystem Hierarchy Standard",
+              "learning_objective": "Identify the purpose of each standard top-level directory and locate configuration, log and binary files on any Linux server.",
+              "description": "This topic covers the single-rooted directory tree and the Filesystem Hierarchy Standard, including /bin, /sbin, /usr, /etc, /var, /var/log, /home, /root, /tmp, /opt, /boot, /dev, /proc, /sys, /mnt and /media. It explains the difference between static and variable data, the merged /usr layout in modern distributions, and the virtual filesystems /proc and /sys. Interviewers often ask where logs or configuration files are stored.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Role of Linux in DevOps and Cloud Environments",
+              "learning_objective": "Explain why Linux skills are foundational for DevOps engineers and relate Linux concepts to CI/CD, containers and cloud infrastructure.",
+              "description": "This topic connects Linux administration to DevOps practice: most cloud virtual machines, containers, Kubernetes nodes and CI/CD runners run Linux. It discusses infrastructure as code, automation, immutable servers, and the shift from manually managed pets to cattle. Learners prepare to answer the interview question of why Linux matters for DevOps, linking it to scripting, troubleshooting, security and reliability responsibilities.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Command Line Essentials and File Management",
+          "subject_description": "This subject builds fluency with everyday commands for navigating the filesystem, managing files and directories, and finding information quickly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will navigate the Linux filesystem using absolute and relative paths, create, copy, move and delete files safely, view and search file contents, understand links and inodes, and locate files with find and locate. They will be able to answer practical interview questions that test command recall and explain the behaviour of each command accurately.",
+          "subject_pathway_json": "The subject moves from navigation and paths to file operations, viewing files, links and inodes, wildcards, finding files, and archiving and compression. Topics in sequence: 1. Navigating the Filesystem and Paths; 2. Creating, Copying, Moving and Deleting Files; 3. Viewing and Inspecting File Contents; 4. Inodes, Hard Links and Symbolic Links; 5. Wildcards, Globbing and Brace Expansion; 6. Finding Files with find, locate and which; 7. Archiving and Compression.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Navigating the Filesystem and Paths",
+              "learning_objective": "Navigate the directory tree using absolute and relative paths and interpret the output of directory listing commands.",
+              "description": "This topic covers pwd, cd, ls and its common options such as -l, -a, -h, -R and -t, absolute versus relative paths, special directories ., .. and ~, and cd - for the previous directory. It explains how to read long listing output including file type, permissions, link count, owner, group, size and timestamp. Learners also learn tree and the meaning of hidden dotfiles.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating, Copying, Moving and Deleting Files",
+              "learning_objective": "Perform file and directory operations safely and explain the risks of destructive commands.",
+              "description": "This topic covers touch, mkdir with -p, cp with -r, -p and -i, mv for moving and renaming, rm with -r, -f and -i, and rmdir. It discusses the dangers of rm -rf, the absence of a recycle bin, preserving attributes while copying, and using interactive flags in production. Interviewers commonly ask how to recursively copy a directory or safely delete files.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Viewing and Inspecting File Contents",
+              "learning_objective": "Choose the right command to view, page or monitor file contents, including large and growing log files.",
+              "description": "This topic covers cat, tac, less, more, head, tail with -n and -f, wc for counting lines, words and bytes, file to detect file type, and stat for metadata including access, modify and change times. It explains why less is preferred for large files and how tail -f is used to follow logs in real time during troubleshooting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Inodes, Hard Links and Symbolic Links",
+              "learning_objective": "Explain how inodes store file metadata and differentiate hard links from symbolic links.",
+              "description": "This topic explains inodes, inode numbers viewed with ls -i, and what metadata an inode stores. It compares hard links, which share an inode and cannot cross filesystems or link directories, with symbolic links, which store a path and can break when the target is removed. It covers creating links with ln and ln -s, and running out of inodes despite free disk space, a classic interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wildcards, Globbing and Brace Expansion",
+              "learning_objective": "Use shell wildcards and expansions to select groups of files precisely.",
+              "description": "This topic covers the glob characters *, ? and character classes in square brackets, brace expansion for generating sequences and lists, tilde expansion, and how the shell expands patterns before a command runs. It explains the difference between globbing and regular expressions, hidden files not matching *, and quoting to prevent unwanted expansion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Finding Files with find, locate and which",
+              "learning_objective": "Locate files by name, type, size, owner and age, and act on the results.",
+              "description": "This topic covers find with tests such as -name, -iname, -type, -size, -mtime, -user and -perm, actions such as -exec and -delete, and combining find with xargs. It contrasts find with locate and its updatedb database, and explains which, whereis and type for locating commands. Interview scenarios include finding files larger than one gigabyte or modified in the last day.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Archiving and Compression",
+              "learning_objective": "Create, list and extract archives and choose suitable compression formats.",
+              "description": "This topic covers tar with options to create, extract, list and compress, gzip, gunzip, bzip2, xz, zip and unzip. It compares compression ratio and speed of the common algorithms and explains the difference between archiving and compression. It also covers extracting to a specific directory and backing up configuration directories before changes, which is a common operational practice.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "File Permissions, Ownership and Access Control",
+          "subject_description": "This subject explains how Linux controls who can read, write and execute files, from basic permission bits to special permissions and ACLs.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will interpret and modify permissions using symbolic and octal notation, change ownership, explain umask, describe SUID, SGID and the sticky bit, and apply access control lists for fine-grained access. They will diagnose permission-denied errors and answer interview questions about securing files and directories correctly.",
+          "subject_pathway_json": "The subject progresses from the permission model to chmod and octal notation, ownership, umask, special permissions, ACLs and file attributes. Topics in sequence: 1. The Linux Permission Model; 2. Changing Permissions with chmod; 3. Ownership with chown and chgrp; 4. Default Permissions and umask; 5. Special Permissions: SUID, SGID and Sticky Bit; 6. Access Control Lists; 7. File Attributes and Immutable Files.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Linux Permission Model",
+              "learning_objective": "Explain read, write and execute permissions for user, group and others, and how they differ for files and directories.",
+              "description": "This topic explains the user, group and other classes, the read, write and execute bits, and how to read the permission string in ls -l output. It highlights that on directories read lists names, write allows creating and deleting entries, and execute allows entering the directory. It also explains how the kernel evaluates permissions and why root bypasses most checks.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Changing Permissions with chmod",
+              "learning_objective": "Modify permissions using symbolic and octal notation and calculate octal values correctly.",
+              "description": "This topic covers chmod in symbolic mode using u, g, o, a with plus, minus and equals, and octal mode such as 755, 644, 600 and 700. It explains how octal values are calculated from read, write and execute bits, recursive changes with -R, and common secure defaults for scripts, private keys and web content. Interviewers often ask learners to convert between notations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ownership with chown and chgrp",
+              "learning_objective": "Change file owners and groups and explain when ownership changes are required.",
+              "description": "This topic covers chown for user and group ownership, the user:group syntax, chgrp, and recursive changes. It explains why only root can give away file ownership, how ownership affects services such as web servers and databases, and fixing ownership after copying files as root. It also covers numeric UIDs and GIDs shown when a user account no longer exists.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Default Permissions and umask",
+              "learning_objective": "Calculate effective default permissions from a umask value and configure umask appropriately.",
+              "description": "This topic explains base permissions of 666 for files and 777 for directories, how umask removes bits to produce defaults, common values such as 022 and 027, and viewing or setting umask in the shell and startup files. It covers system-wide and per-user configuration, and why stricter umask values improve security on shared servers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Special Permissions: SUID, SGID and Sticky Bit",
+              "learning_objective": "Describe the effect of SUID, SGID and the sticky bit and identify their security implications.",
+              "description": "This topic explains SUID, which runs a program with the owner's privileges, as with passwd, SGID on executables and on directories for group inheritance, and the sticky bit on shared directories such as /tmp. It covers the s, S, t and T characters in listings, octal values 4000, 2000 and 1000, and auditing SUID binaries as a hardening practice.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Access Control Lists",
+              "learning_objective": "Apply ACLs to grant fine-grained permissions beyond the standard owner, group and other model.",
+              "description": "This topic covers when standard permissions are insufficient, viewing ACLs with getfacl, setting and removing them with setfacl, named user and group entries, the ACL mask, and default ACLs on directories for inheritance. It explains the plus sign in ls -l output and filesystem support requirements, with examples of sharing a directory with a specific team.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "File Attributes and Immutable Files",
+              "learning_objective": "Use extended file attributes to protect critical files and explain how they differ from permissions.",
+              "description": "This topic covers lsattr and chattr, the immutable attribute that prevents changes even by root, and the append-only attribute used for log files. It explains troubleshooting cases where root cannot delete or edit a file, and introduces how SELinux contexts add another access layer covered later in the security subject.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "User, Group and Privilege Management",
+          "subject_description": "This subject covers how Linux identifies users, organises them into groups, stores account data and grants administrative privileges safely.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will create, modify and remove users and groups, explain the role of /etc/passwd, /etc/shadow and /etc/group, enforce password policies, configure sudo access with least privilege, and describe PAM and centralised authentication. They will be able to answer interview questions about user onboarding, offboarding and privilege escalation clearly and safely.",
+          "subject_pathway_json": "The subject moves from user and group concepts to account files, managing users and groups, passwords and ageing, sudo and root access, PAM and centralised identity. Topics in sequence: 1. Users, Groups, UIDs and GIDs; 2. Account Files: passwd, shadow and group; 3. Creating and Managing Users and Groups; 4. Password Management and Ageing Policies; 5. Root Access, su and sudo; 6. Pluggable Authentication Modules; 7. Centralised Identity: LDAP, SSSD and Directory Services.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Users, Groups, UIDs and GIDs",
+              "learning_objective": "Explain how Linux identifies users and groups and distinguish system accounts from regular accounts.",
+              "description": "This topic covers user identifiers and group identifiers, the root user with UID 0, system and service accounts, regular users, primary and supplementary groups, and commands such as id, whoami, who, w and groups. It explains why services run as dedicated non-root accounts and how nologin shells prevent interactive logins for service accounts.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Account Files: passwd, shadow and group",
+              "learning_objective": "Interpret each field of the core account database files and explain why passwords are stored separately.",
+              "description": "This topic explains the fields of /etc/passwd, /etc/shadow and /etc/group, including username, UID, GID, home directory, login shell, hashed password and ageing fields. It describes why /etc/shadow is readable only by root, hashing algorithms such as SHA-512 and yescrypt, and using getent to query account databases including network sources.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating and Managing Users and Groups",
+              "learning_objective": "Create, modify, lock and delete user and group accounts following safe operational practice.",
+              "description": "This topic covers useradd and adduser, usermod for changing shells, groups and home directories, userdel with and without -r, groupadd, groupmod, groupdel and gpasswd. It explains /etc/skel, /etc/login.defs, locking accounts during offboarding, and appending supplementary groups with usermod -aG, a frequent interview pitfall when -a is omitted.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Password Management and Ageing Policies",
+              "learning_objective": "Set and enforce password policies including expiry, complexity and account locking.",
+              "description": "This topic covers passwd for setting, locking and expiring passwords, chage for viewing and setting ageing rules, minimum and maximum days, warning periods and inactive periods. It introduces password quality requirements through pam_pwquality and account lockout after failed attempts, and explains why key-based authentication is preferred over passwords on servers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Root Access, su and sudo",
+              "learning_objective": "Configure sudo privileges using the principle of least privilege and explain why direct root login is discouraged.",
+              "description": "This topic compares su and sudo, explains /etc/sudoers and drop-in files under /etc/sudoers.d, editing safely with visudo, granting specific commands to users or groups, NOPASSWD entries and their risks, and the wheel or sudo groups. It covers sudo logging for auditability and disabling direct root SSH login as a security best practice.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pluggable Authentication Modules",
+              "learning_objective": "Describe how PAM structures authentication and how modules enforce login policies.",
+              "description": "This topic explains the PAM framework, configuration files in /etc/pam.d, module types auth, account, password and session, and control flags such as required, requisite, sufficient and optional. It gives examples including password quality, account lockout with pam_faillock and resource limits with pam_limits, and warns about locking oneself out when editing PAM incorrectly.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Centralised Identity: LDAP, SSSD and Directory Services",
+              "learning_objective": "Explain how organisations manage Linux users centrally and why this matters at scale.",
+              "description": "This topic introduces LDAP, FreeIPA and Active Directory integration, SSSD for caching and authentication, the Name Service Switch configured in /etc/nsswitch.conf, and single sign-on concepts. It explains why local accounts do not scale across hundreds of servers and how cloud environments use identity providers and short-lived credentials instead of shared accounts.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Text Processing, Pipes and I/O Redirection",
+          "subject_description": "This subject teaches the stream-based model of Linux and the text-processing tools DevOps engineers use daily to analyse logs and configuration.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will explain standard streams, redirect input, output and errors, build pipelines, search text with grep and regular expressions, transform text with sed, extract and summarise fields with awk, cut, sort and uniq, and edit files with vi or vim. They will solve interview tasks such as counting errors in a log or extracting unique IP addresses.",
+          "subject_pathway_json": "The subject begins with standard streams and redirection, then covers pipes, grep and regular expressions, sed, awk, sorting and field tools, and terminal text editors. Topics in sequence: 1. Standard Streams and I/O Redirection; 2. Pipes, tee and xargs; 3. Searching Text with grep and Regular Expressions; 4. Stream Editing with sed; 5. Field Processing with awk; 6. Sorting, Counting and Field Utilities; 7. Editing Files with vi, vim and nano.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Standard Streams and I/O Redirection",
+              "learning_objective": "Explain stdin, stdout and stderr and redirect each stream to files or other streams.",
+              "description": "This topic covers file descriptors 0, 1 and 2, output redirection with > and >>, input redirection with <, redirecting errors with 2>, combining streams with 2>&1 and &>, discarding output with /dev/null, here documents and here strings. It explains the order of redirections and the classic interview question of how to capture both output and errors into a single file.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pipes, tee and xargs",
+              "learning_objective": "Combine commands with pipes and convert input into command arguments to build effective one-liners.",
+              "description": "This topic explains how pipes connect stdout of one process to stdin of the next, the tee command for writing to a file while passing output on, xargs for building argument lists, handling filenames with spaces using -print0 and -0, and command substitution. It emphasises composing small tools, a core Unix philosophy point that interviewers like to probe.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Searching Text with grep and Regular Expressions",
+              "learning_objective": "Search files and streams with grep and write basic and extended regular expressions.",
+              "description": "This topic covers grep options -i, -v, -r, -n, -c, -l, -o, -w, -E and context options -A, -B and -C. It explains regular expression anchors, character classes, quantifiers, groups and alternation, the difference between basic and extended regular expressions, and tools such as egrep and ripgrep. Practice includes finding error lines in logs and filtering configuration comments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stream Editing with sed",
+              "learning_objective": "Use sed to substitute, delete and insert text non-interactively in files and streams.",
+              "description": "This topic covers sed substitution syntax with flags such as g and i, alternative delimiters, line addressing and ranges, deleting and printing lines, in-place editing with -i and backups, and using sed in automation to update configuration values. It warns about testing substitutions before in-place edits on production files.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Field Processing with awk",
+              "learning_objective": "Extract, filter and summarise columns of data using awk.",
+              "description": "This topic covers awk fields and the field separator, printing selected columns, pattern-action pairs, built-in variables such as NR, NF and FS, BEGIN and END blocks, and simple aggregation such as summing a column or counting occurrences. Practical scenarios include extracting IP addresses from access logs and calculating total disk usage from command output.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sorting, Counting and Field Utilities",
+              "learning_objective": "Combine sort, uniq, cut, tr, wc and related tools to summarise data.",
+              "description": "This topic covers sort with numeric, reverse, key and unique options, uniq with -c and its need for sorted input, cut with delimiters and fields, tr for translating and deleting characters, paste, column, diff and comm. Learners practise the classic pipeline that finds the top ten most frequent IP addresses in a web server log.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Editing Files with vi, vim and nano",
+              "learning_objective": "Edit configuration files efficiently on remote servers using terminal editors.",
+              "description": "This topic covers vim modes including normal, insert, visual and command-line, essential commands for saving, quitting, searching, replacing, deleting, copying and pasting, undo and redo, and line numbers. It also introduces nano for simple edits. Interviewers often ask how to exit vim or how to perform a search and replace across a whole file.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Process and Job Management",
+          "subject_description": "This subject explains how Linux creates, schedules and controls processes, and how administrators observe and manage them.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will describe the process lifecycle and states, inspect processes with ps, top and htop, send signals to stop or reload processes, manage foreground and background jobs, adjust scheduling priority, and diagnose zombie and orphan processes. They will confidently answer interview questions about killing hung processes and investigating high CPU usage.",
+          "subject_pathway_json": "The subject moves from process concepts and states to monitoring tools, signals, job control, priorities, special process types and the /proc filesystem. Topics in sequence: 1. Processes, PIDs and the Process Lifecycle; 2. Viewing Processes with ps, top and htop; 3. Signals and Terminating Processes; 4. Job Control and Background Processes; 5. Process Priority with nice and renice; 6. Zombie, Orphan and Daemon Processes; 7. The /proc Filesystem and Process Inspection.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Processes, PIDs and the Process Lifecycle",
+              "learning_objective": "Explain how processes are created and identify parent-child relationships and process states.",
+              "description": "This topic covers programs versus processes, PIDs and PPIDs, the fork and exec model, PID 1 and init, threads versus processes, and process states such as running, sleeping, uninterruptible sleep, stopped and zombie. It explains how to read the STAT column and why processes in uninterruptible sleep often indicate storage or I/O problems.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Viewing Processes with ps, top and htop",
+              "learning_objective": "Inspect running processes and interpret CPU, memory and state information from monitoring tools.",
+              "description": "This topic covers ps with aux and -ef formats, custom output columns, sorting by CPU or memory, pgrep, pstree, and interactive tools top and htop. It explains load average, %CPU, %MEM, RES versus VIRT memory, and how to identify the process consuming the most resources, a common first step in incident troubleshooting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Signals and Terminating Processes",
+              "learning_objective": "Send appropriate signals to processes and explain the difference between graceful and forced termination.",
+              "description": "This topic covers signals such as SIGTERM, SIGKILL, SIGHUP, SIGINT, SIGSTOP and SIGCONT, the kill, killall and pkill commands, why SIGKILL cannot be caught or ignored, and why SIGTERM should be tried first. It explains using SIGHUP to reload configuration and the interview question of what to do when a process will not die.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Job Control and Background Processes",
+              "learning_objective": "Run, suspend and resume jobs and keep processes running after logout.",
+              "description": "This topic covers running commands in the background with &, the jobs, fg and bg commands, suspending with Ctrl+Z, nohup and disown for surviving logout, and terminal multiplexers tmux and screen for persistent sessions. It explains why long-running maintenance tasks should run inside tmux or as services rather than in a plain SSH session.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Process Priority with nice and renice",
+              "learning_objective": "Adjust CPU scheduling priority to protect critical workloads.",
+              "description": "This topic explains nice values from -20 to 19, the relationship with priority shown in top, starting a process with nice, changing priority with renice, and why only root can raise priority. It also introduces ionice for I/O scheduling priority and the use of cgroups for stronger resource control, which links to the containers subject.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Zombie, Orphan and Daemon Processes",
+              "learning_objective": "Distinguish zombie, orphan and daemon processes and explain how each is handled.",
+              "description": "This topic explains how zombie processes arise when parents fail to reap children, why they cannot be killed directly, how orphans are adopted by init or systemd, and what daemons are and how they detach from terminals. Interviewers frequently ask what a zombie process is and how to clean it up by addressing the parent process.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The /proc Filesystem and Process Inspection",
+              "learning_objective": "Use /proc and inspection tools to examine process details, open files and resource usage.",
+              "description": "This topic covers the /proc/PID directory including cmdline, status, environ, fd and limits, system-wide files such as /proc/cpuinfo, /proc/meminfo and /proc/loadavg, lsof for open files and sockets, and fuser. It includes the scenario of finding which process holds a deleted file that still consumes disk space.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Package and Software Management",
+          "subject_description": "This subject covers how software is installed, updated and removed on Linux using package managers, repositories and alternative installation methods.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will explain packages, dependencies and repositories, manage software with apt and dpkg on Debian systems and dnf, yum and rpm on Red Hat systems, configure repositories and GPG verification, apply updates safely, and compare source builds and universal formats. They will answer interview questions about installing, pinning and troubleshooting packages.",
+          "subject_pathway_json": "The subject proceeds from package concepts to Debian and Red Hat tooling, repositories and signing, update strategies, building from source and alternative formats. Topics in sequence: 1. Packages, Dependencies and Repositories; 2. Debian Package Management with apt and dpkg; 3. Red Hat Package Management with dnf, yum and rpm; 4. Repository Management and Package Signing; 5. Patching and Update Strategies; 6. Building from Source and Alternative Formats.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Packages, Dependencies and Repositories",
+              "learning_objective": "Explain what packages and package managers do and how dependency resolution works.",
+              "description": "This topic explains binary packages, metadata, dependencies, repositories and mirrors, the difference between low-level tools such as dpkg and rpm and high-level tools such as apt and dnf, and how dependency resolution avoids dependency hell. It also introduces package databases and how to query what is installed and which package owns a file.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Debian Package Management with apt and dpkg",
+              "learning_objective": "Install, update, remove and query software on Debian and Ubuntu systems.",
+              "description": "This topic covers apt update, install, upgrade, full-upgrade, remove, purge, autoremove, search and show, dpkg -i, -l, -L and -S, and repository configuration in /etc/apt/sources.list and sources.list.d. It explains the difference between remove and purge, holding package versions, and running apt non-interactively in automation scripts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Red Hat Package Management with dnf, yum and rpm",
+              "learning_objective": "Install, update, remove and query software on RHEL-compatible systems.",
+              "description": "This topic covers dnf and yum install, update, remove, search, info, list, history and module commands, rpm -qa, -qi, -ql, -qf and -V, and repository files in /etc/yum.repos.d. It explains rolling back with dnf history, EPEL as an additional repository, and differences between the Debian and Red Hat ecosystems that interviewers often ask candidates to compare.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Repository Management and Package Signing",
+              "learning_objective": "Add and trust repositories securely and explain how GPG signatures protect the software supply chain.",
+              "description": "This topic covers adding third-party repositories, importing GPG keys, signed-by keyrings in modern apt, gpgcheck in dnf repositories, verifying package integrity, and private mirrors or artifact repositories such as Nexus and Artifactory in enterprises. It relates package signing to software supply-chain security, an increasingly common DevOps interview theme.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Patching and Update Strategies",
+              "learning_objective": "Plan and apply system updates with minimal risk to production services.",
+              "description": "This topic covers security versus feature updates, kernel updates and reboots, unattended-upgrades and dnf-automatic, version pinning, staged rollouts across environments, maintenance windows, live kernel patching and checking whether a reboot is required. It discusses the immutable infrastructure alternative of rebuilding images rather than patching servers in place.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building from Source and Alternative Formats",
+              "learning_objective": "Compare installing from source, universal packages and language package managers with distribution packages.",
+              "description": "This topic covers the configure, make and make install workflow, installing build dependencies, the /usr/local and /opt conventions, and the maintenance drawbacks of source installs. It also introduces Snap, Flatpak and AppImage, static binaries, and language package managers such as pip and npm, explaining when each approach is appropriate on servers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Boot Process, systemd and Service Management",
+          "subject_description": "This subject explains how a Linux system boots and how systemd starts, supervises and logs services.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will describe each stage of the Linux boot process from firmware to user space, manage services and boot targets with systemctl, read and customise unit files, query logs with journalctl, and recover systems that fail to boot. They will answer interview questions about the boot sequence, enabling services at boot and troubleshooting failed services.",
+          "subject_pathway_json": "The subject begins with the boot sequence and bootloader, then covers systemd architecture, systemctl, unit files, targets, journald and boot troubleshooting. Topics in sequence: 1. The Linux Boot Process; 2. GRUB2 Bootloader Configuration; 3. systemd Architecture and Concepts; 4. Managing Services with systemctl; 5. Writing and Customising Unit Files; 6. Targets and System States; 7. Logging with journald and journalctl; 8. Troubleshooting Boot Failures.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Linux Boot Process",
+              "learning_objective": "Describe each stage of the boot sequence from power-on to login prompt.",
+              "description": "This topic covers BIOS and UEFI firmware, POST, the MBR and GPT partition schemes, the GRUB2 bootloader, loading the kernel and initramfs, mounting the root filesystem, and handing control to systemd as PID 1. Explaining the full boot process step by step is one of the most frequently asked Linux interview questions for DevOps candidates.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "GRUB2 Bootloader Configuration",
+              "learning_objective": "Modify bootloader settings and kernel parameters safely.",
+              "description": "This topic covers GRUB2 configuration in /etc/default/grub, regenerating the configuration with grub2-mkconfig or update-grub, selecting default kernels, adding kernel command-line parameters, editing entries at boot time, and the role of /boot. It also explains why bootloader misconfiguration can make a cloud instance unbootable and require console access to fix.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "systemd Architecture and Concepts",
+              "learning_objective": "Explain how systemd manages the system and compare it with older init systems.",
+              "description": "This topic covers why systemd replaced SysVinit and Upstart, units and unit types such as service, socket, timer, mount and target, dependency ordering, parallel startup, cgroup-based process tracking and socket activation. It also introduces the wider systemd suite including journald, logind, networkd and resolved, and common criticisms of systemd raised in discussions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Services with systemctl",
+              "learning_objective": "Start, stop, restart, reload, enable and inspect services using systemctl.",
+              "description": "This topic covers systemctl start, stop, restart, reload, status, enable, disable, mask, unmask, is-active, is-enabled, list-units and list-unit-files, and daemon-reload. It explains the difference between starting and enabling a service, between restart and reload, and how to interpret status output including the main PID, active state and recent log lines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing and Customising Unit Files",
+              "learning_objective": "Create a service unit for an application and override vendor unit settings with drop-in files.",
+              "description": "This topic covers the [Unit], [Service] and [Install] sections, directives such as ExecStart, User, WorkingDirectory, Environment, Restart, RestartSec, After, Wants and WantedBy, service types simple, forking, oneshot and notify, and unit file locations. It explains systemctl edit for drop-in overrides and running a custom application as a managed, auto-restarting service.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Targets and System States",
+              "learning_objective": "Switch between system targets and explain how they replace traditional runlevels.",
+              "description": "This topic covers targets such as multi-user, graphical, rescue and emergency, their mapping to SysVinit runlevels, getting and setting the default target, isolating targets, and the commands for reboot, poweroff and suspend. It explains when administrators use rescue or emergency mode for maintenance and recovery.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Logging with journald and journalctl",
+              "learning_objective": "Query and filter system logs from the systemd journal to troubleshoot services.",
+              "description": "This topic covers journalctl filters for unit, priority, time range and boot, following logs with -f, kernel messages with -k, output formats, persistent versus volatile journal storage, disk usage limits and vacuuming old logs. It explains the relationship between journald and rsyslog and how to find why a service failed to start.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting Boot Failures",
+              "learning_objective": "Diagnose and recover systems that fail to boot or start critical services.",
+              "description": "This topic covers common boot failures such as a broken /etc/fstab entry, a missing initramfs, a full root filesystem, kernel panics and failed units. It explains booting into rescue or emergency targets, using systemd-analyze blame and critical-chain to study slow boots, resetting a lost root password, and using cloud serial consoles or attaching volumes to recovery instances.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Storage, Filesystems and Logical Volume Management",
+          "subject_description": "This subject covers how Linux discovers disks, partitions and formats them, mounts filesystems and manages flexible storage with LVM and RAID.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will identify block devices, create partitions with MBR or GPT, create and check filesystems, mount them persistently using /etc/fstab and UUIDs, monitor disk and inode usage, manage logical volumes including online extension, explain RAID levels and swap, and describe network storage. They will solve interview scenarios such as a full disk or extending a volume without downtime.",
+          "subject_pathway_json": "The subject progresses from block devices and partitioning to filesystems, mounting, usage monitoring, LVM, RAID and swap, and network and cloud storage. Topics in sequence: 1. Block Devices and Disk Identification; 2. Partitioning with MBR and GPT; 3. Filesystem Types and Creation; 4. Mounting Filesystems and /etc/fstab; 5. Monitoring Disk Space and Inode Usage; 6. Logical Volume Management; 7. RAID and Swap Space; 8. Network and Cloud Storage.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Block Devices and Disk Identification",
+              "learning_objective": "Identify disks and partitions on a Linux system and interpret device naming.",
+              "description": "This topic covers block versus character devices, device naming such as /dev/sda, /dev/nvme0n1 and /dev/xvda, and tools including lsblk, blkid, fdisk -l and lsscsi. It explains why device names can change between boots and why UUIDs and labels are more reliable, and how newly attached cloud volumes appear on an instance.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Partitioning with MBR and GPT",
+              "learning_objective": "Create and manage partitions using appropriate partition tables and tools.",
+              "description": "This topic compares MBR and GPT including size limits and partition counts, and covers fdisk, gdisk and parted for creating, deleting and resizing partitions, partition types, and informing the kernel with partprobe. It explains careful verification before writing partition changes, since mistakes can destroy data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Filesystem Types and Creation",
+              "learning_objective": "Compare common Linux filesystems and create and check them correctly.",
+              "description": "This topic covers ext4, XFS, Btrfs and others, journaling, maximum sizes, shrink and grow support, creating filesystems with mkfs variants, labels, and checking and repairing with fsck and xfs_repair. It explains why XFS is the RHEL default, why XFS cannot shrink, and why filesystems must be unmounted before repair.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mounting Filesystems and /etc/fstab",
+              "learning_objective": "Mount filesystems temporarily and persistently and write correct fstab entries.",
+              "description": "This topic covers mount and umount, mount options such as noatime, ro, noexec and nosuid, the six fields of /etc/fstab, using UUIDs, the nofail option, testing with mount -a before rebooting, and systemd mount units. It also covers the target is busy error and finding the processes holding a mount with lsof or fuser.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Monitoring Disk Space and Inode Usage",
+              "learning_objective": "Diagnose and resolve full disk and inode exhaustion problems.",
+              "description": "This topic covers df -h and df -i, du for directory sizes, ncdu, finding the largest files and directories, deleted files still held open by processes, log growth, and cleaning package caches. It walks through the classic interview scenario of a disk at 100 percent and the systematic steps to locate and safely free space.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Logical Volume Management",
+              "learning_objective": "Create and resize logical volumes and explain the advantages of LVM over fixed partitions.",
+              "description": "This topic covers physical volumes, volume groups, logical volumes and extents, commands pvcreate, vgcreate, lvcreate, pvs, vgs, lvs, vgextend and lvextend, growing filesystems online with resize2fs or xfs_growfs, and LVM snapshots. Extending a volume without downtime after adding a disk is a very common practical interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "RAID and Swap Space",
+              "learning_objective": "Explain common RAID levels and configure swap space appropriately.",
+              "description": "This topic covers RAID 0, 1, 5, 6 and 10 with their trade-offs in performance, capacity and redundancy, software RAID with mdadm, and the fact that RAID is not a backup. It also explains swap partitions and swap files, creating and enabling swap, swappiness, and why some platforms such as Kubernetes nodes traditionally disable swap.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Network and Cloud Storage",
+              "learning_objective": "Describe network file sharing and cloud block, file and object storage options.",
+              "description": "This topic covers NFS server and client configuration basics, Samba and CIFS, iSCSI, and cloud storage types including block storage such as EBS, shared file storage such as EFS, and object storage such as S3. It explains when to choose each storage type and how persistent volumes in containers rely on these concepts.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Linux Networking Fundamentals and Troubleshooting",
+          "subject_description": "This subject builds the networking knowledge DevOps engineers need to configure Linux hosts and troubleshoot connectivity problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will explain TCP/IP and OSI concepts, configure interfaces and routes with ip and NetworkManager, describe name resolution, inspect listening ports and connections, diagnose connectivity layer by layer, and configure host firewalls. They will be able to answer the common interview question of what happens when you type a URL and troubleshoot unreachable services methodically.",
+          "subject_pathway_json": "The subject moves from networking models and addressing to interface configuration, DNS, ports and sockets, troubleshooting tools, HTTP testing and firewalls. Topics in sequence: 1. Networking Models, IP Addressing and Subnetting; 2. Configuring Network Interfaces and Routes; 3. Name Resolution and DNS; 4. Ports, Sockets and Listening Services; 5. Connectivity Troubleshooting Tools; 6. HTTP Testing with curl and wget; 7. Host Firewalls: iptables, nftables, firewalld and ufw.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Networking Models, IP Addressing and Subnetting",
+              "learning_objective": "Explain the OSI and TCP/IP models and calculate subnets using CIDR notation.",
+              "description": "This topic covers the OSI and TCP/IP layers, MAC and IP addresses, IPv4 and IPv6, public and private ranges, CIDR notation, subnet masks, network and broadcast addresses, default gateways, and the difference between TCP and UDP including the three-way handshake. Subnet calculations and TCP versus UDP comparisons are frequent fresher interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Configuring Network Interfaces and Routes",
+              "learning_objective": "View and configure IP addresses, interfaces and routes on Linux hosts.",
+              "description": "This topic covers the ip command for addresses, links, routes and neighbours, the legacy ifconfig and route commands, NetworkManager with nmcli, netplan on Ubuntu, persistent versus temporary configuration, static and DHCP addressing, the routing table and default route, and the hostname and /etc/hosts. It notes that cloud instances usually receive network configuration through DHCP and cloud-init.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Name Resolution and DNS",
+              "learning_objective": "Explain how Linux resolves hostnames and diagnose DNS problems.",
+              "description": "This topic covers DNS concepts including record types A, AAAA, CNAME, MX, TXT and PTR, recursive resolution, TTL and caching, /etc/hosts, /etc/resolv.conf, /etc/nsswitch.conf and systemd-resolved, and lookup tools dig, nslookup and host. It explains how to determine whether a failure is DNS-related, a frequent root cause in incidents.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ports, Sockets and Listening Services",
+              "learning_objective": "Identify which services are listening on which ports and inspect active connections.",
+              "description": "This topic covers well-known ports such as 22, 80, 443, 53 and 3306, sockets, the difference between listening on 127.0.0.1 and 0.0.0.0, and tools ss, netstat and lsof -i. It explains TCP connection states such as LISTEN, ESTABLISHED and TIME_WAIT, and the address already in use error when starting a service.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Connectivity Troubleshooting Tools",
+              "learning_objective": "Diagnose network connectivity problems systematically using layered troubleshooting tools.",
+              "description": "This topic covers ping, traceroute, tracepath, mtr, nc or netcat, telnet for port testing, tcpdump for packet capture, and arp. It presents a layered method: check the interface, IP address, route, gateway, DNS, port reachability, firewall and finally the application. Interviewers often ask how to troubleshoot when a server cannot reach a database.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "HTTP Testing with curl and wget",
+              "learning_objective": "Test web endpoints and APIs from the command line and interpret responses.",
+              "description": "This topic covers curl options for methods, headers, verbose output, following redirects, sending data and testing TLS, wget for downloads, HTTP status code classes, and timing requests. It also covers the well-known interview question of what happens when you type a URL into a browser, from DNS lookup through TCP and TLS handshakes to the HTTP response.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Host Firewalls: iptables, nftables, firewalld and ufw",
+              "learning_objective": "Configure host-based firewall rules to allow required traffic and block everything else.",
+              "description": "This topic covers netfilter, iptables tables and chains, nftables as its successor, firewalld zones and services on RHEL, ufw on Ubuntu, default-deny policies, stateful rules, persistence across reboots, and the relationship with cloud security groups. It warns about locking yourself out of SSH and explains testing rules before applying them permanently.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Remote Access and Secure Shell",
+          "subject_description": "This subject covers SSH, the primary tool for securely accessing and administering remote Linux servers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will explain how SSH establishes encrypted sessions, set up key-based authentication, harden the SSH server, use client configuration, agents and bastion hosts, transfer files securely and create SSH tunnels. They will troubleshoot common SSH errors and answer interview questions about passwordless login, key permissions and securing remote access.",
+          "subject_pathway_json": "The subject begins with SSH fundamentals, then covers key-based authentication, server hardening, client configuration and jump hosts, file transfer, tunnelling and troubleshooting. Topics in sequence: 1. SSH Fundamentals and Encryption; 2. Key-Based Authentication; 3. Hardening the SSH Server; 4. SSH Client Configuration, Agents and Bastion Hosts; 5. Secure File Transfer with scp, sftp and rsync; 6. SSH Tunnelling and Port Forwarding; 7. Troubleshooting SSH Connections.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SSH Fundamentals and Encryption",
+              "learning_objective": "Explain how SSH establishes a secure session between client and server.",
+              "description": "This topic covers the SSH protocol, client and server components, host keys and the known_hosts file, the key exchange, symmetric session encryption, and authentication methods including password and public key. It explains the warning shown when a host key changes and why it can indicate a man-in-the-middle attack or a rebuilt server.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Key-Based Authentication",
+              "learning_objective": "Generate SSH key pairs and configure passwordless login securely.",
+              "description": "This topic covers ssh-keygen with key types such as Ed25519 and RSA, passphrases, ssh-copy-id, the authorized_keys file, required permissions on .ssh and private keys, and how cloud providers inject public keys into instances. Explaining how passwordless SSH works is one of the most common fresher DevOps interview questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hardening the SSH Server",
+              "learning_objective": "Configure sshd securely and reduce the attack surface of remote access.",
+              "description": "This topic covers /etc/ssh/sshd_config settings such as PermitRootLogin, PasswordAuthentication, PubkeyAuthentication, AllowUsers, AllowGroups and port changes, validating configuration with sshd -t before reload, fail2ban for brute-force protection, and keeping an existing session open while testing changes to avoid lockout.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SSH Client Configuration, Agents and Bastion Hosts",
+              "learning_objective": "Use client configuration, agents and jump hosts to access servers efficiently and securely.",
+              "description": "This topic covers the ~/.ssh/config file with Host aliases, User, IdentityFile and Port, ssh-agent and ssh-add, agent forwarding and its risks, ProxyJump for bastion hosts, and running remote commands non-interactively. It also mentions cloud alternatives such as session manager services that avoid opening SSH ports entirely.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Secure File Transfer with scp, sftp and rsync",
+              "learning_objective": "Transfer and synchronise files between hosts securely and efficiently.",
+              "description": "This topic covers scp for simple copies, sftp for interactive transfers, and rsync over SSH with options for archive mode, compression, deletion, dry runs and partial transfers. It explains why rsync is preferred for large or repeated transfers and backups because it copies only differences, and the meaning of the trailing slash in rsync paths.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SSH Tunnelling and Port Forwarding",
+              "learning_objective": "Create local, remote and dynamic SSH tunnels to reach otherwise inaccessible services.",
+              "description": "This topic covers local port forwarding to reach a private database, remote port forwarding to expose a local service, dynamic forwarding as a SOCKS proxy, and running tunnels in the background. It discusses legitimate operational uses and the security considerations that lead organisations to restrict forwarding.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting SSH Connections",
+              "learning_objective": "Diagnose and resolve common SSH connection and authentication failures.",
+              "description": "This topic covers verbose client output with -v, -vv and -vvv, connection refused versus connection timed out, permission denied for public keys, wrong file permissions, wrong usernames for cloud images, firewall and security group blocks, host key mismatches, and reading server-side authentication logs such as /var/log/auth.log, /var/log/secure or the journal.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Shell Scripting with Bash",
+          "subject_description": "This subject teaches Bash scripting so learners can automate administration tasks, a core expectation in DevOps interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will write, debug and run Bash scripts using variables, quoting, conditionals, loops, functions, arguments, exit codes and error handling, and will process files and command output in scripts. They will write robust automation such as backup, monitoring and cleanup scripts, and will answer interview questions that ask them to write or explain a short script.",
+          "subject_pathway_json": "The subject builds from script structure and variables through quoting, conditionals, loops, functions and arguments to error handling, text processing in scripts, debugging and best practices. Topics in sequence: 1. Script Structure, Shebang and Execution; 2. Variables, Environment and Command Substitution; 3. Quoting and Word Splitting; 4. Conditionals and Test Expressions; 5. Loops and Iteration; 6. Functions, Arguments and Script Input; 7. Exit Codes and Error Handling; 8. Text and File Processing in Scripts; 9. Debugging and Script Best Practices; 10. Practical Automation Scripts.",
+          "no_of_topics": "10",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Script Structure, Shebang and Execution",
+              "learning_objective": "Write and run a basic Bash script and explain how the shebang and execute permission work.",
+              "description": "This topic covers the shebang line, making scripts executable with chmod, running scripts with ./script versus bash script versus source, the difference between running in a subshell and the current shell, comments, and echo versus printf. Learners write a first script that prints system information such as hostname, uptime and disk usage.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Variables, Environment and Command Substitution",
+              "learning_objective": "Declare and use shell and environment variables and capture command output in variables.",
+              "description": "This topic covers variable assignment without spaces, referencing variables, curly-brace syntax, local versus environment variables and export, special variables such as $0, $#, $@, $? and $$, command substitution with $(), arithmetic expansion with $(( )), and default values with parameter expansion. Learners predict the output of short snippets involving these constructs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Quoting and Word Splitting",
+              "learning_objective": "Predict how quoting affects expansion and avoid bugs caused by word splitting and globbing.",
+              "description": "This topic explains single quotes, double quotes and backslash escaping, when variables and commands are expanded, word splitting on spaces, the difference between $@ and $* when quoted, and why unquoted variables break with filenames containing spaces. Learners compare incorrect and correct snippets, a frequent source of trick interview questions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Conditionals and Test Expressions",
+              "learning_objective": "Write conditional logic using if, case and test expressions for files, strings and numbers.",
+              "description": "This topic covers if, elif and else, the test command, single versus double square brackets, file tests such as -f, -d, -e and -x, string comparisons, integer comparisons with -eq, -lt and -gt, logical operators, and case statements. Learners write scripts that check whether a service is running or a file exists before acting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Loops and Iteration",
+              "learning_objective": "Use for, while and until loops to process lists, files and command output.",
+              "description": "This topic covers for loops over lists, ranges and globs, C-style for loops, while loops, reading a file line by line with while read, until loops, break and continue, and the pitfall of iterating over command output with unquoted for loops. Learners write a loop that checks connectivity to a list of servers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Functions, Arguments and Script Input",
+              "learning_objective": "Write reusable functions and handle command-line arguments and user input.",
+              "description": "This topic covers defining and calling functions, local variables, return values versus output, positional parameters, shift, validating argument counts, usage messages, getopts for options, and reading input with read. Learners write a parameterised script that accepts a directory and a retention period as arguments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Exit Codes and Error Handling",
+              "learning_objective": "Use exit codes and strict mode to make scripts fail safely and predictably.",
+              "description": "This topic covers exit statuses and $?, the && and || operators, explicit exit codes, set -e, set -u, set -o pipefail, trap for cleanup on exit or interruption, and logging errors to stderr. Learners compare a fragile script with a robust version and explain why strict mode matters for automation running unattended in CI/CD pipelines.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Text and File Processing in Scripts",
+              "learning_objective": "Combine grep, sed, awk and arrays inside scripts to parse logs and configuration.",
+              "description": "This topic covers using pipelines inside scripts, capturing filtered output, indexed and associative arrays, string manipulation with parameter expansion, here documents for generating files, and temporary files with mktemp. Learners write a script that parses an access log to report the most frequent status codes and client addresses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Debugging and Script Best Practices",
+              "learning_objective": "Debug scripts effectively and apply conventions that make scripts maintainable and safe.",
+              "description": "This topic covers tracing with bash -x and set -x, ShellCheck for static analysis, idempotent script design, meaningful names, comments, avoiding hard-coded secrets, logging, and knowing when to switch to Python or a configuration management tool. Learners debug a broken script and refactor it into a clean, idempotent version.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Practical Automation Scripts",
+              "learning_objective": "Create complete automation scripts for common administration tasks.",
+              "description": "This topic brings the scripting skills together to build a log rotation and cleanup script, a backup script with timestamped archives and retention, a disk-usage alert script, and a service health-check script that restarts a failed service. These are typical take-home or whiteboard tasks in DevOps interviews for fresh graduates.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Task Scheduling and Log Management",
+          "subject_description": "This subject covers scheduling recurring and one-time jobs and managing system and application logs.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will schedule tasks with cron, anacron, at and systemd timers, write correct cron expressions, explain the Linux logging architecture, configure rsyslog and logrotate, and describe centralised logging for distributed systems. They will troubleshoot cron jobs that do not run and answer interview questions about scheduling and log retention.",
+          "subject_pathway_json": "The subject starts with cron and its syntax, then covers at and anacron, systemd timers, the logging architecture, rsyslog, logrotate and centralised logging. Topics in sequence: 1. Scheduling Jobs with cron; 2. Troubleshooting cron Jobs; 3. One-Time and Catch-Up Scheduling with at and anacron; 4. systemd Timers; 5. Linux Logging Architecture and Important Log Files; 6. Configuring rsyslog; 7. Log Rotation with logrotate; 8. Centralised Logging and Observability Basics.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Scheduling Jobs with cron",
+              "learning_objective": "Write correct cron expressions and manage user and system crontabs.",
+              "description": "This topic covers the five time fields, special strings such as @daily and @reboot, crontab -e, -l and -r, system crontabs in /etc/crontab and /etc/cron.d, the cron.daily and related directories, access control with cron.allow and cron.deny, and redirecting job output. Interviewers often ask candidates to write a cron expression for a given schedule.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting cron Jobs",
+              "learning_objective": "Diagnose why a scheduled job did not run or behaved differently than when run manually.",
+              "description": "This topic covers the minimal cron environment and PATH, using absolute paths, missing execute permissions, percent signs in crontab lines, output and mail handling, checking cron logs in syslog or the journal, timezone issues, and overlapping runs prevented with flock. Learners practise explaining why a script works manually but fails from cron.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "One-Time and Catch-Up Scheduling with at and anacron",
+              "learning_objective": "Schedule one-time jobs and explain how anacron handles missed jobs.",
+              "description": "This topic covers at, atq and atrm for one-time scheduling, batch for running jobs when load is low, and anacron for running periodic jobs on systems that are not always powered on, including its configuration in /etc/anacrontab and its relationship with the cron.daily directories.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "systemd Timers",
+              "learning_objective": "Create systemd timers as a modern alternative to cron and compare the two approaches.",
+              "description": "This topic covers timer units paired with service units, OnCalendar and monotonic timers such as OnBootSec, the Persistent option, listing timers with systemctl list-timers, and viewing job logs in the journal. It compares timers with cron in terms of logging, dependencies, resource control and readability.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Linux Logging Architecture and Important Log Files",
+              "learning_objective": "Locate and interpret important system logs to support troubleshooting.",
+              "description": "This topic covers syslog facilities and severity levels, the journal and traditional text logs, key files such as /var/log/syslog, /var/log/messages, /var/log/auth.log, /var/log/secure, /var/log/kern.log and dmesg output, and application logs for web servers and databases. It explains differences between Debian and Red Hat log locations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Configuring rsyslog",
+              "learning_objective": "Configure rsyslog rules to filter and route log messages, including to remote servers.",
+              "description": "This topic covers rsyslog configuration files, selectors made of facility and priority, actions writing to files or forwarding over TCP or UDP, drop-in configuration in /etc/rsyslog.d, sending test messages with logger, and forwarding logs to a central log server for retention and analysis.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Log Rotation with logrotate",
+              "learning_objective": "Configure log rotation to prevent logs from filling disks while meeting retention needs.",
+              "description": "This topic covers logrotate configuration in /etc/logrotate.conf and /etc/logrotate.d, directives such as daily, weekly, rotate, compress, delaycompress, missingok, notifempty, create, copytruncate and postrotate, testing with debug and force modes, and how logrotate is triggered by cron or a systemd timer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Centralised Logging and Observability Basics",
+              "learning_objective": "Explain why distributed systems need centralised logging and describe common logging stacks.",
+              "description": "This topic covers the limitations of per-server logs, log shippers such as Fluentd, Fluent Bit and Filebeat, stacks such as ELK and Loki with Grafana, structured JSON logging, retention and cost considerations, and the three pillars of observability: logs, metrics and traces. It prepares learners to discuss logging in container and cloud environments.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "System Monitoring and Performance Troubleshooting",
+          "subject_description": "This subject teaches how to measure Linux resource usage and systematically troubleshoot performance problems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will interpret load average, CPU, memory, disk I/O and network metrics, use tools such as top, vmstat, iostat, free, sar and sysstat, explain the OOM killer and page cache, apply a structured method such as USE, and describe metrics-based monitoring with Prometheus and Grafana. They will handle interview scenarios such as a slow server or high load.",
+          "subject_pathway_json": "The subject moves from key performance metrics to CPU, memory, disk and network analysis, a structured troubleshooting method and monitoring systems. Topics in sequence: 1. Load Average and System Health Overview; 2. CPU Performance Analysis; 3. Memory Management and the OOM Killer; 4. Disk I/O Performance; 5. Network Performance and Bandwidth; 6. Structured Troubleshooting Methodology; 7. Historical Data, Resource Limits and Tuning; 8. Monitoring and Alerting Systems.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Load Average and System Health Overview",
+              "learning_objective": "Interpret uptime and load average and relate them to CPU count and system saturation.",
+              "description": "This topic covers uptime, the one, five and fifteen minute load averages, what contributes to load on Linux including processes in uninterruptible sleep, comparing load with the number of CPU cores from nproc, and the first sixty-second checklist of commands for a quick health overview. Interviewers often ask whether a load of four is high.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "CPU Performance Analysis",
+              "learning_objective": "Identify CPU bottlenecks and interpret CPU time categories.",
+              "description": "This topic covers user, system, nice, idle, iowait, steal and interrupt time, tools such as top, mpstat, pidstat and vmstat, per-core analysis, context switches, and steal time on cloud virtual machines. It explains the difference between a CPU-bound process and high iowait, and how to find the process responsible for high CPU usage.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Memory Management and the OOM Killer",
+              "learning_objective": "Interpret memory statistics accurately and explain how Linux behaves under memory pressure.",
+              "description": "This topic covers free -h, available versus free memory, buffers and page cache, /proc/meminfo, virtual and resident memory, swapping and swap usage, memory leaks, the out-of-memory killer and oom_score, and finding OOM events in kernel logs. It addresses the common misconception that Linux using all memory for cache is a problem.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Disk I/O Performance",
+              "learning_objective": "Diagnose storage bottlenecks using I/O statistics.",
+              "description": "This topic covers iostat with extended statistics including utilisation, await and queue size, iotop for per-process I/O, IOPS versus throughput, the effect of iowait on load, disk schedulers, and cloud volume performance limits and burst credits. Learners interpret output to determine whether storage is the bottleneck in a slow application.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Network Performance and Bandwidth",
+              "learning_objective": "Measure network throughput and identify network-related performance problems.",
+              "description": "This topic covers iftop, nload, sar -n DEV, ss summary statistics, iperf3 for bandwidth testing, packet loss and latency measured with ping and mtr, interface errors and drops, and connection exhaustion such as too many TIME_WAIT sockets or file descriptor limits. It relates these to symptoms such as slow API responses.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structured Troubleshooting Methodology",
+              "learning_objective": "Apply a systematic method to investigate performance incidents and communicate findings.",
+              "description": "This topic covers the USE method of utilisation, saturation and errors, forming and testing hypotheses, checking recent changes, correlating logs and metrics, avoiding random fixes in production, documenting findings and writing blameless post-incident reviews. Learners practise talking through a scenario such as a website suddenly becoming slow, as interviewers expect structured reasoning.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Historical Data, Resource Limits and Tuning",
+              "learning_objective": "Use historical metrics and resource limits to prevent and analyse performance problems.",
+              "description": "This topic covers sysstat and sar for historical data, ulimit and /etc/security/limits.conf for open files and processes, systemd resource controls, kernel parameters with sysctl such as vm.swappiness and file-max, and the principle of measuring before and after any tuning change.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Monitoring and Alerting Systems",
+              "learning_objective": "Describe how metrics-based monitoring and alerting work in DevOps environments.",
+              "description": "This topic covers agents and exporters such as node_exporter, Prometheus pull-based collection, Grafana dashboards, alerting rules and Alertmanager, traditional tools such as Nagios and Zabbix, cloud monitoring services, the four golden signals, and SLIs, SLOs and SLAs. It also covers avoiding alert fatigue by alerting on symptoms that affect users.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Linux Security and Hardening",
+          "subject_description": "This subject covers the principles and practices used to secure Linux servers in production and cloud environments.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will apply security principles such as least privilege and defence in depth, harden servers through minimal installation, patching and service reduction, explain SELinux and AppArmor, configure auditing and intrusion detection, manage TLS certificates and secrets securely, and follow compliance benchmarks. They will answer interview questions about securing a newly provisioned server.",
+          "subject_pathway_json": "The subject starts with security principles, then covers server hardening, mandatory access control, auditing, cryptography and certificates, secrets management and compliance benchmarks. Topics in sequence: 1. Security Principles for Linux Administration; 2. Server Hardening Checklist; 3. SELinux and AppArmor; 4. Auditing and Intrusion Detection; 5. Cryptography, TLS and Certificate Management; 6. Secrets Management; 7. Compliance Benchmarks and Vulnerability Scanning.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Security Principles for Linux Administration",
+              "learning_objective": "Explain core security principles and apply them to Linux administration decisions.",
+              "description": "This topic covers least privilege, defence in depth, the CIA triad of confidentiality, integrity and availability, attack surface reduction, separation of duties, the shared responsibility model in cloud computing, and shifting security left in DevOps pipelines. Learners relate each principle to concrete Linux practices covered across the pathway.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Server Hardening Checklist",
+              "learning_objective": "Harden a newly provisioned Linux server using a systematic checklist.",
+              "description": "This topic covers minimal installation, removing unused packages and disabling unneeded services, timely patching, SSH hardening, host firewall configuration, secure mount options for /tmp, strong password and lockout policies, sudo restrictions, time synchronisation with chrony, and auditing SUID files and open ports. Explaining how to secure a new server is a very common interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SELinux and AppArmor",
+              "learning_objective": "Explain mandatory access control and troubleshoot SELinux denials without disabling protection.",
+              "description": "This topic covers discretionary versus mandatory access control, SELinux modes enforcing, permissive and disabled, contexts and labels, booleans, restorecon and semanage, reading denials in the audit log, and AppArmor profiles on Ubuntu. It stresses that disabling SELinux is not an acceptable fix and that the correct approach is fixing labels or policy.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Auditing and Intrusion Detection",
+              "learning_objective": "Configure auditing and detection tools to record and detect suspicious activity.",
+              "description": "This topic covers the Linux audit framework with auditd, auditctl and ausearch, monitoring sensitive files, file integrity monitoring with AIDE, fail2ban for blocking brute-force attempts, reviewing login history with last, lastb and lastlog, and indicators of compromise such as unknown cron jobs, new users or unexpected listening ports.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cryptography, TLS and Certificate Management",
+              "learning_objective": "Explain public key cryptography and manage TLS certificates on Linux servers.",
+              "description": "This topic covers symmetric and asymmetric encryption, hashing, digital signatures, the TLS handshake, certificate authorities and chains of trust, generating keys and certificate signing requests with openssl, inspecting certificates and expiry dates, automated certificates with Let's Encrypt and certbot, and certificate expiry as a common cause of outages.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Secrets Management",
+              "learning_objective": "Handle credentials and secrets securely in scripts, configuration and pipelines.",
+              "description": "This topic covers the risks of hard-coded passwords and keys in scripts or Git repositories, environment variables and file permissions for secrets, dedicated secrets managers such as HashiCorp Vault and cloud secret services, rotation of credentials, scanning repositories for leaked secrets, and short-lived credentials through instance roles.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Compliance Benchmarks and Vulnerability Scanning",
+              "learning_objective": "Describe how organisations measure and maintain Linux security compliance.",
+              "description": "This topic covers CIS Benchmarks, DISA STIGs, automated assessment with OpenSCAP and Lynis, vulnerability scanning of hosts and container images, CVEs and CVSS severity scores, prioritising remediation, and automating compliance through configuration management and hardened golden images.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Linux Internals for Containers and Cloud Infrastructure",
+          "subject_description": "This subject connects Linux fundamentals to the container and cloud technologies central to modern DevOps work.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will explain how namespaces, cgroups and union filesystems make containers possible, compare containers with virtual machines, describe container runtimes, explain cloud-init and image-based provisioning, and relate Linux skills to Kubernetes node administration. They will answer interview questions such as how containers differ from virtual machines and what Linux features Docker relies on.",
+          "subject_pathway_json": "The subject covers virtualisation, namespaces, cgroups, overlay filesystems, container runtimes, cloud instance initialisation and golden images, and Linux on Kubernetes nodes. Topics in sequence: 1. Virtualisation and Containers Compared; 2. Linux Namespaces; 3. Control Groups; 4. Union Filesystems and Container Images; 5. Container Runtimes and Engines; 6. Cloud Instance Initialisation and Golden Images; 7. Linux on Kubernetes Nodes.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Virtualisation and Containers Compared",
+              "learning_objective": "Compare virtual machines and containers in architecture, isolation and use cases.",
+              "description": "This topic covers hypervisor types, KVM and QEMU, full virtualisation versus operating-system-level virtualisation, the shared kernel model of containers, startup time, resource overhead, isolation strength, portability and density. Explaining the difference between containers and virtual machines is one of the most common DevOps interview questions for fresh graduates.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Linux Namespaces",
+              "learning_objective": "Explain how namespaces isolate processes and resources to create containers.",
+              "description": "This topic covers the PID, network, mount, UTS, IPC, user and cgroup namespaces, what each one isolates, inspecting namespaces with lsns and /proc/PID/ns, entering namespaces with nsenter, and creating them with unshare. It explains why a process sees itself as PID 1 inside a container and how network namespaces provide separate network stacks.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Control Groups",
+              "learning_objective": "Explain how cgroups limit and account for CPU, memory and I/O resources.",
+              "description": "This topic covers cgroups version 1 and version 2, controllers for CPU, memory, I/O and process counts, how systemd organises services into slices and scopes, viewing usage with systemd-cgtop, and how container memory limits lead to OOM kills inside containers. It connects cgroups to Kubernetes resource requests and limits.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Union Filesystems and Container Images",
+              "learning_objective": "Describe how layered filesystems make container images efficient.",
+              "description": "This topic covers OverlayFS with lower, upper and merged directories, copy-on-write, image layers and caching, why container filesystems are ephemeral, volumes and bind mounts for persistence, and choosing small base images such as Alpine or distroless images to reduce size and attack surface.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Container Runtimes and Engines",
+              "learning_objective": "Describe the components of the container stack from engine to low-level runtime.",
+              "description": "This topic covers Docker Engine, containerd, CRI-O, runc, the Open Container Initiative image and runtime specifications, Podman and rootless containers, and the container runtime interface used by Kubernetes. It explains why Kubernetes moved away from dockershim and what that change meant for Docker-built images, which remain compatible.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cloud Instance Initialisation and Golden Images",
+              "learning_objective": "Explain how cloud Linux instances are bootstrapped and standardised.",
+              "description": "This topic covers cloud-init and user data, instance metadata services, image building with Packer, golden images and immutable infrastructure, configuration drift, and the trade-off between baking configuration into images and configuring at boot. It prepares learners to discuss how fleets of identical servers are provisioned automatically.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Linux on Kubernetes Nodes",
+              "learning_objective": "Relate Linux administration skills to operating and troubleshooting Kubernetes worker nodes.",
+              "description": "This topic covers node components such as the kubelet, container runtime and kube-proxy running as Linux services, required kernel modules and sysctl settings, swap considerations, node resource pressure and eviction, inspecting containers with crictl, and reading node and kubelet logs through journalctl when pods fail to start.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Configuration Management and Infrastructure Automation",
+          "subject_description": "This subject introduces tools and practices that automate Linux administration at scale, extending scripting into repeatable infrastructure management.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will explain infrastructure as code and idempotency, compare configuration management tools, describe Ansible architecture, inventories, playbooks, roles and variables, explain how Terraform provisions Linux infrastructure, and describe how version control and CI/CD pipelines apply to infrastructure code. They will answer interview questions about why automation beats manual server administration.",
+          "subject_pathway_json": "The subject covers infrastructure as code principles, tool comparisons, Ansible fundamentals, playbooks, roles and secrets, Terraform basics, and Git with CI/CD for infrastructure. Topics in sequence: 1. Infrastructure as Code and Idempotency; 2. Comparing Configuration Management Tools; 3. Ansible Architecture, Inventory and Ad-Hoc Commands; 4. Ansible Playbooks, Variables and Handlers; 5. Ansible Roles, Galaxy and Vault; 6. Provisioning Linux Infrastructure with Terraform; 7. Version Control and CI/CD for Infrastructure.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Infrastructure as Code and Idempotency",
+              "learning_objective": "Explain the principles of infrastructure as code and why idempotency matters.",
+              "description": "This topic covers infrastructure as code, declarative versus imperative approaches, idempotency, configuration drift, mutable versus immutable infrastructure, desired state, reproducibility and auditability through version control. It explains why manual changes on servers cause inconsistencies and how automation reduces errors and recovery time.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Comparing Configuration Management Tools",
+              "learning_objective": "Compare Ansible, Puppet, Chef and SaltStack and justify a tool choice for a scenario.",
+              "description": "This topic covers agent-based versus agentless architectures, push versus pull models, configuration languages such as YAML and Ruby-based DSLs, learning curve, community support and typical use cases. It also distinguishes configuration management tools from provisioning tools such as Terraform, a distinction interviewers frequently test.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ansible Architecture, Inventory and Ad-Hoc Commands",
+              "learning_objective": "Describe how Ansible connects to Linux hosts and run ad-hoc tasks across an inventory.",
+              "description": "This topic covers the control node, managed nodes and SSH-based agentless operation, static and dynamic inventories, groups and host variables, ansible.cfg, modules, and ad-hoc commands for tasks such as pinging hosts, installing packages and restarting services. It also explains privilege escalation with become.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ansible Playbooks, Variables and Handlers",
+              "learning_objective": "Explain the structure of Ansible playbooks and how they keep server configuration consistent.",
+              "description": "This topic covers plays, tasks, modules such as package, service, copy, template, user and file, variables and precedence, facts, conditionals, loops, handlers for restarting services on change, Jinja2 templates, and check mode with diff for safe dry runs. It emphasises using modules instead of shell commands to keep tasks idempotent.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ansible Roles, Galaxy and Vault",
+              "learning_objective": "Organise automation into reusable roles and protect sensitive data with Ansible Vault.",
+              "description": "This topic covers role directory structure, defaults versus vars, reusing community roles from Ansible Galaxy, collections, encrypting secrets with Ansible Vault, and testing roles with tools such as Molecule. It explains how roles make automation modular and shareable across teams.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Provisioning Linux Infrastructure with Terraform",
+              "learning_objective": "Explain how Terraform provisions cloud infrastructure on which Linux servers run.",
+              "description": "This topic covers providers, resources, variables and outputs, the plan and apply workflow, state files and remote state with locking, modules, and passing user data or handing over to Ansible for configuration after provisioning. It clarifies the complementary roles of Terraform for provisioning and Ansible for configuration.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Version Control and CI/CD for Infrastructure",
+              "learning_objective": "Describe how Git and CI/CD pipelines are used to manage and deliver infrastructure changes safely.",
+              "description": "This topic covers Git basics including commits, branches, merges and pull requests, code review of infrastructure changes, GitOps principles, CI/CD pipeline stages such as linting, testing, planning and deploying, Linux-based build runners and agents, and promoting changes through development, staging and production environments.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness: Scenarios, Communication and Professional Conduct",
+          "subject_description": "This subject prepares fresh graduates to perform well in DevOps Linux interviews by practising scenario questions, hands-on assessments and professional communication.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will understand the DevOps interview process, structure answers to technical and scenario-based questions, practise common Linux troubleshooting scenarios, prepare for hands-on assessments, present projects and home labs, answer behavioural questions using the STAR method, and conduct themselves professionally and ethically. They will leave able to demonstrate both knowledge and practical reasoning confidently.",
+          "subject_pathway_json": "The subject covers the interview process, answering strategies, troubleshooting scenarios, hands-on tests, projects and home labs, behavioural questions, and professional and ethical conduct. Topics in sequence: 1. The DevOps Interview Process for Fresh Graduates; 2. Structuring Technical Answers; 3. Scenario-Based Linux Troubleshooting Questions; 4. Hands-On and Practical Assessments; 5. Showcasing Projects and Home Labs; 6. Behavioural Questions and the STAR Method; 7. Professional and Ethical Conduct in Interviews and on the Job.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Linux Administration"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The DevOps Interview Process for Fresh Graduates",
+              "learning_objective": "Describe the typical stages of a DevOps interview and prepare appropriately for each.",
+              "description": "This topic covers resume screening, online aptitude and technical tests, technical interviews on Linux, networking and scripting, hands-on or live troubleshooting rounds, system design discussions at an introductory level, managerial and HR rounds, and what interviewers expect from fresh graduates compared with experienced candidates, especially learning ability and fundamentals.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structuring Technical Answers",
+              "learning_objective": "Answer technical questions clearly by explaining concepts, giving examples and acknowledging limits.",
+              "description": "This topic covers a structure of definition, explanation, practical example and real-world use, thinking aloud during problem solving, asking clarifying questions, admitting gaps honestly while explaining how one would find the answer, and avoiding memorised answers without understanding. Learners practise answering questions such as the difference between hard and soft links.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scenario-Based Linux Troubleshooting Questions",
+              "learning_objective": "Work through common production scenarios using a logical, step-by-step approach.",
+              "description": "This topic covers practice scenarios including a full disk, a server with high load, a service that will not start, a website returning errors, SSH access lost, a slow application, DNS resolution failures and a cron job that does not run. For each, learners describe the commands they would run, what they would look for and how they would safely resolve and prevent recurrence.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hands-On and Practical Assessments",
+              "learning_objective": "Prepare for live command-line tasks and take-home assignments in interviews.",
+              "description": "This topic covers common practical tasks such as creating users with specific permissions, writing a small Bash script, configuring a service, setting up a cron job or fixing a broken configuration. It includes time management, verifying work, explaining choices, practising on cloud free tiers or local virtual machines, and preparing a reliable environment for remote assessments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Showcasing Projects and Home Labs",
+              "learning_objective": "Present personal projects and lab work effectively to demonstrate practical Linux and DevOps skills.",
+              "description": "This topic covers building a home lab with virtual machines or cloud free tiers, project ideas such as deploying a web application with Nginx, automating setup with Ansible, containerising an app and building a CI/CD pipeline, documenting projects on GitHub, and explaining problems faced and lessons learned. It also mentions entry-level certifications such as Linux Foundation or Red Hat credentials as optional evidence.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions and the STAR Method",
+              "learning_objective": "Answer behavioural and situational questions with structured, honest examples.",
+              "description": "This topic covers the STAR method of situation, task, action and result, common questions about teamwork, handling failure, learning new technology, working under pressure and receiving feedback, drawing examples from academic projects, internships and hackathons, and aligning answers with DevOps culture values such as collaboration, ownership, continuous learning and blameless problem solving.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional and Ethical Conduct in Interviews and on the Job",
+              "learning_objective": "Demonstrate professional, honest and legally appropriate conduct during interviews and early employment.",
+              "description": "This topic covers honesty about skills and experience, not using unauthorised assistance in assessments, protecting confidential information from previous employers or institutions, responsible use of production access, following change management and security policies, understanding offer letters and background verification at a general level, and asking informed questions about the role, team and learning opportunities.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "DevOps Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Linux Administration",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Linux Administration"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

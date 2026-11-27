@@ -1,0 +1,1675 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Legal Research Interview Questions for Fresh Graduates in Legal Services",
+      "proficiency_pathway_description": "A sequenced interview preparation pathway that equips fresh law graduates with the legal research knowledge, analytical skills, writing ability, professional judgement and interview technique expected of a Legal Associate in a law firm or legal services organisation.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain how legal systems are structured and how legal authority is ranked, and to carry out a structured legal research process from clarifying an assignment to delivering validated conclusions. They will be able to research and interpret statutes, delegated legislation and case law, use secondary sources and legal databases efficiently, and evaluate the responsible use of AI research tools. They will be able to spot issues in fact patterns, apply legal reasoning, write clear research memoranda and notes, cite and validate authorities accurately, and apply research skills to contract, corporate, litigation and regulatory matters. Finally, they will be able to demonstrate professional ethics, communicate findings effectively, answer behavioural questions with evidence, and perform confidently in practical research tests and mock interviews.",
+      "proficiency_pathway_pathway_json": "This proficiency pathway prepares fresh law graduates for Legal Associate interviews in the Legal Services industry, with Legal Research as the central skill. It moves from foundational knowledge of legal systems and sources, through research methodology, statutory and case law research, secondary sources and digital tools, into analysis, reasoning, writing, citation and validation, then applies these skills to transactional, litigation and regulatory practice, and closes with ethics, communication, behavioural preparation and practical assessments. The pathway includes the following 17 subjects in learning order: (1) Foundations of the Legal System and Sources of Law; (2) Legal Research Fundamentals and Methodology; (3) Statutory Research and Interpretation; (4) Case Law Research and Judicial Precedent; (5) Secondary Sources and Legal Commentary; (6) Legal Databases and Digital Research Tools; (7) Fact Analysis, Issue Spotting and Research Planning; (8) Legal Reasoning and Application of Law to Facts; (9) Legal Writing: Research Memoranda, Notes and Opinions; (10) Citation, Referencing and Validation of Authority; (11) Contract and Corporate Law Research; (12) Litigation and Procedural Research; (13) Regulatory and Compliance Research; (14) Professional Ethics, Confidentiality and Responsible Research; (15) Communication and Collaboration in Research Work; (16) Behavioural and HR Interview Preparation for Legal Associates; (17) Practical Legal Research Assessments and Mock Interviews.",
+      "no_of_subjects": "17",
+      "subjects": [
+        {
+          "subject_name": "Foundations of the Legal System and Sources of Law",
+          "subject_description": "This subject builds the base knowledge interviewers assume every legal associate has: how a legal system is organised, where law comes from, and how authority is ranked.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain how a legal system is structured, distinguish primary from secondary sources of law, and describe how constitutional provisions, legislation, delegated legislation and judicial precedent relate to one another. They will be able to answer foundational interview questions confidently, use correct terminology, and show interviewers that their research is grounded in a clear understanding of where legal authority originates and how much weight each source carries.",
+          "subject_pathway_json": "The subject 'Foundations of the Legal System and Sources of Law' is sequenced so that each topic builds on the previous one. It covers the following 6 topics in learning order: (1) Structure of the Legal System and Court Hierarchy; (2) Common Law, Civil Law and Mixed Legal Traditions; (3) Primary and Secondary Sources of Law; (4) Hierarchy and Weight of Legal Authority; (5) Constitutional Framework and Fundamental Principles; (6) Key Legal Terminology for Researchers.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Structure of the Legal System and Court Hierarchy",
+              "learning_objective": "Describe the hierarchy of courts and tribunals and explain why hierarchy matters for legal research.",
+              "description": "This topic covers the structure of the court system, including apex, appellate, trial and specialised courts, tribunals and quasi-judicial bodies. It explains original, appellate and writ jurisdiction, the difference between federal and state or central and state courts, and how hierarchy determines which decisions bind which courts. Learners prepare for interview questions such as 'Which court's decision binds a High Court?' and 'How do tribunals fit within the judicial hierarchy?'",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Law, Civil Law and Mixed Legal Traditions",
+              "learning_objective": "Compare the major legal traditions and explain how each shapes the way research is carried out.",
+              "description": "This topic compares common law, civil law, religious and customary law, and mixed systems. It explains the role of codes in civil law jurisdictions, the role of judge-made law in common law jurisdictions, and how personal laws operate alongside general statutes in some countries. Learners practise answering questions about why case law research is central in common law practice and how foreign legal traditions affect cross-border work.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Primary and Secondary Sources of Law",
+              "learning_objective": "Distinguish primary sources from secondary sources and classify any given material correctly.",
+              "description": "This topic defines primary sources such as constitutions, statutes, rules, regulations, notifications and judicial decisions, and secondary sources such as textbooks, commentaries, law review articles, encyclopaedias, digests and reports of law commissions. It explains why primary sources are authoritative and secondary sources are persuasive or explanatory. Interview questions covered include 'Is a law commission report binding?' and 'When would you start research with a secondary source?'",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hierarchy and Weight of Legal Authority",
+              "learning_objective": "Rank legal authorities by weight and explain the difference between binding and persuasive authority.",
+              "description": "This topic explains mandatory and persuasive authority, the supremacy of the constitution, the relationship between parent legislation and delegated legislation, and the weight given to decisions of larger benches, coordinate benches and foreign courts. It also covers obiter dicta, dissenting opinions and academic writing as persuasive material. Learners practise ranking a mixed list of authorities, a common exercise in associate interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Constitutional Framework and Fundamental Principles",
+              "learning_objective": "Explain core constitutional principles that frequently arise as threshold issues in legal research.",
+              "description": "This topic covers separation of powers, federalism and distribution of legislative competence, fundamental rights, judicial review, the rule of law and the doctrine of ultra vires. It shows how constitutional questions, such as legislative competence or validity of delegated legislation, often need to be researched before the merits of a dispute. Learners prepare for questions linking constitutional principles to everyday advisory and litigation research.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Key Legal Terminology for Researchers",
+              "learning_objective": "Use essential legal terms and Latin maxims accurately when discussing research in an interview.",
+              "description": "This topic reviews terms researchers use daily: ratio decidendi, obiter dicta, stare decisis, per incuriam, sub silentio, res judicata, ultra vires, locus standi, ejusdem generis, noscitur a sociis, generalia specialibus non derogant and ex post facto. Each term is explained with a short illustration of how it affects research conclusions. Interviewers often test vocabulary through quick definition questions and by asking candidates to apply a maxim to a scenario.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Research Fundamentals and Methodology",
+          "subject_description": "This subject introduces the disciplined, repeatable process professional researchers follow, from understanding the question to delivering a supported answer.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe and apply a structured legal research process: clarifying the question, identifying facts and jurisdiction, selecting sources, searching efficiently, reading and updating authorities, and knowing when to stop. They will be able to explain their research approach clearly in interviews, demonstrating that they work methodically, manage time well, keep records of their research trail, and produce reliable conclusions that a supervising lawyer can trust.",
+          "subject_pathway_json": "The subject 'Legal Research Fundamentals and Methodology' is sequenced so that each topic builds on the previous one. It covers the following 6 topics in learning order: (1) What Legal Research Is and Why It Matters to a Law Firm; (2) The Structured Legal Research Process; (3) Clarifying the Assignment and Asking the Right Questions; (4) Developing Search Terms and Research Vocabulary; (5) Research Logs, Note-Taking and Audit Trails; (6) Knowing When to Stop and Managing Research Time.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Legal Research Is and Why It Matters to a Law Firm",
+              "learning_objective": "Explain the purpose of legal research in client service and why accuracy and efficiency matter commercially.",
+              "description": "This topic explains legal research as the process of finding and applying law to facts to answer a client's question. It covers how research supports advice, drafting, negotiations and litigation, the cost of errors, billable time considerations, and the expectations partners have of junior associates. Learners prepare to answer 'What does legal research mean to you?' and 'Why is research a core skill for an associate?'",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Structured Legal Research Process",
+              "learning_objective": "Apply a step-by-step research process to a new research assignment.",
+              "description": "This topic presents a standard process: understand the assignment, gather facts, identify jurisdiction and area of law, frame issues, generate search terms, consult secondary sources for orientation, locate primary law, read and analyse, update and validate, and communicate findings. It discusses adapting the process to deadlines and complexity. Interviewers commonly ask candidates to walk through their process for an unfamiliar question, and this topic prepares a clear structured answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Clarifying the Assignment and Asking the Right Questions",
+              "learning_objective": "Identify the clarifying questions an associate should ask before starting a research task.",
+              "description": "This topic covers how to receive an assignment: confirming the precise question, client and matter context, jurisdiction, governing law clause, deadline, expected output format, budget or time limits, and whether prior research exists. It explains how to avoid wasted effort by checking assumptions early. Learners practise answering 'A partner gives you a vague research task late on Friday. What do you do?'",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Developing Search Terms and Research Vocabulary",
+              "learning_objective": "Generate effective search terms, synonyms and related concepts for a legal problem.",
+              "description": "This topic teaches techniques for building search vocabulary, including the who, what, when, where, why and how method, legal and factual synonyms, broader and narrower terms, terms of art, and statutory language. It explains how secondary sources and headnotes reveal the vocabulary courts actually use. Learners practise converting a client's factual narrative into a list of searchable legal concepts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Research Logs, Note-Taking and Audit Trails",
+              "learning_objective": "Maintain a research log that allows work to be reviewed, repeated and updated.",
+              "description": "This topic explains why a research trail matters for supervision, continuity and quality control. It covers recording sources consulted, search strings, dates of search, authorities found and rejected, open questions and conclusions. It also covers organising notes by issue and saving authorities to matter folders. Interviewers may ask how a candidate ensures their work can be picked up by a colleague, and this topic prepares that answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Knowing When to Stop and Managing Research Time",
+              "learning_objective": "Evaluate when research is sufficient and manage research within time and cost constraints.",
+              "description": "This topic discusses signals that research is complete, such as repeatedly finding the same authorities, and the risks of stopping too early or researching too long. It covers estimating time, prioritising issues, giving interim updates and flagging when a question needs more time than budgeted. Learners prepare for questions such as 'How do you know your research is complete?' and 'How do you balance thoroughness with deadlines?'",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Statutory Research and Interpretation",
+          "subject_description": "This subject covers finding, reading, tracing and interpreting legislation and delegated legislation, a core daily task for a legal associate.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to locate the current, authoritative text of statutes, rules, regulations and notifications, trace amendments and commencement dates, read statutory provisions systematically, and apply recognised principles of statutory interpretation. They will be able to answer interview questions on interpretation rules, explain how to confirm whether a provision is in force, and demonstrate how they would research the meaning and effect of a statutory provision for a client.",
+          "subject_pathway_json": "The subject 'Statutory Research and Interpretation' is sequenced so that each topic builds on the previous one. It covers the following 6 topics in learning order: (1) Anatomy of a Statute; (2) Delegated Legislation, Rules, Regulations and Notifications; (3) Tracing Amendments, Commencement and Point-in-Time Law; (4) Rules of Statutory Interpretation; (5) Internal and External Aids to Interpretation; (6) Presumptions and Canons of Construction.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Anatomy of a Statute",
+              "learning_objective": "Identify the parts of a statute and explain how each part assists interpretation.",
+              "description": "This topic explains the long title, preamble, short title, extent and commencement clauses, definitions, substantive provisions, provisos, explanations, illustrations, schedules, savings and repeal clauses, and marginal notes or headings. It explains the interpretive value of each component and how definitions sections control meaning throughout the Act. Learners practise reading an unfamiliar Act efficiently, a skill often tested through short written exercises.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delegated Legislation, Rules, Regulations and Notifications",
+              "learning_objective": "Locate delegated legislation and explain its relationship to the parent statute.",
+              "description": "This topic covers rules, regulations, by-laws, orders, notifications, circulars, master directions and guidelines issued by government departments and regulators. It explains the source of rule-making power, publication in official gazettes, the binding nature of different instruments and challenges on grounds of ultra vires. Learners prepare for interview questions about whether a regulator's circular has the force of law and how to find all instruments under an Act.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tracing Amendments, Commencement and Point-in-Time Law",
+              "learning_objective": "Determine the version of a provision that applied on a given date.",
+              "description": "This topic explains how to trace legislative history through amending Acts, ordinances, commencement notifications, substitutions, omissions and repeals. It covers point-in-time research for transactions or disputes arising in the past, transitional and savings provisions, and the use of official gazettes and annotated statute databases. Interviewers often ask how a candidate would confirm that a provision is current, and this topic prepares a precise answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Rules of Statutory Interpretation",
+              "learning_objective": "Apply the literal, golden, mischief and purposive rules to interpret a provision.",
+              "description": "This topic covers the literal rule, golden rule, mischief rule and purposive approach, along with harmonious construction, reading down, and the principle that a statute must be read as a whole. It explains when courts depart from plain meaning and how interpretive approaches differ for taxing, penal and beneficial legislation. Learners practise applying each rule to a short provision, a frequent interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Internal and External Aids to Interpretation",
+              "learning_objective": "Evaluate which internal and external aids can be used to interpret an ambiguous provision.",
+              "description": "This topic covers internal aids such as definitions, headings, provisos, explanations, illustrations and schedules, and external aids such as parliamentary debates, statements of objects and reasons, committee reports, law commission reports, dictionaries, earlier statutes and international conventions. It explains limits on the use of external aids and how courts treat them. Learners prepare to justify using a particular aid in an interview scenario.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presumptions and Canons of Construction",
+              "learning_objective": "Apply common presumptions and canons to resolve conflicts between provisions.",
+              "description": "This topic covers presumptions against retrospective operation, against ousting court jurisdiction, and in favour of constitutionality, together with canons such as ejusdem generis, noscitur a sociis, expressio unius, generalia specialibus non derogant and the treatment of non obstante clauses. It explains how to resolve conflicts between general and special laws and between earlier and later statutes. Interview scenarios frequently test these canons through short problems.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Law Research and Judicial Precedent",
+          "subject_description": "This subject covers finding, reading, briefing and using judicial decisions, and understanding how precedent binds or persuades.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to locate relevant judgments, read them efficiently, extract the ratio decidendi, distinguish binding from persuasive precedent, and identify when a decision has been overruled, distinguished or doubted. They will be able to brief a case concisely, compare lines of authority, and explain in an interview how they would find and assess the leading cases on any legal issue.",
+          "subject_pathway_json": "The subject 'Case Law Research and Judicial Precedent' is sequenced so that each topic builds on the previous one. It covers the following 6 topics in learning order: (1) Doctrine of Precedent and Stare Decisis; (2) Anatomy of a Judgment; (3) Identifying Ratio Decidendi and Obiter Dicta; (4) Case Briefing and Case Summaries; (5) Distinguishing, Following and Overruling Cases; (6) Synthesising a Line of Authorities.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Doctrine of Precedent and Stare Decisis",
+              "learning_objective": "Explain how precedent operates within a court hierarchy, including bench strength.",
+              "description": "This topic explains stare decisis, vertical and horizontal precedent, the effect of larger and coordinate benches, references to larger benches, decisions per incuriam and sub silentio, and prospective overruling. It also covers the persuasive value of foreign decisions and decisions of courts at the same level in other regions. Learners prepare for questions such as 'Is a High Court bound by another High Court's decision?'",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Anatomy of a Judgment",
+              "learning_objective": "Identify the components of a judgment and locate the key reasoning quickly.",
+              "description": "This topic explains case titles, citations, coram or bench composition, headnotes, facts, issues framed, arguments of counsel, analysis, findings, operative order and separate or dissenting opinions. It shows why headnotes are editorial and not authoritative, and how to read long judgments efficiently by locating issues and conclusions first. Learners practise navigating a judgment under time pressure, as many firms include judgment reading in written tests.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Identifying Ratio Decidendi and Obiter Dicta",
+              "learning_objective": "Analyse a judgment to distinguish its binding ratio from obiter observations.",
+              "description": "This topic explains tests for identifying the ratio, the material facts approach, how multiple opinions affect the ratio, and why obiter dicta remain persuasive. It discusses common errors such as quoting headnotes or passing remarks as the holding. Learners practise extracting the ratio from summaries of landmark decisions and explaining the distinction clearly, which is one of the most frequently asked legal research interview questions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case Briefing and Case Summaries",
+              "learning_objective": "Create a concise case brief covering facts, issues, holding, reasoning and relevance.",
+              "description": "This topic teaches a standard briefing format: citation, court and bench, material facts, procedural history, issues, holding, reasoning, outcome and relevance to the client's question. It explains how to tailor summaries for partners, including one-paragraph summaries and key extract tables. Learners practise briefing a judgment within a fixed word limit, a task often given in assessment centres and written research tests.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Distinguishing, Following and Overruling Cases",
+              "learning_objective": "Evaluate whether a precedent applies to new facts or can be distinguished.",
+              "description": "This topic covers how courts follow, apply, approve, distinguish, doubt, overrule and reverse earlier decisions. It explains techniques for distinguishing on material facts, statutory changes or different legal questions, and the importance of checking subsequent judicial treatment. Learners practise arguing both for and against applying a precedent to a scenario, preparing for interview questions that test reasoning rather than recall.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Synthesising a Line of Authorities",
+              "learning_objective": "Synthesise multiple decisions into a coherent statement of the current legal position.",
+              "description": "This topic explains how to group cases by issue and outcome, identify the leading authority, trace how the law has developed over time, reconcile apparently conflicting decisions and note unresolved splits between courts. It covers presenting the synthesis in a table or short narrative. Interviewers often ask candidates how they would report conflicting judgments to a partner, and this topic prepares a balanced, structured response.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Secondary Sources and Legal Commentary",
+          "subject_description": "This subject covers the effective use of textbooks, commentaries, journals, encyclopaedias and official reports to orient research and find primary authority.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to choose appropriate secondary sources for different research needs, use them to understand unfamiliar areas of law quickly, and follow their references to primary authority. They will be able to explain the persuasive weight and limitations of commentary, assess credibility and currency, and answer interview questions on when and how secondary sources should be used and cited in professional work.",
+          "subject_pathway_json": "The subject 'Secondary Sources and Legal Commentary' is sequenced so that each topic builds on the previous one. It covers the following 5 topics in learning order: (1) Role of Secondary Sources in Research; (2) Textbooks, Treatises and Commentaries; (3) Law Journals, Articles and Blogs; (4) Legal Encyclopaedias, Digests and Dictionaries; (5) Law Commission Reports, Committee Reports and Official Publications.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Role of Secondary Sources in Research",
+              "learning_objective": "Explain how secondary sources orient research and lead to primary authority.",
+              "description": "This topic explains why researchers often begin with secondary sources when an area of law is unfamiliar: to learn vocabulary, understand the framework, identify leading statutes and cases, and spot debates. It also explains why secondary sources must not be the final authority in advice. Learners prepare for the question 'Where would you start if asked about an area of law you have never studied?'",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Textbooks, Treatises and Commentaries",
+              "learning_objective": "Select and use authoritative textbooks and section-wise commentaries effectively.",
+              "description": "This topic covers standard practitioner texts, section-wise commentaries on major statutes, student textbooks and loose-leaf services. It explains how to use tables of cases and statutes, indexes and footnotes, and why edition dates matter. Learners practise identifying which type of commentary suits a quick orientation versus a detailed analysis and explaining the persuasive weight courts give to respected treatises.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Law Journals, Articles and Blogs",
+              "learning_objective": "Evaluate the reliability of journal articles, practitioner notes and legal blogs.",
+              "description": "This topic covers peer-reviewed law reviews, practitioner journals, law firm client alerts, reputable legal news portals and legal blogs. It explains how to assess author credibility, currency, citation of primary sources and potential bias. It also covers using articles to identify recent developments and academic critique. Interviewers may ask candidates which legal publications they follow, and this topic prepares an informed answer.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Legal Encyclopaedias, Digests and Dictionaries",
+              "learning_objective": "Use encyclopaedias, digests and legal dictionaries to locate authority and define terms.",
+              "description": "This topic covers legal encyclopaedias organised by subject, case digests that group decisions by topic, words and phrases compilations, and legal dictionaries. It explains how judicial definitions of words can be found through words and phrases indexes and how digests speed up case discovery. Learners practise using these tools to find authorities defining a contested term in a contract or statute.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Law Commission Reports, Committee Reports and Official Publications",
+              "learning_objective": "Explain how official reports assist interpretation and policy-based research.",
+              "description": "This topic covers law commission reports, parliamentary committee reports, regulator consultation papers, white papers, government press releases and frequently asked questions issued by regulators. It explains their use in understanding legislative intent, anticipating reforms and supporting purposive interpretation, while noting that they are generally not binding. Learners prepare for questions about researching the background and purpose behind a new law.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Databases and Digital Research Tools",
+          "subject_description": "This subject covers the practical use of commercial and free legal databases, search techniques, and emerging AI research tools.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to search commercial and free legal databases efficiently using Boolean, proximity, field and filtered searches, use citators and annotated statutes, and verify information against official sources. They will be able to explain which databases suit which tasks, discuss cost-effective research, and describe the benefits and risks of AI-assisted research tools, answering interview questions that test practical, hands-on research capability.",
+          "subject_pathway_json": "The subject 'Legal Databases and Digital Research Tools' is sequenced so that each topic builds on the previous one. It covers the following 6 topics in learning order: (1) Overview of Commercial and Free Legal Databases; (2) Boolean, Proximity and Field Searching; (3) Using Citators and Case Treatment Tools; (4) Official Sources and Verifying Authenticity; (5) AI-Assisted Legal Research Tools and Their Risks; (6) Cost-Effective and Efficient Online Research.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Overview of Commercial and Free Legal Databases",
+              "learning_objective": "Compare major legal databases and choose the right one for a research task.",
+              "description": "This topic surveys widely used commercial databases such as SCC Online, Manupatra, Westlaw, LexisNexis and practice-specific services, and free resources such as official court websites, government legislation portals, official gazettes and open-access judgment repositories. It compares coverage, editorial features, currency and cost. Learners prepare for interview questions such as 'Which databases have you used, and how do they differ?'",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Boolean, Proximity and Field Searching",
+              "learning_objective": "Construct precise search strings using Boolean operators, proximity connectors and field restrictions.",
+              "description": "This topic covers AND, OR and NOT operators, phrase searching, truncation and wildcards, proximity connectors, and field searches by court, judge, date, party name, citation or statutory provision. It contrasts terms-and-connectors searching with natural language searching and explains how to refine results that are too broad or too narrow. Learners practise building search strings for sample scenarios, a common practical interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Citators and Case Treatment Tools",
+              "learning_objective": "Use citators to check whether a case remains good law and find citing references.",
+              "description": "This topic explains citator features that show how later decisions have treated a case, such as followed, distinguished, overruled or reversed, and how to find all later decisions citing a judgment or statutory section. It covers limitations of automated treatment flags and the need to read the citing decisions. Learners prepare to explain how they verify that an authority has not been overruled before relying on it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Official Sources and Verifying Authenticity",
+              "learning_objective": "Verify the text of legislation and judgments against official and certified sources.",
+              "description": "This topic explains the difference between reported, unreported and certified versions of judgments, official gazettes as the authoritative source of legislation, and the risks of relying on unofficial copies or outdated consolidations. It covers reconciling discrepancies between databases and checking regulator websites for the latest circulars. Interviewers value candidates who emphasise verification, and this topic prepares a clear answer on authenticity checks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "AI-Assisted Legal Research Tools and Their Risks",
+              "learning_objective": "Evaluate the appropriate and responsible use of AI tools in legal research.",
+              "description": "This topic covers generative AI and machine-learning research assistants, their uses in summarising, drafting first outlines and suggesting search directions, and their risks, including fabricated citations, outdated information, jurisdictional errors and confidentiality breaches. It explains firm policies, the duty to verify every authority, and why lawyers remain responsible for output. Learners prepare balanced answers to the increasingly common question 'How would you use AI in legal research?'",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cost-Effective and Efficient Online Research",
+              "learning_objective": "Plan database research that is efficient in time and cost.",
+              "description": "This topic covers planning searches before logging in, using free sources for orientation, saving searches and alerts, organising folders, avoiding duplicated effort through firm knowledge management systems and precedent banks, and recording time accurately. It explains how clients scrutinise research time on bills. Learners prepare to discuss efficiency in interviews, demonstrating commercial awareness alongside research skill.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Fact Analysis, Issue Spotting and Research Planning",
+          "subject_description": "This subject develops the analytical front end of research: understanding facts, identifying legal issues and building a research plan.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to analyse a client's facts, separate material from immaterial facts, identify legal and factual issues, frame precise research questions, and prepare a written research plan covering jurisdiction, sources and priorities. They will be able to demonstrate these skills under interview conditions, where candidates are often given a short fact pattern and asked to identify issues and explain how they would research them.",
+          "subject_pathway_json": "The subject 'Fact Analysis, Issue Spotting and Research Planning' is sequenced so that each topic builds on the previous one. It covers the following 5 topics in learning order: (1) Analysing Facts and Identifying Material Facts; (2) Issue Spotting in Fact Patterns; (3) Framing Precise Research Questions; (4) Identifying Jurisdiction and Governing Law; (5) Preparing a Research Plan.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Analysing Facts and Identifying Material Facts",
+              "learning_objective": "Analyse a fact pattern to separate material facts from background information.",
+              "description": "This topic explains how to build a chronology, identify parties and relationships, note documents and dates, and decide which facts affect the legal outcome. It covers spotting missing facts and assumptions that need confirmation from the client or supervising lawyer. Learners practise reading a short scenario and listing the material facts, a typical first step in case-study interviews and written assessments.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Issue Spotting in Fact Patterns",
+              "learning_objective": "Identify all legal issues raised by a fact pattern, including less obvious ones.",
+              "description": "This topic teaches systematic issue spotting through checklists of cause of action, defences, jurisdiction, limitation, procedural requirements, remedies, regulatory consequences and enforcement. It explains how to recognise threshold issues that could dispose of a matter early. Learners practise spotting issues in commercial, contractual, employment and regulatory scenarios, preparing for interview exercises where completeness and prioritisation are assessed.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Framing Precise Research Questions",
+              "learning_objective": "Create precise, answerable research questions from identified issues.",
+              "description": "This topic explains how to convert broad issues into narrow research questions that specify jurisdiction, parties, legal standard and key facts. It contrasts weak questions such as 'Is the contract valid?' with strong questions that target specific legal tests. Learners practise drafting question presented statements, which interviewers use to assess clarity of thought and the ability to focus research.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Identifying Jurisdiction and Governing Law",
+              "learning_objective": "Determine the relevant jurisdiction, forum and governing law for a research question.",
+              "description": "This topic covers territorial and subject-matter jurisdiction, pecuniary limits, exclusive jurisdiction clauses, governing law clauses, arbitration agreements, and conflict of laws considerations in cross-border matters. It explains why identifying the correct jurisdiction early prevents wasted research. Learners prepare for scenario questions involving parties in different states or countries and contracts with choice of law provisions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparing a Research Plan",
+              "learning_objective": "Create a written research plan that sets out issues, sources, search terms and timelines.",
+              "description": "This topic provides a research plan template covering issues, key facts, jurisdiction, likely sources, search terms, secondary sources for orientation, priority order, time estimates and checkpoints with the supervising lawyer. It explains how plans change as research progresses. Learners practise producing a short plan within ten minutes, mirroring timed interview tasks used by many law firms.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Reasoning and Application of Law to Facts",
+          "subject_description": "This subject develops the analytical reasoning that turns research findings into reliable legal conclusions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply legal rules to facts using structured reasoning frameworks, reason by analogy from precedent, identify and weigh counter-arguments, assess risk and probability of outcomes, and reach practical conclusions. They will be able to demonstrate logical, balanced reasoning in interview case studies, explaining not only what the law says but how it applies to the client's situation and what the realistic options are.",
+          "subject_pathway_json": "The subject 'Legal Reasoning and Application of Law to Facts' is sequenced so that each topic builds on the previous one. It covers the following 5 topics in learning order: (1) Deductive and Analogical Legal Reasoning; (2) IRAC, CREAC and Structured Analysis Frameworks; (3) Building Arguments and Anticipating Counter-Arguments; (4) Resolving Conflicting Authorities and Gaps in the Law; (5) Risk Assessment and Practical Conclusions.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Deductive and Analogical Legal Reasoning",
+              "learning_objective": "Apply deductive and analogical reasoning to reach conclusions from legal rules and precedents.",
+              "description": "This topic explains syllogistic reasoning from rule to facts to conclusion, and analogical reasoning that compares the client's facts with decided cases. It covers inductive synthesis of rules from several decisions and common logical fallacies in legal argument. Learners practise both modes of reasoning on short scenarios, preparing to explain their thought process aloud as interviewers frequently request.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IRAC, CREAC and Structured Analysis Frameworks",
+              "learning_objective": "Apply IRAC and CREAC frameworks to organise legal analysis clearly.",
+              "description": "This topic explains Issue, Rule, Application, Conclusion and Conclusion, Rule, Explanation, Application, Conclusion frameworks, and how to adapt them for multiple issues and sub-issues. It shows how structured frameworks improve clarity in oral answers and written memos. Learners practise answering interview problem questions using IRAC, which helps them stay organised and demonstrates disciplined analysis under pressure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Arguments and Anticipating Counter-Arguments",
+              "learning_objective": "Analyse both sides of a legal question and anticipate the opposing party's arguments.",
+              "description": "This topic covers constructing the strongest argument for a client, identifying weaknesses, anticipating counter-arguments, and preparing responses. It explains the duty to disclose adverse binding authority to a court and the importance of candour in internal advice. Learners practise arguing both sides of a scenario, a technique interviewers use to assess objectivity and depth of analysis.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resolving Conflicting Authorities and Gaps in the Law",
+              "learning_objective": "Evaluate approaches to advising when authorities conflict or the law is unsettled.",
+              "description": "This topic explains strategies for advising where courts disagree, where no authority directly applies, or where the law is changing. It covers reasoning from principle, policy and analogous statutes, using persuasive foreign authority, and clearly stating uncertainty and risk. Learners prepare answers to questions such as 'What would you tell a partner if you found no case directly on point?'",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Risk Assessment and Practical Conclusions",
+              "learning_objective": "Evaluate legal risk and present practical, commercially aware conclusions.",
+              "description": "This topic explains how to express likelihood of outcomes, distinguish legal risk from commercial and reputational risk, identify mitigation options, and recommend next steps. It covers avoiding over-certainty and making assumptions explicit. Learners practise turning research findings into a short risk-rated recommendation, demonstrating the commercial awareness that interviewers look for in prospective associates.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Writing: Research Memoranda, Notes and Opinions",
+          "subject_description": "This subject covers communicating research findings in writing through memos, research notes, emails and opinion drafts.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write clear, accurate and well-structured research memoranda, short research notes and email summaries, and contribute to opinion drafts. They will be able to tailor writing to the reader, lead with the answer, support statements with authority, and edit their work for precision. They will be prepared for written research assignments commonly set during associate recruitment and for questions about their writing process.",
+          "subject_pathway_json": "The subject 'Legal Writing: Research Memoranda, Notes and Opinions' is sequenced so that each topic builds on the previous one. It covers the following 6 topics in learning order: (1) Structure of a Legal Research Memorandum; (2) Writing Brief Answers and Executive Summaries; (3) Plain Language, Clarity and Precision; (4) Research Notes, Case Tables and Email Updates; (5) Contributing to Legal Opinions and Advice Letters; (6) Editing, Proofreading and Quality Review.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Structure of a Legal Research Memorandum",
+              "learning_objective": "Create a research memorandum using the standard professional structure.",
+              "description": "This topic explains the standard memo components: heading, question presented, brief answer, statement of facts, discussion organised by issue, conclusion and recommendations, and list of authorities. It explains the objective, predictive tone of an internal memo compared with persuasive writing. Learners practise outlining a memo from a fact pattern, which is a frequent written test in law firm recruitment processes.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Brief Answers and Executive Summaries",
+              "learning_objective": "Create concise brief answers and executive summaries that lead with the conclusion.",
+              "description": "This topic covers the bottom-line-up-front approach, stating the answer and key reasons in a few sentences, stating assumptions and qualifications, and tailoring summaries to partners and clients. It explains why busy readers value short, direct summaries. Learners practise reducing a long analysis to a five-line summary, demonstrating the clarity interviewers expect when they ask candidates to summarise findings.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Plain Language, Clarity and Precision",
+              "learning_objective": "Apply plain language principles while maintaining legal precision.",
+              "description": "This topic covers short sentences, active voice, consistent terminology, avoiding legalese and redundant phrases, defining terms, and choosing precise words for obligations, rights and conditions. It explains how ambiguity creates risk in legal writing. Learners practise rewriting dense passages into clear prose, preparing for interview exercises that test editing skills and for questions about how they ensure clarity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Research Notes, Case Tables and Email Updates",
+              "learning_objective": "Create short-form research outputs such as notes, case tables and email updates.",
+              "description": "This topic covers formats used daily by associates: one-page research notes, tabular summaries of authorities with citation, holding and relevance, statutory comparison tables, and email updates to supervising lawyers. It explains choosing the right format for the request and the reader. Learners practise drafting an email reporting research findings, a task that reflects real associate work and appears in practical interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Contributing to Legal Opinions and Advice Letters",
+              "learning_objective": "Understand how research feeds into formal opinions and client advice letters.",
+              "description": "This topic explains the structure of legal opinions and advice letters, including scope, documents reviewed, assumptions, qualifications, analysis and conclusion. It covers the associate's role in preparing drafts and the importance of carefully stated assumptions and reservations. Learners prepare to discuss how a research memo differs from a client-facing opinion and why opinions carry professional liability implications.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Editing, Proofreading and Quality Review",
+              "learning_objective": "Evaluate and improve a draft through systematic editing and proofreading.",
+              "description": "This topic covers multi-pass editing for structure, legal accuracy, citation accuracy, consistency of defined terms, grammar and formatting. It explains self-review checklists, reading aloud, and verifying that every proposition is supported by authority. Learners prepare to answer questions on how they check their own work and how they respond to edits from seniors, which interviewers use to assess attention to detail.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Citation, Referencing and Validation of Authority",
+          "subject_description": "This subject covers accurate citation and the essential step of confirming that authorities are current and correctly represented.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to cite statutes, cases and secondary sources accurately using accepted citation styles and firm conventions, pinpoint references correctly, and validate every authority before relying on it. They will be able to explain the professional and ethical consequences of citation errors, outdated law and misrepresented authorities, and answer interview questions about how they guarantee the reliability of their research.",
+          "subject_pathway_json": "The subject 'Citation, Referencing and Validation of Authority' is sequenced so that each topic builds on the previous one. It covers the following 5 topics in learning order: (1) Citation Styles and Conventions; (2) Pinpoint Citations and Accurate Quotation; (3) Validating That Authorities Are Good Law; (4) Consequences of Citation Errors and Fabricated Authorities; (5) Plagiarism, Attribution and Use of Precedent Documents.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Citation Styles and Conventions",
+              "learning_objective": "Apply accepted citation formats for cases, statutes and secondary sources.",
+              "description": "This topic introduces common citation systems such as the Bluebook, OSCOLA and standard Indian citation formats, together with neutral citations, report series abbreviations and firm style guides. It covers citing statutes, sections, rules, regulations, cases, books, articles and websites. Learners practise correcting faulty citations, a quick test that interviewers use to judge attention to detail.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pinpoint Citations and Accurate Quotation",
+              "learning_objective": "Apply pinpoint citations and quote authorities accurately and in context.",
+              "description": "This topic explains pinpointing to paragraphs and pages, quoting accurately with proper use of ellipses and brackets, avoiding quotations taken out of context, and distinguishing a court's holding from its summary of counsel's arguments. It explains why misquoting an authority damages credibility with partners, clients and courts. Learners practise selecting and accurately quoting the key passage of a judgment.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Validating That Authorities Are Good Law",
+              "learning_objective": "Validate cases and statutory provisions before relying on them in advice.",
+              "description": "This topic explains checking subsequent history and treatment of cases, confirming whether an appeal is pending, checking that statutory provisions have not been amended, repealed or struck down, and confirming that rules and notifications are current. It explains documenting the date of validation. Learners prepare a clear, step-by-step answer to the common question 'How do you make sure a case you cite has not been overruled?'",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Consequences of Citation Errors and Fabricated Authorities",
+              "learning_objective": "Evaluate the professional, ethical and reputational consequences of citation errors.",
+              "description": "This topic covers the consequences of citing overruled cases, repealed provisions, misquoted holdings or non-existent authorities, including adverse court comments, costs, disciplinary action and loss of client trust. It discusses publicised incidents involving unverified AI-generated citations and the lessons for researchers. Learners prepare to discuss accountability and quality control, which interviewers treat as signals of professional maturity.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Plagiarism, Attribution and Use of Precedent Documents",
+              "learning_objective": "Understand proper attribution and responsible use of firm precedents and third-party material.",
+              "description": "This topic explains plagiarism in academic and professional settings, attributing secondary sources, using firm knowledge banks and precedent documents appropriately, and respecting copyright in commercial databases and publications. It explains why reusing earlier research requires fresh validation. Learners prepare to discuss research integrity, a theme that frequently arises in questions about academic work and moots.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Contract and Corporate Law Research",
+          "subject_description": "This subject applies legal research skills to transactional and corporate matters, which form a large share of associate work.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to research contract formation, interpretation and enforceability issues, research corporate law and governance questions, review documents for legal issues, and support due diligence. They will be able to answer interview questions that test applied research in transactional practice, explaining how they would research a contractual clause, a corporate approval requirement or a regulatory condition affecting a transaction.",
+          "subject_pathway_json": "The subject 'Contract and Corporate Law Research' is sequenced so that each topic builds on the previous one. It covers the following 5 topics in learning order: (1) Researching Contract Formation and Enforceability; (2) Researching Contract Interpretation and Key Clauses; (3) Corporate Law and Governance Research; (4) Legal Due Diligence Research; (5) Commercial Awareness for Transactional Research.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Researching Contract Formation and Enforceability",
+              "learning_objective": "Apply research skills to questions of contract formation, validity and enforceability.",
+              "description": "This topic covers researching offer, acceptance, consideration, capacity, free consent, lawful object, void and voidable agreements, and formal requirements such as stamping and registration. It explains how to locate the governing statute, leading cases and commentary for each element. Learners practise researching whether a specific agreement is enforceable, a common scenario in transactional interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Researching Contract Interpretation and Key Clauses",
+              "learning_objective": "Analyse contractual clauses using principles of contractual interpretation and relevant case law.",
+              "description": "This topic covers principles of contractual interpretation, contra proferentem, implied terms, entire agreement clauses, and research on frequently disputed clauses such as indemnities, limitation of liability, termination, force majeure, liquidated damages, non-compete and dispute resolution clauses. Learners practise researching the enforceability of a specific clause and explaining the relevant tests, a frequent interview case study.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Corporate Law and Governance Research",
+              "learning_objective": "Apply research skills to corporate law questions about approvals, governance and compliance.",
+              "description": "This topic covers researching company law provisions on incorporation, board and shareholder approvals, directors' duties, related party transactions, share capital, charges, and corporate filings. It explains using company law statutes, rules, regulator circulars, forms and registry records. Learners practise answering questions such as 'What approvals does a company need for a particular transaction, and how would you confirm them?'",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Legal Due Diligence Research",
+              "learning_objective": "Apply research and document review skills to a legal due diligence exercise.",
+              "description": "This topic covers the purpose of due diligence, checklists and requisition lists, reviewing constitutional documents, material contracts, licences, litigation, employment and property records, public registry searches, and recording findings in a due diligence report with risk ratings. Learners prepare to describe the associate's role in due diligence, a common topic in interviews with corporate and transactional teams.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Commercial Awareness for Transactional Research",
+              "learning_objective": "Evaluate how commercial context shapes the legal research and advice on a transaction.",
+              "description": "This topic explains how deal structure, client objectives, timelines, market practice and industry regulation influence research priorities. It covers following business news, understanding common transaction types such as mergers, acquisitions, joint ventures and financing, and linking legal findings to commercial consequences. Learners prepare for commercial awareness questions such as 'Tell us about a recent deal and its legal issues.'",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Litigation and Procedural Research",
+          "subject_description": "This subject applies research skills to disputes, covering procedure, evidence, limitation, remedies and alternative dispute resolution.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to research civil and criminal procedural rules, limitation periods, jurisdiction and maintainability, rules of evidence, remedies and arbitration law. They will be able to prepare research supporting pleadings, applications and arguments, compile case law for hearings, and answer interview questions about how a junior associate supports a litigation team through accurate, timely and well-organised research.",
+          "subject_pathway_json": "The subject 'Litigation and Procedural Research' is sequenced so that each topic builds on the previous one. It covers the following 6 topics in learning order: (1) Civil Procedure Research; (2) Limitation, Maintainability and Threshold Objections; (3) Evidence Law Research; (4) Remedies and Relief Research; (5) Arbitration and Alternative Dispute Resolution Research; (6) Preparing Case Law Compilations and Hearing Support.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Civil Procedure Research",
+              "learning_objective": "Apply research skills to procedural questions in civil litigation.",
+              "description": "This topic covers researching jurisdiction, institution of suits, pleadings, summons, interim relief, amendments, discovery, judgments, decrees, appeals, review and revision, and execution. It explains using the procedural code, court rules, practice directions and case law on procedure. Learners practise answering procedural research questions, such as the requirements for an interim injunction, which frequently appear in litigation interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Limitation, Maintainability and Threshold Objections",
+              "learning_objective": "Analyse threshold issues such as limitation, jurisdiction and maintainability.",
+              "description": "This topic covers researching limitation periods, computation of time, condonation of delay, acknowledgement of liability, bars of res judicata and constructive res judicata, jurisdictional bars, and arbitration clauses as a bar to suits. It explains why threshold issues must be researched first. Learners practise calculating limitation from a set of dates and identifying preliminary objections, a common interview exercise.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Evidence Law Research",
+              "learning_objective": "Apply research on rules of evidence to support or challenge proof in a dispute.",
+              "description": "This topic covers relevance and admissibility, burden and standard of proof, documentary and oral evidence, electronic evidence and certification requirements, presumptions, admissions, expert evidence and privilege. It explains how evidential rules shape litigation strategy and document preservation. Learners prepare for questions on the admissibility of emails, messages and electronic records, which are common in modern disputes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Remedies and Relief Research",
+              "learning_objective": "Evaluate the remedies available to a client and the legal tests for each.",
+              "description": "This topic covers damages, including compensatory, liquidated and exemplary damages, specific performance, injunctions, declarations, restitution, interest and costs. It explains the tests courts apply for interim and final relief and how to research quantum and remoteness. Learners practise advising which remedies are available on a scenario, demonstrating the practical focus that litigation partners look for in associates.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Arbitration and Alternative Dispute Resolution Research",
+              "learning_objective": "Apply research skills to arbitration and alternative dispute resolution questions.",
+              "description": "This topic covers researching arbitration agreements, seat and venue, appointment of arbitrators, interim measures, challenges to awards, enforcement of domestic and foreign awards, institutional rules, and mediation and conciliation frameworks. It explains using arbitration statutes, institutional rules, and court decisions on arbitration. Learners prepare for questions such as 'Can a court intervene when an arbitration clause exists?'",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparing Case Law Compilations and Hearing Support",
+              "learning_objective": "Create organised case law compilations and research notes supporting a hearing.",
+              "description": "This topic covers preparing lists of dates and events, synopses, compilations of judgments with flagged passages, indexes, written submissions support and quick-reference notes for counsel. It explains court filing requirements for compilations and the importance of including adverse authorities where required. Learners prepare to describe how they would support a senior during urgent hearings, a realistic interview scenario.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Regulatory and Compliance Research",
+          "subject_description": "This subject covers researching regulatory frameworks, a growing area of advisory work for law firms and in-house legal teams.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to identify the regulators and legal instruments that govern a business activity, research licensing and compliance obligations, track regulatory changes, and research areas such as data protection, employment and sector-specific regulation. They will be able to answer interview questions on how they would build a compliance checklist or advise a client on a new regulation.",
+          "subject_pathway_json": "The subject 'Regulatory and Compliance Research' is sequenced so that each topic builds on the previous one. It covers the following 5 topics in learning order: (1) Mapping the Regulatory Landscape; (2) Licensing, Registrations and Compliance Checklists; (3) Tracking Regulatory Updates and Changes; (4) Data Protection and Privacy Law Research; (5) Employment and Labour Law Research.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Mapping the Regulatory Landscape",
+              "learning_objective": "Analyse which regulators, statutes and instruments apply to a business activity.",
+              "description": "This topic explains how to identify applicable laws and regulators for a client's business by analysing the activity, sector, location, size and customer base. It covers central, state and local regulation, overlapping regulators and self-regulatory bodies. Learners practise mapping the regulatory framework for a sample business, such as a fintech startup or an e-commerce platform, an increasingly common interview exercise.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Licensing, Registrations and Compliance Checklists",
+              "learning_objective": "Create a compliance checklist covering licences, registrations, filings and deadlines.",
+              "description": "This topic covers researching licences and registrations required before and during operations, periodic filings and returns, record-keeping obligations, penalties for non-compliance and compounding. It explains building compliance calendars and checklists from statutes, rules and regulator portals. Learners practise drafting a short compliance checklist, a practical task that demonstrates organised research and attention to detail.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tracking Regulatory Updates and Changes",
+              "learning_objective": "Apply methods to monitor and summarise regulatory developments for clients.",
+              "description": "This topic covers monitoring official gazettes, regulator websites, press releases, consultation papers, legal news services and database alerts. It explains preparing client alerts and internal updates that summarise what changed, who is affected, effective dates and required actions. Learners prepare for questions such as 'How do you keep up with legal developments?' and 'Tell us about a recent regulatory change.'",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Protection and Privacy Law Research",
+              "learning_objective": "Apply research skills to data protection and privacy compliance questions.",
+              "description": "This topic covers researching data protection statutes and rules, consent and notice requirements, data principal or data subject rights, obligations of data fiduciaries or controllers, cross-border data transfer, breach notification, and comparative frameworks such as the GDPR. It explains why privacy is a priority area for clients. Learners prepare for interview questions on advising a company launching a data-driven product.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Employment and Labour Law Research",
+              "learning_objective": "Apply research skills to common employment and labour law questions.",
+              "description": "This topic covers researching applicable labour codes and statutes, employment contracts, wages and benefits, working conditions, termination and retrenchment, workplace harassment prevention frameworks, and state-specific shops and establishments rules. It explains checking state variations and recent codification. Learners prepare for scenario questions on employee termination or policy compliance, which are frequently asked in general practice interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Professional Ethics, Confidentiality and Responsible Research",
+          "subject_description": "This subject covers the ethical and professional obligations that govern how legal associates conduct and use research.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the professional conduct rules relevant to research, including confidentiality, privilege, conflicts of interest, candour to the court, and competence. They will be able to identify ethical risks in research workflows, including the use of AI tools and public databases, and respond appropriately to ethical dilemmas, answering interview questions that test integrity and judgement.",
+          "subject_pathway_json": "The subject 'Professional Ethics, Confidentiality and Responsible Research' is sequenced so that each topic builds on the previous one. It covers the following 5 topics in learning order: (1) Professional Conduct Rules for Advocates and Associates; (2) Confidentiality and Legal Professional Privilege; (3) Conflicts of Interest; (4) Candour, Accuracy and Duty to the Court; (5) Responsible Use of Technology and AI in Research.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Professional Conduct Rules for Advocates and Associates",
+              "learning_objective": "Understand the professional conduct rules that apply to legal research and advice.",
+              "description": "This topic covers the duties of advocates and lawyers under applicable bar council or professional conduct rules, including duties to the client, court, opponent and profession, competence and diligence, and restrictions on solicitation and advertising. It explains how these duties apply to junior associates and trainees. Learners prepare for questions on the ethical obligations that shape everyday research and advisory work.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Confidentiality and Legal Professional Privilege",
+              "learning_objective": "Apply confidentiality and privilege principles when conducting and sharing research.",
+              "description": "This topic explains the duty of confidentiality, attorney-client privilege, litigation privilege, waiver of privilege, and practical safeguards such as secure storage, careful email practices, and not entering client details into public search engines or unapproved tools. Learners practise identifying confidentiality risks in research scenarios, preparing for interview questions about handling sensitive client information responsibly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Conflicts of Interest",
+              "learning_objective": "Analyse situations that may give rise to a conflict of interest.",
+              "description": "This topic covers conflicts between current clients, former clients, and personal interests, conflict checks, information barriers, and the associate's duty to flag potential conflicts. It explains why conflicts must be raised before work begins. Learners practise identifying conflicts in short scenarios, preparing for ethics questions that interviewers use to evaluate a candidate's judgement and awareness of professional risk.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Candour, Accuracy and Duty to the Court",
+              "learning_objective": "Evaluate the duty of candour and its effect on how research is presented.",
+              "description": "This topic explains the duty not to mislead the court, the obligation to disclose adverse binding authority, accurate representation of facts and law, and correcting errors promptly. It also covers candour within the firm, such as reporting mistakes in research to supervisors. Learners prepare for questions such as 'What would you do if you discovered an error in research already sent to a client?'",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responsible Use of Technology and AI in Research",
+              "learning_objective": "Evaluate ethical obligations when using technology and AI tools in legal research.",
+              "description": "This topic covers duties of competence and supervision when using technology, verifying AI-generated content, protecting confidential data, following firm and court policies on AI use and disclosure, and avoiding over-reliance on automated outputs. It explains how responsibility remains with the lawyer. Learners prepare balanced answers that show enthusiasm for technology combined with sound professional judgement.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Communication and Collaboration in Research Work",
+          "subject_description": "This subject covers the interpersonal skills associates need to receive assignments, report findings and work effectively in legal teams.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to communicate research findings orally and in writing to partners, senior associates and clients, manage expectations and deadlines, ask for clarification appropriately, respond constructively to feedback, and collaborate with colleagues and support teams. They will be prepared to demonstrate these skills in interviews through clear explanations, structured oral summaries and examples from internships, moots and academic projects.",
+          "subject_pathway_json": "The subject 'Communication and Collaboration in Research Work' is sequenced so that each topic builds on the previous one. It covers the following 5 topics in learning order: (1) Presenting Research Findings Orally; (2) Managing Deadlines, Priorities and Expectations; (3) Receiving Feedback and Learning from Review; (4) Collaborating with Teams, Librarians and Knowledge Managers; (5) Client-Facing Communication Basics.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Presenting Research Findings Orally",
+              "learning_objective": "Apply techniques for presenting research findings clearly and concisely in conversation.",
+              "description": "This topic covers leading with the answer, summarising key authorities, explaining uncertainty, using a logical structure, and adapting depth to the listener's time. It explains how to prepare for short briefings with partners and respond to follow-up questions. Learners practise delivering a two-minute oral summary of research, which interviewers often request to assess communication under pressure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Deadlines, Priorities and Expectations",
+              "learning_objective": "Apply prioritisation techniques to handle multiple research assignments.",
+              "description": "This topic covers prioritising competing tasks, communicating realistic timelines, seeking guidance when priorities conflict, giving early warnings of delay and providing interim findings. It explains workload transparency within teams. Learners prepare for common interview questions such as 'How would you handle two urgent tasks from two different partners?' with structured and professional responses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Receiving Feedback and Learning from Review",
+              "learning_objective": "Evaluate feedback on research work and apply it to improve future output.",
+              "description": "This topic covers receiving comments and redlines professionally, asking clarifying questions, keeping a personal log of recurring corrections, and applying lessons to future work. It explains how responsiveness to feedback influences early career progression. Learners prepare examples from internships or academic work to answer questions about handling criticism and continuous improvement.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collaborating with Teams, Librarians and Knowledge Managers",
+              "learning_objective": "Understand how to collaborate effectively with colleagues and research support teams.",
+              "description": "This topic covers working with senior associates, partners, paralegals, law librarians and knowledge management teams, sharing research to avoid duplication, contributing to precedent banks and know-how notes, and coordinating on large matters. Learners prepare to describe teamwork examples and explain how they would use firm resources effectively, which interviewers view as an indicator of maturity and efficiency.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Client-Facing Communication Basics",
+              "learning_objective": "Understand how research is translated into client-friendly communication.",
+              "description": "This topic covers converting technical analysis into practical, plain language advice, understanding client priorities, avoiding unnecessary jargon, setting out options and risks, and maintaining professional tone in emails and calls. It explains the associate's role in supporting client communication under supervision. Learners prepare for questions on how they would explain a complex legal issue to a non-lawyer client.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Behavioural and HR Interview Preparation for Legal Associates",
+          "subject_description": "This subject prepares fresh graduates for the behavioural, motivational and HR components of legal associate interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to prepare structured, authentic answers to behavioural and motivational questions, present their academic, internship, moot court and research experience persuasively, research prospective employers, and handle questions on career goals, practice area preferences and compensation professionally. They will be able to use the STAR method to give evidence-based answers that demonstrate research capability, integrity, resilience and teamwork.",
+          "subject_pathway_json": "The subject 'Behavioural and HR Interview Preparation for Legal Associates' is sequenced so that each topic builds on the previous one. It covers the following 5 topics in learning order: (1) Introducing Yourself and Your Research Profile; (2) The STAR Method for Behavioural Questions; (3) Discussing Internships, Moots and Research Papers; (4) Researching the Firm and Practice Area; (5) Career Goals, Motivation and Handling Difficult Questions.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Introducing Yourself and Your Research Profile",
+              "learning_objective": "Create a concise self-introduction highlighting research skills and legal experience.",
+              "description": "This topic covers structuring the answer to 'Tell me about yourself', linking education, internships, moots, publications, research papers and extracurricular work to the role. It explains tailoring the introduction to the firm and practice area and keeping it within two minutes. Learners practise drafting and delivering a polished introduction that positions legal research as a core strength.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The STAR Method for Behavioural Questions",
+              "learning_objective": "Apply the STAR method to answer behavioural interview questions with evidence.",
+              "description": "This topic explains the Situation, Task, Action, Result framework, choosing relevant examples, quantifying results and reflecting on lessons learned. It covers common questions on handling pressure, mistakes, conflicts, tight deadlines and difficult supervisors. Learners practise preparing a bank of STAR stories from internships, moots and academic research, ready for adaptation to different behavioural questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Discussing Internships, Moots and Research Papers",
+              "learning_objective": "Analyse past experiences to present research achievements convincingly.",
+              "description": "This topic covers describing internship assignments, moot court research and memorials, seminar papers, dissertations and publications in a way that shows research methodology and outcomes. It explains preparing for detailed follow-up questions on any project listed on the CV and maintaining confidentiality when describing internship work. Learners practise explaining one research project end to end.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Researching the Firm and Practice Area",
+              "learning_objective": "Apply research skills to prepare for questions about the employer and practice area.",
+              "description": "This topic covers researching a firm's practice areas, notable matters, rankings, clients, leadership, culture, recent news and publications, and the specific team's work. It explains answering 'Why this firm?' and 'Why this practice area?' with specific, credible reasons. Learners practise preparing a firm research note, demonstrating the same research skills the role requires.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Career Goals, Motivation and Handling Difficult Questions",
+              "learning_objective": "Evaluate and prepare honest, professional answers to motivation and difficult HR questions.",
+              "description": "This topic covers answering questions on career goals, strengths and weaknesses, academic gaps or low grades, reasons for choosing litigation or transactional work, long working hours, relocation and compensation expectations. It explains answering honestly while staying positive and professional. Learners prepare thoughtful questions to ask the interviewer at the end, which shows genuine interest and preparation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Practical Legal Research Assessments and Mock Interviews",
+          "subject_description": "This subject brings all prior learning together through realistic research tests, case studies and mock interview practice.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to perform confidently in practical assessments used in associate recruitment, including timed research assignments, problem questions, case analysis tests, drafting exercises and panel interviews. They will be able to integrate research methodology, legal reasoning, writing and communication under time pressure, evaluate their own performance, and identify areas for improvement before attending real interviews.",
+          "subject_pathway_json": "The subject 'Practical Legal Research Assessments and Mock Interviews' is sequenced so that each topic builds on the previous one. It covers the following 5 topics in learning order: (1) Timed Research Assignments; (2) Problem-Based Case Study Interviews; (3) Judgment Analysis and Summary Tests; (4) Drafting and Research Note Exercises; (5) Mock Panel Interviews and Self-Evaluation.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Timed Research Assignments",
+              "learning_objective": "Apply the complete research process within a strict time limit.",
+              "description": "This topic covers approaches to timed take-home and on-site research assignments, including reading the question carefully, planning time allocation, locating key authorities quickly, prioritising issues and submitting a structured answer on time. It explains common mistakes such as over-researching one issue and ignoring instructions. Learners practise a sixty-minute research assignment followed by self-review against a checklist.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Problem-Based Case Study Interviews",
+              "learning_objective": "Analyse a case study and present a reasoned legal answer to an interview panel.",
+              "description": "This topic covers handling case study interviews where candidates receive a fact pattern and must identify issues, explain applicable law, propose a research approach and recommend next steps. It explains thinking aloud, asking clarifying questions and acknowledging uncertainty honestly. Learners practise with scenarios from contracts, corporate, litigation and regulatory practice to build confidence across practice areas.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Judgment Analysis and Summary Tests",
+              "learning_objective": "Create an accurate summary and analysis of a judgment under timed conditions.",
+              "description": "This topic covers tests where candidates read a judgment and summarise facts, issues, holding, reasoning and implications for clients. It explains efficient reading strategies, extracting the ratio and writing within word limits. Learners practise summarising recent judgments and explaining their practical impact, a common task that also tests awareness of current legal developments.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Drafting and Research Note Exercises",
+              "learning_objective": "Create a short research note or draft under assessment conditions.",
+              "description": "This topic covers drafting exercises such as a research note, email advice, legal notice outline or clause drafting based on research. It explains balancing accuracy, clarity, structure and completeness, and checking citations and defined terms. Learners practise producing a short written output within thirty minutes and reviewing it against professional writing standards.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mock Panel Interviews and Self-Evaluation",
+              "learning_objective": "Evaluate personal interview performance and create an improvement plan.",
+              "description": "This topic covers full mock interviews combining technical research questions, legal knowledge questions, case studies and behavioural questions. It explains recording practice sessions, gathering peer or mentor feedback, assessing clarity, accuracy, structure and confidence, and building a targeted improvement plan. Learners finish with a personal readiness checklist covering knowledge, research skills, examples, firm research and interview logistics.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Legal Research",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Legal Research"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

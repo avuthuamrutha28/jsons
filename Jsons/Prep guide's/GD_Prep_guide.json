@@ -1,0 +1,1870 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Group Discussion Interview Prep Guide for Fresh Graduates in Cross-Industry",
+      "proficiency_pathway_description": "A complete, sequenced pathway that equips fresh graduates to clear the group discussion round of job interviews in any industry. It covers how group discussions are conducted and assessed, how to prepare content and structure arguments, how to communicate verbally and non-verbally, how to listen, lead, handle conflict and summarise, how to tackle case-based, abstract, frequently asked and virtual discussions, and how to practise and improve through mock sessions and feedback.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By the end of this pathway, learners will be able to explain how group discussions are used and assessed in recruitment, and recognise the different topic types and formats they may face. They will build and maintain a reliable knowledge base, analyse any topic quickly, and structure clear, evidence-based arguments. They will communicate with clarity and confident body language, listen actively and build on others' ideas, initiate and guide discussions without dominating, and handle disagreement and difficult participants with composure. They will follow professional, ethical and inclusive conduct, summarise discussions accurately, perform well in case-based, abstract and virtual formats, and use structured practice and feedback to keep improving until they are ready for the actual selection round.",
+      "proficiency_pathway_pathway_json": "This proficiency pathway prepares fresh graduates from any discipline to perform confidently in the group discussion round used by employers across industries. It is sequenced from understanding the purpose and assessment of group discussions, through building knowledge and structuring arguments, to the verbal, non-verbal, listening, leadership and conflict-handling skills that assessors observe, and finally to summarising, specialised topic types, online formats and structured practice. The pathway includes the following subjects in order: 1. Foundations of Group Discussion in Recruitment; 2. Types and Formats of Group Discussions; 3. Assessment Criteria Used by Recruiters; 4. Building Knowledge and Topic Awareness; 5. Analysing Topics and Structuring Arguments; 6. Verbal Communication and Articulation; 7. Non-Verbal Communication and Body Language; 8. Active Listening and Building on Others' Ideas; 9. Initiating, Leading and Moderating the Discussion; 10. Handling Disagreements, Conflict and Difficult Situations; 11. Professional Etiquette, Ethics and Inclusive Participation; 12. Summarising and Concluding a Group Discussion; 13. Case-Based and Abstract Topic Discussions; 14. Frequently Asked GD Topics for Fresh Graduates; 15. Virtual and Online Group Discussions; 16. Practice, Self-Assessment and Continuous Improvement.",
+      "no_of_subjects": "16",
+      "subjects": [
+        {
+          "subject_name": "Foundations of Group Discussion in Recruitment",
+          "subject_description": "This subject introduces the group discussion as a selection tool, explaining why employers across industries use it, where it sits in the hiring funnel, and what it reveals about a fresh graduate that a written test or a one-to-one interview cannot.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain what a group discussion is, why recruiters use it to screen fresh graduates, and how it differs from debates and interviews. They will describe the typical flow of a recruitment GD, identify the roles of moderators and assessors, and recognise the competencies being measured so that they can approach the round with clear expectations and a realistic preparation plan.",
+          "subject_pathway_json": "This subject builds the base for the whole pathway by covering the definition and purpose of a group discussion, its place in campus and off-campus hiring, the difference between discussion and debate, the standard procedure followed on the day, the roles of the people in the room, and the most common myths that mislead first-time candidates.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Definition and Purpose of a Group Discussion",
+              "learning_objective": "Learners will be able to define a group discussion and explain why organisations use it as a screening method for fresh graduates.",
+              "description": "This topic defines a group discussion as a structured, time-bound conversation among candidates on a given subject. It explains why recruiters use it to observe communication, reasoning, teamwork and composure under mild pressure in a short time. It covers how a GD saves screening effort when applicant volumes are high, and how it simulates workplace meetings where people with different views must reach shared understanding.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Place of the GD in the Hiring Process",
+              "learning_objective": "Learners will be able to describe where the group discussion appears in campus and off-campus recruitment and how its result affects later rounds.",
+              "description": "This topic maps the typical selection funnel: aptitude or online test, group discussion, technical or functional interview, and HR interview. It explains that the GD is often an elimination round, that shortlisting ratios vary by employer, and that some firms replace it with group exercises or case discussions. It also explains how observations from the GD can be passed to interviewers and raised in later conversations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Group Discussion Versus Debate and Interview",
+              "learning_objective": "Learners will be able to distinguish a group discussion from a debate and a personal interview and adjust their behaviour accordingly.",
+              "description": "This topic contrasts a GD with a debate, where winning against an opponent is the aim, and with an interview, where a single candidate answers questions. It explains that a GD rewards collaboration, balanced reasoning and moving the group forward, not defeating others. It covers how candidates may hold a clear stance yet acknowledge valid opposing points, and why aggressive debating behaviour is usually marked down by assessors.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Standard Procedure and Timeline of a GD",
+              "learning_objective": "Learners will be able to recall the usual steps, durations and group sizes of a recruitment group discussion.",
+              "description": "This topic describes the common procedure: seating, instructions, announcement of the topic, optional thinking or note-making time, open discussion, and an optional summary round. It covers typical group sizes of six to twelve candidates and durations of ten to thirty minutes. It explains common instructions such as the use of a single language, no direct address to assessors, and whether notes or paper are allowed.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Roles of Moderator, Assessors and Participants",
+              "learning_objective": "Learners will be able to identify the roles of each person in a GD and explain how each role influences the candidate's behaviour.",
+              "description": "This topic explains the moderator who announces the topic and rules but normally stays silent, and the assessors who observe and score using a rubric. It explains why candidates should address the group rather than the panel, how assessors track individual contributions, and how participants themselves informally take on roles such as initiator, clarifier, summariser and peacemaker during the discussion.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Myths and Misconceptions About GDs",
+              "learning_objective": "Learners will be able to evaluate popular beliefs about group discussions and replace them with accurate expectations.",
+              "description": "This topic examines myths such as speaking the most guarantees selection, starting first always wins, fluent English alone is enough, and disagreeing with everyone shows confidence. It explains what assessors actually value, including quality of points, relevance, listening and team orientation. It helps learners set realistic goals, such as making three to five strong, well-timed contributions rather than dominating air time.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Types and Formats of Group Discussions",
+          "subject_description": "This subject explains the different categories of GD topics and the different formats in which recruiters conduct the round, so that learners can recognise the format quickly and choose the right approach.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to classify GD topics as factual, controversial, abstract, or case-based and recognise structured, unstructured, role-play and panel-observed formats. They will explain how each type changes what assessors look for and select a suitable opening and contribution strategy for each, which reduces surprise and helps them respond with confidence when the topic is announced.",
+          "subject_pathway_json": "This subject covers factual and current-affairs topics, controversial and opinion topics, abstract topics, case-study discussions, structured versus unstructured formats, role-based discussions, and the newer variants such as group tasks and presentation-plus-discussion formats used by many employers.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Factual and Current Affairs Topics",
+              "learning_objective": "Learners will be able to recognise factual topics and explain why data, examples and recent developments are central to performing well on them.",
+              "description": "This topic explains factual topics drawn from economy, technology, environment, business and social development. It covers how assessors check awareness, accuracy and the ability to draw implications from facts. It discusses using verified figures, recent policies and real examples, and warns against quoting uncertain statistics. It also explains how to admit limited knowledge gracefully while still adding value through reasoning.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Controversial and Opinion-Based Topics",
+              "learning_objective": "Learners will be able to identify controversial topics and apply a balanced yet clear stance while keeping the discussion respectful.",
+              "description": "This topic covers topics with strong opposing views, such as work from home versus office, reservation in private jobs, or social media regulation. It explains how assessors look for maturity, emotional control and fairness. It covers stating a position with reasons, acknowledging the other side, avoiding personal or offensive remarks about any group, and steering clear of statements that could be seen as discriminatory or legally sensitive.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Abstract Topics",
+              "learning_objective": "Learners will be able to interpret abstract topics creatively and develop multiple relevant angles for discussion.",
+              "description": "This topic explains abstract topics such as a single word, colour, number, image or phrase, for example 'Zero', 'Red', or 'The Bridge'. It shows how assessors test creativity, lateral thinking and the ability to link ideas to real life, business or society. It covers brainstorming interpretations quickly, choosing angles that the group can build on, and keeping interpretations relevant rather than random.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case-Study Based Discussions",
+              "learning_objective": "Learners will be able to describe how case-based GDs work and outline a problem-solving approach for them.",
+              "description": "This topic explains case-based GDs where the group receives a short business, ethical or operational scenario and must recommend a course of action. It covers reading the case carefully, identifying stakeholders, problems and constraints, generating options, evaluating trade-offs and agreeing on a recommendation. It explains that assessors look for analytical thinking, practicality and collaborative decision-making rather than one perfect answer.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structured Versus Unstructured Formats",
+              "learning_objective": "Learners will be able to distinguish structured and unstructured GD formats and adapt their participation style to each.",
+              "description": "This topic contrasts unstructured GDs, where anyone may speak at any time, with structured GDs, where each candidate gets an opening turn, a fixed speaking order or a time limit. It covers adapting by preparing a crisp opening statement for structured rounds and by watching for entry points in unstructured rounds. It also explains moderator interventions such as changing the topic mid-way or asking for a consensus.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Role-Play and Assigned-Stance Discussions",
+              "learning_objective": "Learners will be able to apply the assigned role or stance convincingly while still supporting the group goal.",
+              "description": "This topic explains formats where candidates are assigned a role, such as a department head, or told to argue for or against a motion regardless of personal belief. It covers understanding the role's interests, staying in character, negotiating with other roles and finding a workable compromise. It also explains how assessors judge adaptability, negotiation and the ability to argue a position one may not personally hold.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Group Tasks, Presentations and Hybrid Formats",
+              "learning_objective": "Learners will be able to recognise newer GD variants and prepare suitable strategies for them.",
+              "description": "This topic covers hybrid formats used by employers, such as group problem-solving tasks, ranking or prioritisation exercises, a short individual presentation followed by discussion, and group case presentations to a panel. It explains time planning, dividing work, ensuring every member contributes and presenting the group's output clearly. It shows that the same core skills of listening, structuring and collaboration carry across all formats.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Assessment Criteria Used by Recruiters",
+          "subject_description": "This subject explains how assessors score candidates in a group discussion, including the parameters, the observable behaviours behind each parameter, and the behaviours that lead to negative marking.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to list and explain the parameters recruiters use to evaluate group discussions, such as content, communication, leadership, teamwork, listening and attitude. They will connect each parameter to observable behaviours, recognise the actions that attract negative marking, and use this understanding to plan their own conduct so that every contribution they make is visible, relevant and aligned with what assessors reward.",
+          "subject_pathway_json": "This subject covers content and subject knowledge, communication effectiveness, leadership and initiative, team orientation and listening, reasoning and analytical ability, attitude and emotional maturity, and the behaviours that lead to elimination, along with how assessors use rubrics and notes.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Content and Subject Knowledge",
+              "learning_objective": "Learners will be able to explain how assessors judge the relevance, depth and accuracy of a candidate's content.",
+              "description": "This topic explains content as the substance of what a candidate says: relevant points, correct facts, examples and fresh perspectives. It covers how assessors reward depth over volume, logical connection to the topic, and points that move the discussion forward. It explains that repeating others, going off-topic or quoting incorrect data reduces scores, and that one well-supported idea often earns more than many shallow ones.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communication Effectiveness",
+              "learning_objective": "Learners will be able to describe the communication qualities assessors observe, including clarity, brevity and audibility.",
+              "description": "This topic covers clarity of expression, appropriate vocabulary, grammar that does not obstruct meaning, audible voice, steady pace and concise delivery. It explains that assessors value being understood over sounding sophisticated, and that jargon or memorised phrases can hurt credibility. It also covers making points in short, complete thoughts and checking that the group has understood a complex idea.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Leadership and Initiative",
+              "learning_objective": "Learners will be able to explain how leadership is displayed in a GD without dominating the group.",
+              "description": "This topic explains leadership in a GD as giving direction, not controlling people. It covers initiating well, defining the scope of the topic, suggesting a structure, bringing the group back on track, inviting quieter members and moving towards a conclusion. It contrasts this with dominating air time, interrupting or giving orders, which assessors usually treat as poor leadership.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Teamwork, Listening and Group Orientation",
+              "learning_objective": "Learners will be able to identify the behaviours that show teamwork and active listening to assessors.",
+              "description": "This topic explains teamwork indicators such as referring to others' points by name, building on ideas, acknowledging good arguments, giving others space to speak and helping the group reach a shared view. It covers how assessors notice nodding, eye contact with speakers and relevant follow-ups as evidence of listening. It also explains why ignoring others or speaking only to be heard reduces team scores.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reasoning and Analytical Ability",
+              "learning_objective": "Learners will be able to describe how assessors evaluate the logic and analysis behind a candidate's contributions.",
+              "description": "This topic covers logical reasoning, cause-and-effect thinking, distinguishing facts from opinions, considering multiple stakeholders and weighing pros and cons. It explains that assessors look for structured arguments with claims supported by reasons and evidence. It also covers spotting flaws in arguments politely, and how analysing the topic from economic, social, technological and ethical angles signals mature thinking.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Attitude, Composure and Emotional Maturity",
+              "learning_objective": "Learners will be able to explain how attitude and composure influence a candidate's final score.",
+              "description": "This topic explains how assessors watch for calmness, patience, openness to other views, respect and graceful handling of interruptions or criticism. It covers controlling frustration, avoiding sarcasm and staying positive when the group is chaotic. It explains that emotional maturity predicts workplace behaviour, so a candidate with fewer points but excellent composure may outscore a knowledgeable but abrasive one.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behaviours That Lead to Negative Marking",
+              "learning_objective": "Learners will be able to recognise and avoid the behaviours that commonly lead to elimination in a GD.",
+              "description": "This topic lists behaviours that attract negative marking: shouting, frequent interruptions, personal attacks, offensive or discriminatory remarks, addressing the assessors, staying silent throughout, speaking off-topic, repeating points, fabricating data, and arguing to win. It explains why remarks about religion, caste, gender, region or other protected characteristics can be grounds for immediate rejection. It helps learners build a personal avoid-list before practice sessions.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Building Knowledge and Topic Awareness",
+          "subject_description": "This subject helps learners build the broad general awareness needed to speak meaningfully on unpredictable GD topics, using reliable sources, efficient note-making and topic banks.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to build and maintain a personal knowledge base covering current affairs, economy, technology, environment, business and social issues. They will select credible sources, verify facts, organise notes by theme, and recall relevant data and examples quickly during a discussion, which allows them to contribute substance on factual, controversial and case topics instead of relying only on general opinion.",
+          "subject_pathway_json": "This subject covers the knowledge domains that GD topics usually come from, credible sources and source evaluation, daily reading habits, note-making and topic banks, collecting data and examples, understanding multiple perspectives on an issue, and staying updated with industry and technology trends.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Key Knowledge Domains for GD Topics",
+              "learning_objective": "Learners will be able to list the main domains from which GD topics are drawn and prioritise their preparation.",
+              "description": "This topic identifies the main domains: national and international current affairs, economy and budget, business and startups, technology and artificial intelligence, environment and sustainability, education and employment, social issues, sports and culture, and ethics. It explains how to prioritise domains based on the target employer and role, and how a basic understanding across all domains is better than deep knowledge in just one.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Selecting and Evaluating Credible Sources",
+              "learning_objective": "Learners will be able to evaluate information sources for credibility and choose reliable ones for preparation.",
+              "description": "This topic covers reliable sources such as reputed newspapers, official government releases, central bank reports, recognised research institutions and established business publications. It explains checking author credibility, date, original data and bias. It warns against relying on forwarded social media messages and unverified viral claims, and explains why quoting a fake statistic in a GD can damage credibility immediately.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Daily Reading Habit",
+              "learning_objective": "Learners will be able to apply a practical daily reading routine that keeps their awareness current.",
+              "description": "This topic provides a routine such as twenty to thirty minutes of daily reading of editorials and business news, a weekly roundup review and a monthly revision of key events. It covers reading actively by asking what happened, why it matters and who is affected. It also suggests combining reading with podcasts or explainer videos for efficient learning during commute or breaks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Note-Making and Personal Topic Banks",
+              "learning_objective": "Learners will be able to create organised notes and a topic bank that support quick recall.",
+              "description": "This topic explains maintaining theme-wise notes with key facts, two or three statistics, examples, arguments for and against, and possible solutions for each likely topic. It covers using simple formats such as one-page summaries, mind maps or digital notes with tags. It explains regular revision and updating so that the topic bank stays current and can be revised quickly before a GD.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collecting Data, Examples and Case References",
+              "learning_objective": "Learners will be able to gather and use accurate data points and real examples to strengthen their arguments.",
+              "description": "This topic explains how specific data, company examples, government schemes and international comparisons make points persuasive. It covers memorising a few approximate but accurate figures, citing the source when possible, and rounding responsibly. It also explains using personal or campus experiences as examples when appropriate, and avoiding exaggeration or invented numbers, which assessors and other candidates may challenge.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Understanding Multiple Perspectives on an Issue",
+              "learning_objective": "Learners will be able to analyse an issue from economic, social, political, technological, legal and environmental perspectives.",
+              "description": "This topic introduces perspective frameworks such as PESTLE and stakeholder analysis to explore an issue from many angles. It explains how considering government, businesses, employees, consumers and society as stakeholders helps generate fresh points. It covers balancing advantages and disadvantages, short-term and long-term effects, and how multi-angle thinking keeps candidates relevant even when others have taken the obvious points.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Staying Updated on Industry and Technology Trends",
+              "learning_objective": "Learners will be able to identify major trends in their target industry and relate them to likely GD topics.",
+              "description": "This topic covers following trends such as artificial intelligence and automation, digital payments, electric vehicles, remote work, gig economy, cybersecurity and sustainability. It explains reading industry reports and company news for the employer's sector. It also explains linking trends to jobs, skills and society, since recruiters often choose topics connected to their own business environment.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Analysing Topics and Structuring Arguments",
+          "subject_description": "This subject teaches learners how to break down a topic in the first few minutes, generate points quickly, and build logical, well-supported arguments that others can follow.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to interpret a GD topic accurately, define its key terms and scope, generate a range of points quickly using frameworks, and organise those points into clear arguments with claims, reasons and evidence. They will use thinking time effectively, anticipate counter-arguments, and adapt their structure as the discussion evolves, so that each contribution is logical, relevant and easy for the group to build on.",
+          "subject_pathway_json": "This subject covers interpreting and defining the topic, using preparation time, brainstorming frameworks, the claim-reason-evidence structure, anticipating counter-arguments, avoiding logical fallacies and adapting points as the discussion moves.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Interpreting the Topic and Defining Key Terms",
+              "learning_objective": "Learners will be able to interpret a topic statement correctly and define its key terms and scope.",
+              "description": "This topic explains reading the topic carefully, identifying keywords, noticing qualifiers like 'only', 'always' or 'should', and clarifying ambiguous terms. It covers defining scope, for example national versus global or short-term versus long-term. It explains that misreading the topic leads to irrelevant points, and that offering a clear definition early can help the whole group discuss the same question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Preparation Time Effectively",
+              "learning_objective": "Learners will be able to use the short preparation time to plan an opening, key points and examples.",
+              "description": "This topic explains how to use one to three minutes of thinking time: write the topic, jot down five to eight keywords, choose two or three strongest points, note one example or data point for each, and plan an opening line. It covers using short notes rather than full sentences, and what to do if no preparation time is given at all.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Brainstorming Frameworks for Generating Points",
+              "learning_objective": "Learners will be able to apply simple frameworks to generate relevant points on any topic quickly.",
+              "description": "This topic covers frameworks such as PESTLE, stakeholder mapping, past-present-future, pros-cons-solutions, the 5Ws and 1H, and SWOT. It shows how to apply each framework to a sample topic in under two minutes. It explains choosing one framework that fits the topic rather than forcing all of them, and how frameworks help candidates find new points when obvious ones are taken.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Claim, Reason and Evidence Structure",
+              "learning_objective": "Learners will be able to construct arguments using a clear claim, supporting reason and evidence.",
+              "description": "This topic introduces the claim-reason-evidence structure and the point-explanation-example-link variant. It explains stating the point first, explaining why it is true, supporting it with an example or data, and linking it back to the topic. It covers keeping each contribution to about thirty to sixty seconds and how structured points are easier for assessors to note and for peers to build upon.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Anticipating and Addressing Counter-Arguments",
+              "learning_objective": "Learners will be able to anticipate likely objections to their points and respond to them constructively.",
+              "description": "This topic explains predicting counter-arguments while preparing, acknowledging them openly, and responding with reasoning or a refined position. It covers phrases such as 'Some may argue that…, however…' and conceding valid points without abandoning a stance. It shows how addressing objections signals balanced thinking and strengthens credibility with assessors.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recognising and Avoiding Logical Fallacies",
+              "learning_objective": "Learners will be able to identify common logical fallacies in their own and others' arguments.",
+              "description": "This topic covers common fallacies such as generalisation from one example, false cause, either-or thinking, appeal to emotion, personal attack and slippery slope. It explains how to spot them politely in others' arguments and how to avoid them in one's own. It shows that pointing out a fallacy respectfully, with a better line of reasoning, can be a high-quality contribution.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Adapting Arguments as the Discussion Evolves",
+              "learning_objective": "Learners will be able to adjust their planned points in response to what others have already said.",
+              "description": "This topic explains why candidates should not repeat prepared points that others have already made. It covers building on an existing point, adding a new dimension, offering a counter-view, or moving the group from problems to solutions. It also explains tracking the discussion mentally or in brief notes so that each contribution fits the current stage of the conversation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Verbal Communication and Articulation",
+          "subject_description": "This subject develops the spoken communication skills that let learners express ideas clearly, confidently and concisely in a group setting, including vocabulary, voice and fluency.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to express ideas in clear, concise and grammatically acceptable language suited to a professional group setting. They will control voice, pace and pausing, use simple and precise vocabulary, signpost their points, and reduce fillers and hesitation. They will also adapt their delivery to the group's language and comprehension level so that their contributions are understood and remembered by peers and assessors.",
+          "subject_pathway_json": "This subject covers clarity and conciseness, vocabulary and professional language, voice modulation, pace and audibility, fluency and filler reduction, signposting and transition phrases, and techniques for speakers who are not first-language English users.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Clarity and Conciseness in Speech",
+              "learning_objective": "Learners will be able to deliver points clearly and concisely without losing meaning.",
+              "description": "This topic explains speaking in short, complete sentences, leading with the main idea and removing unnecessary words. It covers the one-idea-per-turn principle and keeping turns to under a minute. It explains why long, rambling contributions lose the group's attention and how a concise point is more likely to be picked up by others and noted by assessors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Vocabulary and Professional Language",
+              "learning_objective": "Learners will be able to choose simple, precise and professional vocabulary appropriate for a GD.",
+              "description": "This topic covers using precise everyday words rather than ornate vocabulary, avoiding slang, text-speak and unexplained jargon, and using topic-specific terms correctly. It explains building a small vocabulary of useful discussion words and phrases. It also covers inclusive and respectful language that avoids stereotypes, which reflects professionalism and keeps candidates clear of remarks that could be perceived as offensive.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Voice Modulation, Pace and Audibility",
+              "learning_objective": "Learners will be able to control volume, pitch, pace and pauses to make their speech engaging and audible.",
+              "description": "This topic explains speaking loudly enough to be heard across the group without shouting, varying pitch to avoid monotony, and maintaining a moderate pace. It covers using pauses to emphasise key points and to let others react. It explains how nervousness speeds up speech and provides breathing and pacing techniques to stay steady during the discussion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Fluency and Reducing Fillers",
+              "learning_objective": "Learners will be able to reduce filler words and hesitation to improve fluency.",
+              "description": "This topic covers common fillers such as 'um', 'like', 'basically' and 'you know', and why excessive use reduces perceived confidence. It explains techniques such as pausing silently instead of filling, planning the first sentence before speaking, recording and reviewing practice sessions, and daily speaking drills on random topics. It emphasises that fluency means smooth idea flow, not speed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Signposting and Transition Phrases",
+              "learning_objective": "Learners will be able to use signposting and transition phrases to make contributions easy to follow.",
+              "description": "This topic covers phrases that show the role of a contribution, such as 'Adding to that point…', 'I would like to offer a different view…', 'To bring in another angle…', and 'To summarise what we have discussed…'. It explains how signposting helps peers connect ideas and helps assessors notice building, contrasting and summarising skills.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating Effectively as a Non-Native Speaker",
+              "learning_objective": "Learners will be able to apply strategies that help them communicate confidently when English is not their first language.",
+              "description": "This topic reassures learners that assessors value clarity and ideas over accent or advanced grammar. It covers preparing a set of reliable sentence starters, speaking slowly and simply, rephrasing when stuck, and practising regularly with peers. It also covers what to do if the instructions allow only English, and how to avoid switching languages mid-sentence in formal rounds.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Non-Verbal Communication and Body Language",
+          "subject_description": "This subject covers how posture, eye contact, gestures, facial expressions and appearance shape the impression a candidate creates, often before they speak.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use posture, eye contact, gestures and facial expressions that convey confidence, attentiveness and respect during a group discussion. They will interpret others' non-verbal cues to find speaking opportunities, manage nervous habits, and present themselves in a professional manner, so that their body language supports rather than contradicts their spoken contributions.",
+          "subject_pathway_json": "This subject covers posture and seating, eye contact across the group, purposeful gestures, facial expressions and listening cues, reading others' non-verbal signals, managing nervous habits, and professional grooming and dress.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Posture and Seating Position",
+              "learning_objective": "Learners will be able to adopt a posture that signals confidence and engagement.",
+              "description": "This topic explains sitting upright with shoulders relaxed, leaning slightly forward when listening, keeping both feet grounded and avoiding slouching or leaning back with crossed arms. It covers how posture affects voice projection and the perception of interest. It also explains adjusting a chair calmly at the start and keeping personal belongings out of the way.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Eye Contact Across the Group",
+              "learning_objective": "Learners will be able to maintain appropriate eye contact with all group members while speaking and listening.",
+              "description": "This topic explains making eye contact with the whole group rather than staring at one person, the moderator or the assessors. It covers scanning the group while speaking, looking at the current speaker while listening, and avoiding looking at the floor, ceiling or notes for long periods. It also explains cultural differences and keeping eye contact natural rather than intense.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Purposeful Gestures and Hand Movements",
+              "learning_objective": "Learners will be able to use open, purposeful gestures that support their spoken points.",
+              "description": "This topic covers using open-palm gestures, counting points on fingers and moderate hand movements within the body frame. It explains avoiding finger-pointing at others, table-tapping, fidgeting with pens and excessive gesturing. It shows how gestures can add emphasis and clarity when they match what is being said, and how restrained gestures look composed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Facial Expressions and Listening Cues",
+              "learning_objective": "Learners will be able to display facial expressions and listening cues that show interest and openness.",
+              "description": "This topic explains maintaining a pleasant, neutral expression, smiling appropriately and showing genuine interest through nodding and attentive looks. It covers avoiding eye-rolling, smirking, frowning or visible impatience when others speak. It explains that assessors observe candidates when they are silent too, so listening expressions contribute to the overall impression.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading Others' Non-Verbal Signals",
+              "learning_objective": "Learners will be able to interpret group members' body language to find speaking opportunities and gauge reactions.",
+              "description": "This topic covers reading signals such as a speaker slowing down, taking a breath or looking around, which indicate a natural entry point. It explains noticing when someone wants to speak but cannot get in, which creates a chance to invite them. It also covers reading confusion or disagreement on faces and responding by clarifying or acknowledging other views.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Nervous Habits",
+              "learning_objective": "Learners will be able to recognise and control nervous habits that distract from their message.",
+              "description": "This topic identifies nervous habits such as leg shaking, hair touching, pen clicking, rapid blinking and nervous laughter. It explains self-awareness through video recording of mock GDs and feedback from peers. It provides techniques such as slow breathing, resting hands on the table and grounding the feet to reduce visible anxiety and appear composed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Grooming and Dress",
+              "learning_objective": "Learners will be able to choose appropriate attire and grooming for an in-person or virtual GD.",
+              "description": "This topic covers following the employer's dress guidance, defaulting to clean business formal or business casual clothing, neat grooming, and minimal distractions such as noisy accessories or strong fragrance. It explains that the goal is a tidy, professional appearance rather than expensive clothing, and respects personal, cultural and religious attire choices that are consistent with professional settings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Active Listening and Building on Others' Ideas",
+          "subject_description": "This subject develops the listening skills that let learners understand others fully, connect ideas, and contribute in ways that move the group forward.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to listen actively to every participant, capture key points mentally or in brief notes, and respond with relevant contributions that acknowledge, extend, clarify or respectfully challenge what has been said. They will ask useful clarifying questions and paraphrase complex points, which demonstrates teamwork and helps the group build a coherent discussion instead of a set of disconnected monologues.",
+          "subject_pathway_json": "This subject covers the principles of active listening, tracking the discussion, acknowledging and building on points, asking clarifying questions, paraphrasing, and identifying gaps in the discussion that a fresh contribution can fill.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Principles of Active Listening",
+              "learning_objective": "Learners will be able to explain the principles of active listening and why assessors value them in a GD.",
+              "description": "This topic explains active listening as fully concentrating on the speaker, understanding the message, and responding thoughtfully. It covers attending to content and intent, suspending judgement, avoiding planning one's next point while others speak, and showing attention non-verbally. It explains how listening improves the relevance of one's own contributions and is directly observed by assessors.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tracking the Flow of the Discussion",
+              "learning_objective": "Learners will be able to track key points, speakers and open questions as the discussion progresses.",
+              "description": "This topic covers mentally or briefly noting who said what, which points have been agreed, which are contested and which angles are untouched. It explains simple note formats such as initials with keywords, if notes are allowed. It shows how tracking helps when summarising, avoids repetition and allows a candidate to refer to others accurately.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Acknowledging and Building on Others' Points",
+              "learning_objective": "Learners will be able to acknowledge others' contributions and extend them with new reasoning or examples.",
+              "description": "This topic explains referencing previous speakers by name, summarising their point briefly and then adding a new dimension, example or implication. It covers phrases such as 'Building on what Riya said…' and 'That is a valid point, and we could also look at…'. It shows how building on ideas demonstrates teamwork and makes a candidate's contribution more memorable.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Asking Clarifying and Probing Questions",
+              "learning_objective": "Learners will be able to ask relevant questions that clarify ideas and deepen the discussion.",
+              "description": "This topic covers asking questions such as 'Could you explain how that would work in smaller towns?' or 'What data supports that?'. It explains asking politely and sparingly, and using questions to involve others or move from problems to solutions. It warns against questions that sound like interrogation or that are used only to trap another candidate.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Paraphrasing and Checking Understanding",
+              "learning_objective": "Learners will be able to paraphrase complex points to confirm understanding and align the group.",
+              "description": "This topic explains restating a previous speaker's point in one's own words, for example 'If I understand correctly, you are suggesting…'. It covers using paraphrasing to resolve misunderstandings, connect two related points and slow down a heated exchange. It shows how paraphrasing demonstrates attention and helps the group stay focused on the same question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Identifying Gaps and Untouched Angles",
+              "learning_objective": "Learners will be able to analyse the ongoing discussion to identify missing perspectives and contribute fresh points.",
+              "description": "This topic explains noticing when the group has focused only on one side, one stakeholder or one time frame, and filling that gap. It covers phrases such as 'We have discussed the impact on companies, but not on employees…'. It shows how identifying gaps is one of the most valued contributions, especially when a candidate enters the discussion late.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Initiating, Leading and Moderating the Discussion",
+          "subject_description": "This subject teaches learners how to start a discussion effectively, provide direction, manage time and involve others, demonstrating leadership without dominating.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to evaluate when to initiate a discussion, open it with a strong and relevant statement, propose a structure, and keep the group on track. They will find entry points in fast-moving discussions, involve quieter participants, manage time and steer the group towards consensus or a clear conclusion, showing leadership that assessors recognise as facilitative rather than dominating.",
+          "subject_pathway_json": "This subject covers deciding whether to initiate, techniques for a strong opening, proposing a structure, entering a fast-moving discussion, involving quieter participants, bringing a drifting discussion back on track, and driving the group towards consensus.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Deciding Whether to Initiate",
+              "learning_objective": "Learners will be able to evaluate the benefits and risks of initiating a GD based on their preparation and the topic.",
+              "description": "This topic explains that initiating earns visibility but carries risk if the opening is weak or misinterprets the topic. It covers deciding based on topic understanding, having a clear first point and confidence. It explains that strong contributions later can score equally well, and how to be the second or third speaker who adds structure if the initiator was vague.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Techniques for a Strong Opening",
+              "learning_objective": "Learners will be able to deliver an effective opening using recognised techniques.",
+              "description": "This topic covers opening techniques such as defining the topic, quoting a relevant fact or statistic, posing a thought-provoking question, giving a short example or story, and stating a balanced overview. It explains keeping the opening under one minute, staying relevant and leaving room for others. It also covers avoiding controversial or unverified opening statements that could derail the group.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Proposing a Structure for the Discussion",
+              "learning_objective": "Learners will be able to propose a simple structure that helps the group discuss the topic systematically.",
+              "description": "This topic explains suggesting a flow such as causes, effects and solutions, or pros, cons and way forward, or stakeholder by stakeholder. It covers proposing the structure as a suggestion rather than an instruction, for example 'Shall we first look at…'. It shows how a good structure helps the whole group and is seen by assessors as constructive leadership.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Entering a Fast-Moving Discussion",
+              "learning_objective": "Learners will be able to enter a crowded or fast-moving discussion politely and effectively.",
+              "description": "This topic covers identifying entry points such as pauses, end of a sentence or a speaker looking for agreement. It explains using brief bridging phrases, leaning forward, raising a hand slightly, and speaking with clear volume. It covers persisting politely if cut off, avoiding shouting over others, and why entering with a strong, relevant point matters more than entering early.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Involving Quieter Participants",
+              "learning_objective": "Learners will be able to invite quieter participants into the discussion in a respectful way.",
+              "description": "This topic explains noticing participants who have not spoken and inviting them with open prompts such as 'Arjun, we haven't heard your view on this'. It covers doing this without putting people on the spot aggressively, and not overusing the technique as a scoring trick. It explains how inclusion reflects leadership and team orientation, which assessors value highly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bringing a Drifting Discussion Back on Track",
+              "learning_objective": "Learners will be able to redirect the group when the discussion drifts off-topic or becomes repetitive.",
+              "description": "This topic covers recognising drift, repetition or circular arguments and using polite redirection such as 'This is interesting, but coming back to the core question…'. It explains summarising briefly before redirecting, and suggesting the next aspect to discuss. It shows how timely redirection demonstrates awareness of the group's purpose and time.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Driving Towards Consensus or Conclusion",
+              "learning_objective": "Learners will be able to guide the group towards consensus or a clear set of conclusions within the time limit.",
+              "description": "This topic explains identifying common ground, proposing a middle path, listing agreed points and noting areas of disagreement. It covers time awareness, prompting the group as time nears its end, and accepting that consensus is not always required. It shows how a candidate who helps the group conclude productively demonstrates maturity and leadership.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Handling Disagreements, Conflict and Difficult Situations",
+          "subject_description": "This subject prepares learners to disagree respectfully, manage dominating or aggressive participants, recover from mistakes and handle chaotic discussions with composure.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to disagree with others respectfully and constructively, handle interruptions and dominating participants calmly, and de-escalate heated exchanges. They will recover from errors such as a wrong fact or being cut off, cope with chaotic fish-market discussions, and respond to moderator interventions, demonstrating the emotional maturity that recruiters treat as a predictor of workplace conduct.",
+          "subject_pathway_json": "This subject covers respectful disagreement, handling interruptions, managing dominating participants, de-escalating heated exchanges, handling fish-market situations, recovering from mistakes, and responding to moderator interventions.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Disagreeing Respectfully and Constructively",
+              "learning_objective": "Learners will be able to disagree with a point without attacking the person who made it.",
+              "description": "This topic explains separating ideas from individuals, acknowledging the valid part of an argument, and then offering a different view with reasons. It covers phrases such as 'I see your point, but I would look at it differently because…'. It warns against dismissive language, sarcasm and personal remarks, and explains why constructive disagreement often earns more credit than agreement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Interruptions",
+              "learning_objective": "Learners will be able to respond calmly and effectively when interrupted.",
+              "description": "This topic covers options when interrupted: letting a brief interruption pass and continuing, politely asking to finish, such as 'May I just complete my point?', or yielding and returning later. It explains staying calm and avoiding raised voices. It also covers how to interrupt others politely when necessary, by waiting for a natural pause and acknowledging them first.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Dominating Participants",
+              "learning_objective": "Learners will be able to manage a participant who dominates the discussion without creating conflict.",
+              "description": "This topic explains recognising domination through long turns, repeated interruptions or ignoring others. It covers polite techniques such as summarising their point and redirecting to others, proposing turn-taking, and supporting quieter members. It explains not competing loudly with a dominator, since assessors usually notice domination and reward the candidate who restores balance gracefully.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "De-escalating Heated Exchanges",
+              "learning_objective": "Learners will be able to apply de-escalation techniques when an exchange becomes emotional or aggressive.",
+              "description": "This topic covers recognising rising tension, staying calm, lowering one's own voice, acknowledging both sides, and refocusing on facts and the topic. It explains phrases such as 'Both of you raise valid concerns; perhaps we can find common ground'. It also covers withdrawing from personal arguments and never responding to offensive remarks with offensive remarks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Fish-Market Discussions",
+              "learning_objective": "Learners will be able to contribute effectively when many participants speak at once.",
+              "description": "This topic explains the fish-market situation where several candidates speak simultaneously and no one is heard. It covers waiting briefly, then entering with a clear, structured statement, sometimes suggesting that the group speak one at a time. It explains that calm, purposeful intervention in chaos is highly visible to assessors, while joining the noise reduces scores.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recovering From Mistakes",
+              "learning_objective": "Learners will be able to recover gracefully from errors such as wrong facts, losing a train of thought or being corrected.",
+              "description": "This topic covers acknowledging and correcting a wrong fact promptly, accepting valid correction from others without defensiveness, pausing and restarting if one loses track, and moving on rather than dwelling on an error. It explains that assessors judge recovery and composure, and that a well-handled mistake can demonstrate honesty and maturity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responding to Moderator Interventions",
+              "learning_objective": "Learners will be able to respond appropriately when the moderator changes the topic, asks for a conclusion or intervenes.",
+              "description": "This topic explains common interventions such as switching the topic mid-way, asking the group to reach a conclusion, cutting time short or asking a specific candidate to speak. It covers adapting quickly, staying composed, and following instructions exactly. It explains that interventions often test flexibility, and that ignoring a moderator instruction is usually marked down.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Professional Etiquette, Ethics and Inclusive Participation",
+          "subject_description": "This subject covers the conduct expected in a professional group discussion, including respect, fairness, inclusive language and handling sensitive topics responsibly and lawfully.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to follow the professional etiquette expected in a recruitment GD, use inclusive and respectful language, and handle sensitive topics without making remarks that are offensive, discriminatory or legally risky. They will act with honesty and fairness towards other candidates, comply with the rules of the round, and evaluate their own conduct against professional and ethical standards that employers expect from new hires.",
+          "subject_pathway_json": "This subject covers basic GD etiquette, inclusive and respectful language, handling sensitive social and political topics, honesty and integrity in contributions, fair play towards other candidates, and following instructions and rules of the round.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Basic GD Etiquette",
+              "learning_objective": "Learners will be able to follow the basic etiquette expected before, during and after a group discussion.",
+              "description": "This topic covers arriving early, greeting the group and moderator, silencing phones, waiting for instructions, addressing fellow participants rather than the panel, and thanking the group at the end. It explains using names respectfully, not reading from notes continuously, and leaving the room calmly. It shows how small courtesies create a professional impression from the first minute.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Inclusive and Respectful Language",
+              "learning_objective": "Learners will be able to use inclusive language and avoid stereotypes when discussing people and groups.",
+              "description": "This topic explains avoiding stereotypes and generalisations about gender, religion, caste, region, language, age, disability, sexual orientation or socioeconomic background. It covers using neutral, people-first language and respectful terms. It explains that employers have equal opportunity and anti-harassment expectations, so remarks that demean any group can lead to rejection regardless of the quality of other contributions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Sensitive Social and Political Topics",
+              "learning_objective": "Learners will be able to discuss sensitive topics in a balanced, fact-based and non-partisan manner.",
+              "description": "This topic covers approaching topics linked to politics, religion, reservation policy or social conflict by focusing on policies, evidence and outcomes rather than personalities or communities. It explains avoiding partisan slogans, hate speech and defamatory statements about named individuals or organisations. It shows how to express a reasoned view while recognising legitimate disagreement, which reflects maturity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Honesty and Integrity in Contributions",
+              "learning_objective": "Learners will be able to evaluate the ethical importance of honesty when presenting facts, examples and experiences.",
+              "description": "This topic explains why candidates should never invent statistics, fake quotations or fictional personal achievements to impress assessors. It covers qualifying uncertain information with phrases like 'approximately' or 'as far as I know', crediting others' ideas, and not taking credit for points made by others. It explains that integrity in small things signals trustworthiness for the role.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Fair Play Towards Other Candidates",
+              "learning_objective": "Learners will be able to compete for selection while treating other candidates fairly.",
+              "description": "This topic explains that GDs are competitive but should not involve sabotage, ridicule, deliberate misquoting or ganging up with friends against others. It covers giving others space, acknowledging good points and staying respectful even when others behave poorly. It explains that assessors reward candidates who stay fair under competitive pressure, as this mirrors healthy workplace collaboration.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Following Instructions and Rules of the Round",
+              "learning_objective": "Learners will be able to follow the stated rules of a GD round accurately.",
+              "description": "This topic covers following instructions on language, time limits, speaking order, use of notes and devices, and conduct in virtual rooms. It explains asking the moderator for clarification only before the discussion begins, if needed. It shows that ignoring rules, such as using a phone or speaking after time is called, is a simple but common reason for negative marking.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Summarising and Concluding a Group Discussion",
+          "subject_description": "This subject teaches learners how to summarise a discussion accurately and conclude it with balance, a skill that is often explicitly tested at the end of a GD.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to create a concise, balanced and accurate summary of a group discussion that captures the main viewpoints, areas of agreement and disagreement, and a way forward. They will distinguish a summary from a conclusion, avoid introducing new points or personal bias, and deliver the summary within a short time limit, giving them a strong final opportunity to impress assessors.",
+          "subject_pathway_json": "This subject covers the difference between summary and conclusion, when and how to offer to summarise, structuring a summary, staying neutral, avoiding common summarising mistakes, and delivering an individual summary when the moderator asks each candidate.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Summary Versus Conclusion",
+              "learning_objective": "Learners will be able to distinguish between summarising a discussion and concluding it.",
+              "description": "This topic explains that a summary recaps the key points raised by the group, while a conclusion states the group's overall position or recommended way forward. It covers when a GD requires one, both or neither, and how assessors evaluate each. It explains that a summary should not introduce new arguments, whereas a conclusion may propose a balanced outcome.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "When and How to Offer to Summarise",
+              "learning_objective": "Learners will be able to recognise the right moment to offer a summary and do so politely.",
+              "description": "This topic covers recognising cues such as the moderator signalling time, the group repeating points or a natural lull near the end. It explains offering politely, such as 'If the group agrees, I could summarise what we have discussed'. It also covers handling a situation where several candidates want to summarise and when to let someone else do it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structuring an Effective Summary",
+              "learning_objective": "Learners will be able to create a structured summary that covers the main viewpoints concisely.",
+              "description": "This topic provides a structure: restate the topic, list the main points in favour, the main points against or concerns, areas of agreement, and a suggested way forward. It covers keeping the summary to about one minute and using signposts such as 'firstly' and 'on the other hand'. It shows how mental or written tracking during the GD makes summarising easier.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Staying Neutral and Accurate",
+              "learning_objective": "Learners will be able to evaluate whether a summary is balanced and accurate to the discussion.",
+              "description": "This topic explains representing all significant viewpoints fairly, including those one disagreed with, and not exaggerating one's own contributions. It covers using neutral phrasing, such as 'The group felt…' and 'Some members argued…'. It explains that a biased summary is easily noticed by assessors and peers and can reduce a candidate's overall score.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Summarising Mistakes",
+              "learning_objective": "Learners will be able to identify and avoid common mistakes made while summarising.",
+              "description": "This topic covers mistakes such as adding new points, repeating only one's own arguments, listing every point in excessive detail, taking too long, sounding unsure, or summarising too early while the discussion is still active. It explains how to self-check a practice summary against these errors and refine it through repeated mock sessions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delivering an Individual Summary on Request",
+              "learning_objective": "Learners will be able to deliver a clear individual summary when the moderator asks each participant.",
+              "description": "This topic explains formats where every candidate gives a thirty-second to one-minute summary. It covers avoiding copying earlier summaries, adding a fresh framing, keeping to time and staying calm even if previous candidates covered similar ground. It explains how to include a brief personal takeaway when invited, without turning the summary into a new argument.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case-Based and Abstract Topic Discussions",
+          "subject_description": "This subject provides focused methods for two GD types that many fresh graduates find hardest: business or ethical cases and abstract topics.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to analyse business and ethical case studies using a structured problem-solving approach, generate and evaluate practical options, and help the group agree on a recommendation. They will also interpret abstract topics creatively, connect them to real-world contexts, and contribute original yet relevant angles, so that they can perform confidently even when the topic is unfamiliar or open-ended.",
+          "subject_pathway_json": "This subject covers reading and analysing a case, problem identification and stakeholder mapping, generating and evaluating options, reaching a group recommendation, handling ethical dilemma cases, and interpreting abstract topics with creative but relevant angles.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Reading and Analysing a Case",
+              "learning_objective": "Learners will be able to read a GD case quickly and extract the key facts, issues and constraints.",
+              "description": "This topic covers reading the case twice, underlining facts, numbers and constraints, separating symptoms from root problems, and noting missing information. It explains making reasonable, stated assumptions where data is missing. It shows how a short initial statement of the core problem can help the whole group start the case discussion in the right direction.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Problem Identification and Stakeholder Mapping",
+              "learning_objective": "Learners will be able to identify the central problem in a case and map affected stakeholders.",
+              "description": "This topic explains framing the main problem as a clear question, distinguishing it from secondary issues, and mapping stakeholders such as customers, employees, management, shareholders, regulators and society. It covers considering each stakeholder's interests and constraints. It shows how stakeholder thinking leads to more realistic, balanced recommendations.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Generating and Evaluating Options",
+              "learning_objective": "Learners will be able to generate multiple options and evaluate them using clear criteria.",
+              "description": "This topic covers brainstorming options, then evaluating them on criteria such as cost, time, feasibility, risk, impact on stakeholders and alignment with company values. It explains using simple comparison tables mentally or on paper. It shows how presenting trade-offs clearly is valued more than pushing a single answer without analysis.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reaching a Group Recommendation",
+              "learning_objective": "Learners will be able to guide the group towards a practical, justified recommendation.",
+              "description": "This topic explains combining the best elements of different options, proposing an implementation sequence, identifying risks and mitigation steps, and checking for group agreement. It covers presenting the recommendation with reasons and next steps. It also explains handling situations where the group cannot agree by presenting the main alternatives and their conditions.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Ethical Dilemma Cases",
+              "learning_objective": "Learners will be able to evaluate ethical dilemmas in cases using principles of fairness, legality and stakeholder impact.",
+              "description": "This topic covers cases involving conflicts between profit and ethics, such as data privacy, workplace safety, whistleblowing or misleading marketing. It explains applying tests such as legality, fairness, transparency and long-term reputation. It shows how to argue for ethical and lawful choices without sounding preachy, and why recommending illegal actions is a serious red flag for assessors.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interpreting Abstract Topics",
+              "learning_objective": "Learners will be able to create multiple relevant interpretations of an abstract topic and link them to real life.",
+              "description": "This topic explains techniques for abstract topics: free association, literal versus metaphorical meaning, and linking the word to business, society, technology and personal growth. It uses examples such as 'Zero', 'Mirror' or 'Ladder'. It covers choosing interpretations that others can build on and staying grounded with examples so that creativity remains relevant to the discussion.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Frequently Asked GD Topics for Fresh Graduates",
+          "subject_description": "This subject provides structured preparation for the topic themes most often used in fresher group discussions, so learners can practise with realistic questions and ready-to-adapt points.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to analyse frequently asked GD topics across technology, economy, education and employment, environment, society, and business, and prepare balanced points for each. They will develop arguments for and against, relevant examples and possible solutions for common themes, which gives them a ready base of ideas they can adapt quickly to new but related topics in real interviews.",
+          "subject_pathway_json": "This subject covers frequently asked themes such as technology and artificial intelligence, economy and business, education and employment, environment and sustainability, social issues, workplace and career topics, and global affairs, with practice question sets for each.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Technology and Artificial Intelligence Topics",
+              "learning_objective": "Learners will be able to analyse common technology GD topics and prepare balanced arguments on them.",
+              "description": "This topic covers frequently asked themes such as 'Will AI replace jobs?', 'Is social media doing more harm than good?', 'Data privacy versus convenience' and 'Cryptocurrency: future or fad?'. For each, it outlines key arguments for and against, examples, ethical and regulatory angles, and possible ways forward. It explains avoiding hype and using verified examples when discussing technology impacts.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Economy and Business Topics",
+              "learning_objective": "Learners will be able to analyse common economy and business topics using relevant concepts and examples.",
+              "description": "This topic covers themes such as startups and entrepreneurship, inflation and its impact, make-in-country manufacturing initiatives, the gig economy, privatisation and digital payments. It explains basic economic concepts needed to discuss them, such as growth, employment, inflation and fiscal policy. It provides an approach for each topic covering stakeholders, benefits, risks and policy suggestions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Education and Employment Topics",
+              "learning_objective": "Learners will be able to evaluate common education and employment topics relevant to fresh graduates.",
+              "description": "This topic covers themes such as 'Are degrees still relevant?', 'Skills versus marks', 'Online versus classroom learning', 'Brain drain', and 'Unemployment among graduates'. It explains drawing on personal and campus experience responsibly, citing credible data and suggesting practical solutions such as industry-academia collaboration, apprenticeships and continuous upskilling.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Environment and Sustainability Topics",
+              "learning_objective": "Learners will be able to analyse environment and sustainability topics from economic, social and policy perspectives.",
+              "description": "This topic covers themes such as climate change and business responsibility, electric vehicles, renewable energy, plastic bans, and development versus environment. It explains balancing economic growth with environmental protection, the role of governments, companies and individuals, and examples of sustainable practices. It also covers concepts such as carbon footprint, ESG and the circular economy.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Social Issues Topics",
+              "learning_objective": "Learners will be able to discuss social issue topics in a balanced, respectful and evidence-based way.",
+              "description": "This topic covers themes such as gender diversity at the workplace, mental health awareness, urban versus rural development, and the role of youth in society. It explains framing points around evidence, policy and solutions rather than blaming groups. It reinforces inclusive language and sensitivity, since social topics are where careless remarks most often cause negative marking.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Workplace and Career Topics",
+              "learning_objective": "Learners will be able to evaluate workplace and career topics using workplace realities and professional perspectives.",
+              "description": "This topic covers themes such as work from home versus office, four-day work week, job hopping versus loyalty, work-life balance, and hard skills versus soft skills. It explains considering employer, employee and customer perspectives, citing company practices where known, and connecting points to productivity, culture and wellbeing. These topics often reveal a candidate's professional attitude.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Global Affairs and Governance Topics",
+              "learning_objective": "Learners will be able to understand major global affairs topics well enough to contribute informed points.",
+              "description": "This topic covers themes such as globalisation versus protectionism, the role of international organisations, global supply chains, energy security and the impact of geopolitical events on business. It explains focusing on economic and business implications rather than taking partisan political positions. It also covers using neutral, factual language when referring to countries and leaders.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Virtual and Online Group Discussions",
+          "subject_description": "This subject prepares learners for group discussions conducted over video platforms, which are now common in campus and remote hiring.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to set up a reliable technical and physical environment for an online group discussion, follow virtual etiquette, and participate effectively despite audio lag and limited non-verbal cues. They will manage turn-taking, mute and unmute discipline, camera presence and chat usage, and handle technical failures calmly, so that they perform as well online as in person.",
+          "subject_pathway_json": "This subject covers technical setup, environment and camera presence, virtual etiquette, turn-taking and entering discussions online, handling technical issues, and differences in how assessors evaluate virtual GDs.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Technical Setup and Testing",
+              "learning_objective": "Learners will be able to prepare and test their device, internet connection, audio and video before an online GD.",
+              "description": "This topic covers checking internet stability, installing and testing the specified platform, using headphones with a microphone, charging devices, closing unnecessary applications and disabling notifications. It explains joining early, testing audio and video and keeping a backup such as mobile data. It also covers having the meeting link and recruiter contact details ready in case of problems.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Environment and Camera Presence",
+              "learning_objective": "Learners will be able to arrange a quiet, well-lit environment and maintain good camera presence.",
+              "description": "This topic explains choosing a quiet space, using front-facing light, a neutral background and positioning the camera at eye level. It covers looking at the camera while speaking to simulate eye contact, sitting at a suitable distance, and staying visible throughout. It also explains using a plain background or blur only if the platform and employer allow it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Virtual Etiquette",
+              "learning_objective": "Learners will be able to follow etiquette expected in online group discussions.",
+              "description": "This topic covers using a professional display name, keeping video on unless told otherwise, staying muted when not speaking, avoiding eating or multitasking, and not using the chat for side conversations. It explains respecting instructions about screen sharing and recording, and never using unauthorised assistance during the discussion, which may breach the employer's rules.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Turn-Taking and Entering Online Discussions",
+              "learning_objective": "Learners will be able to enter and contribute to an online discussion despite lag and overlapping speech.",
+              "description": "This topic explains that audio lag and missing body language cues make interruptions more common online. It covers using the raise-hand feature or a brief verbal cue, unmuting quickly, waiting a second after a speaker finishes, and keeping points short. It also explains yielding gracefully if two people start together and inviting others by name.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Technical Issues Calmly",
+              "learning_objective": "Learners will be able to respond calmly and appropriately to technical failures during an online GD.",
+              "description": "This topic covers responses to common problems: audio drop, video freeze, disconnection and echo. It explains briefly informing the group or moderator, rejoining quickly, using chat only to notify the moderator, and continuing without dwelling on the issue. It also covers contacting the recruiter afterwards if a major disruption affected participation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "How Assessors Evaluate Virtual GDs",
+              "learning_objective": "Learners will be able to understand how evaluation criteria shift in a virtual GD.",
+              "description": "This topic explains that assessors in virtual GDs place more weight on verbal clarity, conciseness, turn-taking discipline and visible attentiveness on camera. It covers how facial expressions and on-screen engagement replace physical posture cues. It also explains that some platforms record sessions for later review, so candidates should behave professionally throughout, including before and after the discussion.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Practice, Self-Assessment and Continuous Improvement",
+          "subject_description": "This subject turns knowledge into performance through structured mock group discussions, feedback, self-evaluation and a personal improvement plan leading up to the actual recruitment round.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to plan and participate in mock group discussions, evaluate their own and peers' performance against recruiter criteria, give and receive constructive feedback, and create a personal improvement plan. They will also prepare for the final day and for interview questions that may follow up on their GD performance, ensuring steady improvement and readiness for the actual selection process.",
+          "subject_pathway_json": "This subject covers organising mock GDs, using an evaluation rubric, giving and receiving feedback, recording and self-review, building a personal improvement plan, final-day preparation, and answering interview follow-up questions about GD performance.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Group Discussion"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Organising Mock Group Discussions",
+              "learning_objective": "Learners will be able to organise effective mock group discussions with peers.",
+              "description": "This topic explains forming groups of six to ten, assigning a moderator and observers, choosing a mix of factual, controversial, abstract and case topics, and simulating real time limits. It covers rotating roles across sessions and scheduling regular practice, such as two or three mock GDs per week before placement season. It also covers using college placement cells and online practice communities.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using an Evaluation Rubric",
+              "learning_objective": "Learners will be able to evaluate GD performance using a structured rubric aligned with recruiter criteria.",
+              "description": "This topic provides a rubric covering content, communication, listening, leadership, teamwork, body language and composure, scored on a simple scale. It explains noting specific behaviours as evidence for each score, such as 'invited a quiet member' or 'interrupted twice'. It shows how consistent rubric use makes progress measurable across mock sessions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Giving and Receiving Constructive Feedback",
+              "learning_objective": "Learners will be able to give specific, constructive feedback and receive feedback openly.",
+              "description": "This topic covers feedback models such as situation-behaviour-impact and start-stop-continue. It explains focusing on observable behaviours, balancing strengths and improvements, and suggesting concrete actions. It also covers receiving feedback without defensiveness, asking clarifying questions and recording key takeaways for the next practice session.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recording and Self-Review",
+              "learning_objective": "Learners will be able to analyse recordings of their practice sessions to identify strengths and gaps.",
+              "description": "This topic explains recording mock GDs with participants' consent and reviewing them for speaking time, number and quality of contributions, fillers, body language and listening behaviour. It covers using a checklist during review and comparing recordings over time to track improvement. It emphasises deleting or securely storing recordings and respecting other participants' privacy.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Personal Improvement Plan",
+              "learning_objective": "Learners will be able to create a personal improvement plan with specific goals and practice actions.",
+              "description": "This topic explains identifying two or three priority areas from feedback, setting specific goals such as 'make at least one building-on point per GD', and linking each goal to daily or weekly practice actions. It covers tracking progress, revisiting the plan after each mock session and celebrating small improvements to maintain motivation and confidence.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Final-Day Preparation and Mindset",
+              "learning_objective": "Learners will be able to apply a final-day routine that maximises readiness and confidence.",
+              "description": "This topic covers revising the topic bank and recent news the day before, getting adequate rest, preparing documents and attire, reaching early and doing brief breathing or warm-up speaking. It explains adopting a collaborative mindset, focusing on quality contributions and treating other candidates respectfully. It also covers managing anxiety with simple, practical techniques and realistic expectations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering Interview Questions About GD Performance",
+              "learning_objective": "Learners will be able to answer common follow-up interview questions about their group discussion performance.",
+              "description": "This topic covers questions such as 'How do you think you performed in the GD?', 'Why did you not speak more?', 'Who performed best and why?', and 'What would you do differently?'. It explains answering honestly, showing self-awareness, acknowledging others fairly and highlighting lessons learned. It provides answer structures that demonstrate reflection without being overly self-critical or arrogant.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Fresh Graduate (Any Role)",
+                  "industry": "Cross-Industry",
+                  "level": "Fresh Graduates",
+                  "skill": "Group Discussion",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Group Discussion"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

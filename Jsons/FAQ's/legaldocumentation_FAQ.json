@@ -1,0 +1,1776 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Documentation Interview Questions for Fresh Graduates in Legal Services",
+      "proficiency_pathway_description": "A sequenced interview-preparation pathway that equips fresh law graduates with the documentation knowledge and practical skills expected of a Legal Associate in the Legal Services industry. It progresses from the role and ethical foundations of documentation, through legal writing, research, advisory, correspondence, transactional, corporate and litigation documentation, to document management, quality control and interview performance.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain the role of a legal associate and the purpose of each major family of legal documents. They will be able to apply professional ethics, confidentiality and privilege rules to everyday documentation tasks. They will be able to write clear and precise legal text, conduct and record reliable legal research, and draft memoranda, advice letters and professional correspondence. They will be able to draft and review contracts, prepare corporate records and due diligence reports, and prepare litigation pleadings, affidavits and disclosure documents in a structured way. They will be able to use document management systems and legal technology responsibly, apply rigorous quality control, and confidently answer technical, behavioural and practical drafting questions in legal associate interviews.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that each subject builds on the previous one, and it includes the following subjects in order: (1) Foundations of Legal Documentation and the Legal Associate Role; (2) Professional Ethics, Confidentiality and Privilege in Documentation; (3) Fundamentals of Legal Writing; (4) Legal Research and Citation Documentation; (5) Legal Memoranda and Opinion Writing; (6) Client and Professional Correspondence; (7) Contract Drafting Fundamentals; (8) Contract Review, Redlining and Negotiation Documentation; (9) Corporate and Transactional Documentation; (10) Litigation Pleadings and Court Documentation; (11) Evidence, Affidavits and Disclosure Documentation; (12) Document Management Systems and Legal Technology; (13) Quality Control, Proofreading and Documentation Risk Management; (14) Interview Readiness for Legal Associate Documentation Roles. Together these subjects cover the complete documentation competence expected of a fresh graduate applying for a Legal Associate role, from foundational concepts to interview performance.",
+      "no_of_subjects": "14",
+      "subjects": [
+        {
+          "subject_name": "Foundations of Legal Documentation and the Legal Associate Role",
+          "subject_description": "Introduces the purpose of legal documentation, the daily responsibilities of a legal associate, and the main document families a new associate handles in law firms and in-house legal teams.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe what a legal associate does, explain why accurate documentation is central to legal practice, and classify the main types of legal documents they will meet. They will also be able to explain how documents move through a firm or legal department, who reviews them, and how a fresh graduate is expected to contribute, so that they can answer foundational interview questions with clarity and confidence.",
+          "subject_pathway_json": "This subject builds the base for the pathway by covering the associate's role, the purpose and families of legal documents, the document lifecycle, the supervision structure, and the vocabulary interviewers expect a fresh graduate to use correctly.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Role and Responsibilities of a Legal Associate",
+              "learning_objective": "Explain the core duties of a legal associate and how documentation fits into each of them.",
+              "description": "This topic covers the typical duties of a junior legal associate, including legal research, drafting, document review, filing support, client communication and matter administration. It explains how these duties differ across litigation, corporate, and in-house settings, and how supervising partners or counsel delegate and review work. Learners also examine the soft skills interviewers look for, such as accuracy, ownership, and time management.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Purpose and Importance of Legal Documentation",
+              "learning_objective": "Explain why legal documents must be accurate, complete and unambiguous, and what risks follow from poor documentation.",
+              "description": "This topic explains how legal documents create, record, prove and enforce rights and obligations. It covers the evidentiary value of documents, the consequences of ambiguity, omissions and errors, and how poor documentation can lead to disputes, unenforceable terms, missed deadlines, or professional negligence claims. Learners study how documentation protects the client, the firm and the court process.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Main Families of Legal Documents",
+              "learning_objective": "Classify common legal documents into transactional, litigation, advisory, corporate and administrative categories.",
+              "description": "This topic surveys the main families of legal documents: transactional documents such as contracts and deeds; litigation documents such as pleadings, applications, affidavits and written submissions; advisory documents such as memoranda and opinions; corporate records such as resolutions and minutes; and administrative documents such as engagement letters, file notes and time records. Learners practise classifying sample documents and identifying their purpose.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Legal Document Lifecycle",
+              "learning_objective": "Describe the stages a legal document passes through from instruction to archiving.",
+              "description": "This topic traces a document from client instruction and fact gathering through research, first draft, internal review, client review, negotiation, finalisation, execution or filing, and storage. It covers version numbering, sign-off points, and handover between team members. Learners understand where a fresh associate typically contributes and where mistakes most commonly enter the process.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Working Under Supervision and Taking Instructions",
+              "learning_objective": "Apply good practice in receiving, clarifying and recording instructions from supervisors and clients.",
+              "description": "This topic covers how to take clear instructions, ask clarifying questions, confirm scope and deadlines in writing, and record instructions in file notes. It explains escalation when instructions are unclear or conflict with professional duties, and how to present drafts for review with a short covering note on assumptions and open points. Learners practise answering interview questions about handling feedback.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Legal Documentation Vocabulary",
+              "learning_objective": "Recall and correctly use essential terms used in legal documentation.",
+              "description": "This topic builds vocabulary that interviewers expect, including execution, counterpart, recital, schedule, annexure, exhibit, precedent, template, redline, engrossment, attestation, notarisation, stamping, jurisdiction, governing law, privilege, and limitation. Learners define each term in plain language and use it correctly in a sentence, avoiding common confusions such as annexure versus schedule or execution versus delivery.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Professional Ethics, Confidentiality and Privilege in Documentation",
+          "subject_description": "Covers the ethical and legal duties that govern how legal associates create, share and protect documents, including confidentiality, legal professional privilege, conflicts, and data protection.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the duty of confidentiality and the principles of legal professional privilege, identify when documents may lose protection, and apply safe handling practices to client data. They will be able to recognise conflict-of-interest and integrity risks in documentation, and answer interview questions on ethical dilemmas by describing a lawful, escalation-based response rather than a personal shortcut.",
+          "subject_pathway_json": "This subject establishes the ethical boundaries of documentation work by covering confidentiality, privilege, waiver risks, conflict checks, data protection, accuracy duties toward courts, and handling ethical dilemmas in interviews.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Duty of Confidentiality",
+              "learning_objective": "Explain the scope of the duty of confidentiality and how it applies to everyday documentation tasks.",
+              "description": "This topic explains that client information must be protected whether or not it is privileged, and that the duty generally continues after the engagement ends. It covers practical safeguards such as need-to-know access, secure email, avoiding discussion in public places, careful use of personal devices, and not uploading client documents to unapproved tools. Learners review common breach scenarios and their consequences.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Legal Professional Privilege",
+              "learning_objective": "Distinguish legal advice privilege from litigation privilege and identify documents each may protect.",
+              "description": "This topic introduces the two broad forms of privilege recognised in many common law systems: advice privilege for confidential lawyer-client communications made for legal advice, and litigation privilege for documents created for the dominant purpose of contemplated or pending litigation. It notes that the precise rules vary by jurisdiction and that associates should confirm the local position. Learners practise labelling documents and spotting non-privileged material.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Waiver and Loss of Protection",
+              "learning_objective": "Analyse how privilege and confidentiality can be lost through careless documentation practices.",
+              "description": "This topic examines how protection can be waived or lost, for example by forwarding advice to third parties, mixing business and legal content in one email, careless redaction, inadvertent production in discovery, or quoting advice in open correspondence. It covers safeguards such as privilege markings, separate legal channels, redaction checks and clawback arrangements, while noting that a marking alone does not create privilege.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Conflict of Interest Checks",
+              "learning_objective": "Describe the conflict check process and the documentation it requires.",
+              "description": "This topic explains why firms run conflict checks before accepting matters, what information is recorded, and how potential conflicts are escalated and documented. It covers own-interest conflicts, conflicts between current clients, and duties to former clients. Learners understand why an associate must never start substantive work or share documents before conflict clearance and engagement are confirmed.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Protection and Handling Personal Data",
+              "learning_objective": "Apply data protection principles when creating, storing and sharing documents containing personal data.",
+              "description": "This topic introduces principles common to modern data protection laws, such as lawful purpose, data minimisation, accuracy, storage limitation, and security. It covers practical steps such as redacting unnecessary personal data, using secure transfer methods, following retention schedules, and reporting suspected breaches promptly to the right internal contact. Learners are reminded to check the specific law applicable in their jurisdiction.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Duty of Candour and Accuracy Toward Courts",
+              "learning_objective": "Explain why documents filed or relied on before a court must be truthful, accurate and not misleading.",
+              "description": "This topic covers the duty not to mislead the court, the seriousness of false statements in affidavits or pleadings, the need to cite authorities accurately, and the obligation to correct errors once discovered. It also addresses the risk of relying on unverified sources, including AI-generated citations that may be fabricated, and the need to verify every authority against an official or reliable source.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering Ethical Dilemma Questions in Interviews",
+              "learning_objective": "Evaluate ethical scenarios and construct a lawful, escalation-based answer.",
+              "description": "This topic prepares learners for scenario questions such as being asked to backdate a document, finding a mistake in a filed document, or receiving privileged material by accident. It teaches a structured response: identify the issue, state the relevant duty, refuse improper action, escalate to a supervisor or ethics contact, and document the step taken. Learners practise concise, honest answers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Fundamentals of Legal Writing",
+          "subject_description": "Develops the writing skills every legal document depends on: precision, clarity, structure, plain language and consistent defined terms.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write clear, precise and well-structured legal text, using plain language without losing legal accuracy. They will be able to apply consistent defined terms, use words of obligation and permission correctly, avoid ambiguity, and edit their own work for concision. These skills will allow them to perform well in written drafting tests and explain their writing choices during interviews.",
+          "subject_pathway_json": "This subject builds core writing craft through principles of precision and clarity, plain language, sentence and paragraph structure, defined terms, modal verbs of obligation, ambiguity control, and self-editing techniques used in drafting tests.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Principles of Clear and Precise Legal Writing",
+              "learning_objective": "Explain the core principles of precision, clarity, brevity and consistency in legal writing.",
+              "description": "This topic sets out the guiding principles of legal writing: say exactly what is meant, use one term for one idea, prefer short sentences, put the main point first, and write for the intended reader. Learners compare unclear and clear versions of the same clause or paragraph and identify why the clear version reduces interpretation risk.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Plain Language in Legal Documents",
+              "learning_objective": "Apply plain language techniques while preserving legal effect.",
+              "description": "This topic covers replacing archaic expressions such as hereinafter, witnesseth and said party, preferring active voice, reducing nominalisations, and avoiding doublets such as null and void where one word suffices. It also explains when a traditional term of art should be kept because it has settled legal meaning. Learners rewrite sample passages into plain language.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sentence and Paragraph Structure",
+              "learning_objective": "Apply techniques for structuring sentences, paragraphs and headings in legal documents.",
+              "description": "This topic explains one idea per sentence, logical paragraph order, numbered paragraphs, consistent heading hierarchy, and tabulation of conditions or lists. It covers placing the subject and verb close together, using parallel structure in lists, and breaking long clauses into sub-clauses. Learners restructure a dense paragraph into a readable, numbered format.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defined Terms and Interpretation Clauses",
+              "learning_objective": "Apply defined terms correctly and consistently throughout a document.",
+              "description": "This topic covers when to define a term, inline versus centralised definitions, capitalisation conventions, avoiding substantive obligations inside definitions, and checking that every defined term is used and every used term is defined. It also introduces interpretation clauses dealing with headings, singular and plural, and references to statutes. Learners audit a draft for definition errors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Words of Obligation, Permission and Condition",
+              "learning_objective": "Distinguish and correctly use shall, must, will, may, and conditional language.",
+              "description": "This topic explains how modal verbs create different legal effects: obligation, discretion, prohibition, statements of future fact, and conditions precedent. It covers why consistent use matters, common errors such as using shall for both obligation and future tense, and the difference between may not and is not required to. Learners correct sample clauses with inconsistent modals.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Identifying and Removing Ambiguity",
+              "learning_objective": "Analyse drafting for lexical, syntactic and contextual ambiguity and correct it.",
+              "description": "This topic examines common sources of ambiguity, including unclear pronouns, misplaced modifiers, and/or constructions, vague time expressions, inconsistent numbers in words and figures, and undefined references. Learners study how courts may resolve ambiguity against the drafter in some contexts, and practise rewriting ambiguous text so that only one reasonable reading remains.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Editing and Concision",
+              "learning_objective": "Evaluate and revise one's own drafts for accuracy, clarity and length.",
+              "description": "This topic provides an editing routine: first check substance and structure, then sentence-level clarity, then consistency of terms, numbering and cross-references, and finally spelling and formatting. It covers cutting redundant words, reading aloud, and using a checklist. Learners practise editing a draft within a time limit, as is common in written interview tests.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Research and Citation Documentation",
+          "subject_description": "Covers how associates find, verify, record and cite legal authorities, and how research is documented so that others can rely on it.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to plan and carry out structured legal research, identify primary and secondary sources, verify that authorities remain good law, and cite them accurately using a consistent citation style. They will be able to record research trails and summarise findings in a reliable research note. In interviews, they will be able to explain their research method and how they ensure accuracy.",
+          "subject_pathway_json": "This subject equips learners to document research by covering research planning, primary and secondary sources, legal databases, verifying current validity, citation styles, case briefs, and research trail notes.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Planning a Legal Research Task",
+              "learning_objective": "Apply a structured approach to scoping and planning legal research.",
+              "description": "This topic covers clarifying the question, identifying the jurisdiction, relevant facts and deadline, framing issues, choosing search terms, and selecting sources. It explains how to agree scope and time budget with a supervisor and how to record assumptions. Learners practise converting a vague instruction into a clear research plan.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Primary and Secondary Sources of Law",
+              "learning_objective": "Distinguish primary and secondary sources and explain the weight each carries.",
+              "description": "This topic explains primary sources such as constitutions, statutes, subordinate legislation and case law, and secondary sources such as textbooks, commentaries, journal articles and practice guides. It covers binding versus persuasive authority and the hierarchy of courts. Learners identify which sources are appropriate to cite in different documents.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Legal Databases and Official Sources",
+              "learning_objective": "Apply effective search techniques in legal databases and official government sources.",
+              "description": "This topic covers using commercial legal databases and free official sources such as government legislation portals and court websites. It explains Boolean and proximity searching, filters by court and date, and using headnotes and citators. Learners also learn why official or authoritative versions should be preferred when quoting statutory text.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Verifying that Authorities Are Still Good Law",
+              "learning_objective": "Evaluate whether a statute or case remains valid and applicable before relying on it.",
+              "description": "This topic covers checking whether legislation has been amended, repealed or replaced, and whether a case has been overruled, distinguished or doubted on appeal. It explains the use of citators and amendment histories, and the importance of confirming the version in force on the relevant date. Learners understand that citing outdated law is a serious documentation error.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Legal Citation Styles and Conventions",
+              "learning_objective": "Apply a consistent legal citation style to cases, statutes and secondary sources.",
+              "description": "This topic introduces common citation conventions, including neutral citations, law report citations, pinpoint references, short forms, and signals. It notes that citation styles differ between jurisdictions, courts and firms, and that the associate should follow the required style guide consistently. Learners correct a list of inconsistent or incomplete citations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Case Briefs and Case Summaries",
+              "learning_objective": "Create concise case briefs that capture facts, issues, holding and reasoning.",
+              "description": "This topic covers the structure of a case brief: citation, court, material facts, procedural history, issues, holding, ratio decidendi, obiter dicta, and relevance to the current matter. It explains how to separate the binding reasoning from incidental remarks. Learners write a one-page brief from a judgment, a common interview task.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recording Research Trails and Research Notes",
+              "learning_objective": "Create a research note that documents sources consulted, findings and open questions.",
+              "description": "This topic explains why research must be reproducible and how to record search terms, databases used, sources reviewed, key findings, conflicting authorities, and the date the law was checked. It covers a short research note format that a supervisor can review quickly. Learners prepare a research note with clear conclusions and limitations.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Legal Memoranda and Opinion Writing",
+          "subject_description": "Teaches the structure and drafting of internal legal memoranda and client-facing legal opinions, including issue framing, analysis and qualified conclusions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to draft an internal legal memorandum using a recognised structure, frame legal issues precisely, apply law to facts using a logical analytical method, and present balanced conclusions with appropriate assumptions and qualifications. They will also be able to explain how a client-facing opinion differs from an internal memo, preparing them for memo-writing tests and related interview questions.",
+          "subject_pathway_json": "This subject covers advisory documentation through memo purpose and audience, memo structure, issue framing, IRAC-style analysis, handling counter-arguments, assumptions and qualifications, and adapting analysis into client opinion letters.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Purpose and Audience of a Legal Memorandum",
+              "learning_objective": "Explain the purpose of an internal legal memorandum and how audience shapes its content.",
+              "description": "This topic explains that a memo gives an objective analysis to a supervisor or colleague, unlike persuasive submissions. It covers identifying the reader, the decision they need to make, the level of detail required, and the deadline. Learners compare memos written for a partner, an in-house counsel, and a file record.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Standard Structure of a Legal Memo",
+              "learning_objective": "Apply a standard memo structure with heading, questions presented, short answer, facts, analysis and conclusion.",
+              "description": "This topic covers each section of a typical memo: heading with date and matter reference, questions presented, short answers, statement of relevant facts, discussion, and conclusion with recommendations. It explains why short answers should come early and why facts must be stated neutrally and only as instructed. Learners prepare a memo skeleton from a fact pattern.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Framing Legal Issues",
+              "learning_objective": "Analyse a fact pattern to identify and frame precise legal issues.",
+              "description": "This topic teaches how to spot legal issues from facts, separate threshold and substantive issues, and frame each issue as a specific question combining the legal rule and key facts. It covers avoiding issues that are too broad or that assume the answer. Learners practise framing issues from short scenarios used in interview tests.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Applying Law to Facts Using IRAC and Similar Methods",
+              "learning_objective": "Apply IRAC, CREAC or similar methods to structure legal analysis.",
+              "description": "This topic explains Issue, Rule, Application and Conclusion, and related variants that open with the conclusion. It covers stating the rule with authority, applying each element to the facts, using analogous and distinguishable cases, and reaching a reasoned conclusion. Learners write analysis paragraphs and check that every element of the rule is addressed.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Addressing Counter-Arguments and Uncertainty",
+              "learning_objective": "Evaluate opposing arguments and express the level of legal risk accurately.",
+              "description": "This topic covers anticipating the other side's arguments, weighing conflicting authorities, and explaining unsettled areas of law. It introduces calibrated risk language such as likely, arguable and unlikely, and the need to explain the basis for each assessment. Learners revise a one-sided analysis into a balanced one.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Assumptions, Qualifications and Limitations",
+              "learning_objective": "Apply appropriate assumptions, qualifications and scope limitations to legal advice.",
+              "description": "This topic explains why advice should record the facts relied on, documents reviewed, the jurisdiction covered, the date of the law, and matters excluded. It covers standard qualifications without overusing boilerplate that hides the actual advice. Learners draft an assumptions and qualifications section for a sample memo.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Drafting Client Opinion and Advice Letters",
+              "learning_objective": "Create a client-facing advice letter that converts internal analysis into clear, actionable guidance.",
+              "description": "This topic covers adapting a memo for a client: leading with the answer, using less technical language, giving practical options and next steps, stating risks clearly, and keeping privileged content appropriately marked. It also explains that formal opinions are usually signed off by senior lawyers. Learners convert a memo extract into a short advice letter.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Client and Professional Correspondence",
+          "subject_description": "Covers engagement documentation, client emails and letters, correspondence with opposing parties, file notes and attendance records.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to draft professional emails and letters to clients, opposing counsel, courts and third parties using the correct tone and format. They will be able to explain the content of engagement letters, write accurate file notes and attendance notes, and recognise the risks of open and without-prejudice correspondence. This prepares them for written correspondence tasks and questions on professional communication.",
+          "subject_pathway_json": "This subject covers communication documents, including engagement letters, email etiquette, formal letters, correspondence with opposing parties, without-prejudice communications, file and attendance notes, and recording time.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Engagement Letters and Terms of Business",
+              "learning_objective": "Describe the purpose and key contents of an engagement letter.",
+              "description": "This topic explains how engagement letters confirm the client identity, scope of work, exclusions, responsible lawyers, fee basis, billing arrangements, conflict confirmation, confidentiality, and complaint procedures. It explains why clear scope protects both client and firm. Learners identify missing elements in a sample engagement letter.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Email Writing",
+              "learning_objective": "Apply professional standards to legal emails, including subject lines, structure and recipients.",
+              "description": "This topic covers clear subject lines with matter references, leading with the purpose, numbered action points, appropriate tone, and careful checking of recipients, attachments and reply-all. It explains the risk of sending privileged or confidential material to the wrong party and the value of a short pause before sending. Learners rewrite a poorly structured email.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Formal Legal Letters",
+              "learning_objective": "Apply the conventions of formal letter writing in legal practice.",
+              "description": "This topic covers letterhead, references, dates, addressee details, headings, numbered paragraphs, enclosures, and sign-off conventions. It explains letters to courts, registries and government authorities, and why tone must stay measured. Learners draft a short formal letter requesting documents from a third party.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Correspondence with Opposing Parties and Counsel",
+              "learning_objective": "Analyse the risks and tone requirements when corresponding with the other side.",
+              "description": "This topic covers communicating only through the other party's lawyer once they are represented, keeping correspondence courteous and factual, avoiding admissions, and recognising that open letters may be shown to a court later. It covers letters before action and responses to demands at a basic level. Learners review sample letters for risky statements.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Without Prejudice and Settlement Communications",
+              "learning_objective": "Explain the purpose and limits of without prejudice communications.",
+              "description": "This topic explains that in many common law jurisdictions, genuine settlement communications marked or made without prejudice are generally protected from being shown to the court on liability, subject to exceptions. It covers why the label alone is not decisive, when without prejudice save as to costs may be used, and why local rules must be checked. Learners identify correct and incorrect uses.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "File Notes and Attendance Notes",
+              "learning_objective": "Create accurate file notes and attendance notes of meetings and calls.",
+              "description": "This topic explains recording the date, time, participants, duration, matters discussed, instructions received, advice given, and agreed next steps. It covers writing notes promptly, distinguishing facts from opinions, and why such notes can become important evidence in later disputes. Learners prepare an attendance note from a short call transcript.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Time Recording and Matter Administration",
+              "learning_objective": "Apply accurate time recording and matter administration practices.",
+              "description": "This topic covers why law firms record time, how to write clear narrative entries, recording time promptly, and avoiding vague or inflated entries. It also covers opening matters, maintaining task lists, tracking deadlines, and updating supervisors. Learners write time entries for a set of tasks and discuss honesty in billing during interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Contract Drafting Fundamentals",
+          "subject_description": "Introduces the anatomy of a commercial contract and the drafting of its key clauses, with emphasis on precise, enforceable and balanced language.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the essential elements of a valid contract, describe the standard structure of a commercial agreement, and draft common clauses such as definitions, obligations, payment, term and termination, confidentiality, liability, indemnity, dispute resolution and boilerplate. They will be able to explain the purpose and risk of each clause, preparing them for clause-drafting exercises and contract questions in interviews.",
+          "subject_pathway_json": "This subject covers transactional drafting through contract formation basics, agreement anatomy, operative clauses, payment and termination, risk allocation clauses, dispute resolution and governing law, boilerplate, and use of precedents and templates.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Essentials of a Valid Contract",
+              "learning_objective": "Explain the essential elements of a valid and enforceable contract.",
+              "description": "This topic covers offer, acceptance, consideration where required, intention to create legal relations, capacity, free consent, lawful object, and certainty of terms. It explains void and voidable agreements at a general level and notes that requirements differ by jurisdiction and contract type, such as contracts requiring writing, stamping or registration. Learners relate each element to drafting choices.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Anatomy of a Commercial Agreement",
+              "learning_objective": "Describe the standard structure and sequence of parts in a commercial agreement.",
+              "description": "This topic covers the title, date, parties clause, recitals, definitions and interpretation, conditions, operative provisions, representations and warranties, covenants, termination, boilerplate, signature blocks, and schedules. It explains the function of each part and why recitals usually do not create obligations. Learners label the parts of a sample agreement.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Drafting Parties, Recitals and Operative Provisions",
+              "learning_objective": "Apply correct techniques for drafting the parties clause, recitals and core obligations.",
+              "description": "This topic covers stating full legal names, registration numbers and addresses, using short-form party definitions, drafting concise background recitals, and expressing obligations with a clear actor, action, standard and time. Learners draft operative clauses for a simple services agreement and check each obligation against the commercial deal.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Payment, Term and Termination Clauses",
+              "learning_objective": "Apply drafting techniques for payment, duration, renewal and termination provisions.",
+              "description": "This topic covers price and payment mechanics, invoicing, late payment, taxes, commencement and duration, renewal, termination for convenience, termination for breach with cure periods, insolvency triggers, and consequences of termination including survival clauses. Learners draft a termination clause and identify gaps such as missing notice periods.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Risk Allocation: Warranties, Indemnities and Limitation of Liability",
+              "learning_objective": "Analyse how warranties, indemnities and liability caps allocate risk between parties.",
+              "description": "This topic distinguishes representations, warranties and indemnities, and explains limitation and exclusion of liability, caps, carve-outs, and the interaction between them. It notes that some liabilities cannot lawfully be excluded and that enforceability rules vary by jurisdiction. Learners analyse a sample clause to identify which party bears which risk.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Confidentiality, Intellectual Property and Data Clauses",
+              "learning_objective": "Apply drafting techniques for confidentiality, intellectual property ownership and data protection clauses.",
+              "description": "This topic covers defining confidential information, permitted disclosures, exceptions, duration and return of information; ownership and licensing of intellectual property created under the contract; and basic data protection obligations. Learners draft a mutual confidentiality clause and explain each exception.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Dispute Resolution and Governing Law Clauses",
+              "learning_objective": "Explain the options for dispute resolution and governing law and draft basic clauses.",
+              "description": "This topic covers escalation clauses, mediation, arbitration and court jurisdiction, the key contents of an arbitration clause such as seat, rules, number of arbitrators and language, and the choice of governing law. It highlights pathological clauses that are unclear or contradictory. Learners correct a defective dispute resolution clause.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Boilerplate Clauses",
+              "learning_objective": "Explain the function of common boilerplate clauses and recognise risks in copying them without thought.",
+              "description": "This topic covers entire agreement, notices, assignment, amendment, waiver, severability, force majeure, counterparts, third-party rights, and further assurance clauses. It explains why boilerplate must be tailored to the deal and jurisdiction and how notice clauses frequently cause disputes. Learners explain each clause in one plain sentence.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Precedents and Templates Responsibly",
+              "learning_objective": "Evaluate when and how to adapt precedents and templates to a new transaction.",
+              "description": "This topic covers selecting the right precedent, checking it is current, removing irrelevant provisions and leftover names from previous matters, updating cross-references and definitions, and flagging deviations from standard positions. It explains the risks of blind copying. Learners review a template-based draft for carry-over errors.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Contract Review, Redlining and Negotiation Documentation",
+          "subject_description": "Covers reviewing third-party contracts, issue spotting, redlining, preparing issues lists, and documenting negotiation and execution.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to review a contract systematically against client instructions, identify legal and commercial risks, mark up drafts using tracked changes with explanatory comments, and prepare issues lists and negotiation trackers. They will also be able to describe execution formalities, version control, and post-signing records. These skills prepare them for contract-review exercises common in associate interviews.",
+          "subject_pathway_json": "This subject covers the review side of transactional work, including review methodology, issue spotting, redlining and comments, issues lists, version control, execution formalities, and post-execution records and obligation tracking.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Systematic Contract Review Methodology",
+              "learning_objective": "Apply a structured method to review a contract on behalf of a client.",
+              "description": "This topic covers understanding the client's position and commercial goals, reading the whole document first, checking definitions and cross-references, reviewing each clause against a checklist or playbook, and recording issues by priority. It explains reviewing from the client's perspective rather than seeking a perfect document. Learners review a short agreement with a checklist.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Issue Spotting and Risk Assessment",
+              "learning_objective": "Analyse contract terms to identify legal, commercial and practical risks.",
+              "description": "This topic covers spotting one-sided obligations, unlimited liabilities, broad indemnities, vague performance standards, unclear payment terms, unfavourable termination rights, missing protections, and inconsistencies. It explains rating risks as high, medium or low with reasons. Learners prepare a short risk summary for a supervisor.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Redlining and Tracked Changes",
+              "learning_objective": "Apply professional redlining practices using tracked changes and comparison tools.",
+              "description": "This topic covers marking up with tracked changes, adding concise explanatory comments, avoiding unexplained stylistic edits, running document comparisons, and checking that the comparison captures all changes. It covers removing internal comments and metadata before sending externally. Learners mark up a clause and write comments suitable for the other side.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparing Issues Lists and Negotiation Trackers",
+              "learning_objective": "Create an issues list that records open points, positions and agreed outcomes.",
+              "description": "This topic covers the format of an issues list or negotiation tracker: clause reference, issue, each party's position, proposed compromise, status and owner. It explains how trackers keep negotiation organised across rounds and support clear client reporting. Learners build an issues list from a marked-up draft.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Version Control and Document Naming",
+              "learning_objective": "Apply version control conventions to prevent errors with multiple drafts.",
+              "description": "This topic covers version numbering, file naming conventions, recording who changed what and when, storing drafts in the document management system, and confirming that the final version is the agreed one. It explains common errors such as sending an outdated draft or signing the wrong version. Learners design a naming convention for a deal.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Execution Formalities",
+              "learning_objective": "Describe common execution formalities and the documentation they require.",
+              "description": "This topic covers signing authority, signature blocks for individuals and companies, witnessing, attestation, notarisation, stamping and registration where required, counterparts, and electronic signatures. It stresses that requirements depend on document type and jurisdiction and must be checked. Learners prepare a signing checklist for a simple agreement.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Post-Execution Records and Obligation Tracking",
+              "learning_objective": "Apply practices for storing executed documents and tracking key obligations and dates.",
+              "description": "This topic covers collecting signed originals and counterparts, preparing conformed copies, archiving in the document management system, recording key dates such as renewals and notice deadlines, and preparing contract summaries for clients. Learners create a key-terms summary and obligation calendar for a signed contract.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Corporate and Transactional Documentation",
+          "subject_description": "Covers the documentation of corporate governance and transactions, including constitutional documents, board and shareholder records, statutory filings, and due diligence.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe a company's constitutional documents and statutory registers, draft board and shareholder resolutions and minutes, and explain the documentation flow of a typical corporate transaction. They will be able to conduct basic due diligence document review and record findings in a due diligence report, preparing them for corporate-practice interview questions.",
+          "subject_pathway_json": "This subject covers corporate documentation through constitutional documents, board and shareholder resolutions, minutes, statutory registers and filings, powers of attorney, due diligence reviews and reports, and closing documentation.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Company Constitutional Documents",
+              "learning_objective": "Explain the purpose and key contents of a company's constitutional documents.",
+              "description": "This topic covers incorporation documents and the company's constitution, such as memorandum and articles of association or their equivalents, and how they govern share capital, directors' powers and meeting procedures. It explains why associates check the constitution before preparing resolutions. Learners locate key provisions in sample articles.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Board and Shareholder Resolutions",
+              "learning_objective": "Apply correct structure and approval requirements when drafting resolutions.",
+              "description": "This topic covers the difference between board and shareholder decisions, ordinary and special resolutions, written resolutions, quorum and voting requirements, and the standard structure of a resolution. It notes that thresholds depend on the applicable company law and constitution. Learners draft a board resolution approving a contract and authorising a signatory.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Minutes of Meetings",
+              "learning_objective": "Create accurate and concise minutes of board or shareholder meetings.",
+              "description": "This topic covers recording attendance, quorum, declarations of interest, matters discussed, decisions taken, dissent where relevant, and action points. It explains why minutes should be accurate, balanced and not verbatim, and why they are important evidence of decisions. Learners write minutes from a short meeting summary.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Statutory Registers and Regulatory Filings",
+              "learning_objective": "Describe the statutory registers and filings associated with common corporate actions.",
+              "description": "This topic covers registers of members, directors and charges, and the forms filed with the companies registry after events such as director appointments, share allotments and changes to the constitution. It emphasises tracking filing deadlines and checking current forms on the official registry website. Learners prepare a post-meeting filing checklist.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Powers of Attorney and Authority Documents",
+              "learning_objective": "Explain the purpose, scope and formalities of powers of attorney and authority letters.",
+              "description": "This topic covers general and specific powers of attorney, authority letters, board authorisations, the importance of a clearly defined scope, execution and notarisation formalities, and revocation. It explains verifying a counterparty's authority before relying on a signature. Learners review a power of attorney for scope problems.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Legal Due Diligence Document Review",
+              "learning_objective": "Analyse documents in a data room to identify legal risks in a transaction.",
+              "description": "This topic covers the purpose of due diligence, request lists, organising a virtual data room review, reviewing contracts for change-of-control, assignment and exclusivity clauses, checking title, licences, litigation and employment records, and logging findings consistently. Learners review sample documents and record red flags.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Due Diligence Reports",
+              "learning_objective": "Create a due diligence report that presents findings by risk level with recommendations.",
+              "description": "This topic covers report formats such as executive summary, red-flag reports and full reports, structuring findings by category, rating risk, and recommending actions such as conditions precedent, specific indemnities or price adjustments. It explains recording scope limitations and documents not provided. Learners prepare a short red-flag summary.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Closing Checklists and Transaction Bibles",
+              "learning_objective": "Apply closing checklists to manage signing and completion documentation.",
+              "description": "This topic covers preparing closing checklists listing each document, responsible party, signatories and status, managing conditions precedent, coordinating signing, and compiling the final set of executed documents into a transaction bible. Learners build a closing checklist for a small share purchase.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Litigation Pleadings and Court Documentation",
+          "subject_description": "Covers the drafting, formatting, filing and tracking of litigation documents, from pre-action notices to pleadings, applications and written submissions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the stages of a civil proceeding and the documents produced at each stage, draft basic pleadings and applications in the correct structure, comply with court formatting and filing requirements, and maintain accurate court calendars and limitation records. They will be able to explain how they would prepare a court bundle and track deadlines in interview questions.",
+          "subject_pathway_json": "This subject covers litigation documentation through the stages of civil proceedings, pre-action notices, pleadings, interim applications, written submissions, court formatting and filing rules, limitation and deadline management, and court bundles.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Stages of a Civil Proceeding and Their Documents",
+              "learning_objective": "Describe the main stages of civil litigation and the documents produced at each stage.",
+              "description": "This topic outlines pre-action steps, commencement, pleadings, interim applications, disclosure or discovery, evidence, trial, judgment and enforcement, and appeals at a general level. It maps typical documents to each stage while noting that names and procedures vary by jurisdiction and forum. Learners build a stage-by-document map.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pre-Action Notices and Demand Letters",
+              "learning_objective": "Apply correct structure and tone when drafting a pre-action notice or demand letter.",
+              "description": "This topic covers identifying the parties, setting out facts and the legal basis of the claim, stating the remedy sought, giving a reasonable deadline, and enclosing key documents. It notes statutory notice requirements in certain claims and the need for measured, non-threatening language. Learners draft a demand letter from a fact pattern.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Drafting Pleadings: Plaints, Complaints and Statements of Claim",
+              "learning_objective": "Apply the principles of pleading material facts to draft a basic claim.",
+              "description": "This topic covers the structure of a claim document: court and parties, jurisdiction, cause of action, material facts in numbered paragraphs, relief sought, valuation where required, and verification. It explains pleading facts rather than evidence or argument. Learners draft a short claim for a simple breach of contract.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Drafting Defences, Replies and Counterclaims",
+              "learning_objective": "Analyse a claim and draft a structured defence that responds to each allegation.",
+              "description": "This topic covers responding paragraph by paragraph by admitting, denying or not admitting allegations, raising preliminary objections, setting out the defendant's version of facts, and pleading counterclaims or set-off. It explains why unanswered allegations may be treated as admitted under many procedural rules. Learners map a defence to a claim.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interim Applications and Written Submissions",
+              "learning_objective": "Create a basic interim application and a structured written submission.",
+              "description": "This topic covers applications for urgent or procedural relief, such as injunctions, extensions of time or amendments, including the application, supporting affidavit and draft order. It also covers written submissions with issues, facts, law, argument and relief, citing authorities accurately. Learners outline an application for an extension of time.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Court Formatting and Filing Requirements",
+              "learning_objective": "Apply court rules on formatting, indexing, pagination, verification and filing.",
+              "description": "This topic covers paper size, margins, fonts, numbering, indexes, pagination, verification, court fees, number of copies, and electronic filing systems. It explains that each court may have its own practice directions and that defects can lead to rejection or delay. Learners check a draft filing against a formatting checklist.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Limitation Periods and Deadline Management",
+              "learning_objective": "Evaluate deadlines and maintain accurate litigation calendars to prevent missed limitation periods.",
+              "description": "This topic covers the concept of limitation periods, procedural deadlines set by rules and court orders, computing time, recording deadlines in calendars with reminders, and double-checking with a supervisor. It stresses that missed deadlines are among the most serious associate errors. Learners compute and record deadlines from a sample order.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Preparing Court Bundles and Case Files",
+              "learning_objective": "Apply best practice in preparing indexed, paginated court bundles and case files.",
+              "description": "This topic covers selecting documents, chronological or thematic ordering, indexing, pagination, electronic bundle conventions, hyperlinking, and serving bundles on time. It also covers maintaining a clean litigation file with pleadings, orders and correspondence. Learners prepare an index for a hearing bundle.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Evidence, Affidavits and Disclosure Documentation",
+          "subject_description": "Covers documenting and preserving evidence, drafting affidavits and witness statements, and managing disclosure or discovery and document production.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the main categories of evidence and the documentary requirements for admissibility at a general level, draft affidavits and witness statements in the witness's own account, and manage exhibits. They will be able to describe litigation holds, document collection, review and production, privilege logs, and chronologies, preparing them for evidence-related interview questions.",
+          "subject_pathway_json": "This subject covers evidentiary documentation through types of evidence, document preservation and legal holds, affidavits and witness statements, exhibits, disclosure and discovery review, privilege logs and redaction, and chronologies and dramatis personae.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Types of Evidence and Documentary Evidence",
+              "learning_objective": "Explain the main types of evidence and the role of documentary and electronic evidence.",
+              "description": "This topic covers oral, documentary, real and electronic evidence, primary and secondary documentary evidence, and why authenticity and chain of custody matter. It notes that admissibility rules for electronic records, including certification requirements, differ by jurisdiction and have been reformed in some countries, so current law must be checked. Learners classify evidence in a scenario.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Document Preservation and Legal Holds",
+              "learning_objective": "Apply legal hold procedures to preserve relevant documents and data.",
+              "description": "This topic covers the duty to preserve relevant documents once litigation is reasonably anticipated, issuing legal hold notices, identifying custodians and data sources, suspending routine deletion, and documenting compliance. It explains the risks of spoliation. Learners draft a short legal hold notice.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Drafting Affidavits and Witness Statements",
+              "learning_objective": "Create an affidavit or witness statement that is accurate and in the witness's own account.",
+              "description": "This topic covers structure, first-person numbered paragraphs, distinguishing personal knowledge from information and belief with sources stated, avoiding argument and leading content, and verification or statement-of-truth requirements. It stresses that the associate must never put words into a witness's mouth or include anything the witness cannot confirm. Learners draft a short affidavit.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Exhibits and Annexures",
+              "learning_objective": "Apply correct practice in identifying, marking and referencing exhibits.",
+              "description": "This topic covers selecting exhibits, consistent exhibit labelling, exhibit cover sheets, cross-referencing exhibits accurately in the affidavit, ensuring copies are legible and complete, and certification requirements where applicable. Learners match exhibits to paragraphs in a sample affidavit and correct referencing errors.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Disclosure and Discovery Document Review",
+              "learning_objective": "Analyse documents for relevance, responsiveness and privilege during disclosure or discovery.",
+              "description": "This topic covers the purpose of disclosure or discovery, collecting documents from custodians, review protocols, coding documents for relevance and privilege, quality control sampling, and the role of review platforms and technology-assisted review. Learners code a small document set against a review protocol.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Privilege Logs and Redaction",
+              "learning_objective": "Apply correct techniques to prepare privilege logs and redact documents safely.",
+              "description": "This topic covers describing withheld documents without revealing privileged content, standard privilege log fields, and redaction for privilege, confidentiality or personal data. It explains secure redaction that removes underlying text and metadata, rather than visual overlays that can be reversed. Learners prepare log entries and check a redacted file.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Chronologies and Dramatis Personae",
+              "learning_objective": "Create a chronology and a list of key persons from case documents.",
+              "description": "This topic covers building a chronology with date, event, source document reference and significance, distinguishing agreed and disputed facts, and preparing a dramatis personae listing key individuals and entities with roles. It explains how these tools support case strategy and witness preparation. Learners build a chronology from a document set.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Document Management Systems and Legal Technology",
+          "subject_description": "Covers how legal documents are stored, organised, retained and produced using document management systems, productivity tools, and emerging legal technology, including AI.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain how law firms organise and store documents, use document management and productivity tools efficiently, apply records retention and secure disposal policies, and describe how legal technology, including contract lifecycle management and generative AI tools, can support documentation. They will be able to explain the verification and confidentiality safeguards required when using technology, which is a frequent interview topic.",
+          "subject_pathway_json": "This subject covers documentation infrastructure through document management systems, file organisation, word-processing proficiency, records retention, contract lifecycle management and automation, responsible use of AI tools, and information security.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Document Management Systems",
+              "learning_objective": "Describe the features and correct use of legal document management systems.",
+              "description": "This topic covers matter-centric filing, profiling documents with metadata, check-in and check-out, version history, access controls, email filing, and searching. It explains why documents should be saved to the system rather than personal drives or desktops. Learners describe how they would file and locate documents for a new matter.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "File Organisation and Naming Conventions",
+              "learning_objective": "Apply consistent folder structures and naming conventions to legal matter files.",
+              "description": "This topic covers standard folder structures by document type, consistent naming with date, document type, party and version, and maintaining a clear distinction between drafts, final and executed versions. Learners design a folder structure for a litigation matter and a transaction.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Word Processing Skills for Legal Documents",
+              "learning_objective": "Apply advanced word-processing features to produce consistent legal documents.",
+              "description": "This topic covers styles and automatic numbering, cross-references, tables of contents, defined-term consistency checks, tracked changes and comparisons, removing metadata, and converting to PDF correctly. It explains how poor formatting causes numbering and cross-reference errors. Learners repair a document with broken numbering.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Records Retention and Secure Disposal",
+              "learning_objective": "Apply records retention schedules and secure disposal practices.",
+              "description": "This topic covers why records are retained, retention periods driven by law, regulation and firm policy, handling original documents, archiving closed files, and secure destruction. It explains that legal holds override routine destruction. Learners identify retention actions for a closed matter.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Contract Lifecycle Management and Document Automation",
+              "learning_objective": "Explain how contract lifecycle management and automation tools support documentation work.",
+              "description": "This topic covers template automation, clause libraries, questionnaires that generate documents, contract repositories, approval workflows, e-signature integration, and obligation tracking. It explains benefits such as consistency and speed, and the need for lawyers to maintain and review templates. Learners describe a workflow for automating a non-disclosure agreement.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Responsible Use of AI in Legal Documentation",
+              "learning_objective": "Evaluate the benefits, risks and safeguards of using AI tools for legal research and drafting.",
+              "description": "This topic covers uses such as summarisation, first drafts, clause comparison and review, and risks such as fabricated citations, outdated law, bias, and confidentiality breaches. It explains following firm policy, using approved tools only, not entering client data into unapproved systems, and verifying every output against primary sources. Learners prepare an interview answer on AI use.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Information Security for Legal Documents",
+              "learning_objective": "Apply information security practices to protect legal documents from loss and unauthorised access.",
+              "description": "This topic covers strong authentication, phishing awareness, verifying payment or bank detail changes by phone, encryption, secure file sharing, clean desk practices, and incident reporting. It explains why law firms are frequent targets of cyber fraud. Learners identify red flags in a suspicious email requesting documents.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Quality Control, Proofreading and Documentation Risk Management",
+          "subject_description": "Covers the review techniques and risk controls that ensure legal documents are accurate, consistent and ready to send, sign or file.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply a structured quality control process to legal documents, proofread for substantive and typographical errors, verify facts, figures, names and cross-references, and use checklists and second reviews. They will be able to identify common high-risk documentation errors and describe how to respond when an error is discovered, preparing them to discuss attention to detail convincingly in interviews.",
+          "subject_pathway_json": "This subject covers documentation quality through common error types, proofreading techniques, fact and figure verification, cross-reference and consistency checks, checklists and peer review, final pre-dispatch checks, and error correction and escalation.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Common High-Risk Documentation Errors",
+              "learning_objective": "Analyse the most frequent and costly errors in legal documents.",
+              "description": "This topic covers wrong party names, incorrect dates and amounts, mismatched numbers in words and figures, outdated law, broken cross-references, missing pages or schedules, leftover text from precedents, wrong version sent, and missed deadlines. It explains the consequences of each. Learners spot planted errors in a sample document.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Proofreading Techniques",
+              "learning_objective": "Apply effective proofreading techniques to legal documents.",
+              "description": "This topic covers proofreading in separate passes for different error types, reading on paper or at a different zoom, reading aloud, reading backwards for spelling, and checking headings, numbering and formatting. It explains why spell-check alone is insufficient for legal documents. Learners proofread a page under time pressure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Verifying Facts, Figures and Names",
+              "learning_objective": "Apply verification methods to confirm facts, figures, names and dates against source documents.",
+              "description": "This topic covers checking party names against registry records or identity documents, verifying amounts and calculations, confirming dates against source documents, and recording the source for key facts. It explains a tick-and-tie approach. Learners verify a draft's key data against a set of source documents.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Consistency and Cross-Reference Checks",
+              "learning_objective": "Apply checks for consistency of terms, numbering and cross-references.",
+              "description": "This topic covers confirming defined terms are used consistently, clause numbering is sequential, cross-references point to the correct clause, schedules match references, and formatting is uniform. It explains automated and manual checks. Learners correct cross-reference errors after clauses have been renumbered.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Checklists and Peer Review",
+              "learning_objective": "Create a quality control checklist suitable for a specific document type.",
+              "description": "This topic covers why checklists reduce errors, what a document-specific checklist should contain, and how peer review or second-pair-of-eyes review is organised. It explains presenting work for review with notes on assumptions and open points. Learners build a checklist for a court filing or a contract.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Final Checks Before Sending, Signing or Filing",
+              "learning_objective": "Apply final pre-dispatch checks to prevent irreversible errors.",
+              "description": "This topic covers confirming the correct version, recipients, attachments, signatures, dates, enclosures, fees and filing format, removing internal comments and metadata, and obtaining supervisor approval where required. It explains that sent or filed documents are often difficult to recall. Learners complete a pre-dispatch checklist on a sample email and filing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling and Escalating Documentation Errors",
+              "learning_objective": "Evaluate an appropriate response when a documentation error is discovered.",
+              "description": "This topic covers acting promptly, informing the supervisor immediately, assessing impact, avoiding concealment or unilateral fixes, correcting the record properly, and documenting the steps taken. It explains how firms manage potential claims and why honesty protects the client and the associate. Learners prepare an interview answer about a past mistake.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness for Legal Associate Documentation Roles",
+          "subject_description": "Prepares fresh graduates to perform in technical, behavioural and practical drafting interviews for legal associate roles with a documentation focus.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to anticipate the types of interview questions and tests used for legal associate roles, answer technical documentation questions clearly, structure behavioural answers using the STAR method, perform well in timed drafting and review tests, and present their academic work, internships and writing samples effectively. They will also be able to ask informed questions of interviewers and follow up professionally.",
+          "subject_pathway_json": "This subject converts knowledge into interview performance by covering the recruitment process, technical questions, behavioural answers, situational judgement, timed drafting tests, writing samples and internship experience, and questions to ask and follow-up.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Documentation"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Understanding the Legal Associate Recruitment Process",
+              "learning_objective": "Describe common recruitment stages and assessments for legal associate roles.",
+              "description": "This topic covers application screening, written tests, case studies, drafting and review exercises, technical and partner interviews, and human resources rounds. It explains how law firms, in-house teams and legal process outsourcing providers may assess candidates differently. Learners map their preparation plan to each stage.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering Technical Documentation Questions",
+              "learning_objective": "Apply structured techniques to answer technical questions on drafting, research and procedure.",
+              "description": "This topic covers common questions such as the difference between a warranty and an indemnity, the parts of a contract, how to verify that a case is still good law, what goes into an affidavit, and how to manage limitation deadlines. It teaches answering with a definition, an example, and a practical note. Learners rehearse model answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions Using the STAR Method",
+              "learning_objective": "Create concise behavioural answers using the Situation, Task, Action, Result method.",
+              "description": "This topic covers questions on attention to detail, handling tight deadlines, receiving critical feedback, teamwork, and managing mistakes. It explains selecting honest examples from moot courts, internships, research projects and coursework, and quantifying results where possible. Learners write and rehearse three STAR answers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Situational Judgement and Practical Scenarios",
+              "learning_objective": "Evaluate workplace scenarios and select professional, compliant responses.",
+              "description": "This topic covers scenarios such as conflicting instructions from two supervisors, a deadline that cannot be met, a client asking for advice outside scope, discovering an error in a sent document, and pressure to cut corners. It teaches prioritising client interests, legal duties, transparency and escalation. Learners compare strong and weak responses.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Timed Drafting and Review Tests",
+              "learning_objective": "Apply time management and drafting strategies under test conditions.",
+              "description": "This topic covers reading the instructions carefully, planning before writing, allocating time per task, using clear structure, stating assumptions, prioritising substantive accuracy over polish, and reserving time to proofread. It covers common formats such as clause drafting, memo writing, email to client, and contract markup. Learners complete a mock timed test.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting Writing Samples, Internships and Academic Work",
+              "learning_objective": "Evaluate and present writing samples and experiences that best demonstrate documentation skills.",
+              "description": "This topic covers choosing a strong, recent writing sample, removing confidential information and obtaining permissions, explaining one's own contribution honestly, and linking internship tasks and moot court work to role requirements. Learners prepare a two-minute walkthrough of their writing sample.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questions to Ask Interviewers and Professional Follow-Up",
+              "learning_objective": "Create thoughtful questions for interviewers and a professional follow-up message.",
+              "description": "This topic covers asking about training and supervision, practice areas, typical documentation work for junior associates, use of legal technology, and feedback culture. It also covers a brief, timely thank-you email that refers to points discussed. Learners draft three questions and a follow-up email.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Legal Associate",
+                  "industry": "Legal Services",
+                  "level": "Fresh Graduates",
+                  "skill": "Documentation",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Documentation"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,1806 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Network Security Interview Prep Guide for Fresh Graduates in Cybersecurity",
+      "proficiency_pathway_description": "A complete, sequenced interview-preparation pathway for fresh graduates targeting entry-level Security Analyst (SOC) roles, with a strong focus on network security. It covers networking fundamentals, security principles and cryptography, network attacks, defensive architecture, packet and log analysis, SIEM queries and detection rules, SOC triage, threat intelligence frameworks, incident response, endpoint and malware triage, vulnerability management, compliance and ethics, and practical and behavioural interview readiness.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain the networking and security fundamentals that underpin SOC work and describe how common network attacks operate and how they are detected. They will analyse packet captures and logs from firewalls, proxies, DNS, Windows and Linux systems, write basic SIEM queries and detection rules, and triage alerts using a structured, evidence-based workflow. They will also apply threat intelligence frameworks and the incident response lifecycle to realistic scenarios, respect legal and ethical boundaries, and communicate their skills, projects and reasoning confidently in technical, practical and behavioural interviews.",
+      "proficiency_pathway_pathway_json": "This proficiency pathway prepares fresh graduates for Security Analyst (SOC) interviews by moving from networking and security foundations, through attacks and defensive controls, into hands-on traffic and log analysis, SIEM detection, SOC operations, threat intelligence and incident response, and finally into compliance, ethics and interview technique. The pathway contains 14 subjects to be studied in this order: (1) Networking Fundamentals for Security Analysts; (2) Core Security Principles and Cryptography; (3) Network Threats and Attack Techniques; (4) Network Security Controls and Architecture; (5) Packet Analysis and Network Traffic Monitoring; (6) Log Sources and Log Analysis; (7) SIEM and Detection Engineering Fundamentals; (8) SOC Operations and Alert Triage; (9) Threat Intelligence and Security Frameworks; (10) Incident Response Process; (11) Endpoint Security and Malware Analysis Basics; (12) Vulnerability Management Basics; (13) Security Governance, Compliance, Legal and Ethics; (14) Interview Readiness: Scenarios, Projects and Behavioural Preparation.",
+      "no_of_subjects": "14",
+      "subjects": [
+        {
+          "subject_name": "Networking Fundamentals for Security Analysts",
+          "subject_description": "Builds the networking foundation every SOC interview tests first: how data moves across networks, how addressing works, and how core protocols behave, so that candidates can later recognise abnormal traffic.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the OSI and TCP/IP models, calculate subnets, describe the behaviour of TCP, UDP, ICMP, ARP, DNS, DHCP and HTTP, and relate each protocol to the logs and packets a SOC analyst reviews. They will answer foundational networking interview questions confidently and use precise vocabulary when describing how normal traffic differs from suspicious traffic.",
+          "subject_pathway_json": "The Networking Fundamentals for Security Analysts subject is sequenced so that each topic builds on the previous one. Learners progress through the following 8 topics in order: (1) OSI and TCP/IP Models; (2) IP Addressing and Subnetting; (3) TCP, UDP and the Three-Way Handshake; (4) Common Ports, Protocols and Services; (5) ARP, ICMP and DHCP; (6) DNS Resolution and Security Relevance; (7) HTTP, HTTPS and Web Traffic Basics; (8) Routing, Switching, VLANs and NAT. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "OSI and TCP/IP Models",
+              "learning_objective": "Learners will be able to describe each layer of the OSI and TCP/IP models and map common protocols, devices and attacks to the correct layer.",
+              "description": "This topic covers the seven OSI layers and the four TCP/IP layers, encapsulation and decapsulation, protocol data units such as frames, packets and segments, and the mapping of devices like switches, routers and firewalls to layers. It also explains why interviewers ask which layer an attack targets, with examples such as ARP spoofing at Layer 2, IP spoofing at Layer 3, SYN floods at Layer 4 and SQL injection at Layer 7.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IP Addressing and Subnetting",
+              "learning_objective": "Learners will be able to calculate network addresses, broadcast addresses, host ranges and CIDR blocks, and distinguish public, private and special-purpose IPv4 and IPv6 addresses.",
+              "description": "This topic covers IPv4 address structure, subnet masks and CIDR notation, calculating usable hosts, RFC 1918 private ranges, loopback and APIPA addresses, and an introduction to IPv6 notation. It explains why analysts must instantly recognise internal versus external addresses when triaging alerts, and how subnetting knowledge supports firewall rules, network segmentation and scoping an incident to the affected hosts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "TCP, UDP and the Three-Way Handshake",
+              "learning_objective": "Learners will be able to explain connection-oriented and connectionless transport, describe the TCP handshake and teardown, and interpret TCP flags seen in captures and logs.",
+              "description": "This topic covers the differences between TCP and UDP, the SYN, SYN-ACK, ACK handshake, FIN and RST teardown, TCP flags, sequence and acknowledgement numbers, and connection states. It links these concepts to security observations, including half-open connections from SYN floods, RST responses during port scans, and why UDP-based protocols such as DNS are frequently abused for amplification attacks and data exfiltration.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Ports, Protocols and Services",
+              "learning_objective": "Learners will be able to recall well-known ports and their services and explain which services are commonly targeted or abused by attackers.",
+              "description": "This topic covers well-known ports including 20/21 FTP, 22 SSH, 23 Telnet, 25 SMTP, 53 DNS, 80 HTTP, 443 HTTPS, 110 POP3, 143 IMAP, 445 SMB, 3389 RDP and 3306 MySQL. It explains secure versus insecure protocol alternatives, ephemeral port ranges, and why exposed RDP, SMB or Telnet services raise immediate concern for a SOC analyst during alert triage and exposure reviews.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "ARP, ICMP and DHCP",
+              "learning_objective": "Learners will be able to explain how ARP, ICMP and DHCP operate and describe how each protocol can be misused in attacks against a local network.",
+              "description": "This topic covers ARP request and reply resolution and the ARP cache, ICMP message types used by ping and traceroute, and the DHCP discover, offer, request and acknowledge process. It also explains related attacks and abuse, including ARP poisoning, ICMP tunnelling, ping sweeps, rogue DHCP servers and DHCP starvation, along with the defensive controls that mitigate them.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DNS Resolution and Security Relevance",
+              "learning_objective": "Learners will be able to describe the DNS resolution process and record types and explain why DNS logs are one of the most valuable data sources in a SOC.",
+              "description": "This topic covers recursive and iterative resolution, root, TLD and authoritative servers, caching and TTL, and record types such as A, AAAA, CNAME, MX, TXT, NS and PTR. It explains how analysts use DNS data to detect suspicious domains, newly registered domains, domain generation algorithms, DNS tunnelling and command-and-control lookups, and introduces DNSSEC and encrypted DNS at a conceptual level.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "HTTP, HTTPS and Web Traffic Basics",
+              "learning_objective": "Learners will be able to explain HTTP requests and responses, methods, status codes and headers, and describe how HTTPS protects traffic in transit.",
+              "description": "This topic covers HTTP methods such as GET and POST, status code classes, important headers including Host, User-Agent, Referer and Cookie, sessions and cookies, and the role of TLS in HTTPS. It explains how analysts read proxy and web server logs, spot unusual user agents, recognise suspicious POST requests or repeated 401 and 404 responses, and why encrypted traffic limits visibility.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Routing, Switching, VLANs and NAT",
+              "learning_objective": "Learners will be able to explain how routers, switches, VLANs and NAT direct traffic and how these mechanisms influence visibility and investigation in a network.",
+              "description": "This topic covers MAC address tables, broadcast and collision domains, VLAN segmentation and trunking, routing tables and default gateways, and static versus dynamic routing at a conceptual level. It explains Network Address Translation and Port Address Translation and why NAT complicates attributing an alert to a specific internal host, requiring analysts to correlate firewall, DHCP and proxy logs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Core Security Principles and Cryptography",
+          "subject_description": "Covers the foundational security concepts, terminology and cryptographic building blocks that interviewers use to judge whether a fresh graduate thinks like a defender.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the CIA triad, AAA, defence in depth, least privilege and zero trust, distinguish threats, vulnerabilities and risks, classify security controls, and describe how hashing, symmetric and asymmetric encryption, digital signatures, PKI and TLS protect data. They will answer conceptual interview questions with accurate definitions and relevant real-world examples.",
+          "subject_pathway_json": "The Core Security Principles and Cryptography subject is sequenced so that each topic builds on the previous one. Learners progress through the following 8 topics in order: (1) CIA Triad and AAA; (2) Threats, Vulnerabilities, Risks and Exploits; (3) Defence in Depth, Least Privilege and Zero Trust; (4) Types and Categories of Security Controls; (5) Hashing and Integrity Verification; (6) Symmetric and Asymmetric Encryption; (7) Digital Signatures, PKI and Certificates; (8) SSL/TLS and the TLS Handshake. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "CIA Triad and AAA",
+              "learning_objective": "Learners will be able to define confidentiality, integrity and availability and authentication, authorisation and accounting, and give an attack and a control example for each.",
+              "description": "This topic covers the CIA triad with examples of attacks that violate each property, such as data theft, tampering and denial of service, and the AAA framework covering identity verification, access decisions and audit logging. It also introduces non-repudiation and explains how these concepts frame almost every SOC interview answer about why an alert or incident matters.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Threats, Vulnerabilities, Risks and Exploits",
+              "learning_objective": "Learners will be able to distinguish threat, vulnerability, exploit, risk and asset and explain how risk is assessed in terms of likelihood and impact.",
+              "description": "This topic covers precise definitions of threat actors, threat vectors, vulnerabilities, exploits, zero-days, assets and risk, along with basic risk formulas and qualitative risk assessment. It explains risk treatment options of mitigate, transfer, accept and avoid, and highlights a frequent interview trap where candidates confuse a vulnerability with a threat or an exploit.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defence in Depth, Least Privilege and Zero Trust",
+              "learning_objective": "Learners will be able to explain layered security, least privilege, separation of duties and zero trust, and evaluate how they reduce the impact of a breach.",
+              "description": "This topic covers defence in depth across physical, network, host, application and data layers, the principle of least privilege, need-to-know, separation of duties, and the zero trust model of never trusting and always verifying. It also discusses micro-segmentation, continuous verification and how these principles limit lateral movement after an initial compromise.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Types and Categories of Security Controls",
+              "learning_objective": "Learners will be able to classify security controls by type and function and select appropriate controls for a given scenario.",
+              "description": "This topic covers administrative, technical and physical controls, and the functional categories of preventive, detective, corrective, deterrent, compensating and recovery controls. It provides examples such as firewalls, IDS, backups, security policies, CCTV and awareness training, and explains how interviewers test whether candidates can match a control to a threat and justify the choice.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hashing and Integrity Verification",
+              "learning_objective": "Learners will be able to explain hashing, compare common hash algorithms, and use file hashes to verify integrity and look up indicators of compromise.",
+              "description": "This topic covers the properties of cryptographic hash functions, MD5, SHA-1 and SHA-256, collisions and why MD5 and SHA-1 are deprecated for security purposes, and salting for password storage. It explains how SOC analysts compute file hashes and search them against threat intelligence platforms, and distinguishes hashing from encryption and encoding, a very common interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Symmetric and Asymmetric Encryption",
+              "learning_objective": "Learners will be able to compare symmetric and asymmetric encryption, name common algorithms, and explain where each is used in practice.",
+              "description": "This topic covers symmetric algorithms such as AES and the key distribution problem, asymmetric algorithms such as RSA and elliptic curve cryptography, public and private key roles, key exchange using Diffie-Hellman, and why hybrid encryption combines both. It also distinguishes encryption from encoding schemes such as Base64, which attackers often use to obfuscate payloads.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Digital Signatures, PKI and Certificates",
+              "learning_objective": "Learners will be able to explain how digital signatures and certificates establish authenticity and how public key infrastructure creates trust.",
+              "description": "This topic covers signing with a private key and verifying with a public key, X.509 certificates, certificate authorities, chains of trust, certificate revocation through CRL and OCSP, and self-signed certificates. It explains why analysts investigate suspicious or expired certificates, certificate mismatches and code-signing abuse during phishing and malware investigations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SSL/TLS and the TLS Handshake",
+              "learning_objective": "Learners will be able to describe the TLS handshake, the security services TLS provides, and the visibility challenges encrypted traffic creates for a SOC.",
+              "description": "This topic covers the TLS handshake steps, cipher suites, TLS versions and deprecated protocols such as SSL 3.0 and TLS 1.0, server name indication, and perfect forward secrecy. It explains TLS inspection on proxies, its privacy trade-offs, and how analysts use metadata such as SNI, certificate details and JA3 fingerprints to detect malicious encrypted traffic without decryption.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Network Threats and Attack Techniques",
+          "subject_description": "Explains the attacks a SOC analyst defends against, how each works on the network, and the evidence each leaves behind, which is the core of most technical interview questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe common malware families, reconnaissance and scanning, denial-of-service, man-in-the-middle, DNS, phishing, web application, password and lateral movement attacks. For each attack they will explain the mechanics, the indicators visible in network traffic and logs, and the preventive and detective controls, enabling them to answer “how would you detect this attack” interview questions with structure and confidence.",
+          "subject_pathway_json": "The Network Threats and Attack Techniques subject is sequenced so that each topic builds on the previous one. Learners progress through the following 10 topics in order: (1) Malware Types and Behaviour; (2) Reconnaissance and Port Scanning; (3) Denial of Service and DDoS Attacks; (4) Man-in-the-Middle, Spoofing and Sniffing; (5) DNS-Based Attacks; (6) Phishing and Social Engineering; (7) Web Application Attacks; (8) Password and Credential Attacks; (9) Lateral Movement, Privilege Escalation and Exfiltration; (10) Advanced Persistent Threats and Ransomware Operations. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "10",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Malware Types and Behaviour",
+              "learning_objective": "Learners will be able to classify malware types and describe the typical network and host behaviour of each type.",
+              "description": "This topic covers viruses, worms, trojans, ransomware, spyware, keyloggers, rootkits, botnets, remote access trojans, fileless malware and cryptominers. It explains infection vectors, persistence, command-and-control communication and data exfiltration, and the network symptoms analysts look for, such as periodic beaconing, connections to unusual ports and unexpected outbound traffic volumes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reconnaissance and Port Scanning",
+              "learning_objective": "Learners will be able to explain passive and active reconnaissance techniques and identify scan patterns in firewall and IDS logs.",
+              "description": "This topic covers OSINT-based passive reconnaissance, active techniques such as ping sweeps, TCP connect, SYN, FIN, Xmas and UDP scans, service and version detection, and banner grabbing. It explains how scans appear in logs as many ports from one source or one port across many hosts, and how analysts judge whether scanning is benign, authorised or the prelude to an attack.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Denial of Service and DDoS Attacks",
+              "learning_objective": "Learners will be able to differentiate volumetric, protocol and application-layer denial-of-service attacks and describe detection and mitigation approaches.",
+              "description": "This topic covers SYN floods, UDP floods, ICMP floods, reflection and amplification attacks using DNS, NTP and memcached, HTTP floods and slow attacks such as Slowloris, and botnet-driven DDoS. It explains traffic-baseline monitoring, rate limiting, SYN cookies, scrubbing services and content delivery networks, and how a SOC coordinates with network teams and providers during an attack.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Man-in-the-Middle, Spoofing and Sniffing",
+              "learning_objective": "Learners will be able to explain how interception and spoofing attacks work and identify the evidence and controls associated with each.",
+              "description": "This topic covers ARP spoofing, IP spoofing, MAC flooding, rogue access points and evil twins, session hijacking, SSL stripping and passive sniffing. It explains detection clues such as duplicate MAC-to-IP mappings and certificate warnings, and mitigations including dynamic ARP inspection, port security, HSTS, 802.1X and strong wireless encryption.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DNS-Based Attacks",
+              "learning_objective": "Learners will be able to describe DNS-based attacks and recognise their indicators in DNS query logs.",
+              "description": "This topic covers DNS spoofing and cache poisoning, DNS tunnelling for exfiltration and command-and-control, domain generation algorithms, fast flux, typosquatting and domain hijacking. It explains indicators such as unusually long or high-entropy subdomains, high volumes of TXT queries, many NXDOMAIN responses and lookups of newly registered domains, and the role of protective DNS and sinkholing.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Phishing and Social Engineering",
+              "learning_objective": "Learners will be able to explain phishing variants and social engineering tactics and describe the analyst workflow for investigating a reported phishing email.",
+              "description": "This topic covers phishing, spear phishing, whaling, business email compromise, smishing, vishing, QR-code phishing and pretexting. It explains how to examine sender addresses, display names, reply-to mismatches, links, attachments and urgency cues, and introduces SPF, DKIM and DMARC as email authentication controls that analysts check during phishing triage.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Web Application Attacks",
+              "learning_objective": "Learners will be able to explain common web application attacks using examples of malicious and safe code and recognise their payloads in web logs.",
+              "description": "This topic covers the OWASP Top 10 categories, SQL injection, cross-site scripting, command injection, path traversal, cross-site request forgery and server-side request forgery. It contrasts vulnerable and parameterised query code, shows sample malicious payloads as they appear in URLs and request bodies, and explains how WAF and web server logs reveal exploitation attempts.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Password and Credential Attacks",
+              "learning_objective": "Learners will be able to describe password and credential attacks and identify their patterns in authentication logs.",
+              "description": "This topic covers brute force, dictionary attacks, password spraying, credential stuffing, pass-the-hash, Kerberoasting at a conceptual level, and MFA fatigue attacks. It explains log patterns such as many failures for one account, one password tried across many accounts, and logins from impossible travel locations, along with defences including MFA, account lockout and strong password policy.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Lateral Movement, Privilege Escalation and Exfiltration",
+              "learning_objective": "Learners will be able to explain how attackers move inside a network, escalate privileges and steal data, and identify the indicators analysts use to detect these stages.",
+              "description": "This topic covers post-compromise activity including internal discovery, use of RDP, SMB, PsExec, WMI and remote PowerShell, privilege escalation, credential dumping concepts, and data staging and exfiltration over HTTPS, DNS or cloud storage. It explains why east-west traffic monitoring, unusual admin logins and large outbound transfers are key detection points.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Advanced Persistent Threats and Ransomware Operations",
+              "learning_objective": "Learners will be able to describe how advanced persistent threats and modern ransomware groups operate and explain why early detection is critical.",
+              "description": "This topic covers the characteristics of advanced persistent threats, nation-state and financially motivated actors, ransomware-as-a-service, double extortion, initial access brokers, and supply chain attacks. It explains the typical ransomware attack timeline from initial access to encryption and the opportunities a SOC has to detect and contain activity before data is encrypted or leaked.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Network Security Controls and Architecture",
+          "subject_description": "Teaches the defensive technologies and network design patterns that protect an organisation and generate the alerts and logs a SOC analyst monitors daily.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain how firewalls, access control lists, IDS and IPS, proxies, web application firewalls, VPNs, network segmentation, network access control and wireless security work. They will read and reason about firewall rules, compare signature and anomaly detection, and explain secure network architectures, including cloud network controls, answering design-oriented interview questions with practical justification.",
+          "subject_pathway_json": "The Network Security Controls and Architecture subject is sequenced so that each topic builds on the previous one. Learners progress through the following 8 topics in order: (1) Firewall Types and Concepts; (2) Firewall Rules and Access Control Lists; (3) Intrusion Detection and Prevention Systems; (4) Proxies, Web Filtering and Web Application Firewalls; (5) VPNs and Secure Remote Access; (6) Network Segmentation and Secure Architecture; (7) Network Access Control and Wireless Security; (8) Cloud Network Security Fundamentals. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Firewall Types and Concepts",
+              "learning_objective": "Learners will be able to compare firewall types and explain stateful inspection, default-deny policies and rule ordering.",
+              "description": "This topic covers packet-filtering, stateful, proxy and next-generation firewalls, host-based versus network firewalls, implicit deny, rule ordering, and inbound versus outbound filtering. It explains application awareness, user identity integration and intrusion prevention features in next-generation firewalls, and why firewall logs of allowed and denied connections are central to SOC investigations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Firewall Rules and Access Control Lists",
+              "learning_objective": "Learners will be able to read, write and troubleshoot firewall rules and ACL entries and identify overly permissive or misordered rules.",
+              "description": "This topic covers rule components of source, destination, port, protocol and action, standard and extended ACLs, and host-based rules using iptables or Windows Firewall at an introductory level. It presents examples of correct and insecure rule sets, such as any-any allow rules or a broad allow placed above a specific deny, and explains rule review during audits and incidents.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Intrusion Detection and Prevention Systems",
+              "learning_objective": "Learners will be able to differentiate IDS and IPS, network and host-based deployments, and signature and anomaly-based detection.",
+              "description": "This topic covers NIDS and HIDS, inline IPS versus passive IDS using a SPAN port or network TAP, signature, anomaly and behaviour-based detection, and popular tools such as Snort, Suricata and Zeek. It explains true positives, false positives, true negatives and false negatives, and the trade-off between blocking accuracy and availability in IPS deployments.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Proxies, Web Filtering and Web Application Firewalls",
+              "learning_objective": "Learners will be able to explain forward and reverse proxies, URL filtering and web application firewalls and describe the security data each produces.",
+              "description": "This topic covers forward proxies and secure web gateways, URL categorisation and filtering, reverse proxies, load balancers, and web application firewalls with OWASP-based rule sets. It explains how proxy logs reveal visited domains, user agents and downloaded file types, and how WAF logs show blocked injection and scripting attempts against public applications.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "VPNs and Secure Remote Access",
+              "learning_objective": "Learners will be able to explain VPN types and protocols and identify security risks associated with remote access.",
+              "description": "This topic covers site-to-site and remote-access VPNs, IPsec with IKE, AH and ESP, SSL VPNs, split tunnelling and its risks, and zero trust network access as a modern alternative. It explains monitoring VPN logs for unusual login locations, concurrent sessions and brute force, and why unpatched VPN appliances are frequent initial access targets.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Network Segmentation and Secure Architecture",
+              "learning_objective": "Learners will be able to design a basic segmented network and justify the placement of DMZs, internal zones and security devices.",
+              "description": "This topic covers DMZ design, internal trust zones, VLAN and subnet segmentation, micro-segmentation, jump servers and bastion hosts, and separating operational technology from corporate IT. It explains how segmentation limits lateral movement, where to position firewalls, IDS sensors and log collectors, and how interviewers present simple design scenarios for candidates to reason through.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Network Access Control and Wireless Security",
+              "learning_objective": "Learners will be able to explain network access control and wireless security standards and identify weak wireless configurations.",
+              "description": "This topic covers 802.1X with RADIUS, NAC posture checks, MAC filtering limitations, WEP, WPA, WPA2 and WPA3, PSK versus enterprise authentication, and wireless attacks such as deauthentication, evil twins and WPS weaknesses. It explains why guest networks should be isolated and how wireless controller logs support investigations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cloud Network Security Fundamentals",
+              "learning_objective": "Learners will be able to describe the shared responsibility model and core cloud network security controls used in major public clouds.",
+              "description": "This topic covers the shared responsibility model, virtual private clouds, security groups and network ACLs, public versus private subnets, cloud-native firewalls, and log sources such as VPC flow logs and cloud audit trails. It explains common cloud misconfigurations, including publicly exposed storage and open management ports, and how SOCs monitor cloud environments alongside on-premises networks.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Packet Analysis and Network Traffic Monitoring",
+          "subject_description": "Develops the hands-on skill of capturing and analysing network traffic, a capability frequently tested through practical interview exercises and PCAP-based assessments.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain packet capture placement and methods, capture traffic with tcpdump, write Wireshark display filters, follow and interpret TCP and HTTP streams, use flow data and Zeek logs, and identify anomalies such as scanning, beaconing and exfiltration. They will walk an interviewer through a structured packet-level investigation and explain their reasoning clearly.",
+          "subject_pathway_json": "The Packet Analysis and Network Traffic Monitoring subject is sequenced so that each topic builds on the previous one. Learners progress through the following 7 topics in order: (1) Packet Capture Concepts and Sensor Placement; (2) Capturing Traffic with tcpdump; (3) Wireshark Display Filters; (4) Following Streams and Protocol Analysis; (5) NetFlow, IPFIX and Zeek Logs; (6) Baselining and Detecting Network Anomalies; (7) Investigating a Malicious PCAP. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Packet Capture Concepts and Sensor Placement",
+              "learning_objective": "Learners will be able to explain how and where packets are captured and the limitations of full packet capture.",
+              "description": "This topic covers promiscuous mode, SPAN ports versus network TAPs, sensor placement at the perimeter and internally, the PCAP and PCAPNG formats, storage and retention constraints, and privacy considerations. It explains the trade-off between full packet capture and metadata, and why encrypted traffic reduces payload visibility for analysts.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Capturing Traffic with tcpdump",
+              "learning_objective": "Learners will be able to use tcpdump command options and capture filters to collect and review targeted traffic.",
+              "description": "This topic covers selecting interfaces, writing to and reading from PCAP files, Berkeley Packet Filter capture expressions for hosts, ports and protocols, limiting packet counts, and disabling name resolution. It explains when analysts prefer command-line capture on servers and how capture filters differ from display filters applied later in analysis tools.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wireshark Display Filters",
+              "learning_objective": "Learners will be able to write Wireshark display filters to isolate hosts, protocols, flags and suspicious content within a capture.",
+              "description": "This topic covers display filter syntax and operators, filtering by IP address, port and protocol, TCP flag filters such as SYN-only packets, HTTP request methods, DNS query names, and the contains and matches operators. It contrasts correct filters with common syntax mistakes, such as confusing capture and display filter syntax, and shows filters used during real investigations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Following Streams and Protocol Analysis",
+              "learning_objective": "Learners will be able to reconstruct sessions and analyse protocol conversations to determine what occurred between hosts.",
+              "description": "This topic covers following TCP and HTTP streams, exporting transferred objects, the Statistics menu including Conversations, Endpoints and Protocol Hierarchy, and analysing DNS, HTTP, SMB and TLS handshakes. It explains how to determine which host initiated a connection, what data was transferred and whether a file download was malicious.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "NetFlow, IPFIX and Zeek Logs",
+              "learning_objective": "Learners will be able to explain flow-based monitoring and interpret Zeek connection, DNS, HTTP and SSL logs.",
+              "description": "This topic covers NetFlow and IPFIX records, the fields captured in flow data, the advantages of flows for long-term retention and large networks, and Zeek log types such as conn.log, dns.log, http.log and ssl.log. It explains how analysts use flow and Zeek data to profile hosts, identify top talkers and spot unusual communication.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Baselining and Detecting Network Anomalies",
+              "learning_objective": "Learners will be able to identify deviations from normal traffic and detect scanning, beaconing, tunnelling and exfiltration patterns.",
+              "description": "This topic covers establishing baselines of normal volume, protocols and destinations, and detecting anomalies such as regular beacon intervals, long-lived connections, traffic at unusual hours, large outbound transfers, non-standard ports for common protocols, and connections to rare external hosts. It explains how to reduce false positives by considering business context.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Investigating a Malicious PCAP",
+              "learning_objective": "Learners will be able to conduct a structured investigation of a packet capture and present findings as a concise incident summary.",
+              "description": "This topic covers a step-by-step workflow of summarising the capture, identifying hosts, reviewing DNS and HTTP activity, locating suspicious downloads, extracting indicators such as IPs, domains and hashes, and building a timeline. It explains how to present findings as an interviewer expects in a practical assessment, using public practice resources such as malware traffic analysis exercises.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Log Sources and Log Analysis",
+          "subject_description": "Covers the log sources a SOC relies on, the meaning of key events, and the techniques analysts use to parse, correlate and interpret log data during investigations.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to identify important log sources, interpret key Windows event IDs and Linux authentication logs, analyse firewall, proxy, DNS and cloud logs, normalise timestamps, and parse logs using regular expressions and simple Python scripts. They will explain to an interviewer how they would trace an event across multiple log sources to build an accurate timeline.",
+          "subject_pathway_json": "The Log Sources and Log Analysis subject is sequenced so that each topic builds on the previous one. Learners progress through the following 7 topics in order: (1) Log Sources and Logging Fundamentals; (2) Windows Event Logs and Key Event IDs; (3) Linux System and Authentication Logs; (4) Firewall, Proxy and DNS Log Analysis; (5) Log Normalisation, Time Zones and Correlation; (6) Regular Expressions for Log Parsing; (7) Python Scripting for Log Analysis. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Log Sources and Logging Fundamentals",
+              "learning_objective": "Learners will be able to list critical log sources in an enterprise and explain logging levels, formats and collection methods.",
+              "description": "This topic covers network, endpoint, server, application, identity and cloud log sources, log formats such as syslog, CEF, JSON and Windows EVTX, agent-based and agentless collection, retention requirements, and log integrity. It explains why missing or misconfigured logging is a common finding and how analysts identify visibility gaps.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Windows Event Logs and Key Event IDs",
+              "learning_objective": "Learners will be able to interpret important Windows security event IDs and identify suspicious authentication and system activity.",
+              "description": "This topic covers the Security, System, Application and PowerShell logs, key event IDs such as 4624, 4625, 4634, 4648, 4672, 4688, 4720, 4732, 1102 and 7045, logon types, and Sysmon events for process creation and network connections. It explains how these events reveal brute force, privilege use, new account creation and cleared logs.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Linux System and Authentication Logs",
+              "learning_objective": "Learners will be able to locate and interpret Linux authentication and system logs to identify suspicious logins and privilege use.",
+              "description": "This topic covers /var/log/auth.log and /var/log/secure, syslog and journald, SSH login successes and failures, sudo usage, cron activity, and the use of commands such as last, lastb and journalctl. It explains how to recognise SSH brute force, unusual root access and new user creation on Linux servers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Firewall, Proxy and DNS Log Analysis",
+              "learning_objective": "Learners will be able to analyse firewall, proxy and DNS logs to investigate connections, browsing activity and domain lookups.",
+              "description": "This topic covers the fields found in firewall allow and deny logs, proxy logs with URL, category, user and user agent, and DNS query and response logs. It explains how to pivot between these sources to answer which internal host contacted a malicious domain, what was downloaded, and whether the connection was blocked or allowed.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Log Normalisation, Time Zones and Correlation",
+              "learning_objective": "Learners will be able to explain normalisation and timestamp alignment and correlate events from multiple sources into a single timeline.",
+              "description": "This topic covers field mapping and normalisation, UTC versus local time, NTP synchronisation, epoch timestamps, clock drift, and correlating events using common fields such as IP address, hostname and username. It explains why inaccurate time synchronisation can mislead an investigation and how analysts build reliable incident timelines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Regular Expressions for Log Parsing",
+              "learning_objective": "Learners will be able to write regular expressions that extract IP addresses, usernames, URLs and timestamps from raw log lines.",
+              "description": "This topic covers regex building blocks such as character classes, quantifiers, anchors, groups and alternation, and practical patterns for IPv4 addresses, email addresses, URLs and failed login messages. It contrasts overly broad and precise patterns, demonstrates testing patterns against sample log lines, and shows how regex supports SIEM field extraction and grep searches.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Python Scripting for Log Analysis",
+              "learning_objective": "Learners will be able to write a simple Python script that parses a log file, counts events and flags suspicious activity.",
+              "description": "This topic covers reading files line by line, string splitting, using the re module, counting with dictionaries and collections.Counter, and producing summaries such as top source IPs with failed SSH logins. It also covers reading CSV and JSON logs and writing results to a file, reflecting the basic scripting tasks sometimes given in SOC technical rounds.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SIEM and Detection Engineering Fundamentals",
+          "subject_description": "Introduces how a SIEM collects, correlates and alerts on security data and how analysts write and tune detections, a major focus of technical SOC interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain SIEM architecture and the data pipeline, write basic search queries in Splunk SPL and Elastic KQL, understand Sigma, Snort or Suricata and YARA rule structure, design correlation use cases, and tune alerts to reduce false positives. They will discuss detection logic and its trade-offs clearly and demonstrate practical query skills during interviews.",
+          "subject_pathway_json": "The SIEM and Detection Engineering Fundamentals subject is sequenced so that each topic builds on the previous one. Learners progress through the following 8 topics in order: (1) SIEM Architecture and Data Pipeline; (2) Correlation Rules and Detection Use Cases; (3) Splunk SPL Search Fundamentals; (4) KQL and Elastic Query Fundamentals; (5) Sigma Rules for Portable Detections; (6) Snort and Suricata IDS Rules; (7) YARA Rules for File Detection; (8) Alert Tuning and False Positive Reduction. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SIEM Architecture and Data Pipeline",
+              "learning_objective": "Learners will be able to describe SIEM components and the flow of data from collection to alerting and dashboards.",
+              "description": "This topic covers log collectors, forwarders, parsing, normalisation, indexing, correlation engines, alerting and dashboards, along with popular platforms such as Splunk, Microsoft Sentinel, IBM QRadar and Elastic Security. It explains licensing and data volume considerations, retention, and how SIEM differs from and works alongside EDR, XDR and SOAR tools.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Correlation Rules and Detection Use Cases",
+              "learning_objective": "Learners will be able to design detection use cases that combine multiple events into meaningful alerts.",
+              "description": "This topic covers threshold, sequence, aggregation and anomaly-based correlation, and common use cases such as brute force followed by successful login, impossible travel, privilege escalation, malware beaconing and data exfiltration. It explains how use cases map to MITRE ATT&CK techniques, required data sources and expected analyst response.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Splunk SPL Search Fundamentals",
+              "learning_objective": "Learners will be able to write Splunk SPL searches that filter, aggregate and present security events for investigation.",
+              "description": "This topic covers search syntax, index and sourcetype selection, time ranges, Boolean operators, and commands such as stats, count, table, sort, where, eval, rex and timechart. It provides practical examples such as counting failed logins by source IP, finding rare processes and identifying top destinations, and contrasts efficient and inefficient search patterns.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "KQL and Elastic Query Fundamentals",
+              "learning_objective": "Learners will be able to write basic Kusto Query Language and Elastic queries to search and summarise security data.",
+              "description": "This topic covers Microsoft Sentinel KQL operators such as where, project, summarize, extend, join and render, and Elastic KQL and Lucene query syntax for filtering fields. It presents equivalent queries for common hunts, such as failed sign-ins by user or connections to a suspicious IP, so learners can adapt to whichever SIEM an employer uses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sigma Rules for Portable Detections",
+              "learning_objective": "Learners will be able to read and write a basic Sigma rule and explain how Sigma rules are converted for different SIEM platforms.",
+              "description": "This topic covers the purpose of Sigma as a vendor-neutral detection format, rule structure including title, logsource, detection, selection, condition, falsepositives and level, and field modifiers. It shows an example rule detecting suspicious PowerShell execution, explains conversion into SIEM queries, and discusses how public rule repositories support detection teams.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Snort and Suricata IDS Rules",
+              "learning_objective": "Learners will be able to interpret and write basic Snort or Suricata rules and explain each component of the rule.",
+              "description": "This topic covers rule headers containing action, protocol, addresses, ports and direction, and rule options including msg, content, nocase, flow, sid and rev. It provides examples that detect a known malicious user agent or a suspicious DNS query, contrasts poorly scoped and well-scoped rules, and explains how rule quality influences false positive rates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "YARA Rules for File Detection",
+              "learning_objective": "Learners will be able to read and write a simple YARA rule that identifies malicious files using strings and conditions.",
+              "description": "This topic covers YARA rule structure with meta, strings and condition sections, text, hexadecimal and regex strings, modifiers such as nocase and wide, and conditions using counts and file size. It explains how analysts use YARA to scan files and memory and how YARA complements hash-based detection that attackers can easily evade.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Alert Tuning and False Positive Reduction",
+              "learning_objective": "Learners will be able to evaluate alert quality and propose tuning changes that reduce noise without losing important detections.",
+              "description": "This topic covers true and false positives and negatives, alert fatigue, whitelisting and allowlisting, threshold adjustment, enrichment with asset and identity context, suppression windows, and measuring detection efficacy. It explains documenting tuning decisions and the risks of over-tuning, a frequent scenario-based interview discussion.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SOC Operations and Alert Triage",
+          "subject_description": "Explains how a Security Operations Centre is organised and how a Tier 1 analyst triages, investigates, documents and escalates alerts during a shift.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe SOC structure and roles, follow a structured alert triage workflow, assess severity and priority, write clear tickets and escalation notes, explain SOC metrics, and describe how SOAR playbooks automate repetitive work. They will confidently answer the classic interview question about what they would do when a specific alert fires.",
+          "subject_pathway_json": "The SOC Operations and Alert Triage subject is sequenced so that each topic builds on the previous one. Learners progress through the following 7 topics in order: (1) SOC Structure, Tiers and Roles; (2) Alert Triage Workflow; (3) Severity, Priority and Risk-Based Decisions; (4) Ticketing, Documentation and Report Writing; (5) Escalation and Communication; (6) SOC Metrics and Performance Measurement; (7) SOAR, Playbooks and Automation. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SOC Structure, Tiers and Roles",
+              "learning_objective": "Learners will be able to explain how a SOC is organised and describe the responsibilities of each tier and supporting role.",
+              "description": "This topic covers Tier 1 triage analysts, Tier 2 incident responders, Tier 3 threat hunters and detection engineers, SOC managers, and adjacent teams such as threat intelligence, vulnerability management and red teams. It also explains in-house, outsourced MSSP, hybrid and follow-the-sun SOC models, and the typical career progression for a fresh graduate.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Alert Triage Workflow",
+              "learning_objective": "Learners will be able to apply a structured triage workflow to determine whether an alert is a true positive, false positive or requires escalation.",
+              "description": "This topic covers reviewing alert details, validating the triggering data, enriching with asset, user and threat intelligence context, checking related events, determining scope, and deciding to close, monitor or escalate. It explains how to avoid common errors such as closing alerts without evidence and how interviewers evaluate the logical order of a candidate’s triage steps.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Severity, Priority and Risk-Based Decisions",
+              "learning_objective": "Learners will be able to assign severity and priority to alerts based on asset criticality, impact and confidence.",
+              "description": "This topic covers severity scales, the difference between severity and priority, asset criticality, data sensitivity, business impact, confidence levels and risk-based alerting. It explains how to prioritise multiple simultaneous alerts, a common interview scenario, and how to justify the decision using impact and likelihood.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Ticketing, Documentation and Report Writing",
+              "learning_objective": "Learners will be able to write clear, factual and complete ticket notes and incident summaries.",
+              "description": "This topic covers ticketing systems, the essential fields of an investigation record, documenting evidence, actions taken and timestamps, writing for technical and non-technical readers, and avoiding speculation. It explains why documentation quality supports handovers, audits and legal processes, and provides a template for an alert investigation summary.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Escalation and Communication",
+              "learning_objective": "Learners will be able to decide when and how to escalate incidents and communicate them clearly to stakeholders.",
+              "description": "This topic covers escalation criteria, escalation paths and on-call procedures, communicating with Tier 2 analysts, IT teams and management, shift handovers, and calm communication during high-pressure incidents. It explains how to present facts, impact and recommended next steps concisely, which interviewers often test through role-play questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SOC Metrics and Performance Measurement",
+              "learning_objective": "Learners will be able to explain common SOC metrics and discuss how they reflect operational effectiveness.",
+              "description": "This topic covers mean time to detect, mean time to acknowledge, mean time to respond and mean time to contain, alert volumes, false positive rates, dwell time, and service level agreements. It explains the limits of metrics, such as how pressure to close tickets quickly may reduce investigation quality.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SOAR, Playbooks and Automation",
+              "learning_objective": "Learners will be able to describe how SOAR platforms and playbooks automate enrichment and response and identify tasks suitable for automation.",
+              "description": "This topic covers security orchestration, automation and response concepts, playbooks and runbooks, automated enrichment from threat intelligence, automated containment such as isolating a host or disabling an account, and human approval steps. It walks through a phishing response playbook and explains how automation reduces repetitive Tier 1 work.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Threat Intelligence and Security Frameworks",
+          "subject_description": "Introduces threat intelligence and the analytical frameworks SOC teams use to describe attacker behaviour, prioritise detections and communicate findings consistently.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to distinguish indicators of compromise from indicators of attack, apply the Pyramid of Pain, Cyber Kill Chain, MITRE ATT&CK and Diamond Model, use open-source intelligence and enrichment tools, and explain the purpose of threat hunting. They will map an attack scenario to these frameworks during an interview and explain how this improves detection and response.",
+          "subject_pathway_json": "The Threat Intelligence and Security Frameworks subject is sequenced so that each topic builds on the previous one. Learners progress through the following 8 topics in order: (1) Indicators of Compromise and Indicators of Attack; (2) The Pyramid of Pain; (3) Cyber Kill Chain; (4) MITRE ATT&CK Framework; (5) Diamond Model of Intrusion Analysis; (6) Threat Intelligence Types, Sources and Lifecycle; (7) OSINT and Enrichment Tools; (8) Threat Hunting Fundamentals. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Indicators of Compromise and Indicators of Attack",
+              "learning_objective": "Learners will be able to differentiate IOCs and IOAs and describe how each is collected and used in detection.",
+              "description": "This topic covers atomic, computed and behavioural indicators including IP addresses, domains, URLs, file hashes, registry keys and process behaviours. It explains the limited lifespan of atomic indicators, why behaviour-based indicators of attack are more durable, and how indicators are shared using formats such as STIX and TAXII.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Pyramid of Pain",
+              "learning_objective": "Learners will be able to explain the Pyramid of Pain and evaluate which indicators create the most difficulty for attackers when detected.",
+              "description": "This topic covers each level of the Pyramid of Pain, including hash values, IP addresses, domain names, network and host artefacts, tools, and tactics, techniques and procedures. It explains why detecting behaviours is more valuable than blocking easily changed indicators, and how this principle guides detection engineering priorities.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cyber Kill Chain",
+              "learning_objective": "Learners will be able to describe the Lockheed Martin Cyber Kill Chain stages and map attacker actions and defensive controls to each stage.",
+              "description": "This topic covers reconnaissance, weaponisation, delivery, exploitation, installation, command and control, and actions on objectives. It explains how defenders aim to break the chain early, presents example controls and detections for each stage, and discusses the model’s limitations in describing insider threats and cloud-based attacks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "MITRE ATT&CK Framework",
+              "learning_objective": "Learners will be able to navigate MITRE ATT&CK and map observed behaviours to tactics, techniques and sub-techniques.",
+              "description": "This topic covers the ATT&CK matrix structure, enterprise tactics from initial access through impact, techniques and sub-techniques, technique identifiers, mitigations, data sources and group profiles. It explains coverage mapping with ATT&CK Navigator and how SOC teams use ATT&CK to describe incidents, evaluate detection gaps and communicate with intelligence teams.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Diamond Model of Intrusion Analysis",
+              "learning_objective": "Learners will be able to explain the Diamond Model and use its four vertices to structure an analysis of an intrusion.",
+              "description": "This topic covers the adversary, capability, infrastructure and victim vertices, meta-features such as timestamp, phase and direction, and pivoting between vertices to discover related activity. It explains how the Diamond Model complements the Kill Chain and ATT&CK when analysts link events into activity threads and campaigns.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Threat Intelligence Types, Sources and Lifecycle",
+              "learning_objective": "Learners will be able to describe strategic, operational, tactical and technical intelligence and the intelligence lifecycle.",
+              "description": "This topic covers the intelligence lifecycle of direction, collection, processing, analysis, dissemination and feedback, open-source and commercial feeds, ISACs, government advisories such as those from CISA and CERT-In, and threat intelligence platforms. It explains how to judge source reliability and relevance and why unvetted feeds increase false positives.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "OSINT and Enrichment Tools",
+              "learning_objective": "Learners will be able to use common open-source enrichment tools to investigate IPs, domains, URLs and files during triage.",
+              "description": "This topic covers tools such as VirusTotal, AbuseIPDB, URLScan, Shodan, WHOIS and passive DNS services, AlienVault OTX and sandbox report sites. It explains how to interpret reputation scores, registration dates and hosting details carefully, and warns against uploading sensitive internal files to public services, an important operational security point raised in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Threat Hunting Fundamentals",
+              "learning_objective": "Learners will be able to explain hypothesis-driven threat hunting and outline a simple hunt plan.",
+              "description": "This topic covers the difference between reactive alerting and proactive hunting, hypothesis creation from intelligence or ATT&CK techniques, data requirements, hunting techniques such as stacking, clustering and baselining, and converting successful hunts into new detections. It provides an example hunt for suspicious PowerShell or rare outbound connections.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Incident Response Process",
+          "subject_description": "Teaches the structured incident response lifecycle and how a SOC analyst contributes during each phase of handling a security incident.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the NIST SP 800-61 incident response lifecycle, distinguish events from incidents, describe detection, analysis, containment, eradication and recovery activities, preserve evidence correctly, and contribute to post-incident reviews. They will walk an interviewer through realistic response scenarios such as phishing, malware infection, ransomware and compromised accounts in a logical order.",
+          "subject_pathway_json": "The Incident Response Process subject is sequenced so that each topic builds on the previous one. Learners progress through the following 8 topics in order: (1) Events, Alerts and Incidents; (2) Incident Response Lifecycle and Frameworks; (3) Detection and Analysis; (4) Containment Strategies; (5) Eradication and Recovery; (6) Digital Evidence Handling and Chain of Custody; (7) Post-Incident Activity and Lessons Learned; (8) Common Incident Response Scenarios. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Events, Alerts and Incidents",
+              "learning_objective": "Learners will be able to distinguish events, alerts and incidents and explain incident classification categories.",
+              "description": "This topic covers definitions of security events, alerts, incidents and breaches, incident categories such as malware, unauthorised access, denial of service, data leakage and insider misuse, and the criteria for declaring an incident. It explains why accurate classification drives response procedures, notification obligations and resource allocation.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Incident Response Lifecycle and Frameworks",
+              "learning_objective": "Learners will be able to describe the phases of the NIST incident response lifecycle and compare it with the SANS PICERL model.",
+              "description": "This topic covers NIST SP 800-61 phases of preparation, detection and analysis, containment, eradication and recovery, and post-incident activity, and compares them with the SANS model of preparation, identification, containment, eradication, recovery and lessons learned. It explains incident response plans, roles in a response team, and why preparation determines response success.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Detection and Analysis",
+              "learning_objective": "Learners will be able to analyse an incident to determine its scope, impact, root cause and affected assets.",
+              "description": "This topic covers validating an incident, identifying patient zero, determining affected hosts and accounts, building timelines, collecting indicators, assessing data impact, and documenting findings. It explains scoping techniques such as searching for indicators across the environment and how analysis guides proportionate containment decisions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Containment Strategies",
+              "learning_objective": "Learners will be able to select appropriate short-term and long-term containment actions and evaluate their business impact.",
+              "description": "This topic covers host isolation with EDR, blocking IPs and domains, disabling compromised accounts, resetting credentials, segmenting networks and taking systems offline. It explains balancing containment with evidence preservation and business continuity, and why acting too early or too late can alert an attacker or allow further damage.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Eradication and Recovery",
+              "learning_objective": "Learners will be able to describe how threats are removed and systems are safely restored and monitored after an incident.",
+              "description": "This topic covers removing malware and persistence, patching exploited vulnerabilities, rebuilding systems from known-good images, restoring from backups, validating system integrity, and heightened monitoring after recovery. It explains why incomplete eradication leads to reinfection and how recovery is coordinated with system owners.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Digital Evidence Handling and Chain of Custody",
+              "learning_objective": "Learners will be able to explain evidence handling principles, order of volatility and chain of custody documentation.",
+              "description": "This topic covers order of volatility from memory to disk to logs, forensic imaging, write blockers, hashing evidence to prove integrity, chain of custody forms, legal admissibility, and the importance of not altering evidence. It explains when SOC analysts should escalate to forensic specialists and legal teams.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Post-Incident Activity and Lessons Learned",
+              "learning_objective": "Learners will be able to contribute to a post-incident review and produce improvement recommendations.",
+              "description": "This topic covers lessons-learned meetings, blameless reviews, root cause analysis, updating detections and playbooks, closing control gaps, incident reports for management, and regulatory notifications where required. It explains how incidents drive continuous improvement in the SOC and how interviewers assess learning orientation.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Incident Response Scenarios",
+              "learning_objective": "Learners will be able to apply the incident response lifecycle to common scenarios and explain their actions in the correct sequence.",
+              "description": "This topic covers response walkthroughs for a reported phishing email, malware detected on a laptop, ransomware encryption activity, a compromised user account, a brute-force attack on a public server, and suspected data exfiltration. For each scenario it outlines initial verification, evidence to collect, containment steps, escalation points and communication.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Endpoint Security and Malware Analysis Basics",
+          "subject_description": "Covers endpoint visibility and introductory malware and email analysis skills that SOC analysts use when network alerts lead to a specific host or message.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain endpoint protection and EDR capabilities, identify suspicious processes and persistence mechanisms, perform basic static and dynamic malware triage, decode obfuscated commands, and analyse email headers. They will describe safe analysis practices and answer interview questions that connect network indicators with host-level evidence.",
+          "subject_pathway_json": "The Endpoint Security and Malware Analysis Basics subject is sequenced so that each topic builds on the previous one. Learners progress through the following 7 topics in order: (1) Endpoint Protection, EDR and XDR; (2) Process Analysis and Suspicious Behaviour; (3) Persistence Mechanisms; (4) Static Malware Triage; (5) Dynamic Analysis and Sandboxing; (6) Decoding Obfuscated Commands and Scripts; (7) Email Header and Attachment Analysis. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Endpoint Protection, EDR and XDR",
+              "learning_objective": "Learners will be able to compare antivirus, EDR and XDR solutions and describe the telemetry and response actions they provide.",
+              "description": "This topic covers signature-based antivirus, next-generation antivirus, endpoint detection and response, extended detection and response, telemetry such as process trees, file, registry and network events, and response actions including isolation, process termination and file quarantine. It names common platforms and explains how EDR alerts complement network detections.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Process Analysis and Suspicious Behaviour",
+              "learning_objective": "Learners will be able to analyse process trees and command lines to identify suspicious or malicious behaviour.",
+              "description": "This topic covers parent-child process relationships, normal Windows processes such as svchost, lsass and explorer, suspicious patterns such as Office applications spawning PowerShell, living-off-the-land binaries, unusual process paths and masquerading names. It explains how to use process tree context to separate legitimate administration from attacker activity.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Persistence Mechanisms",
+              "learning_objective": "Learners will be able to identify common persistence techniques on Windows and Linux systems.",
+              "description": "This topic covers registry Run keys, scheduled tasks, services, startup folders, WMI event subscriptions, cron jobs, systemd services, SSH authorized_keys, and new local accounts. It maps these techniques to MITRE ATT&CK and explains which Windows event IDs and endpoint telemetry reveal their creation.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Static Malware Triage",
+              "learning_objective": "Learners will be able to perform basic static analysis of a suspicious file safely and extract useful indicators.",
+              "description": "This topic covers safe handling in isolated environments, file hashing, file type identification, extracting strings, examining PE header information, packing and entropy concepts, and reputation lookups. It explains what static triage can and cannot reveal and when to escalate to a malware analyst.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Dynamic Analysis and Sandboxing",
+              "learning_objective": "Learners will be able to interpret sandbox reports and explain the benefits and limitations of dynamic malware analysis.",
+              "description": "This topic covers automated sandboxes, observed behaviours such as dropped files, registry changes, process creation and network connections, extracting indicators from reports, and sandbox evasion techniques used by malware. It explains safe lab practices and why analysts never execute suspicious files on corporate machines.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Decoding Obfuscated Commands and Scripts",
+              "learning_objective": "Learners will be able to decode Base64-encoded and obfuscated PowerShell commands and explain what the decoded script does.",
+              "description": "This topic covers recognising encoded PowerShell command-line flags, Base64 and UTF-16LE encoding, simple string concatenation and character substitution tricks, and decoding with tools such as CyberChef or a short Python snippet. It contrasts an obfuscated download-cradle command with its decoded equivalent and explains the indicators analysts extract from it.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Email Header and Attachment Analysis",
+              "learning_objective": "Learners will be able to analyse email headers and attachments to determine whether a message is malicious.",
+              "description": "This topic covers Received headers and the delivery path, Return-Path, Reply-To and Message-ID fields, SPF, DKIM and DMARC results, URL defanging, safe link analysis, and malicious attachment types such as macro documents, HTML smuggling, ISO and LNK files. It explains how to document phishing indicators and initiate mailbox-wide searches and removal.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Vulnerability Management Basics",
+          "subject_description": "Introduces how organisations discover, prioritise and remediate vulnerabilities and how this work supports SOC investigations and alert prioritisation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the vulnerability management lifecycle, interpret CVE identifiers and CVSS scores, describe vulnerability scanning and its limitations, prioritise remediation using risk context and known exploitation data, and differentiate vulnerability assessments from penetration tests. They will connect vulnerability context to alert triage decisions during interview discussions.",
+          "subject_pathway_json": "The Vulnerability Management Basics subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: (1) Vulnerability Management Lifecycle; (2) CVE, CWE and CVSS; (3) Vulnerability Scanning; (4) Risk-Based Prioritisation and Patch Management; (5) Vulnerability Assessment versus Penetration Testing. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Vulnerability Management Lifecycle",
+              "learning_objective": "Learners will be able to describe each stage of the vulnerability management lifecycle and the teams involved.",
+              "description": "This topic covers asset discovery and inventory, vulnerability scanning, assessment, prioritisation, remediation, verification and reporting. It explains the roles of security, IT operations and application owners, remediation service levels, and why accurate asset inventory is the foundation of effective vulnerability management.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "CVE, CWE and CVSS",
+              "learning_objective": "Learners will be able to interpret CVE and CWE identifiers and explain how CVSS base, temporal and environmental scores are used.",
+              "description": "This topic covers the CVE system and the National Vulnerability Database, CWE weakness categories, CVSS v3.1 and v4.0 metric groups, attack vector, complexity, privileges and impact metrics, and severity ranges. It explains why a high CVSS score alone does not determine priority without exploitability and asset context.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Vulnerability Scanning",
+              "learning_objective": "Learners will be able to explain how vulnerability scanners work and compare authenticated and unauthenticated scanning.",
+              "description": "This topic covers network, web application and agent-based scanning, credentialed versus non-credentialed scans, common tools such as Nessus, Qualys, OpenVAS and Nmap scripting, scan scheduling, scanner-generated false positives, and the need for authorisation before scanning. It explains how SOC analysts recognise internal scanner traffic to avoid unnecessary escalation.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Risk-Based Prioritisation and Patch Management",
+              "learning_objective": "Learners will be able to prioritise vulnerabilities using exploitability, exposure and business impact and describe the patching process.",
+              "description": "This topic covers the CISA Known Exploited Vulnerabilities catalogue, the Exploit Prediction Scoring System, internet exposure, asset criticality, compensating controls, patch testing and deployment, emergency patching, and exceptions. It explains why actively exploited vulnerabilities on exposed systems require urgent action and how this context raises alert severity.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Vulnerability Assessment versus Penetration Testing",
+              "learning_objective": "Learners will be able to differentiate vulnerability assessments, penetration tests, red teaming and bug bounties.",
+              "description": "This topic covers the goals, scope, depth and outputs of vulnerability assessments, penetration tests, red team exercises, purple team collaboration and bug bounty programmes. It explains rules of engagement and authorisation, and how SOC teams benefit from red and purple team exercises that test detection capabilities.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Security Governance, Compliance, Legal and Ethics",
+          "subject_description": "Covers the standards, regulations, legal obligations and ethical responsibilities that shape how a SOC analyst works and handles data.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe major security frameworks and standards, explain regulatory obligations relevant to incident handling and personal data, including Indian requirements such as the IT Act 2000, CERT-In directions and the Digital Personal Data Protection Act 2023, and discuss ethical conduct and authorisation boundaries. They will answer compliance and ethics interview questions accurately without overstating legal conclusions.",
+          "subject_pathway_json": "The Security Governance, Compliance, Legal and Ethics subject is sequenced so that each topic builds on the previous one. Learners progress through the following 5 topics in order: (1) Security Policies, Standards and Procedures; (2) Security Frameworks and Standards; (3) Data Protection and Privacy Regulations; (4) Cyber Laws and Incident Reporting Obligations; (5) Professional Ethics and Authorisation Boundaries. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Security Policies, Standards and Procedures",
+              "learning_objective": "Learners will be able to distinguish policies, standards, procedures and guidelines and explain how they guide SOC operations.",
+              "description": "This topic covers the governance hierarchy of policies, standards, procedures and guidelines, acceptable use policies, incident response policies, data classification and handling, and access control policies. It explains how SOC analysts rely on documented procedures to act consistently and defensibly, especially when making containment or monitoring decisions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Security Frameworks and Standards",
+              "learning_objective": "Learners will be able to describe the purpose and structure of widely used security frameworks and standards.",
+              "description": "This topic covers the NIST Cybersecurity Framework 2.0 functions of govern, identify, protect, detect, respond and recover, ISO/IEC 27001 and its Annex A controls, CIS Critical Security Controls, SOC 2, and PCI DSS for payment card data. It explains how these frameworks influence logging, monitoring and incident response requirements in a SOC.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Protection and Privacy Regulations",
+              "learning_objective": "Learners will be able to explain key privacy regulation concepts and how they affect monitoring and breach handling.",
+              "description": "This topic covers personal data and sensitive data, lawful processing, data minimisation, breach notification concepts, India’s Digital Personal Data Protection Act 2023, the EU GDPR and sector rules such as HIPAA. It explains why analysts handle personal data in logs and investigations carefully and escalate potential breaches to legal and privacy teams rather than deciding obligations themselves.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cyber Laws and Incident Reporting Obligations",
+              "learning_objective": "Learners will be able to describe key cyber law provisions and mandatory incident reporting requirements relevant to SOC work.",
+              "description": "This topic covers the Information Technology Act 2000 and offences related to unauthorised access, CERT-In’s April 2022 directions requiring specified incidents to be reported within six hours and log retention for 180 days, and sector regulators such as RBI and SEBI. It explains why analysts accurately record detection times and escalate promptly so organisations can meet deadlines.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Ethics and Authorisation Boundaries",
+              "learning_objective": "Learners will be able to evaluate ethical dilemmas in security work and explain why authorisation is mandatory before testing or accessing systems.",
+              "description": "This topic covers professional codes of ethics such as those from ISC2 and EC-Council, confidentiality of investigation data, avoiding misuse of privileged access, responsible disclosure, conflicts of interest, and the legal consequences of unauthorised scanning or access. It explains how interviewers test integrity through scenarios such as discovering a colleague’s misconduct or a personal data exposure.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness: Scenarios, Projects and Behavioural Preparation",
+          "subject_description": "Brings together technical knowledge with interview technique, helping fresh graduates present projects, handle scenario questions and demonstrate the mindset SOC hiring managers seek.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the SOC hiring process, present home lab projects and certifications convincingly, answer scenario-based technical questions using a structured approach, respond to behavioural questions using the STAR method, prepare for practical assessments, and ask insightful questions of interviewers. They will build a personal preparation plan that turns their knowledge into confident, credible interview performance.",
+          "subject_pathway_json": "The Interview Readiness: Scenarios, Projects and Behavioural Preparation subject is sequenced so that each topic builds on the previous one. Learners progress through the following 7 topics in order: (1) SOC Hiring Process and Interview Formats; (2) Building a Home Lab and Portfolio; (3) Resume, Certifications and Self-Introduction; (4) Answering Scenario-Based Technical Questions; (5) Behavioural Questions and the STAR Method; (6) Practical Assessments and Technical Tests; (7) Questions to Ask, Continuous Learning and Career Path. Completing these topics in sequence equips a fresh graduate to answer interview questions on this subject accurately and with practical examples.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Network Security"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SOC Hiring Process and Interview Formats",
+              "learning_objective": "Learners will be able to describe typical SOC hiring stages and prepare appropriately for each interview format.",
+              "description": "This topic covers resume screening, online aptitude and technical tests, technical interviews, practical SIEM or PCAP exercises, managerial rounds and HR discussions. It explains what interviewers assess at each stage, including fundamentals, analytical thinking, communication, shift readiness and attitude, and how fresh graduates can align their preparation accordingly.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Home Lab and Portfolio",
+              "learning_objective": "Learners will be able to plan a home security lab and present lab projects as evidence of practical skill.",
+              "description": "This topic covers building a lab with virtual machines, a free SIEM such as Splunk Free, Wazuh or Elastic, Security Onion, Sysmon, and attack simulation tools, alongside practice platforms such as TryHackMe, LetsDefend, Blue Team Labs Online and CyberDefenders. It explains documenting projects on GitHub or a blog and describing them clearly in interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resume, Certifications and Self-Introduction",
+              "learning_objective": "Learners will be able to craft a focused SOC resume, choose relevant entry-level certifications and deliver a strong self-introduction.",
+              "description": "This topic covers resume structure for security roles, highlighting projects, internships and hands-on skills, entry-level certifications such as CompTIA Security+, CySA+, Cisco CyberOps Associate, ISC2 Certified in Cybersecurity and Blue Team Level 1, and crafting a two-minute tell-me-about-yourself answer. It explains avoiding exaggerated claims that interviewers can easily test.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering Scenario-Based Technical Questions",
+              "learning_objective": "Learners will be able to answer scenario questions using a structured investigate-validate-contain-escalate approach.",
+              "description": "This topic covers frequently asked scenarios such as a user clicking a phishing link, repeated failed logins followed by success, outbound traffic to a known malicious IP, a ransomware alert and a suspicious PowerShell execution. It provides a reusable answer framework of clarifying questions, data sources, verification, containment, escalation and documentation, and explains how to think aloud effectively.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions and the STAR Method",
+              "learning_objective": "Learners will be able to answer behavioural interview questions using the STAR method with relevant academic or project examples.",
+              "description": "This topic covers the situation, task, action and result structure, and common questions on teamwork, handling pressure, learning a new tool quickly, making a mistake, prioritising tasks and working night shifts. It explains how to draw examples from college projects, internships, competitions and capture-the-flag events, and how to demonstrate curiosity and integrity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Practical Assessments and Technical Tests",
+              "learning_objective": "Learners will be able to prepare for hands-on SOC assessments and approach them methodically under time pressure.",
+              "description": "This topic covers common practical tasks such as analysing a PCAP, investigating SIEM alerts, reviewing email headers, interpreting Windows logs and writing a short incident report. It explains time management, documenting assumptions, prioritising key findings and communicating results clearly, along with recommended practice resources.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Questions to Ask, Continuous Learning and Career Path",
+              "learning_objective": "Learners will be able to ask insightful questions of interviewers and outline a realistic SOC career development plan.",
+              "description": "This topic covers questions about SOC tooling, shift structure, training, mentoring and career progression, staying current through news sources, podcasts, communities and advisories, and career paths into incident response, threat hunting, detection engineering, threat intelligence and cloud security. It explains how demonstrating continuous learning distinguishes fresh graduates in interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Security Analyst (SOC)",
+                  "industry": "Cybersecurity",
+                  "level": "Fresh Graduates",
+                  "skill": "Network Security",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Network Security"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

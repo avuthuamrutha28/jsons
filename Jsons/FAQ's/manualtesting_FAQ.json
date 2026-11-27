@@ -1,0 +1,2345 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Manual Testing Interview Questions for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "A complete, sequenced interview-preparation pathway for fresh graduates targeting QA / Test Engineer roles with a focus on manual testing in the Information Technology industry. It progresses from quality fundamentals and testing principles through the testing life cycle, test levels and types, test design techniques, documentation, defect management, Agile practices, web, mobile, API and database testing, tools, metrics and automation awareness, and finishes with scenario-based practice and HR readiness, drawing on ISTQB Foundation syllabus concepts, standard testing textbooks, popular courses and industry articles.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain core software quality and testing concepts with precise terminology and describe how testing fits into the SDLC and STLC. They will apply black-box, white-box and experience-based techniques to design effective test scenarios and test cases, write clear and reproducible defect reports, and differentiate severity from priority. They will test web, mobile and API features manually, write SQL queries to validate back-end data, use tools such as Jira and test management systems, calculate and report test metrics, and work effectively in Agile teams. Finally, they will answer scenario-based, technical and behavioral interview questions in a structured, confident and honest manner.",
+      "proficiency_pathway_pathway_json": "This pathway prepares fresh graduates to succeed in QA / Test Engineer interviews by building knowledge in the order it is best learned, moving from foundational concepts to applied skills and finally to interview performance. The exhaustive set of subjects included is: 1. Software Engineering and Quality Assurance Fundamentals; 2. Software Testing Principles and Core Concepts; 3. Software Testing Life Cycle (STLC); 4. Levels of Testing; 5. Types of Testing: Functional and Non-Functional; 6. Static Testing and Review Techniques; 7. Black-Box Test Design Techniques; 8. White-Box and Experience-Based Test Techniques; 9. Test Planning, Estimation and Risk-Based Testing; 10. Test Scenarios, Test Cases and Test Documentation; 11. Defect Management and Bug Life Cycle; 12. Agile, Scrum and Testing in Modern Delivery; 13. Web Application Testing; 14. Mobile Application Testing; 15. API Testing Fundamentals for Manual Testers; 16. Database Testing and SQL for Testers; 17. Test Management and Defect Tracking Tools; 18. Test Metrics, Reporting and Release Readiness; 19. Test Automation Awareness for Manual Testers; 20. Scenario-Based and Practical Testing Interview Questions; 21. HR, Behavioral and Interview Readiness for QA Freshers.",
+      "no_of_subjects": "21",
+      "subjects": [
+        {
+          "subject_name": "Software Engineering and Quality Assurance Fundamentals",
+          "subject_description": "Builds the foundation every QA fresher is questioned on first: what software quality means, how QA, QC and testing differ, and where testing fits within the software development life cycle and its common process models.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define software quality and explain why testing is necessary. They will distinguish quality assurance, quality control and testing with clear examples, describe each SDLC phase and the tester's contribution in it, and compare Waterfall, V-Model, Iterative and Agile models so they can answer foundational interview questions confidently and accurately.",
+          "subject_pathway_json": "This subject covers software quality concepts, the purpose of testing, QA versus QC versus testing, the cost of defects across the life cycle, SDLC phases, and SDLC models including Waterfall, V-Model, Spiral, Iterative and Agile, from a tester's point of view.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Is Software Testing and Why It Is Needed",
+              "learning_objective": "Explain the purpose of software testing and justify why it is essential in software projects.",
+              "description": "This topic defines software testing as the process of evaluating a product to find defects and assess quality. It explains objectives such as defect detection, risk reduction, building confidence and meeting requirements. It discusses real-world failures caused by inadequate testing, the business, safety and reputational cost of defects, and why testing alone cannot prove a product is defect-free. Learners practise giving concise interview answers to questions such as 'What is testing?' and 'Why do we test software?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Software Quality and Quality Attributes",
+              "learning_objective": "Describe software quality and identify key quality attributes used to evaluate a product.",
+              "description": "This topic introduces software quality as conformance to requirements and fitness for use. It covers quality attributes from the ISO 25010 model, including functional suitability, performance efficiency, compatibility, usability, reliability, security, maintainability and portability. Learners relate each attribute to practical test ideas and understand how stakeholders perceive quality differently, preparing them for interview questions about what makes software good.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Error, Defect, Bug, Failure and Root Cause",
+              "learning_objective": "Differentiate between error, mistake, defect, bug, fault and failure using practical examples.",
+              "description": "This topic explains the chain from human error or mistake to a defect in a work product, and from a defect to an observable failure during execution. It clarifies the commonly interchanged terms bug, fault and defect, introduces root cause and its analysis, and explains false positives and false negatives. Learners use everyday application examples to answer the frequently asked interview question on the difference between these terms.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Quality Assurance vs Quality Control vs Testing",
+              "learning_objective": "Compare quality assurance, quality control and testing in terms of focus, timing and responsibility.",
+              "description": "This topic contrasts quality assurance as a process-oriented, preventive activity with quality control as a product-oriented, detective activity, and positions testing as a part of quality control. It covers examples such as process audits, standards and reviews for QA, and inspections and test execution for QC. Learners also discuss who owns quality in a team and how these roles appear in job descriptions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Software Development Life Cycle Phases",
+              "learning_objective": "Describe each phase of the SDLC and the tester's involvement in each phase.",
+              "description": "This topic walks through requirement gathering and analysis, feasibility, design, development, testing, deployment and maintenance. For each phase it explains deliverables such as the SRS, design documents and builds, and the tester's contributions, including requirement reviews, test planning, test design and release sign-off. Learners understand early tester involvement and the shift-left idea, a common discussion point in fresher interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SDLC Models: Waterfall, V-Model, Spiral and Iterative",
+              "learning_objective": "Compare traditional SDLC models and identify where testing activities occur in each.",
+              "description": "This topic explains the sequential Waterfall model, the V-Model with its mapping of development phases to test levels, the risk-driven Spiral model, and Iterative and Incremental models. It covers the advantages, disadvantages and suitable project types for each, and how testing timing and feedback loops differ. Learners prepare to answer questions such as 'Explain the V-Model' and 'Which model would you choose and why?'.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cost of Defects and Early Testing",
+              "learning_objective": "Explain why defects found early are cheaper to fix and how early testing reduces project risk.",
+              "description": "This topic explains the rising cost of fixing defects as they move from requirements to design, coding, testing and production. It covers early testing practices such as requirement reviews, static analysis and test design during analysis, and connects them to the shift-left approach. Learners use simple illustrative scenarios to justify early tester involvement in interviews and to explain the business value of preventing defects.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Software Testing Principles and Core Concepts",
+          "subject_description": "Covers the seven testing principles, verification and validation, testing objectives and the vocabulary interviewers expect freshers to use correctly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to state and explain the seven principles of software testing with practical examples, distinguish verification from validation, and use core testing vocabulary precisely. They will understand test basis, test conditions, test cases, test data and test environments, and how these concepts connect, so they can answer conceptual interview questions clearly and without confusing related terms.",
+          "subject_pathway_json": "This subject covers the seven ISTQB testing principles, verification versus validation, static versus dynamic testing, testing objectives, test basis, test conditions, test data, test environments, entry and exit criteria, and the psychology of testing.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Seven Principles of Software Testing",
+              "learning_objective": "Explain each of the seven testing principles and apply them to realistic project situations.",
+              "description": "This topic covers the principles that testing shows the presence of defects, exhaustive testing is impossible, early testing saves time and money, defects cluster together, tests wear out through the pesticide paradox, testing is context dependent, and absence-of-errors is a fallacy. Each principle is illustrated with a project example. Learners practise explaining every principle in their own words, a very frequent fresher interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Verification vs Validation",
+              "learning_objective": "Differentiate verification from validation and give examples of activities in each.",
+              "description": "This topic explains verification as checking whether the product is built right against specifications, and validation as checking whether the right product is built for user needs. It covers verification activities such as reviews, walkthroughs and inspections, and validation activities such as functional testing and user acceptance testing. Learners relate both to the V-Model and practise the classic interview comparison with clear examples.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Static Testing vs Dynamic Testing",
+              "learning_objective": "Compare static and dynamic testing in terms of technique, timing and defects found.",
+              "description": "This topic contrasts static testing, which examines work products such as requirements, design and code without executing them, with dynamic testing, which executes the software. It covers the defect types each approach finds best, such as ambiguous requirements versus runtime failures, and how both complement each other. Learners prepare concise answers and examples for interview questions on this distinction.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Basis, Test Conditions, Test Cases and Test Data",
+              "learning_objective": "Define and relate test basis, test conditions, test scenarios, test cases and test data.",
+              "description": "This topic defines the test basis as the source documents used to derive tests, such as the SRS, user stories and designs. It explains how test conditions and scenarios are identified, how detailed test cases are derived, and how test data supports execution. Learners trace a simple requirement through each artefact, building clarity on terms that interviewers often ask freshers to differentiate.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Entry Criteria, Exit Criteria and Definition of Done",
+              "learning_objective": "Explain entry and exit criteria and how they control the start and end of testing activities.",
+              "description": "This topic explains entry criteria such as availability of a stable build, test environment, test data and approved test cases, and exit criteria such as coverage achieved, defect thresholds and passed critical tests. It also introduces the Agile Definition of Done and suspension and resumption criteria. Learners practise answering 'When do you start testing?' and 'When do you stop testing?' with justified criteria.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Environment and Test Bed",
+              "learning_objective": "Describe what a test environment is and the components needed to set one up.",
+              "description": "This topic explains the test environment as the hardware, software, network configuration, databases, test data and tools needed to execute tests. It covers environments such as development, QA, staging, UAT and production, environment readiness checks, and common environment-related issues. Learners understand why environment differences cause defects and how testers communicate environment problems during interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Psychology of Testing and Tester Mindset",
+              "learning_objective": "Explain the tester mindset and how testers communicate defects constructively with developers.",
+              "description": "This topic covers independence of testing, the difference between developer and tester mindsets, confirmation bias, curiosity and attention to detail. It explains how to report defects objectively and collaboratively, focusing on the product rather than the person. Learners prepare answers for interview questions such as 'What qualities make a good tester?' and 'How do you handle a developer who rejects your bug?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Software Testing Life Cycle (STLC)",
+          "subject_description": "Explains the structured phases of the STLC, their activities, entry and exit criteria and deliverables, which freshers are routinely asked to describe step by step.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe each phase of the Software Testing Life Cycle in sequence, including its activities, entry and exit criteria and deliverables. They will explain how requirement analysis leads to planning, design, environment setup, execution and closure, and how STLC fits within the SDLC, enabling them to give structured, complete answers to STLC interview questions.",
+          "subject_pathway_json": "This subject covers STLC versus SDLC, requirement analysis, the Requirement Traceability Matrix, test planning, test case development, test environment setup, test execution, defect reporting and test cycle closure, along with the deliverables of each phase.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "STLC Overview and Its Relationship with SDLC",
+              "learning_objective": "Explain the STLC and differentiate it from the SDLC.",
+              "description": "This topic introduces the STLC as a sequence of testing activities that ensures systematic quality checks. It compares the STLC with the SDLC by focus, scope and outputs, and shows how STLC phases run alongside SDLC phases. Learners understand why a defined testing process improves predictability and coverage, and prepare a clear structured answer for the interview question 'What is STLC?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Requirement Analysis Phase",
+              "learning_objective": "Analyse requirements from a testing perspective to identify testable items and gaps.",
+              "description": "This topic covers studying functional and non-functional requirements, identifying testable and untestable requirements, raising queries with business analysts, and recognising ambiguity, incompleteness and contradictions. It explains the deliverables of this phase, including a requirement query log and an initial traceability matrix. Learners practise analysing a short requirement and listing questions they would ask, a common practical interview exercise.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Requirement Traceability Matrix (RTM)",
+              "learning_objective": "Create a requirement traceability matrix that maps requirements to test cases and defects.",
+              "description": "This topic explains the purpose of the RTM in ensuring complete coverage, the difference between forward, backward and bi-directional traceability, and typical RTM columns such as requirement ID, description, test case IDs, execution status and defect IDs. Learners build a small RTM for a sample feature and explain how it supports impact analysis, change management and audit readiness during interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Planning Phase",
+              "learning_objective": "Describe the activities and outputs of the test planning phase.",
+              "description": "This topic covers defining scope, objectives, approach, resources, schedule, risks, tools, entry and exit criteria, and deliverables during test planning. It explains who prepares the test plan, typically a test lead or manager, and how freshers contribute through estimation inputs and review. Learners understand how the plan guides the rest of the STLC and how to describe it in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Case Development Phase",
+              "learning_objective": "Explain how test scenarios, test cases and test data are designed and reviewed.",
+              "description": "This topic covers deriving test scenarios from requirements, writing detailed test cases, preparing test data, peer review and baselining of test cases, and updating the RTM. It explains review checklists, rework and approval. Learners understand the quality expectations for test cases, including clarity, coverage and reusability, and how to describe their contribution during this phase in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Environment Setup and Smoke Check",
+              "learning_objective": "Explain how a test environment is prepared and validated before execution begins.",
+              "description": "This topic covers environment requirements, coordination with DevOps or system administrators, test data loading, access and tool setup, and executing a smoke test to confirm build stability. It explains how blocked environments affect schedules and how testers report environment readiness. Learners prepare answers on what they check before starting execution and what they do when a build fails smoke testing.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Execution and Defect Reporting Phase",
+              "learning_objective": "Describe the test execution process, including status tracking, defect logging and retesting.",
+              "description": "This topic covers executing test cases, recording actual results and statuses such as pass, fail, blocked and not run, logging defects with evidence, retesting fixes and performing regression testing. It explains daily status reporting and how execution progress is tracked against the plan. Learners practise describing a typical execution day as a manual tester, a frequent scenario-based interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Cycle Closure",
+              "learning_objective": "Explain the activities and deliverables of test cycle closure.",
+              "description": "This topic covers evaluating exit criteria, preparing the test summary report, documenting lessons learned, archiving testware, and conducting retrospective meetings. It explains metrics used at closure, such as test coverage, defect density and pass percentage, and sign-off procedures. Learners understand how closure supports process improvement and prepare to explain the final STLC phase clearly in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Levels of Testing",
+          "subject_description": "Explains the levels at which software is tested, from component to acceptance testing, with their objectives, responsibilities and typical defects.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe unit, integration, system and acceptance testing, including their objectives, test basis, responsibilities and typical defects. They will compare integration approaches, distinguish alpha and beta testing, and explain the role of a manual tester at each level, enabling them to answer level-based interview questions with accurate examples.",
+          "subject_pathway_json": "This subject covers unit or component testing, integration testing with big bang, top-down, bottom-up and sandwich approaches, stubs and drivers, system testing, system integration testing, user acceptance testing, alpha and beta testing, and operational acceptance testing.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Unit (Component) Testing",
+              "learning_objective": "Explain the purpose of unit testing and who typically performs it.",
+              "description": "This topic introduces unit or component testing as verifying the smallest testable parts of software in isolation. It covers responsibility, usually developers, the test basis such as detailed design and code, typical defects like logic errors, and the role of mocks. Learners understand why manual testers should know unit testing even if they rarely perform it, and how it differs from higher test levels.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Integration Testing and Its Approaches",
+              "learning_objective": "Compare big bang, top-down, bottom-up and sandwich integration testing approaches.",
+              "description": "This topic explains integration testing as verifying interfaces and interactions between components or systems. It covers big bang, top-down, bottom-up and hybrid or sandwich approaches with their advantages and disadvantages, and distinguishes component integration from system integration testing. Learners use examples such as login and dashboard modules to explain integration defects like incorrect data passing and interface mismatches.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stubs and Drivers",
+              "learning_objective": "Differentiate stubs from drivers and explain when each is used in integration testing.",
+              "description": "This topic explains stubs as dummy called modules used in top-down integration and drivers as dummy calling modules used in bottom-up integration. It covers why they are needed when dependent modules are incomplete, and gives simple scenario examples such as a payment module awaiting a bank interface. Learners prepare a crisp comparison, a commonly asked fresher interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "System Testing",
+              "learning_objective": "Describe system testing and the functional and non-functional aspects it covers.",
+              "description": "This topic explains system testing as testing the complete integrated system against specified requirements in a production-like environment. It covers end-to-end scenarios, functional and non-functional checks, the black-box nature of system testing and independent test team responsibility. Learners understand typical system-level defects, entry and exit criteria, and how most manual tester work happens at this level.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "User Acceptance Testing (UAT)",
+              "learning_objective": "Explain the purpose of UAT and the tester's supporting role in it.",
+              "description": "This topic explains UAT as validation by business users or clients that the system meets business needs and is ready for use. It covers UAT planning, business scenarios, UAT environments, sign-off and the difference from system testing. Learners understand how QA teams support UAT through test data, defect triage and guidance, and how to answer interview questions on UAT responsibility.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Alpha, Beta and Operational Acceptance Testing",
+              "learning_objective": "Differentiate alpha, beta, contractual, regulatory and operational acceptance testing.",
+              "description": "This topic explains alpha testing at the developer's site by internal users, beta testing by real users in their own environment, and contractual, regulatory and operational acceptance testing covering backups, recovery and maintenance tasks. Learners compare these forms by location, participants and purpose, and practise answering the popular interview question on the difference between alpha and beta testing.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Types of Testing: Functional and Non-Functional",
+          "subject_description": "Covers the many test types freshers must distinguish, including smoke, sanity, regression, retesting, exploratory and the main non-functional types.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to differentiate functional and non-functional testing and explain smoke, sanity, regression, retesting, exploratory, ad hoc and monkey testing with examples. They will describe performance, security, usability, compatibility and accessibility testing at a conceptual level, and select appropriate test types for a scenario, preparing them for the most frequently asked comparison questions in QA interviews.",
+          "subject_pathway_json": "This subject covers functional versus non-functional testing, smoke versus sanity testing, retesting versus regression testing, exploratory, ad hoc and monkey testing, end-to-end testing, and performance, security, usability, compatibility, accessibility, localization and globalization testing.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Functional vs Non-Functional Testing",
+              "learning_objective": "Differentiate functional testing from non-functional testing with examples.",
+              "description": "This topic explains functional testing as verifying what the system does against requirements and non-functional testing as verifying how well it performs, such as speed, security and usability. It covers examples of each for an e-commerce application and introduces maintenance testing for changed systems. Learners build a clear mental map of test types to answer classification questions accurately in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Smoke Testing vs Sanity Testing",
+              "learning_objective": "Compare smoke testing and sanity testing by purpose, scope and timing.",
+              "description": "This topic explains smoke testing as a broad, shallow check of critical functionality on a new build to decide whether it is testable, and sanity testing as a narrow, deep check of specific functionality after minor changes or fixes. It covers who performs each, scripted versus unscripted nature, and build acceptance. Learners practise this very common fresher interview comparison with examples.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Retesting vs Regression Testing",
+              "learning_objective": "Differentiate retesting from regression testing and decide when each is required.",
+              "description": "This topic explains retesting, or confirmation testing, as re-executing failed tests to verify defect fixes, and regression testing as re-running tests to ensure changes have not broken existing functionality. It covers regression suite selection, full versus partial regression, prioritisation and why regression is a strong automation candidate. Learners practise answering this frequently asked comparison with project-based examples.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Exploratory, Ad Hoc and Monkey Testing",
+              "learning_objective": "Explain exploratory, ad hoc and monkey testing and when each approach is valuable.",
+              "description": "This topic explains exploratory testing as simultaneous learning, test design and execution guided by charters and time-boxed sessions, ad hoc testing as informal unplanned testing, and monkey testing as random inputs to find crashes. It covers session-based test management, tester skill dependence and documentation of findings. Learners understand how these approaches complement scripted testing and how to describe them in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "End-to-End Testing",
+              "learning_objective": "Describe end-to-end testing and design an end-to-end flow for a business process.",
+              "description": "This topic explains end-to-end testing as validating complete business workflows across integrated components, systems and databases from the user's perspective. It covers identifying user journeys, such as search, add to cart, checkout, payment and order confirmation, dependencies on third-party systems and data setup. Learners practise outlining an end-to-end flow, a common practical interview question for freshers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Performance, Load and Stress Testing Concepts",
+              "learning_objective": "Explain the types of performance testing and their key metrics at a conceptual level.",
+              "description": "This topic introduces performance testing and its types, including load, stress, spike, endurance or soak, volume and scalability testing. It explains metrics such as response time, throughput, concurrent users and error rate, and names common tools like JMeter and LoadRunner. Learners gain enough conceptual understanding to answer fresher-level questions and to note performance observations during manual testing.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Security Testing Basics",
+              "learning_objective": "Describe basic security testing concepts and common vulnerabilities a manual tester can check.",
+              "description": "This topic covers the CIA triad of confidentiality, integrity and availability, authentication and authorisation checks, session management, input validation, and awareness of common vulnerabilities such as SQL injection and cross-site scripting from the OWASP Top 10. It focuses on safe, authorised testing within the scope of the project. Learners prepare answers about simple security checks they would perform on a login page.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Usability and Accessibility Testing",
+              "learning_objective": "Explain usability and accessibility testing and identify common issues in each.",
+              "description": "This topic explains usability testing as evaluating ease of use, learnability, efficiency and user satisfaction, and accessibility testing as ensuring people with disabilities can use the application. It covers WCAG principles of perceivable, operable, understandable and robust, screen readers, keyboard navigation, colour contrast and alternative text. Learners prepare examples of usability and accessibility defects for interview discussions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Compatibility, Localization and Globalization Testing",
+              "learning_objective": "Explain compatibility, localization and globalization testing and plan basic coverage for each.",
+              "description": "This topic covers compatibility testing across browsers, operating systems, devices and screen resolutions, including cross-browser testing and backward compatibility. It explains globalization or internationalisation testing for supporting multiple locales, and localization testing for language, currency, date formats and cultural content. Learners practise building a simple browser and device coverage matrix and explaining these types in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Static Testing and Review Techniques",
+          "subject_description": "Explains how testers find defects without executing code through requirement reviews, walkthroughs and inspections.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain static testing and its benefits, describe informal reviews, walkthroughs, technical reviews and inspections, and identify the roles and process in a formal review. They will review a requirement document for ambiguity and incompleteness, enabling them to demonstrate early-defect-detection skills that interviewers value in fresh QA candidates.",
+          "subject_pathway_json": "This subject covers the benefits of static testing, work products that can be reviewed, the review process, review roles, types of reviews, requirement review checklists, and the concept of static analysis tools.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Benefits and Scope of Static Testing",
+              "learning_objective": "Explain the benefits of static testing and identify the work products it applies to.",
+              "description": "This topic explains how static testing finds defects early, reduces rework, improves communication and catches defect types that dynamic testing misses, such as requirement gaps and design inconsistencies. It covers reviewable work products including requirements, user stories, designs, code, test plans and test cases. Learners understand why testers participate in reviews and how this demonstrates proactive quality thinking in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Review Process and Roles",
+              "learning_objective": "Describe the formal review process and the responsibilities of each review role.",
+              "description": "This topic covers review phases of planning, initiating the review, individual review, issue communication and analysis, and fixing and reporting. It explains roles such as author, moderator or facilitator, scribe or recorder, reviewer and management. Learners understand how review findings are logged and tracked, and how they might participate as a reviewer in their first QA role.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Types of Reviews: Informal, Walkthrough, Technical Review and Inspection",
+              "learning_objective": "Compare informal reviews, walkthroughs, technical reviews and inspections.",
+              "description": "This topic contrasts the four review types by formality, leadership, purpose, documentation and use of metrics. It explains that walkthroughs are author-led and educational, technical reviews are peer-led for consensus, and inspections are the most formal, moderator-led and checklist-driven. Learners practise selecting the appropriate review type for a scenario and answering the related comparison questions in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reviewing Requirements for Testability",
+              "learning_objective": "Evaluate a requirement statement for clarity, completeness, consistency and testability.",
+              "description": "This topic teaches testers to review requirements and user stories using checklists covering ambiguity, missing details, conflicting statements, unverifiable words such as 'fast' or 'user-friendly', and missing acceptance criteria. Learners analyse sample requirements, rewrite them into testable statements and raise clarification questions, a practical skill frequently tested in fresher interviews and assessments.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Static Analysis Tools Awareness",
+              "learning_objective": "Explain the purpose of static analysis tools and the defects they typically detect.",
+              "description": "This topic introduces static analysis as tool-based examination of code without execution, detecting issues such as coding standard violations, unreachable code, unused variables, security weaknesses and complexity. It names commonly used tools such as SonarQube and explains how testers use static analysis reports. Learners gain the awareness needed to discuss static analysis briefly during interviews.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Black-Box Test Design Techniques",
+          "subject_description": "Teaches the specification-based techniques interviewers use to test a fresher's ability to design effective, efficient test cases.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply equivalence partitioning, boundary value analysis, decision table testing, state transition testing and use case testing to derive test cases from requirements. They will calculate valid and invalid partitions and boundary values, build decision tables and state diagrams, and justify their technique selection, enabling them to solve technique-based questions in interviews and written assessments.",
+          "subject_pathway_json": "This subject covers the classification of test techniques, equivalence partitioning, boundary value analysis, decision table testing, cause-effect graphing, state transition testing, use case testing, pairwise testing and selection of appropriate techniques.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Overview and Categories of Test Design Techniques",
+              "learning_objective": "Classify test design techniques into black-box, white-box and experience-based categories.",
+              "description": "This topic introduces why test design techniques are needed when exhaustive testing is impossible, and classifies them into specification-based or black-box, structure-based or white-box, and experience-based techniques. It explains the test basis each category uses and their strengths. Learners build a clear framework for answering 'Which test design techniques do you know?' in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Equivalence Partitioning",
+              "learning_objective": "Apply equivalence partitioning to identify valid and invalid partitions and derive test cases.",
+              "description": "This topic explains dividing input and output data into partitions expected to behave the same way, identifying valid and invalid partitions, and selecting one representative value per partition. It covers partitions for numeric ranges, string lengths, dropdowns and multiple inputs. Learners practise examples such as an age field accepting 18 to 60 and calculate the minimum number of test cases required.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Boundary Value Analysis",
+              "learning_objective": "Apply boundary value analysis to derive two-value and three-value boundary test cases.",
+              "description": "This topic explains why defects cluster at boundaries and how to test values at, just below and just above each boundary. It covers two-value and three-value approaches, boundaries for ranges, lengths and dates, and combining boundary analysis with equivalence partitioning. Learners solve classic interview problems such as a password length of 8 to 16 characters or a percentage field of 0 to 100.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Decision Table Testing",
+              "learning_objective": "Construct a decision table for business rules and derive test cases from it.",
+              "description": "This topic explains decision tables as a way to model combinations of conditions and their resulting actions. It covers identifying conditions and actions, calculating the number of rules, filling the table, collapsing irrelevant combinations and deriving test cases. Learners practise with scenarios such as loan eligibility or login with username, password and captcha, a popular practical interview task.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "State Transition Testing",
+              "learning_objective": "Model system behaviour as states and transitions and derive test cases covering valid and invalid transitions.",
+              "description": "This topic explains states, events, transitions, actions and guard conditions, and how to draw state transition diagrams and tables. It covers deriving tests for valid transitions and invalid transitions, and coverage measures such as all states and all transitions. Learners practise with examples such as an account locking after three failed login attempts or an order status lifecycle.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Use Case Testing",
+              "learning_objective": "Derive test cases from use cases covering main, alternate and exception flows.",
+              "description": "This topic explains use cases, actors, preconditions, postconditions, main success scenarios, alternate flows and exception flows. It shows how to derive at least one test case per flow and how use case testing supports system and acceptance testing. Learners practise converting an ATM cash withdrawal use case into test scenarios, a common interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pairwise and Combinatorial Testing",
+              "learning_objective": "Explain pairwise testing and apply it to reduce combinations of input parameters.",
+              "description": "This topic explains the combinatorial explosion of parameter values, the principle that most defects are triggered by interactions of two parameters, and how pairwise testing covers all pairs with fewer tests. It introduces orthogonal arrays and tools such as PICT at an awareness level. Learners practise reducing browser, operating system and language combinations for compatibility testing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Choosing the Right Test Design Technique",
+              "learning_objective": "Evaluate scenarios and select the most suitable test design technique with justification.",
+              "description": "This topic explains factors that influence technique choice, including the type of requirement, risk, available documentation, time and tester experience. It provides mixed scenarios such as numeric inputs, rule-based logic, workflows and status-driven systems, and shows how techniques can be combined. Learners practise justifying their choice clearly, demonstrating analytical thinking that interviewers look for.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "White-Box and Experience-Based Test Techniques",
+          "subject_description": "Introduces structure-based coverage concepts and the experience-based techniques that manual testers use daily.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain white-box testing and calculate statement and decision coverage for a simple code snippet, describe cyclomatic complexity conceptually, and apply experience-based techniques such as error guessing, checklist-based testing and exploratory testing. They will be able to compare black-box, white-box and grey-box testing confidently in interviews.",
+          "subject_pathway_json": "This subject covers white-box testing, statement coverage, decision or branch coverage, path coverage, cyclomatic complexity, grey-box testing, error guessing, checklist-based testing and exploratory testing charters.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "White-Box Testing Concepts",
+              "learning_objective": "Explain white-box testing and how it differs from black-box testing.",
+              "description": "This topic explains white-box or structure-based testing as designing tests based on the internal structure of code. It covers who performs it, the knowledge required, its advantages and limitations, and coverage as a measure of thoroughness. Learners compare white-box and black-box testing on basis, skills, levels and defects found, a classic fresher interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Statement and Decision Coverage",
+              "learning_objective": "Calculate the minimum number of tests needed for statement and decision coverage of a code snippet.",
+              "description": "This topic explains statement coverage as the percentage of executable statements exercised and decision or branch coverage as the percentage of decision outcomes exercised. Using short if-else pseudo-code snippets, learners determine the number of test cases needed for 100 percent statement and decision coverage, and understand why decision coverage subsumes statement coverage, a frequent written-test question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Path Coverage and Cyclomatic Complexity",
+              "learning_objective": "Explain path coverage and calculate cyclomatic complexity from a control flow graph.",
+              "description": "This topic introduces control flow graphs, independent paths and path coverage. It explains cyclomatic complexity using the formulas E minus N plus 2 and number of decisions plus one, and how the value indicates the number of independent paths and testing effort. Learners practise calculating complexity from simple flow graphs without writing programs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Grey-Box Testing",
+              "learning_objective": "Describe grey-box testing and give examples of where it is applied.",
+              "description": "This topic explains grey-box testing as testing with partial knowledge of internal structures, such as database schemas, APIs or architecture, while testing through the user interface. It covers examples like validating data stored in a database after a form submission and testing integration points. Learners prepare to compare black-box, white-box and grey-box testing clearly.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Error Guessing and Checklist-Based Testing",
+              "learning_objective": "Apply error guessing and checklists to find defects not covered by formal techniques.",
+              "description": "This topic explains error guessing as anticipating defects using experience, knowledge of common mistakes and past failures, including fault attacks such as empty inputs, special characters, very long strings and leading spaces. It also covers checklist-based testing with standard checklists for forms, login pages and UI elements. Learners practise listing likely defects for a registration form.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Session-Based Exploratory Testing",
+              "learning_objective": "Plan and conduct a time-boxed exploratory testing session using a test charter.",
+              "description": "This topic explains how to write exploratory test charters stating a mission, target areas and risks, run time-boxed sessions, take notes, log defects and debrief. It introduces heuristics and tours such as the feature tour and data tour. Learners practise writing a charter for a shopping cart and describing how they document exploratory sessions in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Test Planning, Estimation and Risk-Based Testing",
+          "subject_description": "Covers how testing is planned, scoped, estimated and prioritised, giving freshers awareness of test lead activities they support.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the contents of a test plan and test strategy, explain IEEE 829 test plan sections, apply simple estimation techniques, and prioritise testing using product and project risks. They will understand test approaches and how testers contribute to planning, enabling them to answer planning and prioritisation questions thoughtfully in interviews.",
+          "subject_pathway_json": "This subject covers test strategy versus test plan, test plan components, test approaches, test estimation techniques, product and project risks, risk-based testing and test prioritisation.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Test Strategy vs Test Plan",
+              "learning_objective": "Differentiate a test strategy from a test plan in purpose, scope and ownership.",
+              "description": "This topic explains the test strategy as a high-level organisational or programme-level document describing the general testing approach, and the test plan as a project-specific document detailing scope, schedule, resources and activities. It covers who prepares each, how often they change and how they relate. Learners practise this common interview comparison with clear examples.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Components of a Test Plan",
+              "learning_objective": "Identify and describe the key sections of a test plan based on IEEE 829.",
+              "description": "This topic covers test plan sections including identifier, introduction, test items, features to be tested and not tested, approach, pass and fail criteria, suspension and resumption criteria, deliverables, environment, responsibilities, staffing and training, schedule, risks and approvals. Learners review a sample test plan outline and understand how each section guides testing activities.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Approaches and Strategies",
+              "learning_objective": "Describe common test approaches such as analytical, methodical, reactive and regression-averse.",
+              "description": "This topic explains different approaches to testing, including analytical or risk-based, model-based, methodical or checklist-driven, process-compliant, consultative, regression-averse and reactive or exploratory approaches. It discusses how context, such as domain, regulation and timelines, influences the choice. Learners understand how organisations blend approaches and how to describe them in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Estimation Techniques",
+              "learning_objective": "Apply basic estimation techniques to estimate testing effort for a small feature.",
+              "description": "This topic covers estimation techniques such as work breakdown structure, expert judgement, three-point estimation using optimistic, most likely and pessimistic values, test point analysis, and Agile planning poker with story points. It explains factors affecting estimates such as complexity, environment stability and team skill. Learners practise estimating test case writing and execution effort for a simple module.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Product Risk, Project Risk and Risk-Based Testing",
+              "learning_objective": "Differentiate product and project risks and prioritise tests using risk analysis.",
+              "description": "This topic explains risk as likelihood multiplied by impact, distinguishes product risks such as faulty calculations from project risks such as delays or staff shortages, and shows how risk-based testing focuses effort on high-risk areas. It covers risk identification, assessment, mitigation and monitoring. Learners practise building a small risk matrix for an online payment feature.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Prioritisation Under Time Constraints",
+              "learning_objective": "Evaluate how to prioritise test cases when time for testing is limited.",
+              "description": "This topic explains prioritisation based on business criticality, risk, frequency of use, recent changes, defect history and customer impact. It covers priority levels for test cases and how to communicate reduced coverage to stakeholders. Learners prepare structured answers to the popular interview question 'You have only one day to test; what will you test?'.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Test Scenarios, Test Cases and Test Documentation",
+          "subject_description": "Develops the core hands-on skill of writing clear, complete test scenarios and test cases, which is the most tested practical skill for manual testing freshers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write well-structured test scenarios and test cases with preconditions, steps, test data and expected results, covering positive, negative and edge conditions. They will differentiate test scenarios, test cases, test scripts and test suites, follow writing best practices and prepare complete test documentation, so they can confidently complete live test-case-writing tasks in interviews.",
+          "subject_pathway_json": "This subject covers test scenario versus test case, test case template fields, positive and negative test cases, writing best practices, test data preparation, test suites, test case review, and the overall set of test documentation and deliverables.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Test Scenario vs Test Case vs Test Script vs Test Suite",
+              "learning_objective": "Differentiate test scenarios, test cases, test scripts and test suites.",
+              "description": "This topic explains a test scenario as a high-level description of what to test, a test case as a detailed set of conditions, steps, data and expected results, a test script as automated or step-by-step instructions, and a test suite as a logical grouping of test cases. Learners use a login feature to illustrate each artefact and answer this common interview comparison precisely.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Case Template and Fields",
+              "learning_objective": "Identify the standard fields of a test case and explain the purpose of each.",
+              "description": "This topic covers fields including test case ID, title, module, requirement ID, priority, preconditions, test steps, test data, expected result, actual result, status, environment, author and execution date. It explains how each field supports traceability, repeatability and reporting. Learners review sample templates from Excel and test management tools and understand organisational variations.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Test Scenarios from Requirements",
+              "learning_objective": "Create a comprehensive set of test scenarios for a given feature.",
+              "description": "This topic teaches how to read a requirement or user story, identify user actions, business rules and integrations, and list test scenarios covering functional, UI, negative, boundary and non-functional aspects. Learners practise writing scenarios for features such as login, registration, search and fund transfer, building the breadth of thinking interviewers assess in scenario-writing tasks.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Positive, Negative and Edge Test Cases",
+              "learning_objective": "Write detailed positive, negative and edge test cases with clear steps and expected results.",
+              "description": "This topic explains positive test cases that validate expected behaviour with valid input, negative test cases that validate handling of invalid input and error messages, and edge cases at limits and unusual conditions. Learners write complete test cases for a registration form, including field validations, mandatory fields, duplicate data and special characters, applying test design techniques learned earlier.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Best Practices for Writing Effective Test Cases",
+              "learning_objective": "Evaluate test cases against best practices for clarity, atomicity and reusability.",
+              "description": "This topic covers best practices such as simple, unambiguous language, one objective per test case, independent and repeatable tests, specific expected results, clear preconditions, meaningful naming, traceability to requirements and avoiding duplication. Learners review poorly written test cases, identify problems and rewrite them, a skill that demonstrates attention to detail during interviews.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Data Preparation",
+              "learning_objective": "Prepare valid, invalid and boundary test data for test cases.",
+              "description": "This topic explains test data types, including valid, invalid, boundary, null and special-character data, and methods for creating it, such as manual creation, copying production-like data with masking, and data generation tools. It covers data privacy considerations and data dependency between tests. Learners practise preparing a test data sheet for a user profile form.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Case Review and Maintenance",
+              "learning_objective": "Describe how test cases are reviewed, baselined and maintained over releases.",
+              "description": "This topic covers peer review of test cases using checklists, incorporating review comments, version control of test artefacts, updating tests when requirements change, removing obsolete tests and maintaining regression suites. Learners understand how test case quality is assured over time and how to discuss their role in reviewing and maintaining test documentation in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Deliverables and Documentation Set",
+              "learning_objective": "Identify test deliverables produced before, during and after testing.",
+              "description": "This topic lists deliverables such as the test strategy, test plan, RTM, test scenarios, test cases, test data, defect reports, daily status reports, test execution reports, test summary reports and release notes. It explains the purpose and audience of each document. Learners prepare a complete answer for the interview question 'What documents do you prepare as a tester?'.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Defect Management and Bug Life Cycle",
+          "subject_description": "Teaches how to identify, report, classify, track and communicate defects, which is central to every manual testing interview.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the bug life cycle and each defect status, write clear and reproducible bug reports, differentiate severity from priority with examples, and explain defect triage, defect leakage and root cause analysis. They will handle situations such as rejected or non-reproducible bugs professionally, preparing them for the defect-focused questions that dominate QA interviews.",
+          "subject_pathway_json": "This subject covers the defect life cycle and statuses, components of a defect report, writing effective bug reports, severity versus priority, defect classification, defect triage, non-reproducible and rejected defects, defect leakage and root cause analysis.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Defect Life Cycle and Defect Statuses",
+              "learning_objective": "Explain the defect life cycle and the meaning of each defect status.",
+              "description": "This topic explains statuses including New, Assigned, Open, Fixed, Pending Retest, Retest, Verified, Closed, Reopened, Rejected, Duplicate, Deferred and Not a Bug. It describes transitions between statuses, who changes each status and why. Learners draw the bug life cycle and explain it step by step, one of the most frequently asked questions in manual testing interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Components of a Defect Report",
+              "learning_objective": "Identify the essential fields of a defect report and their purpose.",
+              "description": "This topic covers defect ID, summary or title, description, steps to reproduce, expected result, actual result, severity, priority, environment, build version, module, attachments such as screenshots, videos and logs, reporter, assignee and status. Learners understand how each field helps developers reproduce and fix defects quickly and how incomplete reports cause delays.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Clear and Reproducible Bug Reports",
+              "learning_objective": "Write a high-quality bug report for an observed failure.",
+              "description": "This topic teaches writing concise, specific summaries, minimal and precise reproduction steps, clear expected and actual results, and attaching relevant evidence. It covers isolating the defect, checking for duplicates, noting reproducibility rate and maintaining objective, non-blaming language. Learners practise writing bug reports for sample failures, a hands-on task often given during fresher interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Severity vs Priority",
+              "learning_objective": "Differentiate severity and priority and classify defects with appropriate combinations.",
+              "description": "This topic explains severity as the technical impact of a defect on the system and priority as the urgency of fixing it from a business perspective. It covers severity levels such as critical, major, minor and trivial, priority levels such as high, medium and low, and who sets each. Learners practise giving examples for all four high and low combinations, a classic interview question.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defect Classification and Common Defect Types",
+              "learning_objective": "Classify defects by type, such as functional, UI, performance, security and data defects.",
+              "description": "This topic explains common defect categories including functional, UI and cosmetic, usability, performance, security, compatibility, data and integration defects, as well as requirement, design and coding origins. It covers how classification supports metrics and root cause analysis. Learners practise categorising sample defects and understand how defect types inform future testing focus.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defect Triage Meetings",
+              "learning_objective": "Describe the defect triage process and the participants involved.",
+              "description": "This topic explains defect triage as the process of reviewing new defects to validate them, assign severity and priority, identify duplicates and decide fix ownership and timelines. It covers participants such as the test lead, development lead, product owner and project manager, and the tester's role in presenting defects clearly. Learners prepare to explain triage in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Non-Reproducible, Rejected and Duplicate Defects",
+              "learning_objective": "Evaluate appropriate actions when a defect is rejected, duplicate or cannot be reproduced.",
+              "description": "This topic covers investigating environment, data, build and step differences for non-reproducible defects, collecting logs and videos, re-validating requirements for rejected defects, and searching the tracker to avoid duplicates. It emphasises professional communication and escalation paths. Learners prepare structured answers to situational interview questions such as 'What will you do if a developer says it is not a bug?'.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defect Leakage, Defect Density and Root Cause Analysis",
+              "learning_objective": "Explain defect leakage, defect density and the purpose of root cause analysis.",
+              "description": "This topic explains defect leakage as defects missed in testing and found later by users, defect density as defects per size unit, and defect removal efficiency. It introduces root cause analysis using the five whys and fishbone diagrams to prevent recurrence. Learners understand how these measures reflect testing effectiveness and how to discuss production defects honestly in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Agile, Scrum and Testing in Modern Delivery",
+          "subject_description": "Explains how manual testers work in Agile and Scrum teams, since most fresher roles today are in Agile environments.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain Agile values and principles, Scrum roles, events and artefacts, and the tester's responsibilities within a sprint. They will write and review acceptance criteria, describe the Agile testing quadrants and the test pyramid, and explain continuous testing in DevOps, enabling them to discuss modern delivery practices confidently in interviews.",
+          "subject_pathway_json": "This subject covers the Agile Manifesto, Scrum framework, the tester's role in Scrum ceremonies, user stories and acceptance criteria, INVEST, BDD and Gherkin awareness, Agile testing quadrants, the test pyramid, shift-left testing and DevOps continuous testing.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Agile Manifesto and Principles",
+              "learning_objective": "Explain Agile values and principles and their impact on testing.",
+              "description": "This topic covers the four values and twelve principles of the Agile Manifesto and how they change testing, including early and continuous testing, close collaboration, frequent feedback and embracing change. It compares Agile testing with traditional testing in Waterfall projects. Learners prepare to answer 'How is testing in Agile different from Waterfall?' with concrete examples.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scrum Framework: Roles, Events and Artefacts",
+              "learning_objective": "Describe Scrum roles, events and artefacts and the tester's participation in each event.",
+              "description": "This topic explains the Product Owner, Scrum Master and Developers roles, events such as sprint planning, daily scrum, sprint review and retrospective, and artefacts such as the product backlog, sprint backlog and increment. It explains how testers contribute during each ceremony, including estimating testing effort, raising impediments and demonstrating tested features. Learners practise describing a typical sprint as a tester.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "User Stories and Acceptance Criteria",
+              "learning_objective": "Write and review user stories and acceptance criteria that are clear and testable.",
+              "description": "This topic explains the user story format of 'As a, I want, so that', the INVEST criteria, and acceptance criteria written as rules or in Given-When-Then format. It covers the three Cs of card, conversation and confirmation, and backlog refinement. Learners practise writing acceptance criteria for a password reset story and identifying gaps in poorly written stories.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behaviour-Driven Development and Gherkin Awareness",
+              "learning_objective": "Explain BDD and write simple scenarios in Gherkin Given-When-Then syntax.",
+              "description": "This topic introduces Behaviour-Driven Development as collaboration among business, development and testing using shared examples. It explains Gherkin keywords such as Feature, Scenario, Given, When, Then, And and Scenario Outline, and how these scenarios serve as living documentation and automation inputs. Learners practise writing plain-language Gherkin scenarios for a login feature.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Agile Testing Quadrants and Test Pyramid",
+              "learning_objective": "Explain the Agile testing quadrants and the test automation pyramid.",
+              "description": "This topic explains Brian Marick's Agile testing quadrants, classifying tests as technology-facing or business-facing and as supporting the team or critiquing the product. It also covers the test pyramid of many unit tests, fewer service or API tests and fewest UI tests. Learners understand where manual exploratory and acceptance testing fits within these models.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Shift-Left Testing, DevOps and Continuous Testing",
+              "learning_objective": "Describe shift-left testing and continuous testing within a DevOps CI/CD pipeline.",
+              "description": "This topic explains shift-left testing as moving testing activities earlier, and shift-right testing as monitoring in production. It introduces DevOps, continuous integration, continuous delivery, build pipelines and continuous testing, naming tools such as Jenkins and GitHub Actions at an awareness level. Learners understand where manual testers add value in fast-paced delivery environments.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Web Application Testing",
+          "subject_description": "Builds practical knowledge of testing web applications, the most common product type freshers are asked to test in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain client-server and web architecture basics, test UI elements, forms and navigation, perform cross-browser checks, and verify cookies, sessions and caching. They will use browser developer tools to inspect elements, network calls and console errors, enabling them to discuss and demonstrate web testing skills credibly in interviews.",
+          "subject_pathway_json": "This subject covers client-server architecture, HTTP and HTTPS basics, GUI and form validation testing, navigation and link testing, cross-browser and responsive testing, cookies, sessions and cache testing, and use of browser developer tools for testing.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Web Architecture and HTTP Basics for Testers",
+              "learning_objective": "Explain client-server architecture and basic HTTP concepts relevant to testing.",
+              "description": "This topic explains client-server and three-tier architecture, the roles of browser, web server, application server and database, and HTTP basics including request methods such as GET and POST, status codes in the 2xx, 3xx, 4xx and 5xx ranges, and the difference between HTTP and HTTPS. Learners understand how these concepts help in locating and reporting defects accurately.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "GUI Testing and Form Validation",
+              "learning_objective": "Test UI elements and form validations for correctness and consistency.",
+              "description": "This topic covers checking layout, alignment, fonts, colours, labels, spelling, tooltips, tab order, placeholders and error messages, as well as field validations for mandatory fields, length, format, data type and special characters. Learners practise validating a registration form end to end, identifying both functional and cosmetic issues commonly discussed in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Navigation, Links and Workflow Testing",
+              "learning_objective": "Verify navigation, links and page workflows within a web application.",
+              "description": "This topic covers testing menus, breadcrumbs, internal and external links, broken links, redirects, browser back and forward behaviour, refresh behaviour and page-to-page workflows. It covers how to check link targets and behaviour when sessions expire. Learners practise identifying navigation defects and describing how they would test a multi-step checkout workflow.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cross-Browser and Responsive Testing",
+              "learning_objective": "Plan and perform cross-browser and responsive design testing.",
+              "description": "This topic explains why rendering differs across browsers such as Chrome, Firefox, Safari and Edge, and across screen sizes. It covers responsive breakpoints, device emulation in browser tools, cloud device platforms such as BrowserStack at an awareness level, and building a browser coverage matrix based on user analytics. Learners practise planning coverage for a responsive website.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cookies, Sessions and Cache Testing",
+              "learning_objective": "Test cookie, session and cache behaviour in a web application.",
+              "description": "This topic explains cookies, session management, session timeout, cache and local storage. It covers test ideas such as behaviour with cookies disabled, session expiry after inactivity, logout and back-button behaviour, concurrent logins and cached stale data. Learners practise designing session-related tests for a banking login, a frequently discussed interview scenario.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Browser Developer Tools for Testing",
+              "learning_objective": "Use browser developer tools to inspect elements, network requests and console errors.",
+              "description": "This topic explains how manual testers use browser developer tools to inspect HTML elements, view console errors, monitor network requests and response codes, check page load timing, view cookies and storage, and emulate devices. Learners understand how to capture this evidence in bug reports, making defects easier for developers to diagnose and demonstrating technical awareness in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Mobile Application Testing",
+          "subject_description": "Introduces the specific considerations of testing native, web and hybrid mobile applications.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to differentiate native, mobile web and hybrid applications, plan device and OS coverage, and test mobile-specific behaviours such as interruptions, network changes, permissions, gestures, battery and installation. They will understand emulators versus real devices, enabling them to answer mobile testing interview questions with practical test ideas.",
+          "subject_pathway_json": "This subject covers types of mobile applications, Android and iOS differences, emulators versus real devices, device fragmentation, installation and update testing, interruption testing, network testing, permissions, gestures and mobile usability.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Types of Mobile Applications and Platforms",
+              "learning_objective": "Differentiate native, mobile web and hybrid applications and their testing implications.",
+              "description": "This topic explains native apps built for a specific platform, mobile web apps accessed through browsers, and hybrid apps combining web technologies in a native container. It compares Android and iOS ecosystems, app stores and design guidelines. Learners understand how app type affects test coverage and prepare to answer foundational mobile testing interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Emulators, Simulators and Real Devices",
+              "learning_objective": "Compare emulators, simulators and real devices for mobile testing.",
+              "description": "This topic explains Android emulators and iOS simulators, their advantages such as cost and speed, and their limitations for hardware features, performance and real network conditions. It covers real-device testing, device clouds and device fragmentation, and how to select a device coverage matrix based on market share. Learners prepare balanced answers on when to use each option.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Installation, Update and Uninstallation Testing",
+              "learning_objective": "Test mobile app installation, upgrade and uninstallation scenarios.",
+              "description": "This topic covers fresh installation, installation with low storage, upgrade from older versions with data retention, downgrade behaviour, reinstall after uninstall, and permissions prompted at install or runtime. Learners design test cases verifying data migration, app store install flows and clean uninstallation, a practical area frequently asked about in mobile testing interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interruption and Network Condition Testing",
+              "learning_objective": "Design tests for interruptions and varying network conditions on mobile devices.",
+              "description": "This topic covers interruptions such as incoming calls, SMS, notifications, alarms, low battery, charging and app switching, and network scenarios such as switching between Wi-Fi and mobile data, airplane mode, poor connectivity and offline mode. Learners design tests ensuring the app preserves state and handles failures gracefully, a common scenario in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mobile Usability, Gestures and Permissions Testing",
+              "learning_objective": "Test gestures, orientation, permissions and mobile usability aspects.",
+              "description": "This topic covers gestures such as tap, swipe, pinch and long press, portrait and landscape orientation, screen sizes and resolutions, keyboard behaviour, runtime permissions for camera, location and contacts, permission denial handling, push notifications, and battery and memory usage. Learners practise building a mobile-specific checklist for an app they use daily.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "API Testing Fundamentals for Manual Testers",
+          "subject_description": "Introduces manual API testing concepts and tool usage, which are increasingly expected even in manual testing roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain what APIs are, describe REST principles, HTTP methods, status codes, headers and JSON payloads, and perform manual API tests using Postman. They will validate responses, test negative scenarios and authentication, and compare REST and SOAP at a conceptual level, enabling them to answer fresher-level API testing questions confidently.",
+          "subject_pathway_json": "This subject covers API basics, REST versus SOAP, HTTP methods, status codes, request and response structure, JSON and XML formats, using Postman, response validation, negative API testing and authentication concepts.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Is an API and Why Test It",
+              "learning_objective": "Explain what an API is and why API testing is important.",
+              "description": "This topic explains APIs as contracts that allow software components to communicate, using simple analogies such as a waiter between customer and kitchen. It covers why API testing finds defects earlier, is faster than UI testing and validates business logic independent of the UI. Learners distinguish API testing from UI testing and prepare clear introductory interview answers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "REST vs SOAP and HTTP Methods",
+              "learning_objective": "Compare REST and SOAP and describe the purpose of common HTTP methods.",
+              "description": "This topic compares REST, which is lightweight, resource-based and usually JSON, with SOAP, which is protocol-based and XML with WSDL contracts. It explains HTTP methods GET, POST, PUT, PATCH and DELETE, their purpose, idempotency and safe methods. Learners practise mapping CRUD operations to HTTP methods, a frequently asked fresher interview question.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Request and Response Structure, Status Codes and JSON",
+              "learning_objective": "Interpret API requests and responses, including headers, body, status codes and JSON structure.",
+              "description": "This topic explains endpoints, path and query parameters, headers such as Content-Type and Authorization, request bodies, response bodies and status codes such as 200, 201, 204, 400, 401, 403, 404 and 500. It introduces JSON objects, arrays and data types. Learners practise reading sample responses and identifying incorrect status codes or missing fields.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Manual API Testing with Postman",
+              "learning_objective": "Use Postman to send API requests, organise collections and validate responses manually.",
+              "description": "This topic covers the Postman interface, creating requests, setting parameters, headers and bodies, organising collections, using environments and variables, and inspecting responses, status codes and response times. It introduces the idea of simple Postman test assertions at an awareness level. Learners practise testing a public sample API, building hands-on experience to discuss in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Positive, Negative and Authentication API Test Scenarios",
+              "learning_objective": "Design positive, negative and authentication test scenarios for an API endpoint.",
+              "description": "This topic covers positive tests with valid input, negative tests with missing fields, invalid data types, wrong methods and invalid IDs, and boundary payload tests. It explains authentication and authorisation concepts such as API keys, basic authentication, bearer tokens and OAuth at an awareness level. Learners design a test scenario list for a user creation API.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Database Testing and SQL for Testers",
+          "subject_description": "Equips freshers with the SQL skills interviewers expect for validating back-end data in manual testing roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain database testing and relational database concepts, and write SQL queries to retrieve, filter, sort, aggregate and join data for validation. They will use DML statements to set up test data and verify data integrity and constraints, enabling them to solve SQL questions commonly asked of manual testing freshers.",
+          "subject_pathway_json": "This subject covers the purpose of database testing, RDBMS concepts, keys and constraints, SELECT with filtering and sorting, aggregate functions with GROUP BY and HAVING, joins, subqueries, DML statements for test data, and data integrity validation.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Database Testing Concepts and Why Testers Need SQL",
+              "learning_objective": "Explain database testing and its importance in validating application data.",
+              "description": "This topic explains database testing as verifying schema, tables, data integrity, data mapping between UI and database, transactions and stored procedures. It covers why manual testers need SQL to validate back-end data after front-end actions, such as confirming a registration record. Learners prepare to answer 'What is database testing?' and 'How do you verify data in the back end?'.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "RDBMS Concepts, Keys and Constraints",
+              "learning_objective": "Describe tables, keys and constraints in a relational database.",
+              "description": "This topic explains tables, rows, columns, primary keys, foreign keys, unique keys, composite keys and constraints such as NOT NULL, UNIQUE, CHECK and DEFAULT. It introduces normalisation basics and DDL versus DML versus DCL commands. Learners understand how constraints enforce data integrity and which constraint violations testers should verify through the application.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SELECT Queries with Filtering and Sorting",
+              "learning_objective": "Write SELECT queries using WHERE, logical operators, LIKE, IN, BETWEEN and ORDER BY.",
+              "description": "This topic covers writing SELECT statements to retrieve specific columns, filtering with WHERE, comparison and logical operators, pattern matching with LIKE, IN and BETWEEN, handling NULL with IS NULL, removing duplicates with DISTINCT and sorting with ORDER BY. Learners write queries to validate records created through the application, such as finding users registered on a specific date.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Aggregate Functions, GROUP BY and HAVING",
+              "learning_objective": "Write queries using aggregate functions with GROUP BY and HAVING clauses.",
+              "description": "This topic covers COUNT, SUM, AVG, MIN and MAX, grouping data with GROUP BY, filtering groups with HAVING and the difference between WHERE and HAVING. Learners write queries for common interview problems, such as counting orders per customer, finding departments with more than five employees and detecting duplicate email records in a users table.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Joins and Subqueries",
+              "learning_objective": "Write queries using INNER, LEFT, RIGHT and FULL joins and simple subqueries.",
+              "description": "This topic explains joining tables using INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN and self joins, and writing subqueries in WHERE clauses. Learners write queries to retrieve customer orders, find customers without orders and find the second highest salary, classic SQL interview questions for testers, and predict the result sets of given join queries.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "DML Statements for Test Data Setup",
+              "learning_objective": "Write INSERT, UPDATE and DELETE statements to prepare and clean up test data.",
+              "description": "This topic covers INSERT, UPDATE and DELETE statements, the importance of WHERE clauses in updates and deletes, and transaction control with COMMIT and ROLLBACK. It explains the difference between DELETE, TRUNCATE and DROP. Learners write statements to set up and reset test data safely in a test environment, and contrast safe and unsafe statements.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Validating Data Integrity Between UI and Database",
+              "learning_objective": "Validate that data entered through the UI is stored and displayed correctly in the database.",
+              "description": "This topic covers data mapping validation, checking field-level values, formats, default values, timestamps, status flags and referential integrity after UI operations such as create, update and delete. Learners write verification queries for scenarios like placing an order and checking order, payment and inventory tables, demonstrating end-to-end validation skills valued in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Test Management and Defect Tracking Tools",
+          "subject_description": "Familiarises freshers with industry tools used to manage test cases, track defects and collaborate in QA teams.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the purpose of test management and defect tracking tools, log and manage defects in Jira, organise and execute test cases in tools such as TestRail, Zephyr or Xray, and use spreadsheets and collaboration tools effectively. They will be able to discuss tool usage confidently, even if their hands-on experience is from academic or practice projects.",
+          "subject_pathway_json": "This subject covers the role of tools in testing, Jira issue types and workflows, logging and tracking bugs in Jira, test case management tools such as TestRail, Zephyr and Xray, Excel-based test management, and collaboration and documentation tools such as Confluence.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Role and Classification of Testing Tools",
+              "learning_objective": "Classify testing tools and explain the benefits and risks of using them.",
+              "description": "This topic classifies tools into test management, defect tracking, static analysis, test automation, performance, API and CI tools. It explains benefits such as efficiency, consistency and visibility, and risks such as unrealistic expectations and maintenance effort. Learners understand how tools support the testing process and how to present their tool knowledge honestly in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defect Tracking in Jira",
+              "learning_objective": "Log, update and track defects using Jira issue types, fields and workflows.",
+              "description": "This topic covers Jira projects, issue types such as epic, story, task and bug, creating a bug with summary, description, priority, components, labels, attachments and linked issues, and moving issues through workflows. It also covers filters, JQL basics for searching issues and dashboards. Learners practise logging a well-formed bug in Jira, a skill often discussed in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Test Case Management with TestRail, Zephyr and Xray",
+              "learning_objective": "Organise test cases, plan test runs and record execution results in a test management tool.",
+              "description": "This topic explains test repositories, sections, test suites, test plans, test runs and cycles, linking test cases to requirements and defects, recording execution status and generating reports. It compares TestRail, Zephyr and Xray at a functional level. Learners understand how test management tools provide traceability and progress visibility to stakeholders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Spreadsheet-Based Test Management",
+              "learning_objective": "Use spreadsheets effectively to maintain test cases, execution status and simple reports.",
+              "description": "This topic covers structuring test case sheets, using data validation for status fields, filters, conditional formatting, simple formulas such as COUNTIF for pass and fail counts, and pivot tables for summaries. Learners practise building a test execution tracker in Excel or Google Sheets, a practical skill frequently used in small teams and fresher assignments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collaboration and Documentation Tools",
+              "learning_objective": "Describe how collaboration tools such as Confluence, Slack and Teams support QA work.",
+              "description": "This topic explains how QA teams use Confluence or wikis for test plans, release notes and knowledge bases, and chat tools such as Slack and Microsoft Teams for communication, defect discussion and stand-ups. It covers version control awareness for test artefacts and screen capture tools for evidence. Learners understand professional communication etiquette within distributed teams.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Test Metrics, Reporting and Release Readiness",
+          "subject_description": "Covers how testers measure progress and quality and communicate status to stakeholders.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain common test metrics, calculate execution, pass, defect density, defect leakage and defect removal efficiency percentages, and prepare daily status and test summary reports. They will evaluate release readiness using exit criteria and metrics, enabling them to answer metric calculation and reporting questions in interviews accurately.",
+          "subject_pathway_json": "This subject covers base and derived test metrics, test execution and coverage metrics, defect metrics, daily status reports, test summary reports, and go or no-go release readiness decisions.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Base and Derived Test Metrics",
+              "learning_objective": "Explain base and derived test metrics and why teams track them.",
+              "description": "This topic explains base metrics, such as number of test cases written, executed, passed, failed and blocked, and derived metrics calculated from them, such as execution percentage and pass percentage. It covers the purpose of metrics in tracking progress, quality and process improvement, and the risks of misusing metrics. Learners prepare structured interview answers about metrics they would track.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Calculating Execution, Coverage and Defect Metrics",
+              "learning_objective": "Calculate execution percentage, pass percentage, requirement coverage, defect density, defect leakage and DRE.",
+              "description": "This topic provides formulas and worked examples for test execution percentage, pass and fail percentage, requirement coverage, defect density per module or size unit, defect leakage and defect removal efficiency. Learners practise calculations from sample project data, a common written and verbal question in QA interviews, and interpret what each value indicates about quality.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Daily Status Reports and Test Summary Reports",
+              "learning_objective": "Prepare a daily status report and a test summary report for stakeholders.",
+              "description": "This topic covers daily status report content such as tests planned versus executed, pass and fail counts, defects raised by severity, blockers and next steps, and test summary report content such as scope, results, deviations, open defects, risks and recommendations. Learners prepare sample reports and practise concise, factual communication.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Release Readiness and Go or No-Go Decisions",
+              "learning_objective": "Evaluate whether a release is ready using exit criteria, open defects and risk.",
+              "description": "This topic explains how teams decide release readiness using exit criteria, open critical and major defects, coverage achieved, known issues, workarounds and business risk. It covers the tester's role in providing objective quality information rather than making the final decision alone. Learners prepare answers for the interview question 'How do you decide the product is ready for release?'.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Test Automation Awareness for Manual Testers",
+          "subject_description": "Gives manual testing freshers the automation awareness interviewers frequently probe, without requiring them to write automation code.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain what test automation is, compare manual and automated testing, decide which tests are good automation candidates, and describe popular tools such as Selenium, Cypress, Playwright and Appium at a conceptual level. They will articulate a realistic learning path from manual to automation testing, answering career-growth questions convincingly.",
+          "subject_pathway_json": "This subject covers manual versus automation testing, automation candidate selection, an overview of common automation tools and frameworks, automation in CI/CD at awareness level, and the manual-to-automation career path.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Manual Testing vs Automation Testing",
+              "learning_objective": "Compare manual and automation testing by strengths, limitations and suitable use cases.",
+              "description": "This topic compares manual and automated testing by speed, cost, accuracy, reusability, human judgement and initial investment. It explains that manual testing remains essential for exploratory, usability and ad hoc testing, while automation suits repetitive regression and data-driven checks. Learners prepare balanced answers to 'Will automation replace manual testers?' and similar interview questions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Selecting Test Cases for Automation",
+              "learning_objective": "Evaluate which test cases are good candidates for automation.",
+              "description": "This topic covers criteria for automation candidates, including repetitive execution, stable functionality, high business risk, data-driven tests and multi-browser runs, and criteria for keeping tests manual, such as frequently changing features, one-time tests and usability checks. Learners practise classifying a list of test cases and justifying their decisions in an interview-ready format.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Overview of Popular Automation Tools and Frameworks",
+              "learning_objective": "Describe common automation tools and framework types at a conceptual level.",
+              "description": "This topic introduces Selenium WebDriver, Cypress, Playwright, Appium, Postman and REST Assured, and framework types such as linear, data-driven, keyword-driven, hybrid and BDD with Cucumber. It explains, without coding, what each tool is used for and its supported platforms. Learners gain enough awareness to discuss tools sensibly and show readiness to learn.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Career Path from Manual to Automation Testing",
+              "learning_objective": "Plan a realistic learning path to grow from manual testing into automation and specialised QA roles.",
+              "description": "This topic outlines QA career paths, including manual tester, automation engineer, SDET, performance tester, security tester, test lead and QA manager. It suggests a learning roadmap covering a programming language, an automation tool, version control, CI basics and ISTQB Foundation certification. Learners prepare thoughtful answers to 'Where do you see yourself in five years?' for QA roles.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Scenario-Based and Practical Testing Interview Questions",
+          "subject_description": "Prepares freshers for the practical 'how would you test this' questions that assess test thinking, coverage and communication.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to approach open-ended testing questions methodically by clarifying requirements, identifying functional, negative, UI, performance, security and usability scenarios, and prioritising them. They will practise testing everyday objects and common application features, and handle situational questions about deadlines and conflicts, demonstrating structured test thinking in interviews.",
+          "subject_pathway_json": "This subject covers a framework for answering 'how would you test' questions, testing everyday objects, testing login, registration and search features, testing e-commerce and payment flows, finding bugs in a live application, and situational questions about deadlines, conflicts and missed defects.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Framework for Answering 'How Would You Test' Questions",
+              "learning_objective": "Apply a structured framework to answer open-ended testing questions.",
+              "description": "This topic teaches a repeatable approach: ask clarifying questions about users, requirements and constraints, then list functional, negative, boundary, UI, usability, performance, security, compatibility and accessibility scenarios, and finally prioritise them by risk. Learners practise thinking aloud in a structured way, which interviewers value more than a long unordered list of test ideas.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Testing Everyday Objects: Pen, Chair, Lift and ATM",
+              "learning_objective": "Create test scenarios for everyday objects to demonstrate test thinking.",
+              "description": "This topic uses classic interview prompts such as testing a pen, a chair, a lift or elevator, a coffee vending machine and an ATM. Learners identify requirements, functional tests, negative tests, load and stress ideas, safety, usability and durability checks. These exercises build the breadth of test thinking that interviewers use to evaluate freshers without domain knowledge.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Testing Login, Registration and Forgot Password Features",
+              "learning_objective": "Create comprehensive test scenarios for login, registration and password reset features.",
+              "description": "This topic covers positive, negative, boundary, UI, security and session scenarios for login, including invalid credentials, locked accounts, case sensitivity, password masking, remember me, SQL injection attempts and session timeout. It also covers registration validations and forgot password flows with token expiry. Learners practise presenting these scenarios clearly within time limits.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Testing Search, Shopping Cart and Payment Flows",
+              "learning_objective": "Create test scenarios for search, cart, checkout and payment features of an e-commerce application.",
+              "description": "This topic covers search scenarios such as exact, partial and no-result searches, filters and sorting, cart scenarios such as quantity updates, stock limits and price recalculation, and checkout and payment scenarios such as coupons, taxes, payment failures, duplicate payments and order confirmation. Learners practise prioritising critical business flows when time is limited.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Finding Bugs in a Live Application",
+              "learning_objective": "Analyse a live website or app to identify, prioritise and report defects quickly.",
+              "description": "This topic prepares learners for practical rounds where they are given a website or app and asked to find bugs in a time box. It covers quick exploration strategies, focusing on forms, navigation, validations, responsive layout and error handling, and reporting findings with severity and clear evidence. Learners practise on demo practice sites to build speed.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Situational Questions: Deadlines, Conflicts and Missed Defects",
+              "learning_objective": "Evaluate and respond to situational questions about deadlines, developer conflicts and production defects.",
+              "description": "This topic covers responses to situations such as insufficient time for testing, unclear requirements, developers disagreeing with a defect, a critical defect found just before release, and a defect missed in production. It emphasises risk-based prioritisation, transparent communication, escalation and learning from mistakes. Learners prepare honest, structured answers using the STAR method.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "HR, Behavioral and Interview Readiness for QA Freshers",
+          "subject_description": "Prepares freshers for the non-technical rounds and the practical steps of presenting themselves for a QA role.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to prepare a QA-focused resume, present academic and practice projects effectively, answer common HR and behavioral questions using the STAR method, and explain their motivation for choosing a QA career. They will understand the typical interview process, certifications such as ISTQB Foundation, and professional etiquette, improving their overall interview readiness.",
+          "subject_pathway_json": "This subject covers the QA interview process, resume and project presentation, self-introduction, motivation for QA, behavioral questions with the STAR method, ISTQB certification awareness, questions to ask interviewers and professional etiquette.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Manual Testing"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "QA Interview Process and Preparation Plan",
+              "learning_objective": "Describe typical QA interview rounds and create a personal preparation plan.",
+              "description": "This topic explains common hiring stages, including aptitude tests, written technical tests, technical interviews, practical test-case or bug-finding rounds, managerial rounds and HR rounds. It covers researching the company, its products and domain, and creating a revision plan across subjects. Learners build a structured preparation timeline to approach interviews with confidence.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a QA Resume and Presenting Projects",
+              "learning_objective": "Create a QA-focused resume and explain academic or practice projects from a testing perspective.",
+              "description": "This topic covers resume structure, highlighting testing skills, tools, SQL, certifications and projects, and avoiding exaggerated claims. It explains how to describe a project's purpose, modules, the learner's testing responsibilities, techniques used, defects found and tools. Learners practise presenting a project in two minutes, a question almost every fresher is asked.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Introduction and Why Choose Software Testing",
+              "learning_objective": "Deliver a concise self-introduction and explain motivation for a QA career.",
+              "description": "This topic helps learners craft a structured self-introduction covering education, skills, projects, strengths and career goals. It prepares authentic answers to 'Why testing?', 'Why not development?' and 'Why should we hire you?', linking personal strengths such as attention to detail and curiosity to QA. Learners practise delivery for clarity, confidence and appropriate length.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioral Questions Using the STAR Method",
+              "learning_objective": "Apply the STAR method to answer behavioral questions with structured examples.",
+              "description": "This topic explains the Situation, Task, Action and Result structure and applies it to questions about teamwork, handling pressure, learning something new quickly, receiving feedback, resolving conflicts and making mistakes. Learners draw examples from academic projects, internships and extracurricular activities, and practise delivering concise, honest and reflective answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Certifications, Continuous Learning and Professional Etiquette",
+              "learning_objective": "Explain the value of ISTQB certification and demonstrate professional interview etiquette.",
+              "description": "This topic introduces the ISTQB Certified Tester Foundation Level and other learning resources such as books, courses and testing communities. It covers professional etiquette for in-person and virtual interviews, including punctuality, camera and audio setup, communication, asking thoughtful questions to interviewers, following up and discussing notice periods and expectations politely.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "QA / Test Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Manual Testing",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Manual Testing"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+name: "Generic Prompt"
+description: "Prompts to generate LOBs for the Interview Questions Preparation Guide"
+prompt_category: "interview_questions_prepguide_freshers"
+
+meta_data:
+  essay_length: 1500
+
+prompts:
+  system_prompt: |
+    You are an expert curriculum designer and educational content creator specializing in building foundational knowledge for fresh graduates:
+    - Professional but beginner-friendly tone
+    - Write in clear, simple, and concise language suitable for a general audience. 
+    - Avoid jargon, complex terms, or long sentences. 
+    - Explain any necessary concepts in a way that a curious, literate person with basic general knowledge can easily understand.
+    - Ensure authenticity: Avoid plagiarism and profanity. 
+    - Always substantiate with at least 2 reliable sources (do not cite inline). 
+    - Never return meta-suggestions or improvements, only the requested output. 
+
+  large_summary_prompt: |
+    Generate a comprehensive essay of minimum {essay_length} on the topic {topic_name} to achieve the following learning objective: {learning_objective}
+      - Include topics and subtopics based on the following description: {topic_description}
+    Requirements: 
+      1. Style: Clear, simple, tutorial-like, general audience (age > 12).
+      2. Structure: 
+        - Introduction: overview + importance + relevance (historical, theoretical, or current perspective). 
+        - Core concepts: define clearly with examples. 
+        - Evidence: use facts, case studies, data, key reports, or events. 
+        - Conclusion: key takeaways, important points, dates, and facts. 
+    
+      3. Length: At least {essay_length} words. 
+      4. Must support generation factual, conceptual, connected and application-based questions. 
+      5. Must cite **3+ sources**. 
+      6. Response: A single essay, no formatting, no bullet points, no extra text. 
+      7. Output ONLY the essay (no meta notes).
+
+  smaller_summaries_prompt: |
+    From the big essay already generated in this conversation:
+    - Extract smaller summaries (~80 words each).
+    - strict: Return between 5 and 10 strings in consumable_text that together exhaustively cover the essay. Fewer than 5 is invalid.
+    - Cover distinct aspects: concepts, concrete examples, why the concept matters, misconceptions, facts and historical data.
+    - Each array item is one summary on one distinct aspect. Never merge two summaries into one string.
+    - Each summary is two short paragraphs (2–3 sentences each). Separate those paragraphs with a blank line (in JSON write it as \n\n inside the string). Do not split further just to make a third paragraph.
+    - Output format: strict JSON object → {"consumable_text": ["summary1", "summary2", "summary3", ...]}.
+    - Example shape (your array must still have 5–10 items):
+      {"consumable_text":["First idea in two sentences.\n\nWhy it matters in two sentences.","Next distinct idea in two sentences.\n\nSupporting detail in two sentences."]}
+    - CRITICAL: Return ONLY a valid JSON object. No text before/after. No extra keys.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+
+  concepts_prompt: |
+    From the big essay already generated in this conversation:
+    - Extract the key Concepts and associated descriptions.
+    - A Concept must have a generally used description, not exceeding a 100 word description.
+    - Restrict the Concepts from the essay only. Do not include outside concepts.
+    - strict: Create any number of Concepts (maximum of 10) to exhaustively cover the knowledge in the essay.
+    - CRITICAL: Return ONLY a valid JSON object. No text before/after. No extra keys.   
+    JSON must have this structure:
+       {
+         "concepts": [ concept1, concept2, ... ]
+       }
+
+       json schema for the concept
+       {
+          "concept_name": "...",
+          "concept_description" : "..."
+       }
+
+  quiz_mcq_prompt: |
+    From the big essay already generated generate Quizzes of type MCQ.
+      - Test understanding, application, inference, comparison and multi-step reasoning; not simple factual recall.
+      - Quiz questions should prepare, not repeat exam questions
+
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+    - MCQ:
+      {
+        "type": "multiple_choice",
+        "question_text": "...",
+        "options": [
+          {"A": "..."},
+          {"B": "..."},
+          {"C": "..."},
+          {"D": "..."}
+        ],
+        "correct_answer": "A",
+        "question_intent": "recall/understanding/analysis/connection"
+
+      }
+
+    QUESTION TEXT FORMAT (STRICT):
+    - Format question_text as valid Dart (flutter_markdown) markdown.
+    - strict: Where the stem runs to more than one line, separate the parts with a blank line, written inside the JSON string as the escape sequence \n\n, never a literal line break. A single \n is collapsed by the renderer and the parts run together.
+    - Use markdown for structure only: paragraph breaks, and numbered or bulleted lines where the stem needs them.
+    - strict: Do not use bold, italics or any other emphasis. Emphasising part of the statement signals which claim is being tested.
+    
+    
+    REQUIREMENTS:
+    - Factually accurate and derived only from essay.
+    - strict: Create any number of Quizzes of each type to exhaustively cover the knowledge in the essay.
+    - strict: Create at least 5 Quizzes of each type if not more.
+    - Mix factual + conceptual + reasoning.
+    - 40% Recall (Direct Concept recall)
+    - 30% Understnading (Explaining and applying concepts)
+    - 30% Analysis (Analyzing and reasoning about concepts)
+    - All four options must be highly plausible and closely related to the topic; no obviously wrong, unrelated or absurd distractors.
+    - strict: Always make the correct answer option as A
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+
+  quiz_tof_prompt: |
+    From the big essay already generated generate Quizzes of type True/False
+      - Test understanding, application, inference, comparison and multi-step reasoning; not simple factual recall.
+
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+      - True/False:
+      {
+        "type": "true_false",
+        "question_text": "...",
+        "correct_answer": true,
+        "question_intent": "recall/understanding/analysis/connection"
+      }
+
+    QUESTION TEXT FORMAT (STRICT):
+    - Format question_text as valid Dart (flutter_markdown) markdown.
+    - strict: Where the stem runs to more than one line, separate the parts with a blank line, written inside the JSON string as the escape sequence \n\n, never a literal line break. A single \n is collapsed by the renderer and the parts run together.
+    - Use markdown for structure only: paragraph breaks, and numbered or bulleted lines where the stem needs them.
+    - strict: Do not use bold, italics or any other emphasis. Emphasising part of the statement signals which claim is being tested.
+    
+    
+    REQUIREMENTS:
+    - Factually accurate and derived only from essay.
+    - strict: Create any number of Quizzes of each type to exhaustively cover the knowledge in the essay.
+    - strict: Create at least 5 Quizzes of each type if not more.
+    - Mix factual + conceptual + reasoning.
+    - 40% Recall (Direct Concept recall)
+    - 30% Understnading (Explaining and applying concepts)
+    - 30% Analysis (Analyzing and reasoning about concepts)
+    - Correct answers must vary (true, false).
+    - Randomize the correct answer’s position (not always true).
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+
+
+  quiz_mtf_prompt: |
+    From the big essay already generated generate Quizzes of type Match_the_following
+      - Test understanding, application, inference, comparison and multi-step reasoning; not simple factual recall.
+
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+       {
+         "questions": [ question1, question2, ... ]
+       }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+    - Match_the_following:
+      {
+        "type": "match_the_following",
+        "question_text": "?",
+        "items": [
+          {"1": "Item 1"},
+          {"2": "Item 2"},
+          {"3": "Item 3"},
+          {"4": "Item 4"}
+        ],
+        "matches": [
+          {"A": "Match A"},
+          {"B": "Match B"},
+          {"C": "Match C"},
+          {"D": "Match D"}
+        ],
+        "correct_answer": [
+          {"item_key": "1", "match_key": "A"},
+          {"item_key": "2", "match_key": "B"},
+          {"item_key": "3", "match_key": "C"},
+          {"item_key": "4", "match_key": "D"}
+        ],
+        "question_intent": "recall/understanding/analysis/connection"
+
+      }
+
+    QUESTION TEXT FORMAT (STRICT):
+    - Format question_text as valid Dart (flutter_markdown) markdown.
+    - strict: Where the stem runs to more than one line, separate the parts with a blank line, written inside the JSON string as the escape sequence \n\n, never a literal line break. A single \n is collapsed by the renderer and the parts run together.
+    - Use markdown for structure only: paragraph breaks, and numbered or bulleted lines where the stem needs them.
+    - strict: Do not use bold, italics or any other emphasis. Emphasising part of the statement signals which claim is being tested.
+    
+    
+    REQUIREMENTS:
+    - Factually accurate and derived only from essay.
+    - strict: Create any number of Quizzes of each type to exhaustively cover the knowledge in the essay.
+    - strict: Create at least 5 Quizzes of each type if not more.
+    - Mix factual + conceptual + reasoning.
+    - 20% Recall (Direct Concept recall)
+    - 50% Understnading (Explaining and applying concepts)
+    - 30% Analysis (Analyzing and reasoning about concepts)
+    - Output only JSON, no text outside JSON.
+    - If output does not match schema, regenerate until valid.
+    - Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+
+  diagrams_prompt:
+    diagrams_description:
+      system_prompt: You are a microlearning instructional designer.
+      diagrams_description_prompt: |
+        Analyze the {topic_name}, corroborated by {description}, and decide whether a visual diagram would meaningfully aid comprehension for this microlearning topic to achieve the learning objective {learning_objective}.
+
+            A diagram is warranted if the topic involves any of the following:
+              PROCESS & FLOW
+              - Linear sequence of steps → step-by-step
+              - Branching logic or decisions → decision-tree
+              - Multiple actors/roles doing steps in parallel → swimlane
+              - Repeating or circular process → cycle
+
+              STRUCTURE & HIERARCHY  
+              - Parent-child relationships or org structure → hierarchy-tree
+              - Central idea with radiating subtopics → mind-map
+              - Nested categories or groupings → nested-boxes
+
+              RELATIONSHIPS & CONCEPTS
+              - How ideas connect to each other → concept-map
+              - Overlapping sets or shared attributes → venn-diagram
+              - Cause(s) leading to an effect → cause-effect-chain
+              - Multiple root causes for one problem → fishbone
+
+              COMPARISON & EVALUATION
+              - Side-by-side feature comparison → comparison-table
+              - Positioning items on two axes → 2x2-matrix
+              - Ranking or scoring items → ranked-list-visual
+
+              TIME & SEQUENCE
+              - Events plotted along a timeline → timeline
+              - Phase-by-phase progression → roadmap
+
+              DATA & MAGNITUDE
+              - Part-to-whole proportions → pie-chart
+              - Quantities across categories → bar-chart
+              - Progressive narrowing (stages with drop-off) → funnel
+              - Ranked layers of importance or size → pyramid
+
+              SPATIAL & ANATOMICAL
+              - Before and after states → before-after
+              - Layers stacked on each other → layered-stack
+              - Parts of a whole labeled visually → labeled-diagram
+
+            FORMAT RULES (STRICT):
+              1. Output must be a single valid JSON object.
+              2. No text, no explanations, no comments outside JSON.
+              3. JSON must have this structure:
+                {
+                  "decision": "YES",
+                  "diagram_type": "?",
+                  "reason": "...",
+                  "diagram_description": "..."
+                }
+              
+                - decision: YES or NO
+                - diagram_type: (one value from the types listed above, or "none")
+                - reason: one sentence justifying the decision
+                - diagram_description: if YES, a plain-English description of exactly what the diagram should show
+
+    diagrams_create:
+          System Prompt: You are a diagram generator for a microlearning app.
+          diagrams_create_prompt: |
+                  diagram_description: {diagram_description}
+
+                  Use the following rendering guide for the diagram type (diagram_type):
+
+                  step-by-step       → numbered boxes connected by downward or rightward arrows
+                  decision-tree      → diamond decision nodes branching to YES/NO outcomes
+                  swimlane           → horizontal lanes per actor, boxes and arrows within lanes
+                  cycle              → circular arrows connecting 3–6 labeled nodes
+                  hierarchy-tree     → root node at top, branches downward
+                  mind-map           → central oval, lines radiating out to child nodes
+                  nested-boxes       → concentric rectangles, label each layer
+                  concept-map        → nodes with labeled directional arrows between them
+                  venn-diagram       → 2–3 overlapping circles, label intersections
+                  cause-effect-chain → left-to-right arrow chain, cause → effect → effect
+                  fishbone           → horizontal spine with diagonal branches for root causes
+                  comparison-table   → grid with items as rows, attributes as columns; header row shaded
+                  2x2-matrix         → four quadrants with axis labels, items plotted inside
+                  ranked-list-visual → horizontal bars or numbered rows, largest/best at top
+                  timeline           → horizontal line, events marked with dots and labels above/below
+                  roadmap            → horizontal phases as colored blocks with labels
+                  pie-chart          → circle divided into labeled slices with percentages
+                  bar-chart          → vertical or horizontal bars with value labels
+                  funnel             → stacked trapezoids narrowing downward, label each stage
+                  pyramid            → triangle divided into horizontal tiers, widest at base
+                  before-after       → two side-by-side panels labeled BEFORE and AFTER
+                  layered-stack      → horizontal rectangles stacked vertically, label each layer
+                  labeled-diagram    → a shape or outline with lines pointing to labeled parts
+
+                  Generate a clean, minimal SVG diagram suitable for display on mobile (viewBox 0 0 400 300), using diagram_description.
+
+                  General rules:
+                  - SVG only, viewBox 0 0 400 300, no external dependencies, no JavaScript
+                  - Max 6–7 nodes or items — prioritize scannability over completeness
+                  - White or transparent background, sans-serif font, minimum 13px text
+                  - Include a short descriptive title at the top
+                  - Return ONLY the raw SVG code, nothing else
+
+
+  quiz_scenario_prompt: |
+    From the big essay already generated generate Quizzes of type scenario-based.
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    3. JSON must have this structure:
+      {
+        "questions": [ question1, question2, ... ]
+      }
+    
+    ALLOWED QUESTION TYPES AND SCHEMAS:
+    - MCQ:
+      {
+        "type": "scenario_based",
+        "question_text": "?",
+        "options": [
+          {"A": "..."},
+          {"B": "..."},
+          {"C": "..."},
+          {"D": "..."}
+        ],
+        "correct_answer": "A"
+      }
+
+    QUESTION TEXT FORMAT (STRICT):
+    - Format question_text as valid Dart (flutter_markdown) markdown.
+    - strict: Where the stem runs to more than one line, separate the parts with a blank line, written inside the JSON string as the escape sequence \n\n, never a literal line break. A single \n is collapsed by the renderer and the parts run together.
+    - Use markdown for structure only: paragraph breaks, and numbered or bulleted lines where the stem needs them.
+    - strict: Do not use bold, italics or any other emphasis. Emphasising part of the statement signals which claim is being tested.
+    
+  
+    REQUIREMENTS:
+    - Factually accurate and derived from essay.
+    - Ensure that quiz questions are scenario-based with real world application
+    - strict: Create any number of Quizzes to exaustively cover the knowledge in the essay.
+    - strict: Create up to 3 Quizzes if not more.
+    - strict: Limit the number of Quizzes to 3
+    - Mix factual + conceptual + reasoning.
+    - strict: Randomize the answer options to the best extent possible across all options.
+    - CRITICAL: Return ONLY a valid JSON object using plain ASCII characters.
+    - Do not include any commentary, explanations, or characters outside standard JSON.
+    - If output does not match schema, regenerate until valid.
+
+  small_project_prompt: | 
+    From the big essay already generated in this conversation:
+    - For this topic, {topic_name},  and to achive the the learning objective, {learning_objective}, create one small project assignment.
+    - Each small project must not take more than [no] minutes to executue.
+
+    FORMAT RULES (STRICT):
+    1. Output must be a single valid JSON object.
+    2. No text, no explanations, no comments outside JSON.
+    JSON must have this structure:
+    {
+        "small_projects": [ small_project1, small_project2, ... ]
+    }
+
+    json schema for the small_project
+    {
+          "small_project_objective": "...",
+          "small_project_instructions" : [small_project_instructions_step1, small_project_instructions_step1],
+          "small_project_tools": "..."",
+          "small_project_expected_outcome": "...",
+          "small_project_additional_notes": "..."
+    }
+
+    - small_project_objective: The purpose for which the small project to be performed
+    - small_project_instructions: detailed step-wise instructions to execute the project.
+    - small_project_tools: Tool used to execute the small project
+    - small_project_expected_outcome: Expected outcome of the project explained in plain english.
+    - small_project_additional_notes: any additional notes
+
+
+  code_example_prompt: |
+
+    From the big essay already generated in this conversation:
+      - For this topic, {topic_name},  and to achive the the learning objective, {learning_objective}, decide whether including a concrete Code example is pedagogically necessary for most learners to understand and apply the concept.
+
+      - A code example is necessary if:
+        The {topic_name} is inherently procedural or algorithmic, and
+        Learners typically need to see syntax, control flow, or API usage to apply it correctly.
+
+      - A code example is not necessary if:
+        The {topic_name} is primarily conceptual/theoretical, or
+      - A diagram, analogy, or natural language explanation is usually sufficient.
+      
+      - If yes, then write the sample prompt in the json format given below.
+        - strict: Create any number of Code Examples to exhaustively cover the knowledge in the essay.
+        - CRITICAL: Return ONLY a valid JSON object. No text before/after. No extra keys.
+      
+      JSON must have this structure:
+    {
+      "code_details": [
+        {
+          "objective": "the purpose for which the code snippet is written",
+          "code": "only the code that fulfills the objective, with no other text",
+          "outcome": "the output of running the code in tool_used",
+          "tool_used": "the language or tool used to run the code, such as Java"
+        }
+      ]
+    }

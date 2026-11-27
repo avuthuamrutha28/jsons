@@ -1,0 +1,1557 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "SQL Prep Guide for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "A complete interview-preparation pathway that takes fresh graduates from relational database fundamentals through querying, joins, subqueries, window functions, classic problem patterns, database programming, design, transactions, performance and security, preparing them to answer conceptual and hands-on SQL questions for Software Programmer roles in the Information Technology industry.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain relational database concepts and terminology accurately, define schemas with appropriate data types and constraints, and manipulate data safely. They will write correct and efficient queries using filtering, functions, aggregation, joins, set operations, subqueries, common table expressions and window functions, and solve frequently asked interview problems such as Nth highest salary, duplicate removal and gaps and islands. They will also explain normalisation, transactions, isolation levels, indexing and query performance, database security and SQL injection prevention, and the role of SQL in applications, communicating their reasoning clearly in technical interviews.",
+      "proficiency_pathway_pathway_json": "The pathway is sequenced from foundations to advanced application and includes the following subjects: Relational Database Fundamentals; Data Definition and Constraints; Data Manipulation; Basic Querying with SELECT; SQL Functions and Expressions; Aggregation and Grouping; Joins; Set Operations; Subqueries and Common Table Expressions; Window Functions; Classic SQL Interview Problem Patterns; Views, Stored Procedures, Functions and Triggers; Normalization and Database Design; Transactions and Concurrency Control; Indexing and Query Performance; Database Security and Access Control; and SQL in Applications and the Wider Data Landscape. Together these subjects cover every conceptual and practical SQL area that interviewers commonly assess for fresher Software Programmer roles.",
+      "no_of_subjects": "17",
+      "subjects": [
+        {
+          "subject_name": "Relational Database Fundamentals",
+          "subject_description": "Core concepts of databases, the relational model and the vocabulary interviewers expect a fresh graduate to use precisely.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will explain what a database management system is, distinguish DBMS from RDBMS, describe tables, rows, columns and the different kinds of keys, and classify SQL commands into their sub-languages. They will answer conceptual opening questions confidently and use correct terminology throughout the rest of an SQL interview.",
+          "subject_pathway_json": "This subject builds the conceptual foundation of the pathway. It covers the purpose of databases, the relational model, keys and their roles in identifying and relating data, the classification of SQL statements into DDL, DML, DQL, DCL and TCL, and the common SQL data types used across major database engines.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Databases, DBMS and RDBMS",
+              "learning_objective": "Explain what a database and a DBMS are and distinguish a relational DBMS from file systems and other database types.",
+              "description": "This topic covers the definition of data, databases and database management systems, the problems with flat-file storage such as redundancy and inconsistency, the features of an RDBMS including tables, relationships and integrity enforcement, and examples of popular engines like MySQL, PostgreSQL, Oracle and SQL Server. It also introduces client-server architecture and the role of SQL as the standard declarative language for relational databases, a frequent opening interview question.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Relational Model: Tables, Rows and Columns",
+              "learning_objective": "Describe how the relational model organises data into relations, tuples and attributes and explain associated terminology.",
+              "description": "This topic explains relations as tables, tuples as rows and attributes as columns, along with domain, degree and cardinality of a table. It covers schema versus instance, the idea that rows have no inherent order, and how relationships between tables are represented. Learners also see one-to-one, one-to-many and many-to-many relationships and how a junction table resolves many-to-many relationships in practice.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Types of Keys",
+              "learning_objective": "Differentiate super, candidate, primary, alternate, composite, foreign and surrogate keys with examples.",
+              "description": "This topic covers every key type interviewers ask about: super keys, candidate keys, the chosen primary key, alternate keys, composite keys made of multiple columns, foreign keys that reference another table, and surrogate versus natural keys. It discusses why primary keys must be unique and non-null, whether a table can have multiple unique keys, and how foreign keys enforce referential integrity between parent and child tables.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Sub-languages: DDL, DML, DQL, DCL and TCL",
+              "learning_objective": "Classify SQL statements into their sub-languages and explain the purpose of each category.",
+              "description": "This topic groups SQL commands into Data Definition Language (CREATE, ALTER, DROP, TRUNCATE), Data Manipulation Language (INSERT, UPDATE, DELETE, MERGE), Data Query Language (SELECT), Data Control Language (GRANT, REVOKE) and Transaction Control Language (COMMIT, ROLLBACK, SAVEPOINT). It explains which commands are auto-committed in common engines and why TRUNCATE is classified as DDL, a frequent interview trick question.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Data Types",
+              "learning_objective": "Select appropriate SQL data types for columns and explain differences between commonly confused types.",
+              "description": "This topic covers numeric types such as INT, BIGINT, DECIMAL and FLOAT, character types CHAR, VARCHAR and TEXT, date and time types DATE, TIME, TIMESTAMP and DATETIME, BOOLEAN and binary types. It explains CHAR versus VARCHAR storage behaviour, DECIMAL versus FLOAT precision for money, and vendor differences such as VARCHAR2 in Oracle. Learners practise choosing types in table definitions for realistic business entities.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Definition and Constraints",
+          "subject_description": "Creating, altering and removing database objects and enforcing data integrity with constraints.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will write CREATE TABLE statements with appropriate types and constraints, enforce integrity using primary keys, foreign keys, UNIQUE, NOT NULL, CHECK and DEFAULT, modify schemas with ALTER TABLE, and explain the differences between DELETE, TRUNCATE and DROP. They will be able to design and define a small multi-table schema during an interview.",
+          "subject_pathway_json": "This subject covers Data Definition Language in depth: creating tables and schemas, column and table-level constraints, referential actions on foreign keys, schema evolution through ALTER TABLE, and removal of objects, culminating in the classic DELETE versus TRUNCATE versus DROP comparison.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Creating Databases and Tables",
+              "learning_objective": "Write CREATE DATABASE and CREATE TABLE statements that define columns, types and basic options.",
+              "description": "This topic covers creating databases and schemas, CREATE TABLE syntax with column definitions, choosing data types, auto-increment and identity columns, CREATE TABLE AS SELECT for copying structure and data, and IF NOT EXISTS clauses. Learners define tables for entities like employees, departments and orders and understand naming conventions, case sensitivity differences between engines, and how to inspect table structure with DESCRIBE or information_schema.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "NOT NULL, UNIQUE, CHECK and DEFAULT Constraints",
+              "learning_objective": "Apply column and table-level constraints to enforce domain integrity.",
+              "description": "This topic explains NOT NULL to prevent missing values, UNIQUE to prevent duplicates and how it treats NULLs, CHECK to enforce business rules such as positive salaries, and DEFAULT to supply values automatically. It contrasts column-level and table-level constraint syntax, naming constraints for maintainability, and what errors occur on violation. Learners also compare UNIQUE with PRIMARY KEY, a common interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Primary Keys, Foreign Keys and Referential Actions",
+              "learning_objective": "Define primary and foreign keys and configure ON DELETE and ON UPDATE behaviour.",
+              "description": "This topic covers declaring single and composite primary keys, declaring foreign keys referencing parent tables, and referential actions CASCADE, SET NULL, SET DEFAULT, RESTRICT and NO ACTION. It explains orphan records, insertion and deletion order between parent and child tables, self-referencing foreign keys such as employee-manager, and the performance implications of indexing foreign key columns.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Modifying Schemas with ALTER TABLE",
+              "learning_objective": "Use ALTER TABLE to add, modify, rename and drop columns and constraints.",
+              "description": "This topic covers adding columns with defaults, changing data types, renaming columns and tables, adding and dropping constraints, and enabling or disabling constraints in engines that support it. It discusses the risks of altering large production tables, data loss when narrowing types, and vendor syntax differences between MySQL, PostgreSQL, Oracle and SQL Server.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "DELETE vs TRUNCATE vs DROP",
+              "learning_objective": "Compare DELETE, TRUNCATE and DROP in terms of behaviour, rollback, triggers and performance.",
+              "description": "This topic contrasts DELETE as row-by-row DML that supports WHERE, fires triggers and can be rolled back, TRUNCATE as DDL that removes all rows quickly, resets identity counters and usually cannot use WHERE, and DROP which removes the table structure entirely. It covers logging differences, foreign key restrictions on TRUNCATE, and rollback behaviour per engine. This is among the most frequently asked fresher SQL interview questions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Manipulation",
+          "subject_description": "Inserting, updating, deleting and merging data safely and correctly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will write INSERT, UPDATE, DELETE and MERGE or upsert statements, including multi-row inserts, inserts from queries, updates driven by joins or subqueries, and conditional deletes. They will recognise dangerous patterns such as missing WHERE clauses and explain how to modify data safely within transactions.",
+          "subject_pathway_json": "This subject covers Data Manipulation Language: populating tables, changing existing data, removing data selectively, and combining insert and update logic with MERGE or vendor upsert syntax, with attention to safety practices expected in professional environments.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "INSERT Statements",
+              "learning_objective": "Write single-row, multi-row and INSERT ... SELECT statements.",
+              "description": "This topic covers INSERT with explicit column lists, inserting multiple rows in one statement, INSERT INTO ... SELECT to copy data between tables, handling identity columns and defaults, and returning generated keys. It explains why specifying column lists is safer than relying on column order and what happens when constraints are violated during insertion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "UPDATE Statements",
+              "learning_objective": "Write UPDATE statements with conditions, expressions, subqueries and joins.",
+              "description": "This topic covers basic UPDATE ... SET ... WHERE syntax, updating multiple columns, using expressions such as percentage salary increases, conditional updates with CASE, updates driven by subqueries or joins across tables, and the danger of omitting the WHERE clause. Learners also practise verifying affected rows and testing the WHERE condition with SELECT before running updates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "DELETE Statements",
+              "learning_objective": "Write DELETE statements that remove targeted rows, including deletes based on other tables.",
+              "description": "This topic covers DELETE with WHERE, deleting using subqueries and EXISTS, join-based deletes in vendor syntax, the effect of foreign key constraints and cascades, soft deletes using a status flag, and safety practices such as running within a transaction. It sets up later problems like deleting duplicate rows.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "MERGE and Upsert Operations",
+              "learning_objective": "Combine insert and update logic using MERGE, ON CONFLICT or ON DUPLICATE KEY UPDATE.",
+              "description": "This topic explains the upsert pattern for synchronising data, the standard MERGE statement with WHEN MATCHED and WHEN NOT MATCHED clauses, PostgreSQL INSERT ... ON CONFLICT DO UPDATE, and MySQL INSERT ... ON DUPLICATE KEY UPDATE. It discusses why a unique constraint is required for conflict detection and typical use cases such as loading staging data into target tables.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Basic Querying with SELECT",
+          "subject_description": "Retrieving, filtering, sorting and limiting data, plus correct handling of NULL and the logical order of query evaluation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will write SELECT queries that project columns, use aliases and DISTINCT, filter with comparison, logical, range, list and pattern operators, handle NULL correctly using three-valued logic, sort and paginate results, and explain the logical processing order of a query. They will avoid common mistakes interviewers test for, such as comparing with NULL using equals.",
+          "subject_pathway_json": "This subject develops the core querying skill used in nearly every SQL interview question: SELECT and FROM, WHERE filtering with all major operators, NULL semantics, ORDER BY with pagination, and the logical order in which clauses are evaluated.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SELECT, Aliases and DISTINCT",
+              "learning_objective": "Write SELECT statements that project columns, compute expressions, use aliases and remove duplicates.",
+              "description": "This topic covers selecting specific columns versus SELECT *, computed columns and arithmetic expressions, column and table aliases, string concatenation, and DISTINCT on one or multiple columns. It explains why SELECT * is discouraged in production code and how DISTINCT applies to the full combination of selected columns rather than a single column.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Filtering with WHERE",
+              "learning_objective": "Filter rows using comparison, logical, BETWEEN, IN and LIKE operators.",
+              "description": "This topic covers comparison operators, AND, OR and NOT with operator precedence and parentheses, BETWEEN inclusivity, IN lists, LIKE patterns with percent and underscore wildcards, escaping wildcards, and case sensitivity of string comparisons. Learners practise translating business questions such as employees hired in 2024 in the Sales or HR departments into correct filters.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with NULL",
+              "learning_objective": "Handle NULL values correctly using IS NULL, COALESCE and an understanding of three-valued logic.",
+              "description": "This topic explains NULL as unknown rather than zero or empty string, three-valued logic with TRUE, FALSE and UNKNOWN, why column = NULL never matches, IS NULL and IS NOT NULL, NULL propagation in arithmetic and concatenation, COALESCE, IFNULL, NVL and NULLIF, and how NULLs sort. These behaviours are heavily tested in output-prediction interview questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sorting and Limiting Results",
+              "learning_objective": "Sort results with ORDER BY and restrict them with LIMIT, TOP or OFFSET-FETCH.",
+              "description": "This topic covers ascending and descending sorts, multi-column ordering, ordering by aliases and expressions, NULLS FIRST and NULLS LAST, and limiting rows with LIMIT/OFFSET, TOP and FETCH FIRST. It explains why results have no guaranteed order without ORDER BY, pagination patterns and their performance limits, and ties between rows when using limits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Logical Query Processing Order",
+              "learning_objective": "Explain the order in which SQL clauses are logically evaluated and use it to reason about query behaviour.",
+              "description": "This topic explains the logical order FROM, JOIN, WHERE, GROUP BY, HAVING, SELECT, DISTINCT, ORDER BY and LIMIT, contrasted with the written order. It uses the order to explain why column aliases cannot be used in WHERE but can be used in ORDER BY, why aggregates cannot appear in WHERE, and how the optimiser may physically execute differently while preserving logical semantics.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SQL Functions and Expressions",
+          "subject_description": "Built-in scalar functions and conditional expressions for transforming data within queries.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will use string, numeric, date and time, and conversion functions, and write CASE expressions to implement conditional logic inside queries. They will recognise vendor differences in function names and solve common interview tasks such as formatting names, calculating age or tenure, and categorising values into bands.",
+          "subject_pathway_json": "This subject covers single-row functions that transform values: string manipulation, numeric rounding and arithmetic, date and time extraction and arithmetic, explicit type conversion, and CASE expressions for conditional logic.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "String Functions",
+              "learning_objective": "Manipulate text using common string functions.",
+              "description": "This topic covers UPPER, LOWER, LENGTH or LEN, SUBSTRING, TRIM, LTRIM, RTRIM, REPLACE, CONCAT, POSITION or INSTR, LEFT, RIGHT and LPAD. Learners solve tasks such as extracting email domains, formatting full names, finding names starting with a vowel, and counting character occurrences, while noting differences between MySQL, PostgreSQL, Oracle and SQL Server.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Numeric and Mathematical Functions",
+              "learning_objective": "Use numeric functions for rounding, arithmetic and calculations.",
+              "description": "This topic covers ROUND, CEIL or CEILING, FLOOR, ABS, MOD, POWER and SQRT, integer division pitfalls where 5/2 returns 2 in some engines, and computing percentages accurately using decimal casting. Learners practise questions such as finding even-numbered IDs and calculating percentage contributions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Date and Time Functions",
+              "learning_objective": "Extract, format and compute with dates and times.",
+              "description": "This topic covers retrieving the current date and time, EXTRACT and DATEPART, DATE_TRUNC, DATEADD and interval arithmetic, DATEDIFF, formatting dates as strings, and filtering by date ranges correctly with half-open intervals. Learners solve problems such as employees hired in the last 30 days, orders per month and computing age or tenure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Type Conversion with CAST and CONVERT",
+              "learning_objective": "Convert values between data types explicitly and explain implicit conversion risks.",
+              "description": "This topic covers CAST and CONVERT syntax, converting strings to numbers and dates, the PostgreSQL :: shorthand, implicit conversion rules and how they can cause incorrect comparisons or prevent index usage, and handling conversion failures with TRY_CAST where available.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "CASE Expressions",
+              "learning_objective": "Write simple and searched CASE expressions to implement conditional logic in queries.",
+              "description": "This topic covers simple and searched CASE syntax, the ELSE default and NULL when omitted, using CASE in SELECT, WHERE, ORDER BY, UPDATE and inside aggregates for conditional counting. Learners categorise salaries into bands, create custom sort orders and build pass or fail labels, which are common fresher interview tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Aggregation and Grouping",
+          "subject_description": "Summarising data using aggregate functions, GROUP BY and HAVING.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will use aggregate functions correctly including their NULL behaviour, group data by one or more columns, filter groups with HAVING, distinguish WHERE from HAVING, and apply conditional aggregation and multi-level summaries. They will solve typical interview questions such as departments with more than five employees or average salary per department.",
+          "subject_pathway_json": "This subject covers summarising data: aggregate functions, grouping rules, group-level filtering, conditional aggregation for pivot-style reports, and multi-level summaries with ROLLUP, CUBE and GROUPING SETS.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Aggregate Functions",
+              "learning_objective": "Use COUNT, SUM, AVG, MIN and MAX and explain how each treats NULL values.",
+              "description": "This topic covers the five standard aggregates, COUNT(*) versus COUNT(column) versus COUNT(DISTINCT column), how aggregates ignore NULLs and the effect on AVG, aggregates over empty sets returning NULL except COUNT, and integer averaging pitfalls. These distinctions are classic output-prediction interview questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "GROUP BY",
+              "learning_objective": "Group rows by one or more columns and compute aggregates per group.",
+              "description": "This topic covers GROUP BY syntax, grouping by multiple columns and expressions, the rule that non-aggregated selected columns must appear in GROUP BY, MySQL's relaxed mode exceptions, how NULLs form a single group, and ordering grouped results. Learners compute counts and totals per department, per month and per customer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "HAVING and WHERE vs HAVING",
+              "learning_objective": "Filter groups with HAVING and explain how it differs from WHERE.",
+              "description": "This topic covers filtering aggregated results with HAVING, why aggregates cannot be used in WHERE, combining WHERE and HAVING in the same query, and the performance benefit of filtering rows before grouping. Learners solve problems such as finding customers with more than three orders and duplicate detection using GROUP BY with HAVING COUNT(*) > 1.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Conditional Aggregation and Pivoting",
+              "learning_objective": "Use aggregates with CASE expressions to produce pivoted summary reports.",
+              "description": "This topic covers SUM and COUNT combined with CASE to count or total subsets in one pass, turning rows into columns such as gender counts per department, the FILTER clause in PostgreSQL, and vendor PIVOT syntax. Learners practise producing cross-tab reports, a frequent interview and reporting task.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "ROLLUP, CUBE and GROUPING SETS",
+              "learning_objective": "Produce subtotals and grand totals using ROLLUP, CUBE and GROUPING SETS.",
+              "description": "This topic explains multi-level aggregation with ROLLUP for hierarchical subtotals, CUBE for all combinations, GROUPING SETS for explicit combinations, and the GROUPING function to distinguish subtotal rows from genuine NULLs. Learners build sales reports with region and product subtotals and a grand total.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Joins",
+          "subject_description": "Combining data from multiple tables with every join type and recognising common join pitfalls.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will write inner, outer, self and cross joins, choose the correct join for a business question, implement semi-joins and anti-joins, predict row counts produced by joins, and avoid pitfalls such as duplicate multiplication and filters that turn outer joins into inner joins. Joins are the single most tested SQL interview area.",
+          "subject_pathway_json": "This subject covers combining tables: inner joins, left, right and full outer joins, self joins for hierarchical data, cross joins, multi-table joins, anti-join patterns for finding missing matches, and the common mistakes that lead to wrong results.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "INNER JOIN",
+              "learning_objective": "Combine matching rows from two or more tables with INNER JOIN.",
+              "description": "This topic covers INNER JOIN syntax with ON, joining on single and composite keys, joining three or more tables, table aliases, the older comma-join syntax and why explicit joins are preferred, and the USING clause. Learners retrieve employees with their department names and orders with customer and product details.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "LEFT, RIGHT and FULL OUTER JOIN",
+              "learning_objective": "Retrieve matching and non-matching rows using outer joins.",
+              "description": "This topic covers LEFT JOIN to keep all rows from the left table, RIGHT JOIN and why it is usually rewritten as LEFT JOIN, FULL OUTER JOIN and emulating it in MySQL with UNION, and how NULLs appear for missing matches. Learners list all departments including those without employees and predict outer join row counts from sample data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SELF JOIN",
+              "learning_objective": "Join a table to itself to relate rows within the same table.",
+              "description": "This topic covers self join syntax with distinct aliases, employee-manager relationships, finding employees who earn more than their managers, pairing rows such as employees in the same city, and avoiding duplicate pairs with inequality conditions. These are classic fresher interview problems.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "CROSS JOIN and Non-Equi Joins",
+              "learning_objective": "Use cross joins and joins on inequality or range conditions.",
+              "description": "This topic covers Cartesian products and row-count multiplication, practical uses such as generating combinations or calendars, accidental cross joins caused by missing conditions, and non-equi joins on ranges such as mapping salaries to grade bands with BETWEEN.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Semi-Joins and Anti-Joins",
+              "learning_objective": "Find rows that have or do not have matches in another table.",
+              "description": "This topic covers anti-join patterns using LEFT JOIN with IS NULL, NOT EXISTS and NOT IN, semi-joins using EXISTS and IN, and choosing between them. Learners find customers who never ordered, products never sold and employees without departments, and learn why NOT IN fails when the subquery returns NULL.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Join Pitfalls and Row Count Reasoning",
+              "learning_objective": "Analyse join queries to detect duplicated rows, lost rows and incorrect filters.",
+              "description": "This topic covers row multiplication from one-to-many joins inflating SUM and COUNT, placing filters in ON versus WHERE for outer joins, outer joins silently becoming inner joins, joining on NULLable columns, and predicting result row counts from small datasets, a frequent interview exercise. Learners debug and correct flawed join queries.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Set Operations",
+          "subject_description": "Combining result sets vertically using UNION, UNION ALL, INTERSECT and EXCEPT.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will combine results of multiple queries with UNION and UNION ALL, find common and differing rows with INTERSECT and EXCEPT or MINUS, apply the compatibility rules for set operations, and explain the difference between set operations and joins as well as the performance difference between UNION and UNION ALL.",
+          "subject_pathway_json": "This subject covers vertical combination of query results with the standard set operators, their compatibility rules, ordering, duplicate handling and how they compare with joins.",
+          "no_of_topics": "3",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "UNION and UNION ALL",
+              "learning_objective": "Combine result sets with UNION and UNION ALL and explain their differences.",
+              "description": "This topic covers UNION removing duplicates and UNION ALL keeping them, the performance cost of duplicate elimination, column count and type compatibility rules, column names taken from the first query, and applying ORDER BY to the combined result. Learners merge current and archived records and emulate FULL OUTER JOIN.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "INTERSECT and EXCEPT/MINUS",
+              "learning_objective": "Find common and differing rows between queries using INTERSECT and EXCEPT.",
+              "description": "This topic covers INTERSECT for rows present in both results, EXCEPT or Oracle's MINUS for rows in the first result only, duplicate handling, engine support differences including older MySQL versions, and equivalent rewrites using EXISTS and NOT EXISTS. Learners find customers who bought in both years or students enrolled in one course but not another.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Set Operations vs Joins",
+              "learning_objective": "Distinguish when to combine data horizontally with joins versus vertically with set operations.",
+              "description": "This topic contrasts joins, which add columns by matching rows, with set operations, which stack rows of compatible queries. It explains how each treats NULLs when comparing rows, typical use cases for each, and how to explain the difference clearly in an interview answer.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Subqueries and Common Table Expressions",
+          "subject_description": "Nesting queries and structuring complex logic with CTEs, including recursion.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will write scalar, multi-row and correlated subqueries in SELECT, FROM and WHERE clauses, choose between IN and EXISTS, avoid the NOT IN with NULL trap, structure complex queries with CTEs, and traverse hierarchies with recursive CTEs. They will rewrite subqueries as joins where appropriate and explain the trade-offs.",
+          "subject_pathway_json": "This subject covers nested queries in all positions, correlated execution semantics, EXISTS versus IN, derived tables, common table expressions for readability, and recursive CTEs for hierarchical and sequence data.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Single-Row and Multi-Row Subqueries",
+              "learning_objective": "Write subqueries that return single values or lists and use them with appropriate operators.",
+              "description": "This topic covers scalar subqueries in SELECT and WHERE, multi-row subqueries with IN, ANY and ALL, errors when a scalar subquery returns multiple rows, and classic questions such as employees earning above the company average or the second highest salary using MAX with a subquery.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Correlated Subqueries",
+              "learning_objective": "Write and explain correlated subqueries that reference the outer query.",
+              "description": "This topic covers how correlated subqueries are logically evaluated once per outer row, employees earning more than their department average, finding the latest record per group, performance considerations, and rewriting correlated subqueries as joins or window functions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "EXISTS vs IN and the NOT IN NULL Trap",
+              "learning_objective": "Choose between EXISTS and IN and explain why NOT IN can return no rows when NULLs are present.",
+              "description": "This topic compares IN and EXISTS semantics and typical performance, explains short-circuiting in EXISTS, and demonstrates how NOT IN returns an empty result when the subquery contains a NULL due to three-valued logic. Learners rewrite such queries safely with NOT EXISTS or by filtering NULLs.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Derived Tables and Common Table Expressions",
+              "learning_objective": "Structure complex queries using derived tables and WITH clauses.",
+              "description": "This topic covers subqueries in the FROM clause as derived tables, aliasing requirements, the WITH clause for named CTEs, multiple chained CTEs, readability and reuse benefits, and engine differences in whether CTEs are materialised or inlined. Learners refactor nested queries into clean, stepwise CTE pipelines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Recursive CTEs",
+              "learning_objective": "Write recursive CTEs to traverse hierarchies and generate sequences.",
+              "description": "This topic covers the anchor and recursive members of a recursive CTE, termination conditions, traversing employee-manager hierarchies to compute levels and reporting chains, generating number and date series, and guarding against infinite recursion with depth limits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Window Functions",
+          "subject_description": "Analytical calculations over related rows without collapsing them, using OVER, PARTITION BY and frames.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will write window functions using OVER with PARTITION BY and ORDER BY, rank rows with ROW_NUMBER, RANK and DENSE_RANK, compare rows with LAG and LEAD, compute running totals and moving averages with frame clauses, and explain how window functions differ from GROUP BY. These skills are increasingly expected even of fresh graduates.",
+          "subject_pathway_json": "This subject covers analytic functions: the OVER clause, ranking functions and their tie behaviour, value functions for comparing rows, aggregate window functions with frame specifications, and distribution functions.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Window Function Basics: OVER and PARTITION BY",
+              "learning_objective": "Explain how window functions work and write queries using OVER with PARTITION BY.",
+              "description": "This topic covers the OVER clause, partitioning rows into groups without collapsing them, contrasting GROUP BY with windowed aggregates, showing each employee's salary alongside the department average, and where window functions are allowed in logical processing order, including why they cannot be filtered directly in WHERE.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "ROW_NUMBER, RANK and DENSE_RANK",
+              "learning_objective": "Rank rows and explain the differences in tie handling between ranking functions.",
+              "description": "This topic compares ROW_NUMBER unique numbering, RANK with gaps after ties and DENSE_RANK without gaps using sample data, and NTILE for buckets. Learners rank employees by salary within departments and predict ranking outputs, a very common interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "LAG, LEAD, FIRST_VALUE and LAST_VALUE",
+              "learning_objective": "Compare values across rows using offset and value window functions.",
+              "description": "This topic covers LAG and LEAD with offsets and defaults, computing month-over-month differences, detecting changes in status, FIRST_VALUE and LAST_VALUE, and the default frame pitfall that makes LAST_VALUE return the current row unless the frame is extended.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Running Totals, Moving Averages and Frames",
+              "learning_objective": "Compute cumulative and moving calculations using window frame clauses.",
+              "description": "This topic covers SUM and AVG over ordered windows, ROWS versus RANGE frames, UNBOUNDED PRECEDING, CURRENT ROW and n PRECEDING, default frame behaviour, and calculating running totals, cumulative percentages and seven-day moving averages for sales data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Filtering Window Results and Top-N per Group",
+              "learning_objective": "Filter window function results with subqueries or CTEs to solve top-N per group problems.",
+              "description": "This topic covers wrapping window queries in CTEs or derived tables to filter on rank, QUALIFY where supported, top three earners per department, latest record per customer, and choosing between ROW_NUMBER and DENSE_RANK depending on how ties should be handled.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Classic SQL Interview Problem Patterns",
+          "subject_description": "Frequently asked hands-on SQL problems and the reusable patterns behind them.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will solve the most frequently asked SQL coding problems, including Nth highest salary, finding and deleting duplicates, employees earning more than managers, consecutive records, gaps and islands, and date-based metrics. They will compare multiple solutions, handle edge cases such as ties and NULLs, and explain their reasoning clearly while writing queries live.",
+          "subject_pathway_json": "This subject consolidates earlier skills into recognisable problem patterns that appear repeatedly in fresher technical interviews and online assessments, with multiple solution approaches for each.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Nth Highest Salary",
+              "learning_objective": "Solve the Nth highest value problem using several approaches and handle ties and missing results.",
+              "description": "This topic covers solutions using LIMIT with OFFSET and DISTINCT, nested MAX subqueries, correlated COUNT(DISTINCT) subqueries, and DENSE_RANK. It discusses returning NULL when fewer than N distinct values exist, handling duplicate salaries, extending the problem to per-department results, and comparing the readability and portability of each approach.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Finding and Deleting Duplicate Rows",
+              "learning_objective": "Identify duplicate rows and delete them while retaining one copy.",
+              "description": "This topic covers detecting duplicates with GROUP BY and HAVING COUNT(*) > 1, listing all duplicate rows with window counts, deleting duplicates while keeping the lowest ID using self joins, subqueries or ROW_NUMBER in a CTE, handling tables without unique IDs, and preventing future duplicates with unique constraints.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Hierarchy and Comparison Problems",
+              "learning_objective": "Solve problems comparing rows within a table such as employees versus managers.",
+              "description": "This topic covers employees earning more than their managers, managers with at least five direct reports, departments whose average exceeds the company average, highest paid employee per department, and customers who bought every product using relational division with GROUP BY and HAVING.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Consecutive Records and Gaps and Islands",
+              "learning_objective": "Identify consecutive sequences and missing values in ordered data.",
+              "description": "This topic covers finding numbers appearing three times consecutively, users logged in on consecutive days, identifying gaps in ID sequences, and the gaps-and-islands technique that subtracts ROW_NUMBER from a sequence to group consecutive runs. Learners compare self-join and window-function solutions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Date-Based Reporting Problems",
+              "learning_objective": "Solve time-based metric problems such as monthly totals, growth and retention.",
+              "description": "This topic covers monthly and yearly aggregation, month-over-month growth using LAG, first purchase dates per customer, daily active users, counting events within rolling windows, and filling missing dates with calendar tables or generated series so reports do not omit zero-activity periods.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Approaching SQL Problems in Interviews",
+              "learning_objective": "Apply a structured method to analyse an unseen SQL problem and communicate a solution.",
+              "description": "This topic covers clarifying the schema and expected output, asking about ties, NULLs and duplicates, building the query incrementally from FROM outward, testing against small sample data mentally, discussing alternative solutions and performance, and narrating reasoning to the interviewer. Learners practise turning business questions into query plans before writing code.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Views, Stored Procedures, Functions and Triggers",
+          "subject_description": "Database programming objects that encapsulate queries and logic on the server.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will create and use views and materialised views, write stored procedures with parameters, write user-defined functions, and create triggers for auditing and validation. They will explain the differences between procedures and functions, advantages and drawbacks of each object type, and when business logic belongs in the database versus the application.",
+          "subject_pathway_json": "This subject covers server-side database objects: virtual and materialised views, procedural SQL in stored procedures and functions, triggers, and the design trade-offs interviewers ask fresh graduates to discuss.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Views",
+              "learning_objective": "Create and use views and explain their benefits and limitations.",
+              "description": "This topic covers CREATE VIEW, querying views, using views for security and simplification, updatable view rules, WITH CHECK OPTION, dropping and replacing views, and the fact that standard views store no data and execute their query each time they are used.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Materialised Views",
+              "learning_objective": "Explain how materialised views differ from standard views and when to use them.",
+              "description": "This topic covers materialised views as stored query results, refresh strategies such as complete, incremental and scheduled refresh, staleness trade-offs, use in reporting and dashboards, and engine support including PostgreSQL and Oracle, along with emulation using summary tables in engines without native support.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Stored Procedures",
+              "learning_objective": "Write stored procedures with input and output parameters and control flow.",
+              "description": "This topic covers CREATE PROCEDURE syntax, IN, OUT and INOUT parameters, variables, IF and loop constructs, error handling, calling procedures, and the advantages of procedures for reuse, security and reduced network traffic, along with drawbacks for portability and version control.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "User-Defined Functions and Procedures vs Functions",
+              "learning_objective": "Write user-defined functions and compare them with stored procedures.",
+              "description": "This topic covers scalar and table-valued functions, using functions within SELECT and WHERE, deterministic functions, and the classic comparison: functions must return a value and can be used in queries, while procedures may return zero or more values, can perform transactions and are invoked with CALL or EXEC.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Triggers",
+              "learning_objective": "Create triggers for auditing and validation and explain their risks.",
+              "description": "This topic covers BEFORE, AFTER and INSTEAD OF triggers, row-level versus statement-level triggers, accessing NEW and OLD values, use cases such as audit logs and derived-column maintenance, and risks including hidden logic, cascading triggers and performance overhead on bulk operations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Normalization and Database Design",
+          "subject_description": "Designing well-structured relational schemas that minimise redundancy and anomalies.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will identify insert, update and delete anomalies, explain functional dependencies, normalise tables through 1NF, 2NF, 3NF and BCNF, decide when denormalisation is justified, and model entities and relationships with ER diagrams. They will design a normalised schema for a simple business scenario and justify their choices during interviews.",
+          "subject_pathway_json": "This subject covers database design theory and practice: anomalies, functional dependencies, normal forms, denormalisation trade-offs and entity-relationship modelling, which together form a standard block of fresher DBMS interview questions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Data Redundancy and Anomalies",
+              "learning_objective": "Identify insert, update and delete anomalies caused by poorly designed tables.",
+              "description": "This topic explains how storing repeated data in a single wide table leads to insertion anomalies, update anomalies and deletion anomalies, using examples such as a combined student-course-instructor table, and motivates normalisation as the systematic remedy.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Functional Dependencies",
+              "learning_objective": "Explain functional, partial and transitive dependencies and identify them in tables.",
+              "description": "This topic covers the definition of functional dependency, determinants, full versus partial dependency on a composite key, transitive dependency through non-key attributes, and using dependencies to identify candidate keys. These concepts are required to reason about normal forms in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "First, Second and Third Normal Forms",
+              "learning_objective": "Normalise tables into 1NF, 2NF and 3NF and explain each rule.",
+              "description": "This topic covers 1NF atomic values and no repeating groups, 2NF removing partial dependencies, and 3NF removing transitive dependencies, with a worked decomposition of an unnormalised orders table into customers, orders, order items and products. Learners explain each step in the language interviewers expect.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "BCNF and Higher Normal Forms",
+              "learning_objective": "Explain BCNF and outline 4NF and 5NF.",
+              "description": "This topic covers Boyce-Codd Normal Form as a stricter version of 3NF where every determinant is a candidate key, examples where 3NF tables violate BCNF, and a brief overview of multi-valued dependencies in 4NF and join dependencies in 5NF, with emphasis on what a fresher should be able to state confidently.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Denormalisation and Design Trade-offs",
+              "learning_objective": "Evaluate when denormalisation is appropriate for performance or reporting.",
+              "description": "This topic covers read versus write trade-offs, denormalisation for reporting and analytics, star and snowflake schemas at an introductory level, OLTP versus OLAP workloads, and maintaining consistency in denormalised data through triggers, jobs or application logic.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Entity-Relationship Modelling",
+              "learning_objective": "Model a business scenario with entities, attributes, relationships and cardinalities.",
+              "description": "This topic covers entities, attributes, primary identifiers, relationship cardinalities one-to-one, one-to-many and many-to-many, optional versus mandatory participation, weak entities, and translating ER diagrams into tables with keys. Learners design schemas for scenarios such as a library, e-commerce store or college enrolment system.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Transactions and Concurrency Control",
+          "subject_description": "Guaranteeing correctness when data is changed by many users at the same time.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will explain the ACID properties, control transactions with COMMIT, ROLLBACK and SAVEPOINT, describe concurrency anomalies such as dirty reads, non-repeatable reads and phantom reads, map them to isolation levels, and explain locking, deadlocks and optimistic versus pessimistic concurrency. They will answer standard DBMS theory questions accurately.",
+          "subject_pathway_json": "This subject covers transactions and concurrency: ACID guarantees, transaction control statements, read anomalies, isolation levels, locking mechanisms, deadlocks and multi-version concurrency control.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "ACID Properties",
+              "learning_objective": "Explain atomicity, consistency, isolation and durability with practical examples.",
+              "description": "This topic explains each ACID property using a bank transfer example, how databases implement them through write-ahead logging, constraints, locking or MVCC and durable storage, and what can go wrong without them. This is one of the most frequently asked DBMS interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "COMMIT, ROLLBACK and SAVEPOINT",
+              "learning_objective": "Control transactions explicitly using transaction control statements.",
+              "description": "This topic covers BEGIN or START TRANSACTION, COMMIT, ROLLBACK, SAVEPOINT and ROLLBACK TO SAVEPOINT, autocommit mode, implicit commits caused by DDL in some engines, and writing a fund-transfer transaction that rolls back on failure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Concurrency Anomalies",
+              "learning_objective": "Describe dirty reads, non-repeatable reads, phantom reads and lost updates.",
+              "description": "This topic explains each concurrency anomaly with timelines of two interleaved transactions, including dirty reads of uncommitted data, non-repeatable reads where a row changes between reads, phantom reads where new rows appear, and lost updates where one write overwrites another.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Isolation Levels",
+              "learning_objective": "Map isolation levels to the anomalies they prevent and discuss their trade-offs.",
+              "description": "This topic covers Read Uncommitted, Read Committed, Repeatable Read and Serializable, which anomalies each prevents, default levels in MySQL InnoDB, PostgreSQL, Oracle and SQL Server, snapshot isolation, and the trade-off between consistency and concurrency.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Locking, Deadlocks and MVCC",
+              "learning_objective": "Explain locks, deadlocks and multi-version concurrency control.",
+              "description": "This topic covers shared and exclusive locks, row versus table-level locking, deadlock formation and how databases detect and resolve them, strategies to avoid deadlocks such as consistent access order, optimistic versus pessimistic concurrency control, and MVCC where readers do not block writers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Indexing and Query Performance",
+          "subject_description": "How indexes work and how to write queries that the database can execute efficiently.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will explain how B-tree indexes work, distinguish clustered and non-clustered indexes, create single-column, composite and unique indexes, read execution plans at a basic level, write sargable queries that use indexes, and evaluate the cost of over-indexing. They will answer the common question of why a query is slow and how to fix it.",
+          "subject_pathway_json": "This subject covers database performance fundamentals: index structures and types, creating effective indexes, reading query plans, rewriting queries to use indexes, and understanding when indexes do not help.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "How Indexes Work",
+              "learning_objective": "Explain the purpose of indexes and how B-tree and hash indexes speed up lookups.",
+              "description": "This topic covers full table scans versus index lookups, the B-tree structure and why it supports equality, range and sorted access, hash indexes for equality only, index selectivity and cardinality, and the analogy of a book index. It explains the cost indexes add to inserts, updates and deletes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Clustered vs Non-Clustered Indexes",
+              "learning_objective": "Distinguish clustered and non-clustered indexes and explain how many of each a table can have.",
+              "description": "This topic explains clustered indexes that determine physical row order and why a table has at most one, non-clustered indexes as separate structures pointing to rows, InnoDB's clustering on the primary key, covering indexes and included columns, and key lookups.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating Single-Column, Composite and Unique Indexes",
+              "learning_objective": "Create indexes and design composite indexes using the leftmost prefix rule.",
+              "description": "This topic covers CREATE INDEX and DROP INDEX syntax, unique indexes, composite indexes and column ordering, the leftmost prefix rule determining which queries can use a composite index, and choosing indexes for frequent WHERE, JOIN and ORDER BY columns.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading Execution Plans",
+              "learning_objective": "Interpret basic execution plans to identify scans, seeks and costly operations.",
+              "description": "This topic covers using EXPLAIN and EXPLAIN ANALYZE or graphical plans, recognising full scans, index scans, index seeks, nested loop, hash and merge joins, estimated versus actual rows, and identifying the most expensive steps. The focus is interpreting plans rather than writing queries.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Sargable and Efficient Queries",
+              "learning_objective": "Rewrite inefficient queries so they can use indexes and avoid unnecessary work.",
+              "description": "This topic covers non-sargable patterns such as functions on indexed columns, leading wildcards in LIKE, implicit type conversions and OR conditions, and their sargable rewrites. It also covers avoiding SELECT *, limiting rows early, EXISTS versus COUNT for existence checks, and avoiding N+1 query patterns from applications.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "When Indexes Hurt and Index Maintenance",
+              "learning_objective": "Evaluate trade-offs of adding indexes and explain index maintenance needs.",
+              "description": "This topic covers write overhead, storage cost, low-selectivity columns where indexes are ignored, redundant and unused indexes, fragmentation and rebuilding, and updating statistics so the optimiser makes good choices. Learners justify whether to add an index in a given scenario.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Database Security and Access Control",
+          "subject_description": "Controlling access to data and protecting applications from SQL injection.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will grant and revoke privileges, use roles to manage permissions, apply the principle of least privilege, explain SQL injection attacks, and write parameterised queries that prevent them. They will describe basic data protection practices such as encryption and masking expected of developers handling sensitive data.",
+          "subject_pathway_json": "This subject covers Data Control Language, role-based access, SQL injection risks and defences, and introductory data protection measures relevant to application developers.",
+          "no_of_topics": "3",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "GRANT, REVOKE and Roles",
+              "learning_objective": "Manage user privileges with GRANT, REVOKE and roles.",
+              "description": "This topic covers creating users, granting object privileges such as SELECT, INSERT, UPDATE and DELETE, revoking privileges, WITH GRANT OPTION, creating roles and assigning them to users, and the principle of least privilege for application accounts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Injection and Parameterised Queries",
+              "learning_objective": "Explain SQL injection and prevent it using parameterised queries.",
+              "description": "This topic covers how string concatenation of user input enables SQL injection, classic attacks such as tautology and UNION-based extraction, contrasting vulnerable concatenated queries with parameterised queries and prepared statements, and complementary defences such as input validation, least privilege and ORMs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Protection Basics",
+              "learning_objective": "Describe encryption, masking and auditing practices for sensitive data.",
+              "description": "This topic covers encryption at rest and in transit, hashing passwords instead of storing them, column-level encryption, data masking for non-production environments, auditing access, and awareness of privacy obligations such as handling personal data responsibly under applicable data protection laws.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SQL in Applications and the Wider Data Landscape",
+          "subject_description": "How SQL fits into application development and how relational databases compare with other data stores.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will explain how applications connect to databases through drivers, connection pools and ORMs, compare SQL and NoSQL databases, describe the CAP theorem at a high level, explain basic scaling approaches such as replication and sharding, and articulate SQL experience from academic projects confidently in interviews.",
+          "subject_pathway_json": "This subject connects SQL knowledge to real software development and broader architecture topics, closing the pathway with interview communication about projects and database choices.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Connecting Applications to Databases",
+              "learning_objective": "Explain how application code interacts with relational databases.",
+              "description": "This topic covers database drivers such as JDBC and Python DB-API, connection strings, connection pooling, executing queries and processing result sets, transactions from application code, and ORMs such as Hibernate, JPA and SQLAlchemy, including their benefits and the N+1 query problem.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL vs NoSQL Databases",
+              "learning_objective": "Compare relational and NoSQL databases and choose appropriately for a use case.",
+              "description": "This topic covers document, key-value, column-family and graph databases, schema flexibility, ACID versus BASE, horizontal scalability, query capabilities and typical use cases, and how to justify choosing PostgreSQL or MySQL versus MongoDB, Redis or Cassandra for a scenario.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "CAP Theorem, Replication and Sharding",
+              "learning_objective": "Explain high-level concepts for scaling and distributing databases.",
+              "description": "This topic covers the CAP theorem trade-offs between consistency, availability and partition tolerance, primary-replica replication and read replicas, synchronous versus asynchronous replication, vertical versus horizontal scaling, sharding and partitioning strategies, and their implications for queries and consistency.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting SQL Skills and Projects in Interviews",
+              "learning_objective": "Communicate SQL experience, project database designs and learning clearly to interviewers.",
+              "description": "This topic covers describing academic or personal project schemas, explaining design decisions and queries written, discussing a performance or data issue solved, answering how comfortable are you with SQL honestly, mentioning practice platforms and certifications, and preparing concise answers using the STAR method.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Software Programmer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "SQL"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

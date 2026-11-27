@@ -1,0 +1,1521 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Problem Structuring Interview Prep Guide for Fresh Graduates in Consulting",
+      "proficiency_pathway_description": "A complete interview preparation pathway for fresh graduates targeting Management Consultant roles. It builds problem-structuring ability from first principles, including MECE thinking, issue trees and hypothesis-driven analysis, and applies it to case interviews, market sizing, case math, exhibit interpretation, brainstorming, synthesis and fit interviews.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will understand how the consulting industry works, what a Management Consultant does and how consulting firms recruit and evaluate fresh graduates. They will be able to define business problems precisely, break them down using MECE logic, issue trees and hypothesis trees, and build custom case structures instead of reciting frameworks. They will perform case math, market sizing and exhibit analysis accurately under time pressure, generate and prioritise ideas in a structured way, and synthesise findings into answer-first recommendations. They will also deliver compelling fit and behavioural answers, plan effective practice, and perform with composure and integrity across every interview round.",
+      "proficiency_pathway_pathway_json": "This pathway prepares fresh graduates for Management Consultant interviews in the Consulting industry, with problem structuring as the core skill. It contains 14 subjects to be learned in sequence: (1) Consulting Industry and the Management Consultant Role; (2) Consulting Recruitment Process and Interview Formats; (3) Foundations of Structured Thinking; (4) Issue Trees and Problem Decomposition; (5) Hypothesis-Driven Problem Solving; (6) Core Business Concepts for Case Interviews; (7) Case Frameworks and Custom Structure Building; (8) Case Math and Quantitative Reasoning; (9) Market Sizing and Estimation; (10) Chart, Data and Exhibit Interpretation; (11) Brainstorming and Creative Problem Solving; (12) Synthesis, Recommendations and Case Communication; (13) Fit and Behavioural Interviews; (14) Case Practice Strategy and Interview Day Execution. The pathway moves from industry and role context, through the logic of structured thinking, issue trees and hypothesis-driven work, into business concepts, frameworks, case math, estimation, exhibits and brainstorming, and finishes with synthesis, fit interviews and interview-day execution.",
+      "no_of_subjects": "14",
+      "subjects": [
+        {
+          "subject_name": "Consulting Industry and the Management Consultant Role",
+          "subject_description": "This subject introduces the management consulting industry, its firm types, service lines, and the day-to-day responsibilities of an entry-level consultant, giving fresh graduates the context interviewers expect them to know.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe how the consulting industry is organised, distinguish between strategy, management, operations, technology and boutique firms, and explain what an entry-level analyst or associate does on an engagement. They will articulate why problem structuring sits at the heart of consulting work and answer interview questions such as 'Why consulting?' and 'What does a consultant do?' with accurate, specific and credible examples.",
+          "subject_pathway_json": "The subject 'Consulting Industry and the Management Consultant Role' is learned through 5 sequenced topics: (1) Consulting Industry Landscape; (2) Consulting Engagement Lifecycle; (3) Entry-Level Consultant Responsibilities; (4) Core Competencies Consulting Firms Assess; (5) Answering 'Why Consulting' and 'Why This Firm'. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Consulting Industry Landscape",
+              "learning_objective": "Explain the structure of the consulting industry and the main categories of firms that hire fresh graduates.",
+              "description": "This topic covers the segments of the consulting market, including strategy houses (MBB), Big Four advisory arms, operations and implementation firms, technology consultancies, boutiques and in-house strategy teams. It explains how firms differ in client base, project length, pricing and culture. Learners also study industry and functional practice areas, the partnership model, and recent trends such as digital, analytics, AI and sustainability practices that shape the questions interviewers ask.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Consulting Engagement Lifecycle",
+              "learning_objective": "Describe the phases of a typical consulting engagement from proposal to implementation.",
+              "description": "This topic walks through how engagements are sold, scoped and delivered. It covers the proposal and statement of work, the kick-off, the diagnostic phase, hypothesis development, analysis, synthesis, steering committee presentations and implementation support. Learners see where problem structuring appears in each phase, how workplans and issue trees guide the team, and how deliverables evolve from day-one hypotheses to the final recommendation deck.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Entry-Level Consultant Responsibilities",
+              "learning_objective": "Explain the daily tasks, expectations and career path of a business analyst or associate consultant.",
+              "description": "This topic describes what fresh graduates actually do: data gathering, client interviews, Excel modelling, slide production, research and workstream ownership. It covers team structure (analyst, associate, engagement manager, partner), the up-or-out career model, performance reviews, staffing, travel and work-life considerations. Learners use this knowledge to answer role-fit questions realistically and to demonstrate an informed understanding of the job.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Core Competencies Consulting Firms Assess",
+              "learning_objective": "Identify the competencies consulting interviewers evaluate and link each to interview evidence.",
+              "description": "This topic explains the competency models firms use: structured problem solving, quantitative ability, business judgement, communication, leadership, teamwork, drive and entrepreneurial spirit. It shows how each competency is assessed through case interviews, fit interviews, written tests and digital assessments. Learners map their own experiences to these competencies and understand why problem structuring is weighted so heavily in hiring decisions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Answering 'Why Consulting' and 'Why This Firm'",
+              "learning_objective": "Construct specific, credible answers to motivation questions about consulting and a chosen firm.",
+              "description": "This topic teaches learners to build motivation answers using a structured three-reason format grounded in personal experience. It covers researching firm culture, practice areas, office specifics, recent publications and conversations with consultants. Learners avoid generic answers about 'learning curves' and 'exit opportunities', and instead connect their skills and goals to concrete features of the role and firm, delivering answers in under two minutes.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Consulting Recruitment Process and Interview Formats",
+          "subject_description": "This subject explains each stage of consulting recruitment for fresh graduates, from application and screening tests to case and fit interview rounds, so learners know what each stage assesses.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe every stage of the consulting recruitment process, including resumes, cover letters, networking, online assessments, first-round and final-round interviews. They will distinguish between interviewer-led and candidate-led cases, written cases, group cases and presentation cases, and explain how each format tests problem-structuring ability. They will create a personal preparation plan aligned to the formats used by their target firms.",
+          "subject_pathway_json": "The subject 'Consulting Recruitment Process and Interview Formats' is learned through 6 sequenced topics: (1) Recruitment Timeline and Stages; (2) Consulting Resume and Cover Letter; (3) Networking and Referrals; (4) Online Assessments and Screening Tests; (5) Case Interview Formats; (6) How Interviewers Evaluate Candidates. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Recruitment Timeline and Stages",
+              "learning_objective": "Describe the end-to-end recruitment timeline for consulting roles for fresh graduates.",
+              "description": "This topic outlines campus and off-campus recruiting cycles, application windows, resume screening, online tests, first-round interviews, final-round interviews and offers. It explains differences across firms and regions, including lateral and internship-to-full-time routes. Learners understand typical numbers of interviews, how decisions are made in calibration meetings, and how to plan preparation backwards from application deadlines.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Consulting Resume and Cover Letter",
+              "learning_objective": "Create a consulting-style resume and cover letter that signal structured thinking and impact.",
+              "description": "This topic covers one-page resume conventions, action-impact bullet structure, quantifying achievements, and highlighting leadership, analytical rigour and teamwork. It explains how screeners read resumes quickly and why clear structure mirrors problem-structuring skill. Learners also write concise cover letters that answer why consulting, why this firm and why them, and they review common errors such as vague bullets and unexplained acronyms.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Networking and Referrals",
+              "learning_objective": "Apply effective networking techniques to learn about firms and strengthen applications.",
+              "description": "This topic explains how to identify alumni and consultants, request informational conversations, prepare structured questions and follow up professionally. It covers campus events, coffee chats and online outreach etiquette. Learners understand how networking informs 'why this firm' answers, how referrals work, and how to record insights from conversations to use later in interviews without overstating relationships.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Online Assessments and Screening Tests",
+              "learning_objective": "Explain the formats of digital assessments and aptitude tests used to screen consulting candidates.",
+              "description": "This topic reviews the types of screening tests used by firms, including game-based problem-solving assessments, chatbot-led online case tests, numerical and verbal reasoning tests, and written business-reasoning tests. Learners understand what each format measures, such as data prioritisation, hypothesis testing and quantitative accuracy under time pressure, and how to practise efficiently using official sample materials published by firms.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Case Interview Formats",
+              "learning_objective": "Differentiate interviewer-led, candidate-led, written, group and presentation case formats.",
+              "description": "This topic compares the major case formats. Interviewer-led cases follow a set sequence of questions, while candidate-led cases require the candidate to drive the structure. Written cases involve analysing a document pack and preparing slides, group cases assess collaboration, and presentation cases test synthesis. Learners understand how problem structuring is demonstrated differently in each format and adapt their approach accordingly.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "How Interviewers Evaluate Candidates",
+              "learning_objective": "Analyse interviewer scoring criteria to focus preparation on the dimensions that matter most.",
+              "description": "This topic explains typical evaluation rubrics covering structure, analytics, business judgement, synthesis, communication and presence. It describes what distinguishes a strong, borderline and weak performance, and how interviewers probe for depth. Learners study examples of interviewer feedback, understand why a clear structure earns early credibility, and learn to self-assess practice cases against the same criteria.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Foundations of Structured Thinking",
+          "subject_description": "This subject builds the core logic skills behind problem structuring, including MECE thinking, deductive and inductive reasoning, and the Pyramid Principle, which underpin every case interview answer.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply the MECE principle to break any problem into non-overlapping and collectively exhaustive parts, distinguish deductive from inductive reasoning, and organise ideas using the Pyramid Principle. They will define a problem precisely before solving it and communicate structured thinking clearly. These skills form the base for issue trees, hypothesis-driven analysis and case frameworks covered in later subjects.",
+          "subject_pathway_json": "The subject 'Foundations of Structured Thinking' is learned through 7 sequenced topics: (1) What Is Problem Structuring; (2) Defining the Problem Statement; (3) The MECE Principle; (4) Deductive and Inductive Reasoning; (5) The Pyramid Principle; (6) Levels of Abstraction and Grouping Ideas; (7) 80/20 Thinking and Prioritisation. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Is Problem Structuring",
+              "learning_objective": "Explain what problem structuring means and why consultants rely on it.",
+              "description": "This topic defines problem structuring as breaking an ambiguous business question into logical, analysable components. It explains why structure improves speed, completeness, team division of work and client communication. Learners see contrasts between unstructured and structured answers to the same question, and understand how interviewers judge structure within the first few minutes of a case.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Defining the Problem Statement",
+              "learning_objective": "Apply techniques to convert a vague business situation into a precise, answerable problem statement.",
+              "description": "This topic teaches the SMART problem statement, covering specific, measurable, action-oriented, relevant and time-bound questions. It covers identifying the decision-maker, success criteria, scope, constraints and timeframe. Learners practise clarifying questions that sharpen the problem, such as the objective, geography and metric, and learn to restate the problem to the interviewer before structuring it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The MECE Principle",
+              "learning_objective": "Apply the MECE principle to create mutually exclusive and collectively exhaustive breakdowns.",
+              "description": "This topic explains mutual exclusivity and collective exhaustiveness with business examples. It covers common MECE splits, including mathematical (revenue equals price times volume), process-based (value chain stages), segment-based (customer, product, geography), stakeholder-based, and opposite pairs (internal versus external). Learners identify overlaps and gaps in flawed structures and understand when 'approximately MECE' is acceptable in practice.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Deductive and Inductive Reasoning",
+              "learning_objective": "Distinguish deductive and inductive reasoning and use each appropriately in case discussions.",
+              "description": "This topic contrasts deductive chains, where conclusions follow from premises, with inductive grouping, where several observations support a common conclusion. It explains strengths and weaknesses of each, why inductive groupings are easier for audiences to follow, and how logical fallacies weaken arguments. Learners practise building both forms of argument from case data and spotting reasoning errors.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Pyramid Principle",
+              "learning_objective": "Apply the Pyramid Principle to organise ideas top-down with the answer first.",
+              "description": "This topic covers Barbara Minto's Pyramid Principle: lead with the governing thought, support it with key line arguments, and back each with evidence. It explains vertical question-and-answer logic, horizontal grouping, and the Situation-Complication-Resolution introduction. Learners restructure messy notes into pyramids and understand how answer-first communication is expected throughout a case interview.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Levels of Abstraction and Grouping Ideas",
+              "learning_objective": "Analyse lists of ideas and group them consistently at the same level of abstraction.",
+              "description": "This topic explains why branches in a structure must sit at comparable levels of detail. It covers bottom-up grouping of brainstormed ideas, naming groups with insightful labels, and avoiding mixing causes, symptoms and solutions in the same layer. Learners practise turning long unordered lists into three to five clear buckets, which is a skill directly tested in brainstorming questions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "80/20 Thinking and Prioritisation",
+              "learning_objective": "Apply the Pareto principle to prioritise the branches of a problem most likely to matter.",
+              "description": "This topic introduces the 80/20 rule and its role in consulting efficiency. It covers estimating the size of each branch, focusing on the largest drivers, and deprioritising low-impact areas explicitly. Learners practise explaining prioritisation choices to an interviewer, using data or reasoned judgement, and avoid the trap of analysing every branch equally under time pressure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Issue Trees and Problem Decomposition",
+          "subject_description": "This subject teaches learners to build, test and use issue trees, the main tool consultants use to break business problems into analysable questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to construct diagnostic and solution issue trees for unfamiliar business problems, ensuring each level is MECE and decision-relevant. They will build driver trees for quantitative questions, test trees for logical gaps, and translate branches into analyses and data requests. They will present issue trees verbally and visually in a case interview with clarity, confidence and appropriate depth.",
+          "subject_pathway_json": "The subject 'Issue Trees and Problem Decomposition' is learned through 8 sequenced topics: (1) Anatomy of an Issue Tree; (2) Diagnostic (Why) Trees; (3) Solution (How) Trees; (4) Driver Trees and Mathematical Decomposition; (5) Hypothesis Trees; (6) Testing and Refining Issue Trees; (7) From Issue Tree to Workplan; (8) Presenting a Structure in the Interview. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Anatomy of an Issue Tree",
+              "learning_objective": "Explain the components and logic of an issue tree.",
+              "description": "This topic describes the root question, branches, sub-branches and leaves of an issue tree. It explains how each level answers 'why' or 'how' for the level above, and why trees should typically be three to four levels deep in an interview. Learners understand terminology such as logic trees, problem trees and hypothesis trees, and how they relate to each other.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Diagnostic (Why) Trees",
+              "learning_objective": "Construct diagnostic issue trees to identify root causes of a business problem.",
+              "description": "This topic teaches how to build 'why' trees for problems such as declining profits, falling market share or rising churn. It covers splitting by internal and external causes, by value chain, or by mathematical drivers. Learners practise moving from symptoms to potential root causes and identify which branches can be tested quickly with available data.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Solution (How) Trees",
+              "learning_objective": "Construct solution issue trees that generate a comprehensive set of options for a business objective.",
+              "description": "This topic explains how to build 'how' trees for objectives such as growing revenue, reducing costs or improving customer experience. It covers organic versus inorganic options, short-term versus long-term levers, and feasibility screening. Learners practise producing a broad but structured set of options, then prioritising them by impact, cost, risk and time to implement.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Driver Trees and Mathematical Decomposition",
+              "learning_objective": "Construct driver trees that break a metric into its quantitative components.",
+              "description": "This topic covers formula-based trees such as profit equals revenue minus costs, revenue equals customers times frequency times spend, and cost per unit decompositions. It explains how driver trees are fully MECE by construction, link to sensitivity analysis, and help locate where a change originated. Learners build driver trees for retail, airline, subscription and manufacturing examples.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hypothesis Trees",
+              "learning_objective": "Apply hypothesis trees to structure a problem around a testable answer.",
+              "description": "This topic explains how a hypothesis tree starts from a proposed answer and breaks it into conditions that must be true. It covers writing falsifiable sub-hypotheses, identifying the analysis needed to test each, and pruning branches as evidence arrives. Learners compare hypothesis trees with issue trees and decide which is more useful at different stages of a case.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Testing and Refining Issue Trees",
+              "learning_objective": "Evaluate issue trees for MECE gaps, overlaps and relevance, and refine them.",
+              "description": "This topic teaches checks for completeness, overlap, consistent level of abstraction and decision relevance. It covers sanity tests such as asking whether all branches together fully answer the root question and whether any branch could be removed without loss. Learners critique sample trees, rebuild flawed ones and practise accepting interviewer feedback to adjust a structure mid-case.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "From Issue Tree to Workplan",
+              "learning_objective": "Apply issue trees to define analyses, data sources and priorities for each branch.",
+              "description": "This topic shows how consultants convert tree branches into a workplan listing the analysis, data source, owner and timing for each question. It covers selecting analyses such as benchmarking, customer surveys and cost breakdowns. Learners practise telling an interviewer which data they would request first and why, demonstrating a practical, action-oriented approach to structure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting a Structure in the Interview",
+              "learning_objective": "Apply effective techniques to present a structure clearly at the start of a case.",
+              "description": "This topic covers asking for time to structure, drawing a clean tree on paper, walking the interviewer through it top-down, and signposting which branch to explore first and why. It covers tailoring structures to the specific case rather than reciting frameworks, time management of about two minutes, and handling interruptions while presenting. Learners practise delivering structures aloud.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Hypothesis-Driven Problem Solving",
+          "subject_description": "This subject teaches the hypothesis-driven approach consultants use to solve problems quickly, including forming, testing and revising hypotheses throughout a case.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to form an early, testable hypothesis from limited information, design analyses that confirm or reject it, and update their thinking as new data emerges. They will balance hypothesis-driven speed with open-mindedness, avoid confirmation bias, and communicate their evolving hypothesis to an interviewer. This approach allows them to drive candidate-led cases efficiently and with visible business judgement.",
+          "subject_pathway_json": "The subject 'Hypothesis-Driven Problem Solving' is learned through 6 sequenced topics: (1) Hypothesis-Driven versus Exhaustive Approaches; (2) Forming Strong Initial Hypotheses; (3) Designing Analyses to Test Hypotheses; (4) Updating Hypotheses with New Evidence; (5) Driving a Candidate-Led Case; (6) Common Cognitive Biases in Problem Solving. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Hypothesis-Driven versus Exhaustive Approaches",
+              "learning_objective": "Explain the difference between hypothesis-driven and exhaustive problem solving and when each is appropriate.",
+              "description": "This topic compares starting from an answer with gathering all data first. It explains why consultants favour hypothesis-driven work for speed and focus, and the risks of anchoring too early. Learners understand how both approaches combine in practice, using an issue tree for completeness and a hypothesis for prioritisation, and how interviewers reward this balance.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Forming Strong Initial Hypotheses",
+              "learning_objective": "Create initial hypotheses that are specific, testable and grounded in business logic.",
+              "description": "This topic covers drawing on industry knowledge, case clues and common patterns to form a first hypothesis. It explains the qualities of a good hypothesis: specific, falsifiable, actionable and linked to the client's objective. Learners practise writing hypotheses for common case prompts and stating them confidently while acknowledging they may change.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Designing Analyses to Test Hypotheses",
+              "learning_objective": "Apply appropriate analyses and data requests to confirm or reject a hypothesis.",
+              "description": "This topic teaches how to identify the evidence that would prove or disprove a hypothesis. It covers comparative analyses, trend analysis, segmentation, benchmarking, root-cause interviews and customer research. Learners practise asking for targeted data rather than 'all information' and explain why each data point matters to the hypothesis being tested.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Updating Hypotheses with New Evidence",
+              "learning_objective": "Evaluate new case information and revise hypotheses accordingly.",
+              "description": "This topic covers interpreting interviewer-provided data, recognising when evidence contradicts the current hypothesis, and pivoting gracefully. It explains how to state an updated hypothesis, link it to remaining branches of the issue tree, and avoid confirmation bias. Learners practise 'so what' statements after every data point and adjust direction without losing structure.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Driving a Candidate-Led Case",
+              "learning_objective": "Apply hypothesis-driven techniques to lead a candidate-led case from start to recommendation.",
+              "description": "This topic explains how to take ownership of the case path in candidate-led formats. It covers proposing next steps, prioritising branches, requesting data, summarising progress, and moving towards a recommendation without waiting for prompts. Learners practise transitions such as 'Given this, I would now like to look at...' and learn to keep a clear running summary.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Cognitive Biases in Problem Solving",
+              "learning_objective": "Analyse cognitive biases that weaken problem solving and apply techniques to counter them.",
+              "description": "This topic covers confirmation bias, anchoring, availability bias, overconfidence, sunk-cost thinking and framing effects. It explains how each can distort case analysis and recommendations. Learners study techniques such as pre-mortems, considering alternative explanations and stating what evidence would change their view, demonstrating the intellectual honesty interviewers value.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Core Business Concepts for Case Interviews",
+          "subject_description": "This subject provides the business vocabulary and concepts that fresh graduates need to structure and reason through case interviews credibly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain and apply core concepts from finance, strategy, marketing and operations, including profitability, unit economics, break-even, market share, competitive advantage, pricing and supply chains. They will use this vocabulary accurately during cases, connect concepts to issue-tree branches, and demonstrate business judgement when interpreting data and making recommendations. This knowledge allows learners to build tailored, insightful structures.",
+          "subject_pathway_json": "The subject 'Core Business Concepts for Case Interviews' is learned through 7 sequenced topics: (1) Profit, Revenue and Cost Fundamentals; (2) Unit Economics and Break-Even; (3) Basic Corporate Finance Concepts; (4) Markets, Competition and Strategy; (5) Customers, Marketing and Pricing; (6) Operations and Supply Chain Basics; (7) Industry Primers for Common Case Sectors. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Profit, Revenue and Cost Fundamentals",
+              "learning_objective": "Explain revenue, cost and profit concepts and how they connect in a business.",
+              "description": "This topic covers revenue streams, fixed and variable costs, gross margin, operating margin, contribution margin and net profit. It explains the income statement at a conceptual level and how changes in price, volume and cost affect profitability. Learners practise identifying which lines are most relevant in different industries, such as airlines, retail and software.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Unit Economics and Break-Even",
+              "learning_objective": "Apply unit economics and break-even concepts to evaluate business decisions.",
+              "description": "This topic covers contribution per unit, break-even volume, payback period, customer acquisition cost, customer lifetime value and churn. It explains how these metrics shape decisions such as launching a product or expanding capacity. Learners practise simple break-even and payback calculations and interpret what the results mean for the client's choice.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Basic Corporate Finance Concepts",
+              "learning_objective": "Explain investment appraisal and valuation concepts relevant to case interviews.",
+              "description": "This topic introduces return on investment, net present value, internal rate of return at an intuitive level, cash flow versus profit, working capital and the cost of capital. It covers how acquisitions and investments are evaluated and the role of synergies. Learners understand enough finance to discuss investment and M&A cases without needing advanced modelling.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Markets, Competition and Strategy",
+              "learning_objective": "Analyse market structure and competitive positioning using core strategy concepts.",
+              "description": "This topic covers market size and growth, market share, segmentation, industry concentration, barriers to entry, economies of scale, value chains, competitive advantage and generic strategies of cost leadership and differentiation. Learners apply these concepts to assess a client's competitive position and identify why a market may be attractive or unattractive.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Customers, Marketing and Pricing",
+              "learning_objective": "Apply marketing and pricing concepts to customer-focused case questions.",
+              "description": "This topic covers customer segmentation, needs and buying behaviour, the marketing mix, channels, brand, customer journey and retention. It explains cost-based, competitor-based and value-based pricing, price elasticity and promotions. Learners practise structuring questions about launching products, growing customers and setting prices using these concepts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Operations and Supply Chain Basics",
+              "learning_objective": "Explain operations and supply chain concepts used in cost and efficiency cases.",
+              "description": "This topic covers capacity, utilisation, throughput, bottlenecks, inventory, procurement, logistics, outsourcing, lean principles and quality. It explains how operational changes affect cost and customer service. Learners use these concepts to structure operations cases, such as reducing production cost or improving delivery times, and identify the right operational metrics.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Industry Primers for Common Case Sectors",
+              "learning_objective": "Explain the key economics and value drivers of industries frequently used in cases.",
+              "description": "This topic provides primers on sectors commonly seen in interviews, including retail, consumer goods, banking, insurance, telecom, airlines, healthcare, pharmaceuticals, energy, technology and the public sector. For each, it covers revenue models, cost structures, key metrics and current trends. Learners build quick mental models that make their structures more tailored and credible.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Frameworks and Custom Structure Building",
+          "subject_description": "This subject covers classic consulting frameworks and, more importantly, how to adapt and combine them into custom structures tailored to each case.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the logic of classic frameworks such as profitability, market entry, growth, M&A, pricing and new product launch, and recognise their limitations. They will build custom, case-specific structures by combining framework elements with first-principles thinking, ensuring structures are MECE and relevant. They will avoid rote framework recitation, which interviewers penalise, and instead show genuine problem-structuring skill.",
+          "subject_pathway_json": "The subject 'Case Frameworks and Custom Structure Building' is learned through 8 sequenced topics: (1) Role and Limits of Frameworks; (2) Profitability Framework; (3) Market Entry Framework; (4) Growth Strategy Framework; (5) Mergers and Acquisitions Framework; (6) Pricing and New Product Launch Frameworks; (7) Operations, Cost Reduction and Unconventional Cases; (8) Building Custom Structures from First Principles. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Role and Limits of Frameworks",
+              "learning_objective": "Evaluate when frameworks help and when they hinder problem structuring in interviews.",
+              "description": "This topic explains frameworks as reusable checklists rather than answers. It covers why interviewers penalise forced or generic frameworks, the risk of missing case-specific issues, and how firms increasingly use cases that do not fit standard templates. Learners study examples of framework misuse and practise starting from the client's question rather than from memorised lists.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Profitability Framework",
+              "learning_objective": "Apply the profitability framework to diagnose declining or weak profits.",
+              "description": "This topic covers splitting profit into revenue and costs, breaking revenue into price and volume by segment, and costs into fixed and variable components. It explains comparing trends over time and against competitors to isolate the driver. Learners practise profitability cases across industries and learn when to add external factors such as market shifts or regulation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Market Entry Framework",
+              "learning_objective": "Apply market entry structures to evaluate whether and how a client should enter a new market.",
+              "description": "This topic covers assessing market attractiveness, competitive landscape, client capabilities, financial returns and entry modes such as organic build, partnership, joint venture or acquisition. It explains risk assessment and go-to-market considerations. Learners build tailored market entry structures for geographic, product and customer-segment expansions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Growth Strategy Framework",
+              "learning_objective": "Apply growth structures to generate and prioritise revenue growth options.",
+              "description": "This topic covers the Ansoff matrix, organic versus inorganic growth, existing versus new customers and products, and core versus adjacent markets. It explains how to size and prioritise options by impact, feasibility and risk. Learners practise building growth structures and justifying which levers to pursue first.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mergers and Acquisitions Framework",
+              "learning_objective": "Apply M&A structures to evaluate a potential acquisition or merger.",
+              "description": "This topic covers strategic rationale, target market attractiveness, target company standalone value, revenue and cost synergies, valuation and price, integration risks and alternatives to acquisition. Learners build structures for private equity and corporate acquisition cases and learn to frame the decision around whether the deal creates value at the proposed price.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Pricing and New Product Launch Frameworks",
+              "learning_objective": "Apply pricing and product launch structures to customer-facing decisions.",
+              "description": "This topic covers cost-based, competitor-based and value-based pricing structures, and launch structures covering customer need, market size, competition, product fit, go-to-market, capabilities and economics. Learners practise combining pricing and launch elements, such as setting a launch price for a new consumer product or a new service line.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Operations, Cost Reduction and Unconventional Cases",
+              "learning_objective": "Apply structures to cost reduction, operations and non-standard cases such as public sector or non-profit problems.",
+              "description": "This topic covers cost reduction structures by cost category or value chain, operational improvement structures, and approaches for unconventional cases including government policy, social impact, crisis response and capacity planning. Learners practise using first-principles logic, stakeholder lenses and objective-based structures when no standard framework fits.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Custom Structures from First Principles",
+              "learning_objective": "Create bespoke, MECE structures tailored to the specific client question.",
+              "description": "This topic teaches a repeatable method: clarify the objective, identify the key decision, ask what must be true for a 'yes' answer, choose a MECE split, and add case-specific sub-branches. It covers mixing framework elements, using client-specific language and labelling branches with questions. Learners build structures for unfamiliar cases and compare them against model answers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Math and Quantitative Reasoning",
+          "subject_description": "This subject builds the fast, accurate mental and paper-based arithmetic that consulting case interviews require, linked to structured quantitative problem solving.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to perform case-relevant calculations quickly and accurately, including percentages, growth rates, ratios, weighted averages and break-even analysis, without a calculator. They will structure calculations before computing, check results for reasonableness, and state the business implication of each number. These skills allow learners to handle quantitative questions confidently and avoid errors that commonly fail candidates.",
+          "subject_pathway_json": "The subject 'Case Math and Quantitative Reasoning' is learned through 6 sequenced topics: (1) Mental Math Fundamentals; (2) Percentages, Growth Rates and Ratios; (3) Weighted Averages and Mix Effects; (4) Break-Even, Payback and Investment Math; (5) Structuring Calculations Before Computing; (6) Sanity Checks and Interpreting Results. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Mental Math Fundamentals",
+              "learning_objective": "Apply fast mental arithmetic techniques for multiplication, division and large numbers.",
+              "description": "This topic covers rounding strategically, breaking numbers into components, working with zeros using scientific notation, handling millions and billions, and dividing by simplifying fractions. Learners practise daily drills to build speed and accuracy, and learn to write intermediate steps clearly so the interviewer can follow their working.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Percentages, Growth Rates and Ratios",
+              "learning_objective": "Apply percentage, growth and ratio calculations to business problems.",
+              "description": "This topic covers percentage change, percentage points versus percent, compound annual growth rate approximations, margins, market share, ratios and fraction-to-percentage conversions. Learners practise interpreting growth figures, comparing ratios across segments and avoiding common errors such as averaging percentages incorrectly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Weighted Averages and Mix Effects",
+              "learning_objective": "Analyse how changes in mix affect averages such as price, margin or cost.",
+              "description": "This topic covers calculating weighted averages, understanding product and customer mix shifts, and separating price, volume and mix effects in a revenue or margin change. Learners practise identifying when an average has moved because of mix rather than underlying performance, which is a frequent insight in profitability cases.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Break-Even, Payback and Investment Math",
+              "learning_objective": "Apply break-even, payback and simple return calculations to decision questions.",
+              "description": "This topic covers break-even volume, break-even price, payback period, simple ROI and intuitive net present value reasoning. Learners practise multi-step investment questions, such as whether a new machine or marketing campaign pays back within a target period, and state the decision implication clearly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structuring Calculations Before Computing",
+              "learning_objective": "Apply a set-up-first approach to multi-step quantitative case questions.",
+              "description": "This topic teaches learners to outline the formula and steps before calculating, confirm the approach with the interviewer, and label units throughout. It covers organising data in small tables, avoiding unnecessary precision and tracking assumptions. Learners understand how a clear calculation structure reduces errors and demonstrates problem-structuring ability in quantitative questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sanity Checks and Interpreting Results",
+              "learning_objective": "Evaluate calculated results for reasonableness and derive the business implication.",
+              "description": "This topic covers order-of-magnitude checks, comparison with known benchmarks, reverse calculation and spotting unit errors. It emphasises the 'so what' of every number: what it means for the client's objective and what to do next. Learners practise recovering gracefully from a detected error and always linking numbers back to the hypothesis.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Market Sizing and Estimation",
+          "subject_description": "This subject teaches structured approaches to market sizing and estimation questions, a common test of problem structuring for fresh graduates.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to structure market sizing and estimation questions using top-down, bottom-up and supply-side approaches. They will make reasonable, clearly stated assumptions, segment populations sensibly, perform calculations accurately and sanity-check results against benchmarks. They will present estimates in a logical sequence and explain how their answer would inform a business decision.",
+          "subject_pathway_json": "The subject 'Market Sizing and Estimation' is learned through 5 sequenced topics: (1) Types of Estimation Questions; (2) Top-Down Sizing Approach; (3) Bottom-Up and Supply-Side Approaches; (4) Making and Stating Assumptions; (5) Sanity Checking and Using the Estimate. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Types of Estimation Questions",
+              "learning_objective": "Explain the main types of estimation questions and what interviewers assess in each.",
+              "description": "This topic covers market size questions, quantity estimation such as number of objects, capacity estimation, and revenue or profit estimation for a business. It explains that interviewers assess structure, assumptions and logic rather than the precise number. Learners understand how estimation appears both as standalone questions and within larger cases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Top-Down Sizing Approach",
+              "learning_objective": "Apply top-down structures that start from a population and narrow to the target market.",
+              "description": "This topic teaches starting from total population or households, segmenting by relevant attributes such as age, income or region, applying usage or penetration rates, and multiplying by frequency and price. Learners practise building clean segmentation trees and explaining why chosen segments are relevant to the product.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bottom-Up and Supply-Side Approaches",
+              "learning_objective": "Apply bottom-up and supply-side structures to estimation questions.",
+              "description": "This topic covers estimating from units of supply, such as number of stores times sales per store, or from capacity, such as machines times throughput. It explains when supply-side approaches are more reliable than demand-side approaches and how to triangulate between them. Learners practise both approaches on the same question and compare outcomes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Making and Stating Assumptions",
+              "learning_objective": "Evaluate and justify assumptions used in estimation questions.",
+              "description": "This topic teaches how to make round, defensible assumptions grounded in known facts, state them explicitly and explain the reasoning. It covers key reference numbers such as population, household size and life expectancy for the learner's target market. Learners practise inviting interviewer input on assumptions and adjusting gracefully when challenged.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Sanity Checking and Using the Estimate",
+              "learning_objective": "Evaluate an estimate's reasonableness and connect it to the business decision.",
+              "description": "This topic covers comparing estimates with benchmarks, cross-checking with an alternative method, and identifying the assumptions with the most influence on the result. It explains how to translate the estimate into implications, such as whether a market is large enough to enter. Learners practise concluding estimation questions with a clear, confident summary.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Chart, Data and Exhibit Interpretation",
+          "subject_description": "This subject develops the ability to read, analyse and draw insights from charts, tables and exhibits presented during case interviews and written tests.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to interpret common business charts and tables quickly, identify the key insight and supporting trends, and spot anomalies or missing information. They will connect exhibit insights to their issue tree and hypothesis, perform calculations from exhibit data, and communicate a clear 'so what'. These skills support interviewer-led cases, written cases and digital assessments.",
+          "subject_pathway_json": "The subject 'Chart, Data and Exhibit Interpretation' is learned through 5 sequenced topics: (1) Reading Common Business Charts; (2) A Method for Analysing Exhibits; (3) Drawing the 'So What' from Data; (4) Tables, Dense Data and Distractors; (5) Written Cases and Slide Creation. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Reading Common Business Charts",
+              "learning_objective": "Explain how to read bar, line, stacked, waterfall, scatter and Marimekko charts.",
+              "description": "This topic covers the purpose and reading approach for common chart types used in consulting. It explains how to check titles, axes, units, legends, time periods and footnotes before analysing. Learners practise describing what each chart type is best at showing, such as trends, composition, distribution or relationships.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "A Method for Analysing Exhibits",
+              "learning_objective": "Apply a step-by-step method to extract insights from any exhibit.",
+              "description": "This topic teaches a routine: read the title and labels, identify the structure of the data, look for the biggest differences, trends and outliers, perform any needed calculations and state the insight. Learners practise taking a brief moment to analyse silently before speaking, then leading with the most important observation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Drawing the 'So What' from Data",
+              "learning_objective": "Analyse exhibit data to derive insights relevant to the client's objective.",
+              "description": "This topic distinguishes observations from insights and explains how to link data to the hypothesis and issue tree. It covers stating what the data means for the client, what it rules in or out, and what to investigate next. Learners practise converting descriptive statements into actionable, decision-oriented insights.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Tables, Dense Data and Distractors",
+              "learning_objective": "Analyse dense tables and exhibits containing irrelevant or misleading information.",
+              "description": "This topic covers scanning large tables efficiently, identifying relevant rows and columns, and ignoring distractors deliberately included by interviewers. It covers spotting misleading scales, inconsistent units and missing comparisons. Learners practise prioritising the data that answers the current question and explaining why other data is less relevant.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Written Cases and Slide Creation",
+              "learning_objective": "Create concise analysis slides and summaries from a written case pack.",
+              "description": "This topic covers reading a written case document under time pressure, selecting key data, structuring findings, and creating simple slides with action titles and supporting charts. It explains the one-message-per-slide rule and presenting slides to interviewers. Learners practise turning raw data into a short, structured presentation.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Brainstorming and Creative Problem Solving",
+          "subject_description": "This subject teaches structured brainstorming so learners can generate broad, creative ideas while still demonstrating organised thinking.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to respond to open-ended brainstorming questions by organising ideas into MECE categories before listing specific ideas. They will generate creative yet practical options, use multiple lenses such as stakeholders and value chain, and prioritise ideas by impact and feasibility. They will show that creativity and structure are complementary in consulting problem solving.",
+          "subject_pathway_json": "The subject 'Brainstorming and Creative Problem Solving' is learned through 4 sequenced topics: (1) Structured Brainstorming Techniques; (2) Using Multiple Lenses; (3) Generating Creative and Practical Ideas; (4) Prioritising and Evaluating Ideas. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "4",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Structured Brainstorming Techniques",
+              "learning_objective": "Apply structured approaches to brainstorming questions in case interviews.",
+              "description": "This topic teaches starting brainstorming answers with a framework of buckets, such as internal versus external, short versus long term, or customer, product and channel, and then filling each bucket with specific ideas. Learners practise answering prompts such as 'What could explain this drop?' or 'How could the client grow?' in a structured way.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using Multiple Lenses",
+              "learning_objective": "Analyse problems using stakeholder, value chain, customer journey and time-horizon lenses.",
+              "description": "This topic covers using different lenses to unlock ideas that a single structure might miss. It explains the stakeholder lens, the value chain lens, the customer journey lens and the time-horizon lens. Learners practise switching lenses during a brainstorm and explaining which lens is most useful for a given question.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Generating Creative and Practical Ideas",
+              "learning_objective": "Create ideas that are both creative and feasible for the client's context.",
+              "description": "This topic covers techniques such as analogies from other industries, reversing assumptions, considering extreme scenarios and combining ideas. It explains how to keep creativity grounded in feasibility, cost and client capabilities. Learners practise producing a mix of obvious and novel ideas and labelling which ones are most promising.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Prioritising and Evaluating Ideas",
+              "learning_objective": "Evaluate brainstormed ideas using impact, feasibility, cost and risk criteria.",
+              "description": "This topic covers impact-feasibility matrices, quick-win identification, and screening criteria aligned to the client's objective. It explains how to recommend a short list of ideas with reasoning and next steps. Learners practise concluding brainstorming questions by highlighting their top two or three ideas.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Synthesis, Recommendations and Case Communication",
+          "subject_description": "This subject teaches learners to synthesise findings into clear recommendations and to communicate throughout the case in a structured, professional way.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to synthesise case findings into a concise, answer-first recommendation supported by key evidence, risks and next steps. They will communicate throughout the case using signposting, summaries and clear language, handle interviewer challenges calmly, and think aloud effectively. These skills ensure their problem-structuring work is visible and persuasive to interviewers.",
+          "subject_pathway_json": "The subject 'Synthesis, Recommendations and Case Communication' is learned through 5 sequenced topics: (1) Synthesis versus Summary; (2) Structuring the Final Recommendation; (3) Signposting and Thinking Aloud; (4) Handling Interviewer Pushback and Ambiguity; (5) Executive Presence and Professional Communication. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Synthesis versus Summary",
+              "learning_objective": "Explain the difference between summarising facts and synthesising insights.",
+              "description": "This topic distinguishes a summary, which restates what was found, from a synthesis, which states what it means and what to do. It covers combining insights from multiple analyses into a single governing thought. Learners practise converting a list of findings into a synthesis using the Pyramid Principle.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structuring the Final Recommendation",
+              "learning_objective": "Create a final recommendation with a clear answer, supporting reasons, risks and next steps.",
+              "description": "This topic teaches the answer-first recommendation format: state the decision, give two or three supporting reasons with data, outline key risks and mitigations, and propose next steps. It covers delivering this in about one minute, standing up straight as if presenting to a CEO. Learners practise recommendations for multiple case types.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Signposting and Thinking Aloud",
+              "learning_objective": "Apply signposting and think-aloud techniques to make reasoning transparent.",
+              "description": "This topic covers announcing structure, numbering points, transitioning between branches and summarising progress. It explains how to think aloud without rambling and how to share reasoning behind each request or calculation. Learners practise phrases that keep the interviewer oriented and make structured thinking visible.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Interviewer Pushback and Ambiguity",
+              "learning_objective": "Evaluate interviewer challenges and respond with composure and logic.",
+              "description": "This topic covers distinguishing stress-test pushback from genuine corrections, defending a position with evidence, conceding gracefully when wrong, and asking clarifying questions when stuck. It covers recovering from mistakes and dealing with ambiguous or incomplete data. Learners practise responses that show confidence, coachability and sound judgement.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Executive Presence and Professional Communication",
+              "learning_objective": "Apply communication behaviours that convey professionalism and client-readiness.",
+              "description": "This topic covers concise language, avoiding filler, appropriate pacing, eye contact, note-taking etiquette, and virtual interview presence including camera, audio and screen-sharing. It explains how interviewers assess whether a candidate could be put in front of a client. Learners practise delivering recommendations with calm, confident presence.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Fit and Behavioural Interviews",
+          "subject_description": "This subject prepares learners for the fit and behavioural part of consulting interviews, which is weighted equally with the case at many firms.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to prepare and deliver structured behavioural stories that demonstrate leadership, teamwork, impact, drive and resilience. They will use frameworks such as STAR to structure answers, handle deep-dive follow-up questions, and connect their experiences to consulting competencies. They will also answer resume, motivation and closing questions authentically and concisely.",
+          "subject_pathway_json": "The subject 'Fit and Behavioural Interviews' is learned through 6 sequenced topics: (1) Purpose of the Fit Interview; (2) Structuring Stories with STAR; (3) Building a Story Bank; (4) Leadership, Teamwork and Conflict Questions; (5) Failure, Challenges and Self-Awareness Questions; (6) Resume Walkthrough and Closing Questions. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Purpose of the Fit Interview",
+              "learning_objective": "Explain what consulting firms assess in fit and behavioural interviews.",
+              "description": "This topic covers how fit interviews assess personal impact, leadership, teamwork, motivation, values and cultural fit. It explains firm-specific formats, including deep-dive interviews that probe a single story for many minutes. Learners understand why weak fit performance can fail a candidate even after a strong case.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structuring Stories with STAR",
+              "learning_objective": "Apply the STAR method to structure behavioural answers clearly and concisely.",
+              "description": "This topic teaches Situation, Task, Action and Result, with emphasis on personal actions and quantified results. It covers variations such as adding reflections or lessons learned. Learners practise structuring answers that begin with a one-line headline, keep context brief, and spend most time on their own actions and reasoning.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Story Bank",
+              "learning_objective": "Create a bank of personal stories mapped to consulting competencies.",
+              "description": "This topic guides learners to select six to eight stories from academics, internships, extracurriculars and personal life covering leadership, teamwork, conflict, failure, persuasion, initiative and analytical problem solving. It explains how to map each story to multiple competencies and prepare details for deep-dive follow-ups. Learners create a story matrix for flexible reuse.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Leadership, Teamwork and Conflict Questions",
+              "learning_objective": "Apply prepared stories to leadership, teamwork and conflict questions.",
+              "description": "This topic covers common questions such as leading a team without authority, resolving disagreement, influencing others, and supporting a struggling teammate. It explains what strong answers demonstrate: ownership, empathy, structured decision-making and measurable outcomes. Learners practise answering these questions with appropriate depth and honesty.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Failure, Challenges and Self-Awareness Questions",
+              "learning_objective": "Evaluate personal experiences to answer failure and weakness questions with self-awareness.",
+              "description": "This topic covers questions about failures, mistakes, weaknesses and difficult feedback. It explains how to choose genuine but appropriate examples, take responsibility, explain what was learned and show how behaviour changed. Learners practise balancing honesty with professionalism and avoiding disguised strengths.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Resume Walkthrough and Closing Questions",
+              "learning_objective": "Apply structured techniques to walk through the resume and ask insightful closing questions.",
+              "description": "This topic covers 'Tell me about yourself' and resume walkthroughs using a concise chronological or thematic structure that ends with why consulting. It also covers preparing thoughtful questions for interviewers about their work, the firm and development, and avoiding questions answered by basic research. Learners practise delivering a two-minute introduction.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Practice Strategy and Interview Day Execution",
+          "subject_description": "This subject helps learners plan effective case practice, measure progress and perform at their best on interview day, both in person and virtually.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to design a structured preparation plan, practise cases effectively with partners, self-assess using interviewer criteria and target weak areas. They will prepare logistics for in-person and virtual interviews, manage stress and energy across multiple rounds, and reflect after each interview. They will apply ethical and professional conduct throughout the recruiting process, including respecting confidentiality of case materials.",
+          "subject_pathway_json": "The subject 'Case Practice Strategy and Interview Day Execution' is learned through 6 sequenced topics: (1) Designing a Preparation Plan; (2) Effective Case Practice with Partners; (3) Self-Assessment and Targeted Improvement; (4) Interview Day Logistics and Virtual Interviews; (5) Managing Stress and Performing Across Rounds; (6) Professional Ethics in Recruitment. Each topic builds on the previous one so the learner progresses from understanding to application in interview conditions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Problem Structuring"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Designing a Preparation Plan",
+              "learning_objective": "Create a time-bound preparation plan covering cases, math, fit and firm research.",
+              "description": "This topic covers assessing the starting level, setting weekly targets, allocating time across problem structuring, case math, market sizing, exhibits and fit stories, and scheduling mock interviews. It explains the value of quality over quantity in case practice. Learners build a personalised plan aligned to their application timeline.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Effective Case Practice with Partners",
+              "learning_objective": "Apply effective techniques for giving and receiving case practice.",
+              "description": "This topic covers practising with peers, alumni and coaches, acting as interviewer as well as candidate, using case books from university consulting clubs and published case collections, and giving structured feedback. It explains how to review recorded or written notes after each case and focus on recurring weaknesses, especially structure and synthesis.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Self-Assessment and Targeted Improvement",
+              "learning_objective": "Evaluate personal case performance and target specific improvement areas.",
+              "description": "This topic teaches scoring practice cases against criteria such as structure, analytics, judgement, synthesis and communication. It covers tracking scores over time, identifying patterns, and designing drills for weak areas, such as structuring drills for unfamiliar prompts. Learners practise honest self-reflection and adjusting their plan.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Interview Day Logistics and Virtual Interviews",
+              "learning_objective": "Apply preparation routines for in-person and virtual interview days.",
+              "description": "This topic covers arrival times, dress, materials such as paper and pens, rules about calculators, and virtual setup including connectivity, lighting, camera position, sharing structures on screen and digital whiteboards. Learners prepare checklists that reduce avoidable stress and allow focus on problem solving.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managing Stress and Performing Across Rounds",
+              "learning_objective": "Apply techniques to manage nerves, energy and recovery across multiple interviews.",
+              "description": "This topic covers breathing and reset techniques, treating each interview as a fresh start, handling a poor performance mid-day, and staying consistent across first and final rounds. It covers post-interview reflection, thank-you notes where appropriate and handling offers or rejections professionally. Learners build personal routines for composure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Ethics in Recruitment",
+              "learning_objective": "Explain ethical and professional conduct expectations during consulting recruitment.",
+              "description": "This topic covers honesty on resumes and in interviews, respecting non-disclosure of case content and assessment materials, not misrepresenting networking contacts, managing multiple offers transparently and respecting offer deadlines. It explains how integrity is a core consulting value assessed throughout recruiting, and how breaches can lead to withdrawn offers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Management Consultant",
+                  "industry": "Consulting",
+                  "level": "Fresh Graduates",
+                  "skill": "Problem Structuring",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Problem Structuring"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,1611 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Networking Basics Interview Prep Guide for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "This proficiency pathway prepares fresh graduates for IT Support Engineer interviews in the Information Technology industry by building networking knowledge from first principles to practical troubleshooting. It follows the sequence used in widely adopted curricula such as CompTIA Network+ and Cisco CCNA, focusing on the concepts, commands and scenarios that interviewers most often test for entry-level support roles.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, the learner will be able to explain networking concepts using correct terminology and layered models, identify and select network hardware and media, calculate and plan IPv4 subnets, and describe how TCP, UDP, DHCP, DNS, NAT, switching, VLANs, routing and wireless technologies work together. The learner will also be able to configure and inspect client network settings with command-line tools, apply a structured methodology to diagnose real support scenarios, apply security fundamentals, write simple automation scripts for network checks, and communicate all of this clearly and confidently in technical, scenario-based and behavioural interview rounds.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that each subject builds on the previous one, moving from vocabulary and models to addressing, services, infrastructure, security, hands-on tools, troubleshooting, automation and interview delivery. It includes the following subjects in learning order: 1. Networking Fundamentals and Terminology; 2. OSI and TCP/IP Reference Models; 3. Network Hardware and Physical Media; 4. IP Addressing: IPv4 and IPv6; 5. Subnetting and CIDR; 6. Transport Layer, Ports and Core Network Protocols; 7. Essential Network Services: DHCP, DNS and NAT; 8. Switching, VLANs and Routing Basics; 9. Wireless Networking; 10. Network Security Fundamentals; 11. Client Network Configuration and Command-Line Tools; 12. Network Troubleshooting Methodology; 13. Scripting Basics for Network Support Automation; 14. Interview Readiness for Network Support Roles.",
+      "no_of_subjects": "14",
+      "subjects": [
+        {
+          "subject_name": "Networking Fundamentals and Terminology",
+          "subject_description": "This subject introduces what a computer network is, why organisations depend on it, and the core vocabulary interviewers expect an IT Support Engineer to use precisely and confidently.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to define a computer network, describe common network types and topologies, explain the client-server and peer-to-peer models, and use core terms such as bandwidth, latency, throughput, packet and protocol accurately when answering interview questions about everyday support scenarios.",
+          "subject_pathway_json": "This subject builds the vocabulary foundation for the pathway, covering network definitions, network types, topologies, communication models, performance terms and data transmission modes, so that every later subject can be discussed using correct terminology.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "What Is a Computer Network and Why It Matters",
+              "learning_objective": "The learner will be able to define a computer network and explain how networks support business operations in an organisation.",
+              "description": "This topic defines a computer network as interconnected devices that share data and resources. It explains nodes, links, hosts and end devices, and how networks enable file sharing, printing, email, internet access and cloud applications. It also explains why network availability directly affects employee productivity and why support engineers are often the first responders when connectivity fails.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Network Types: PAN, LAN, WLAN, MAN, WAN and SAN",
+              "learning_objective": "The learner will be able to distinguish between network types by geographic scope, ownership and typical use case.",
+              "description": "This topic compares Personal Area Networks, Local Area Networks, Wireless LANs, Metropolitan Area Networks, Wide Area Networks and Storage Area Networks. It explains scale, typical media, ownership, cost and speed differences, and gives workplace examples such as an office LAN, a branch-to-headquarters WAN link and the internet as the largest WAN. Common interview comparisons such as LAN versus WAN are covered.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Network Topologies",
+              "learning_objective": "The learner will be able to describe physical and logical topologies and state the advantages and failure points of each.",
+              "description": "This topic explains bus, star, ring, mesh, tree and hybrid topologies, and distinguishes physical topology from logical topology. It discusses cabling requirements, scalability, cost, and the impact of a single cable or device failure in each design. It explains why the extended star is the dominant topology in modern offices and how full and partial mesh designs provide redundancy.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Client-Server and Peer-to-Peer Models",
+              "learning_objective": "The learner will be able to compare client-server and peer-to-peer networking and identify which model fits a given workplace.",
+              "description": "This topic explains how clients request services from centralised servers such as file, print, email, web and domain controllers, and how peer-to-peer networks share resources directly between equal devices. It compares centralised management, security, scalability and cost, and relates the models to workgroups versus Active Directory domains, a frequent topic in IT support interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Bandwidth, Latency, Throughput, Jitter and Packet Loss",
+              "learning_objective": "The learner will be able to define key performance metrics and explain how each affects the user experience.",
+              "description": "This topic defines bandwidth as capacity, throughput as achieved data rate, latency as delay, jitter as variation in delay, and packet loss as data that never arrives. It explains units such as bits per second versus bytes per second, the difference between round-trip time and one-way delay, and how each metric shows up as slow downloads, choppy calls or frozen video meetings.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Transmission Modes and Communication Types",
+              "learning_objective": "The learner will be able to explain simplex, half-duplex and full-duplex transmission and unicast, multicast and broadcast communication.",
+              "description": "This topic explains simplex, half-duplex and full-duplex transmission with practical examples such as walkie-talkies and telephone calls. It covers duplex mismatches on switch ports as a performance problem. It also explains unicast, broadcast, multicast and anycast communication, and why excessive broadcast traffic can degrade a local network.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "OSI and TCP/IP Reference Models",
+          "subject_description": "This subject explains the layered models used to describe how data moves across networks, which interviewers use to test structured thinking and troubleshooting ability.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to name and describe all seven OSI layers and four TCP/IP layers, map protocols and devices to each layer, explain encapsulation and protocol data units, and use the layered model to structure answers about where a connectivity problem is likely to originate.",
+          "subject_pathway_json": "This subject covers the purpose of layered models, each OSI layer, the TCP/IP model, encapsulation and de-encapsulation, and the mapping of devices and protocols to layers, ending with layer-based troubleshooting reasoning.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Purpose of Layered Network Models",
+              "learning_objective": "The learner will be able to explain why networking uses layered models and how layers interact.",
+              "description": "This topic explains standardisation, interoperability between vendors, modular design and simplified troubleshooting as the reasons for layered models. It introduces the idea that each layer provides services to the layer above and uses the services of the layer below, and that peer layers communicate logically through headers. It also explains why interviewers ask about layers to assess structured thinking.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Seven Layers of the OSI Model",
+              "learning_objective": "The learner will be able to list the seven OSI layers in order and describe the function of each layer.",
+              "description": "This topic covers the Physical, Data Link, Network, Transport, Session, Presentation and Application layers, including mnemonics for remembering their order. For each layer it explains the main responsibility, such as bit transmission, framing and MAC addressing, logical addressing and routing, reliable delivery and ports, session control, encryption and formatting, and user-facing network services.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The TCP/IP Model and Comparison with OSI",
+              "learning_objective": "The learner will be able to describe the four-layer TCP/IP model and map it against the OSI model.",
+              "description": "This topic explains the Network Access (Link), Internet, Transport and Application layers of the TCP/IP model. It shows how OSI layers five to seven combine into the TCP/IP Application layer and layers one and two combine into Network Access. It explains why TCP/IP is the practical implementation used on the internet while OSI remains the common teaching and troubleshooting reference.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Encapsulation, De-encapsulation and PDUs",
+              "learning_objective": "The learner will be able to explain how data is encapsulated as it moves down the stack and name the protocol data unit at each layer.",
+              "description": "This topic explains how application data is wrapped with transport, network and data link headers and trailers before transmission, and unwrapped at the receiver. It names the protocol data units: data, segment or datagram, packet, frame and bits. It explains which header carries ports, IP addresses and MAC addresses, and why MAC addresses change at each hop while IP addresses normally do not.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Mapping Protocols and Devices to Layers",
+              "learning_objective": "The learner will be able to correctly place common protocols and network devices at their OSI layers.",
+              "description": "This topic maps cables, hubs and repeaters to Layer 1; switches, bridges, MAC addresses and Ethernet to Layer 2; routers, IP and ICMP to Layer 3; TCP and UDP to Layer 4; and HTTP, DNS, DHCP, SMTP and FTP to Layer 7. It also discusses multilayer switches and firewalls that operate across several layers, a frequent interview follow-up question.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Using the OSI Model to Troubleshoot",
+              "learning_objective": "The learner will be able to apply bottom-up, top-down and divide-and-conquer approaches based on the OSI model to isolate a network fault.",
+              "description": "This topic shows how to use the OSI layers as a troubleshooting checklist, starting with cables and link lights, then IP configuration, then connectivity tests, then name resolution and application checks. It compares bottom-up, top-down and divide-and-conquer approaches and practises explaining a fault's likely layer in interview answers, for example distinguishing a DNS failure from a physical link failure.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Network Hardware and Physical Media",
+          "subject_description": "This subject covers the physical devices and cabling an IT Support Engineer installs, inspects and replaces, and the questions interviewers ask to verify hands-on familiarity.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to identify common network devices and explain their roles, distinguish copper and fibre cable types and their limits, describe connectors and wiring standards, explain Power over Ethernet, and select appropriate hardware and media for typical office support scenarios.",
+          "subject_pathway_json": "This subject covers network interface cards, hubs, switches, routers, access points, firewalls and modems, followed by copper and fibre media, connectors and wiring standards, structured cabling and Power over Ethernet.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Network Interface Cards and MAC Addresses",
+              "learning_objective": "The learner will be able to explain the role of a network interface card and describe the structure of a MAC address.",
+              "description": "This topic explains wired and wireless network interface cards, their drivers and link speeds, and the 48-bit MAC address burned into each interface. It covers the Organisationally Unique Identifier, hexadecimal notation, unicast versus broadcast MAC addresses, and MAC address randomisation on modern devices. It also covers how to find a MAC address on Windows, Linux and macOS for asset tracking or access control.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hubs, Switches and Bridges",
+              "learning_objective": "The learner will be able to compare hubs, switches and bridges and explain how a switch learns and forwards frames.",
+              "description": "This topic explains why hubs repeat traffic to all ports and share one collision domain, while switches use a MAC address table to forward frames only to the correct port. It covers learning, flooding, forwarding and filtering, collision domains versus broadcast domains, and managed versus unmanaged switches. It answers the classic interview question on the difference between a hub and a switch.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Routers, Gateways and Modems",
+              "learning_objective": "The learner will be able to explain how routers connect networks and distinguish routers, default gateways and modems.",
+              "description": "This topic explains how routers forward packets between different IP networks using routing tables, and why every host needs a default gateway to reach other networks. It distinguishes a modem, which converts signals for the ISP link, from a router, and explains combined home or small-office devices that act as modem, router, switch, DHCP server and wireless access point.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Access Points, Firewalls and Other Network Appliances",
+              "learning_objective": "The learner will be able to describe the purpose of wireless access points, firewalls, load balancers and proxy servers.",
+              "description": "This topic explains standalone and controller-based wireless access points, hardware and software firewalls, load balancers that distribute traffic across servers, proxy servers that mediate web access, and network-attached storage. It explains where each device sits in a typical office network diagram and what symptoms a user reports when each fails, preparing the learner for scenario-based interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Copper Cabling: Twisted Pair Categories and Coaxial",
+              "learning_objective": "The learner will be able to compare Ethernet cable categories and select an appropriate cable for a given speed and distance.",
+              "description": "This topic covers unshielded and shielded twisted pair, Cat5e, Cat6, Cat6a and Cat8 cables, their supported speeds, and the 100-metre maximum segment length. It explains crosstalk, electromagnetic interference and why pairs are twisted. It briefly covers coaxial cable for cable broadband. It also covers plenum-rated cable and common physical faults such as crushed or poorly terminated cables.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Fibre Optic Cabling",
+              "learning_objective": "The learner will be able to distinguish single-mode and multimode fibre and explain when fibre is preferred over copper.",
+              "description": "This topic explains how fibre carries light, the difference between single-mode and multimode fibre, typical distances and uses, and immunity to electromagnetic interference. It covers common connectors such as LC, SC and ST, and SFP transceiver modules in switches. It explains why fibre is used for building backbones and long runs while copper remains common to desks.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Connectors, Wiring Standards and Cable Testing",
+              "learning_objective": "The learner will be able to describe RJ45 wiring standards, straight-through and crossover cables, and basic cable testing tools.",
+              "description": "This topic covers the RJ45 connector, the T568A and T568B wiring standards, straight-through, crossover and rollover cables, and how Auto-MDIX reduces the need for crossover cables. It introduces crimpers, punch-down tools, patch panels, cable testers and toner probes, and explains how a support engineer traces and verifies a faulty cable drop in an office.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structured Cabling and Power over Ethernet",
+              "learning_objective": "The learner will be able to explain structured cabling components and how Power over Ethernet supplies devices.",
+              "description": "This topic explains structured cabling elements including wall jacks, patch panels, patch cords, horizontal runs, backbone cabling and the communications rack. It explains Power over Ethernet standards 802.3af, 802.3at and 802.3bt, PoE switches and injectors, and devices such as IP phones, cameras and access points that rely on PoE. It also covers power budget issues as a troubleshooting cause.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "IP Addressing: IPv4 and IPv6",
+          "subject_description": "This subject explains how devices are identified on networks using IPv4 and IPv6 addresses, one of the most heavily tested areas in IT support interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain the structure of IPv4 and IPv6 addresses, convert between binary and decimal, distinguish public, private, loopback and APIPA addresses, describe address classes and special ranges, and interpret a device's IP configuration to judge whether it can communicate correctly.",
+          "subject_pathway_json": "This subject covers binary and decimal conversion, IPv4 address structure and classes, public and private addressing, special-purpose addresses, static versus dynamic assignment and IPv6 fundamentals.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Binary and Decimal Conversion for Networking",
+              "learning_objective": "The learner will be able to convert 8-bit binary octets to decimal and back without a calculator.",
+              "description": "This topic teaches positional values from 128 down to 1, converting decimal octets to binary and binary to decimal, and recognising common values such as 255, 254, 252, 248, 240, 224, 192 and 128. It explains why this skill underpins subnet masks and subnetting, and provides practice patterns frequently used in written and whiteboard interview rounds.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IPv4 Address Structure and Subnet Masks",
+              "learning_objective": "The learner will be able to describe the 32-bit IPv4 address format and explain the network and host portions defined by a subnet mask.",
+              "description": "This topic explains dotted-decimal notation, four octets, the network and host portions of an address, and how the subnet mask identifies them. It introduces prefix length notation such as /24, the network address, the broadcast address and the usable host range. It explains how a host uses its mask to decide whether a destination is local or must be sent to the default gateway.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IPv4 Address Classes",
+              "learning_objective": "The learner will be able to identify the class of an IPv4 address and state its default subnet mask.",
+              "description": "This topic explains Classes A, B, C, D and E, their first-octet ranges, default subnet masks and intended uses, including multicast for Class D and experimental use for Class E. It explains why classful addressing was wasteful and was replaced by classless addressing, while noting that interviewers still frequently ask learners to identify classes and default masks.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Public, Private and Special-Purpose IPv4 Addresses",
+              "learning_objective": "The learner will be able to distinguish public from private addresses and recognise loopback, APIPA and other reserved ranges.",
+              "description": "This topic covers the RFC 1918 private ranges 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16, why private addresses need NAT to reach the internet, the 127.0.0.0/8 loopback range, the 169.254.0.0/16 APIPA range, and the 0.0.0.0 and 255.255.255.255 addresses. It explains that seeing a 169.254 address on a workstation usually indicates a DHCP failure.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Static versus Dynamic IP Assignment",
+              "learning_objective": "The learner will be able to compare static and dynamic addressing and decide which devices should use each.",
+              "description": "This topic compares manually configured static addresses with addresses assigned by DHCP, and explains DHCP reservations as a middle ground. It discusses which devices typically need fixed addresses, such as servers, printers, network devices and cameras, and the risks of IP address conflicts when static addresses overlap with a DHCP scope. It covers the symptoms and resolution of duplicate IP conflicts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "IPv6 Fundamentals",
+              "learning_objective": "The learner will be able to describe the IPv6 address format, abbreviation rules and main address types.",
+              "description": "This topic explains why IPv6 was introduced, the 128-bit hexadecimal address format, rules for omitting leading zeros and compressing zero groups with a double colon, and the /64 prefix convention. It covers global unicast, link-local fe80::/10, unique local, multicast and the ::1 loopback address, plus SLAAC address autoconfiguration and dual-stack operation alongside IPv4.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Subnetting and CIDR",
+          "subject_description": "This subject teaches how networks are divided into smaller subnets using CIDR, a practical calculation skill commonly tested through whiteboard questions in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain why subnetting is used, interpret CIDR prefixes, calculate network and broadcast addresses, usable host ranges and number of subnets, determine whether two hosts share a subnet, and design a simple subnet plan for a small office using VLSM.",
+          "subject_pathway_json": "This subject covers subnetting purpose, CIDR notation, subnet calculation methods, determining host membership, VLSM design and supernetting, ending with timed practice of interview-style subnetting questions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Networks Are Subnetted",
+              "learning_objective": "The learner will be able to explain the benefits of subnetting for performance, security and address management.",
+              "description": "This topic explains how subnetting reduces broadcast domain size, separates departments or device types, supports security policies between segments, and conserves address space. It introduces the trade-off between the number of subnets and the number of hosts per subnet, and links subnets to VLANs in a typical office network design.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "CIDR Notation and Prefix Lengths",
+              "learning_objective": "The learner will be able to convert between CIDR prefixes and dotted-decimal subnet masks.",
+              "description": "This topic explains Classless Inter-Domain Routing, how a prefix length counts the network bits, and how to convert prefixes such as /8, /16, /24, /25, /26, /27, /28, /29 and /30 into subnet masks and back. It also explains wildcard masks used in access control lists and routing configuration, which appear in some support interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Calculating Network, Broadcast and Usable Host Ranges",
+              "learning_objective": "The learner will be able to calculate the network address, broadcast address, first and last usable hosts and total usable hosts for any IPv4 subnet.",
+              "description": "This topic teaches the block-size (magic number) method and the binary AND method for subnet calculations. It covers formulas for usable hosts and number of subnets, special cases such as /31 point-to-point links and /32 host routes, and worked examples. It includes common interview questions such as identifying the subnet a given address belongs to.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Determining Whether Hosts Are on the Same Subnet",
+              "learning_objective": "The learner will be able to analyse two IP configurations and determine whether the hosts can communicate directly or need a router.",
+              "description": "This topic applies subnet calculations to troubleshooting, comparing the network addresses of two hosts given their masks. It analyses common misconfigurations such as an incorrect subnet mask, a default gateway outside the host's subnet, and mismatched masks between hosts, and explains the user symptoms each produces, such as reaching local printers but not the internet.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Variable Length Subnet Masking (VLSM) Design",
+              "learning_objective": "The learner will be able to create a simple VLSM addressing plan that meets given host requirements with minimal waste.",
+              "description": "This topic teaches VLSM design by sorting requirements from largest to smallest, allocating appropriately sized blocks, and avoiding overlaps. It walks through planning subnets for departments, a guest network, servers and point-to-point links in a small office, and documenting the plan in an IP address management table that a support team would maintain.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Route Summarisation and Supernetting",
+              "learning_objective": "The learner will be able to summarise contiguous networks into a single CIDR block.",
+              "description": "This topic explains how contiguous subnets can be combined into one summary route to reduce routing table size, how to find the common prefix bits, and the risk of summarising address ranges that are not actually present. It gives examples such as combining four /24 networks into one /22, a question used to test depth of subnetting understanding.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Transport Layer, Ports and Core Network Protocols",
+          "subject_description": "This subject covers TCP, UDP, port numbers and the application protocols that IT Support Engineers encounter daily, a core area of interview questioning.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to compare TCP and UDP, explain the three-way handshake, recall well-known port numbers, and describe the purpose and operation of common protocols including HTTP, HTTPS, FTP, SSH, Telnet, SMTP, POP3, IMAP, SNMP, NTP, RDP, SMB and LDAP, so as to answer protocol questions accurately.",
+          "subject_pathway_json": "This subject covers TCP and UDP behaviour, the TCP handshake and connection teardown, port numbers and sockets, web and file transfer protocols, email protocols, remote access protocols and management and directory protocols.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "TCP versus UDP",
+              "learning_objective": "The learner will be able to compare TCP and UDP and choose the appropriate protocol for a given application.",
+              "description": "This topic explains TCP as connection-oriented with sequencing, acknowledgements, retransmission, flow control and congestion control, and UDP as connectionless with low overhead. It compares reliability, speed and header size, and maps applications to each protocol, such as web and email to TCP and DNS queries, VoIP, video streaming and DHCP to UDP. This is a frequently asked interview comparison.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "TCP Three-Way Handshake and Connection Teardown",
+              "learning_objective": "The learner will be able to describe the TCP three-way handshake and four-way termination step by step.",
+              "description": "This topic explains the SYN, SYN-ACK and ACK exchange that establishes a TCP connection, the role of sequence numbers, and the FIN and ACK exchange that closes it. It also explains the RST flag, common TCP connection states seen in netstat output such as LISTEN, ESTABLISHED and TIME_WAIT, and what a connection timeout versus a connection refused error indicates.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Port Numbers and Sockets",
+              "learning_objective": "The learner will be able to explain port ranges and recall the well-known ports used by common services.",
+              "description": "This topic explains how ports identify applications on a host, the well-known, registered and dynamic port ranges, and how an IP address plus a port forms a socket. It lists ports commonly asked in interviews, including 20/21, 22, 23, 25, 53, 67/68, 80, 110, 123, 143, 161, 389, 443, 445, 587, 636, 993, 995 and 3389.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Web and File Transfer Protocols: HTTP, HTTPS, FTP, SFTP and SMB",
+              "learning_objective": "The learner will be able to explain how web and file transfer protocols work and describe their security differences.",
+              "description": "This topic explains HTTP requests, methods and status codes such as 200, 301, 403, 404 and 500, and how HTTPS adds TLS encryption with certificates. It compares FTP, FTPS and SFTP, and explains SMB for Windows file and printer sharing, mapped network drives and why legacy SMBv1 is disabled. It covers typical user errors linked to each protocol.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Email Protocols: SMTP, POP3 and IMAP",
+              "learning_objective": "The learner will be able to distinguish SMTP, POP3 and IMAP and explain how email is sent and retrieved.",
+              "description": "This topic explains SMTP for sending and relaying mail, POP3 for downloading mail to one device, and IMAP for synchronising mail across devices. It covers secure port variants, why modern organisations favour IMAP or Exchange and Microsoft 365 connectivity, and common support issues such as incorrect server settings, authentication failures and blocked outbound SMTP.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Remote Access Protocols: SSH, Telnet and RDP",
+              "learning_objective": "The learner will be able to explain remote access protocols and justify why encrypted protocols are preferred.",
+              "description": "This topic explains SSH for secure command-line access to servers and network devices, Telnet as an insecure plain-text legacy protocol, and RDP for graphical remote access to Windows machines. It covers default ports, key-based authentication, Network Level Authentication, and why remote access services should not be exposed directly to the internet. It also mentions remote support tools used by helpdesks.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Management and Directory Protocols: SNMP, NTP, Syslog and LDAP",
+              "learning_objective": "The learner will be able to describe protocols used to monitor, time-synchronise and authenticate devices and users.",
+              "description": "This topic explains SNMP for device monitoring and the security improvements of SNMPv3, NTP for time synchronisation and why clock drift breaks Kerberos authentication, Syslog for centralised logging, and LDAP and LDAPS for directory queries against Active Directory. It explains how these protocols help support teams detect and diagnose problems before users report them.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Essential Network Services: DHCP, DNS and NAT",
+          "subject_description": "This subject explains the infrastructure services behind almost every connectivity ticket, giving learners the depth interviewers expect when asking how a device gets online.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain the DHCP DORA process, scopes, leases and relay, describe DNS resolution and record types, explain NAT and PAT, and diagnose typical user problems caused by failures in these services, communicating the cause clearly in interview scenarios.",
+          "subject_pathway_json": "This subject covers DHCP operation and configuration, DHCP troubleshooting, DNS hierarchy and resolution, DNS record types and caching, DNS troubleshooting, NAT and PAT, and an end-to-end walkthrough of what happens when a user opens a website.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "DHCP Operation: The DORA Process",
+              "learning_objective": "The learner will be able to describe the Discover, Offer, Request and Acknowledge steps of DHCP.",
+              "description": "This topic explains how a client broadcasts a DHCP Discover, receives an Offer, sends a Request and receives an Acknowledgement. It covers the information delivered, including IP address, subnet mask, default gateway, DNS servers and lease time, and explains lease renewal at fifty percent and rebinding at eighty-seven and a half percent of the lease period.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DHCP Scopes, Reservations, Exclusions and Relay",
+              "learning_objective": "The learner will be able to explain how DHCP servers are configured and how DHCP works across subnets.",
+              "description": "This topic explains scopes, address pools, exclusions, reservations based on MAC address, scope options such as gateway and DNS, and lease duration choices. It explains why DHCP broadcasts do not cross routers and how a DHCP relay agent or IP helper address forwards requests to a central server. It also covers rogue DHCP servers and DHCP snooping.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting DHCP Problems",
+              "learning_objective": "The learner will be able to diagnose why a client fails to receive a valid IP address and select corrective actions.",
+              "description": "This topic analyses symptoms such as APIPA addresses, limited connectivity messages and wrong subnet addresses. It covers causes including an exhausted scope, a stopped DHCP service, a disconnected cable, a wrong VLAN, missing relay configuration and a rogue server. It explains releasing and renewing leases and checking server logs, structured as a step-by-step interview answer.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DNS Hierarchy and the Resolution Process",
+              "learning_objective": "The learner will be able to explain how a domain name is resolved to an IP address through recursive and iterative queries.",
+              "description": "This topic explains the DNS namespace hierarchy of root, top-level domains and authoritative servers, the role of recursive resolvers, and the difference between recursive and iterative queries. It walks through resolution steps including local cache and hosts file checks, explains fully qualified domain names, and covers internal DNS in Active Directory environments and split-horizon DNS.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DNS Record Types, TTL and Caching",
+              "learning_objective": "The learner will be able to identify common DNS record types and explain how caching and TTL affect changes.",
+              "description": "This topic covers A, AAAA, CNAME, MX, PTR, NS, SOA, TXT and SRV records with examples of each, including SPF and DKIM TXT records for email. It explains time-to-live, resolver and client caching, propagation delays after a record change, and reverse DNS lookups. It explains why flushing the client DNS cache resolves some access problems.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting DNS Problems",
+              "learning_objective": "The learner will be able to distinguish a DNS failure from a connectivity failure and resolve common DNS issues.",
+              "description": "This topic analyses the classic symptom where pinging an IP address works but a hostname fails. It covers wrong DNS server settings, stale cache, hosts file overrides, missing records, and internal versus public resolution conflicts. It explains how nslookup and dig results are interpreted, and why DNS is a common root cause of seemingly unrelated application and login failures.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "NAT and PAT",
+              "learning_objective": "The learner will be able to explain how network address translation allows private networks to reach the internet.",
+              "description": "This topic explains static NAT, dynamic NAT and Port Address Translation, also called NAT overload, which lets many private hosts share one public address. It explains inside and outside addresses, translation tables, port forwarding for published services, and the troubleshooting impact of NAT on inbound connections, VPNs and some peer-to-peer applications.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "End-to-End: What Happens When You Open a Website",
+              "learning_objective": "The learner will be able to evaluate and narrate the full sequence of network events from typing a URL to a page loading.",
+              "description": "This topic integrates prior topics into the popular interview question of what happens when a URL is entered. It covers DHCP-assigned configuration, DNS resolution, ARP for the default gateway, routing and NAT, the TCP handshake, TLS negotiation, the HTTP request and response, and rendering. It teaches how to structure the answer clearly and adjust its depth to the interviewer.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Switching, VLANs and Routing Basics",
+          "subject_description": "This subject explains how traffic is forwarded inside and between networks, giving support engineers the switching and routing knowledge needed to understand enterprise networks.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain how ARP resolves addresses, describe VLANs, trunking and inter-VLAN routing, explain the purpose of Spanning Tree Protocol, read a basic routing table, compare static and dynamic routing, and explain how the default gateway and first-hop redundancy keep users connected.",
+          "subject_pathway_json": "This subject covers ARP, VLANs and trunking, inter-VLAN routing, Spanning Tree Protocol, routing tables and default routes, static and dynamic routing protocols, and gateway redundancy.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Address Resolution Protocol (ARP)",
+              "learning_objective": "The learner will be able to explain how ARP maps IP addresses to MAC addresses on a local network.",
+              "description": "This topic explains the ARP request broadcast and unicast reply, the ARP cache and its timeout, gratuitous ARP, and how a host uses ARP to find its default gateway's MAC address when sending to a remote network. It also introduces ARP spoofing as a security risk and explains how viewing and clearing the ARP cache helps diagnose duplicate IP and gateway issues.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "VLANs and Trunking",
+              "learning_objective": "The learner will be able to explain the purpose of VLANs and the difference between access and trunk ports.",
+              "description": "This topic explains how VLANs logically segment a switch into separate broadcast domains for departments, voice, guests or management. It covers access ports, trunk ports, 802.1Q tagging, native VLANs and voice VLANs for IP phones. It explains how a desk port assigned to the wrong VLAN gives a user an unexpected IP range or no access, a common support ticket.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Inter-VLAN Routing",
+              "learning_objective": "The learner will be able to describe how devices in different VLANs communicate through a router or Layer 3 switch.",
+              "description": "This topic explains why VLANs cannot communicate without routing, and compares router-on-a-stick using subinterfaces with switched virtual interfaces on Layer 3 switches. It explains how each VLAN's gateway address is configured and how access control lists between VLANs restrict traffic, such as isolating a guest network from internal servers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Spanning Tree Protocol and Switching Loops",
+              "learning_objective": "The learner will be able to explain why switching loops occur and how Spanning Tree Protocol prevents them.",
+              "description": "This topic explains broadcast storms, MAC table instability and duplicate frames caused by redundant switch links. It explains how Spanning Tree Protocol elects a root bridge and blocks redundant ports, introduces Rapid STP, and covers PortFast and BPDU Guard on user-facing ports. It explains why a user plugging both ends of a cable into wall ports can disrupt a network.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Routing Tables, Default Routes and Static Routing",
+              "learning_objective": "The learner will be able to read a basic routing table and explain how a router selects a path.",
+              "description": "This topic explains routing table entries including destination network, next hop, interface and metric, connected and static routes, and the default route 0.0.0.0/0. It explains longest prefix match and administrative distance. It shows how to view the routing table on Windows, Linux and macOS clients, and explains when static routes are suitable in small networks.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Dynamic Routing Protocols Overview",
+              "learning_objective": "The learner will be able to compare distance-vector and link-state routing protocols at a conceptual level.",
+              "description": "This topic introduces dynamic routing and compares distance-vector and link-state approaches. It gives an overview of RIP, OSPF, EIGRP and BGP, their typical environments, and concepts such as convergence and metrics. It explains that support engineers rarely configure these protocols but must understand them when escalating issues to network engineers.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Default Gateway and First-Hop Redundancy",
+              "learning_objective": "The learner will be able to explain the role of the default gateway and how redundancy protocols prevent gateway outages.",
+              "description": "This topic explains why a host sends all non-local traffic to its default gateway and what happens when the gateway is unreachable or misconfigured. It introduces first-hop redundancy protocols HSRP, VRRP and GLBP that share a virtual gateway address between routers, and explains how they keep users connected during a router failure.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Wireless Networking",
+          "subject_description": "This subject covers Wi-Fi standards, security and troubleshooting, reflecting the large share of support tickets in modern offices that relate to wireless connectivity.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to compare IEEE 802.11 standards, explain frequency bands and channels, describe SSIDs, roaming and controller-based Wi-Fi, compare wireless security protocols including WPA2 and WPA3 Enterprise, and diagnose common wireless connectivity and performance problems.",
+          "subject_pathway_json": "This subject covers 802.11 standards, frequency bands and channels, wireless architecture and roaming, wireless security and authentication, and wireless troubleshooting.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "IEEE 802.11 Wi-Fi Standards",
+              "learning_objective": "The learner will be able to compare Wi-Fi generations by frequency band, maximum speed and key features.",
+              "description": "This topic covers 802.11a, b, g, n (Wi-Fi 4), ac (Wi-Fi 5), ax (Wi-Fi 6 and 6E) and be (Wi-Fi 7). It compares frequency bands, theoretical speeds and features such as MIMO, MU-MIMO, OFDMA and wider channels. It explains why real throughput is lower than advertised speeds and how backward compatibility allows mixed client environments.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Frequency Bands, Channels and Interference",
+              "learning_objective": "The learner will be able to explain the trade-offs between 2.4 GHz, 5 GHz and 6 GHz bands and how to avoid channel interference.",
+              "description": "This topic explains range versus speed trade-offs between bands, non-overlapping channels 1, 6 and 11 in 2.4 GHz, channel width choices, and co-channel and adjacent-channel interference. It covers interference from microwaves, Bluetooth and physical obstacles, signal strength in dBm, signal-to-noise ratio, and why band steering moves capable clients to 5 GHz.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wireless Architecture, SSIDs and Roaming",
+              "learning_objective": "The learner will be able to describe autonomous, controller-based and cloud-managed wireless networks and explain client roaming.",
+              "description": "This topic explains SSIDs and BSSIDs, hidden SSIDs, autonomous access points versus wireless LAN controllers and cloud-managed systems, and mesh Wi-Fi. It explains how clients roam between access points, fast roaming standards 802.11r, k and v, and why sticky clients cause poor performance. It also covers separate guest and corporate SSIDs mapped to VLANs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Wireless Security: WEP, WPA, WPA2 and WPA3",
+              "learning_objective": "The learner will be able to evaluate wireless security protocols and recommend appropriate settings for home, guest and enterprise networks.",
+              "description": "This topic compares WEP, WPA, WPA2 and WPA3, their encryption methods and known weaknesses. It explains Personal mode with pre-shared keys versus Enterprise mode with 802.1X and RADIUS authentication, captive portals for guest access, and risks such as rogue access points and evil twin attacks. It explains why WPA2 or WPA3 Enterprise is recommended for corporate networks.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Troubleshooting Wireless Connectivity",
+              "learning_objective": "The learner will be able to diagnose common Wi-Fi complaints and recommend corrective actions.",
+              "description": "This topic analyses issues such as a device that cannot see the SSID, authentication failures after password changes, expired certificates in 802.1X, connected with no internet, slow speeds, and frequent disconnections. It covers forgetting and re-adding networks, driver updates, checking signal strength and channel utilisation, and when to escalate coverage problems for a site survey.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Network Security Fundamentals",
+          "subject_description": "This subject introduces the security concepts and controls that IT Support Engineers apply when supporting users and devices, a growing focus in support interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to explain the CIA triad and defence in depth, describe firewall types and rules, explain how VPNs protect remote access, recognise common network attacks and social engineering, describe authentication methods such as 802.1X and MFA, and recommend safe practices when handling user and device security issues.",
+          "subject_pathway_json": "This subject covers security principles, firewalls and access control lists, VPNs and remote access, common network threats, authentication and network access control, and endpoint security practices for support engineers.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Security Principles: CIA Triad, Least Privilege and Defence in Depth",
+              "learning_objective": "The learner will be able to explain core security principles and relate them to everyday support tasks.",
+              "description": "This topic explains confidentiality, integrity and availability, the principle of least privilege, defence in depth, zero trust concepts, and the AAA framework of authentication, authorisation and accounting. It relates each principle to support actions such as granting folder access, resetting passwords securely, verifying caller identity and avoiding shared administrator accounts.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Firewalls and Access Control Lists",
+              "learning_objective": "The learner will be able to compare firewall types and interpret simple firewall or access control rules.",
+              "description": "This topic explains packet-filtering, stateful and next-generation firewalls, host-based firewalls such as Windows Defender Firewall, and network access control lists. It covers rule order, implicit deny, inbound versus outbound rules, and the DMZ concept. It explains how to recognise when a firewall rule is blocking an application and how to raise a precise change request.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "VPNs and Secure Remote Access",
+              "learning_objective": "The learner will be able to explain how VPNs protect remote connections and troubleshoot common VPN client issues.",
+              "description": "This topic explains site-to-site and remote-access VPNs, IPsec and SSL/TLS VPNs, tunnelling and encryption, and full versus split tunnelling. It covers common user issues such as authentication failures, MFA prompts, client software errors, conflicting home network ranges, and DNS problems while connected. It also introduces zero trust network access as a modern alternative.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Network Threats and Attacks",
+              "learning_objective": "The learner will be able to recognise common network attacks and describe how each is mitigated.",
+              "description": "This topic covers malware, ransomware, phishing and other social engineering, denial-of-service and distributed denial-of-service attacks, man-in-the-middle attacks, ARP and DNS spoofing, rogue DHCP servers, brute-force attacks and unauthorised devices. For each it explains warning signs a support engineer might notice and the appropriate escalation to the security team rather than independent investigation.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Authentication, 802.1X and Network Access Control",
+              "learning_objective": "The learner will be able to explain how users and devices are authenticated before gaining network access.",
+              "description": "This topic explains password policies, multi-factor authentication, single sign-on, RADIUS and TACACS+, 802.1X port-based authentication with supplicant, authenticator and authentication server roles, and network access control posture checks. It explains digital certificates used for device authentication and why expired certificates are a common cause of wired and wireless access failures.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Endpoint and Network Hygiene for Support Engineers",
+              "learning_objective": "The learner will be able to apply secure practices when configuring and supporting user devices on the network.",
+              "description": "This topic covers patching operating systems and firmware, antivirus and endpoint detection tools, disabling unused switch ports and services, port security, changing default credentials, secure handling of Wi-Fi passwords, and safe use of remote support tools. It explains how to follow change management and incident reporting procedures, which interviewers use to judge professional maturity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Client Network Configuration and Command-Line Tools",
+          "subject_description": "This subject develops hands-on familiarity with configuring and inspecting network settings on user devices, the daily practical work of an IT Support Engineer.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to configure and verify IP settings on Windows, Linux and macOS, use ipconfig, ifconfig, ip, ping, tracert, traceroute, nslookup, dig, netstat, ss, arp and route effectively, interpret their output, and configure proxy settings and shared network resources for end users.",
+          "subject_pathway_json": "This subject covers viewing and configuring IP settings on major operating systems, connectivity testing tools, path tracing, name resolution tools, connection and port inspection, ARP and route commands, and configuring proxies, mapped drives and network printers.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Viewing and Configuring IP Settings on Windows, Linux and macOS",
+              "learning_objective": "The learner will be able to view and change IP, mask, gateway and DNS settings on common client operating systems.",
+              "description": "This topic covers ipconfig and ipconfig /all, ipconfig /release, /renew and /flushdns on Windows, the Network and Sharing Center and Settings app, netsh basics, ip addr and nmcli on Linux, and ifconfig and networksetup on macOS. It explains how to read output fields such as DHCP enabled, lease times, DNS servers and physical address.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Connectivity Testing with ping",
+              "learning_objective": "The learner will be able to use ping to test reachability and interpret replies, timeouts and error messages.",
+              "description": "This topic explains how ping uses ICMP echo request and reply, and how to interpret round-trip times, TTL values, request timed out, destination host unreachable and general failure messages. It explains a structured ping sequence of loopback, own IP, default gateway, remote IP and remote hostname, and why a firewall blocking ICMP can mislead diagnosis.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Path Tracing with tracert, traceroute and pathping",
+              "learning_objective": "The learner will be able to trace the route to a destination and identify where along the path a problem occurs.",
+              "description": "This topic explains how traceroute uses increasing TTL values to discover each hop, the differences between Windows tracert and Linux or macOS traceroute, and pathping and mtr for combined latency and loss statistics. It explains how to interpret asterisks, latency jumps and loops, and how to present trace results when escalating to an ISP or network team.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Name Resolution Tools: nslookup and dig",
+              "learning_objective": "The learner will be able to query DNS servers directly and interpret responses to diagnose name resolution issues.",
+              "description": "This topic covers using nslookup and dig to query A, MX, CNAME and PTR records, choosing a specific DNS server, recognising non-authoritative answers, NXDOMAIN and timeout responses, and comparing internal and public resolver results. It also covers checking and editing the hosts file and the Resolve-DnsName PowerShell cmdlet.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Connection and Port Inspection: netstat, ss and Test-NetConnection",
+              "learning_objective": "The learner will be able to list active connections and listening ports and test whether a remote port is reachable.",
+              "description": "This topic covers netstat -ano on Windows and ss -tulpn on Linux to list listening and established connections with owning process IDs, matching processes in Task Manager, and testing remote ports with Test-NetConnection, telnet or nc. It explains how to distinguish a blocked port from a stopped service, a common question in application access tickets.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "ARP, Route and Hostname Commands",
+              "learning_objective": "The learner will be able to inspect ARP and routing tables and verify device identity from the command line.",
+              "description": "This topic covers arp -a and arp -d to view and clear the ARP cache, route print and ip route to inspect routing tables, hostname and whoami to identify devices and users, and getmac on Windows. It explains how these commands help detect duplicate IP conflicts, incorrect default routes and VPN routing issues.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Configuring Proxies, Mapped Drives and Network Printers",
+              "learning_objective": "The learner will be able to configure common network resources for end users and resolve related access problems.",
+              "description": "This topic covers configuring manual and automatic proxy settings and PAC files, mapping network drives using UNC paths, net use and Group Policy, and adding network printers by IP address or print server. It covers typical problems such as credential prompts, disconnected drives after VPN connection and offline printers caused by changed IP addresses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Network Troubleshooting Methodology",
+          "subject_description": "This subject teaches a structured, repeatable troubleshooting approach and the scenario-based reasoning that interviewers use to assess how a candidate handles real support tickets.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to apply the CompTIA troubleshooting methodology, gather symptoms through effective questioning, isolate faults systematically, diagnose common scenarios such as no internet, slow network and intermittent drops, and document and escalate issues clearly, demonstrating structured reasoning in scenario-based interview questions.",
+          "subject_pathway_json": "This subject covers a formal troubleshooting methodology, information gathering, systematic isolation, common connectivity and performance scenarios, using monitoring tools and packet capture, and documentation and escalation practices.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Structured Troubleshooting Methodology",
+              "learning_objective": "The learner will be able to apply a seven-step troubleshooting methodology to a network problem.",
+              "description": "This topic explains identifying the problem, establishing a theory of probable cause, testing the theory, establishing a plan of action, implementing the solution or escalating, verifying full functionality with preventive measures, and documenting findings. It explains why following a method prevents guesswork, reduces repeat incidents and is what interviewers want to hear in scenario answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Gathering Information and Questioning Users",
+              "learning_objective": "The learner will be able to ask targeted questions that quickly scope a user's network problem.",
+              "description": "This topic covers questions about what changed, when the problem started, whether it affects one user, one location or everyone, which applications fail, and any error messages. It explains reproducing the issue, checking monitoring dashboards and known outages, reviewing recent changes, and using open and closed questions to reach a clear problem statement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Diagnosing No Network or No Internet Connectivity",
+              "learning_objective": "The learner will be able to analyse a no-connectivity report and identify the failing component systematically.",
+              "description": "This topic walks through checking physical link lights and cables, Wi-Fi association, IP configuration and APIPA, gateway reachability, DNS resolution, proxy settings and firewall or VPN interference. It covers distinguishing single-user from widespread outages and builds a decision tree used to answer the frequent interview question of how to troubleshoot a user who cannot access the internet.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Diagnosing Slow and Intermittent Network Performance",
+              "learning_objective": "The learner will be able to analyse causes of slow or intermittent connectivity and propose targeted fixes.",
+              "description": "This topic analyses causes including bandwidth saturation, duplex mismatches, faulty cables, wireless interference and weak signals, DNS delays, overloaded servers, malware and outdated drivers. It covers measuring with speed tests, ping statistics and interface error counters, and explains how to distinguish network slowness from application or endpoint slowness.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Monitoring Tools and Packet Capture Basics",
+              "learning_objective": "The learner will be able to describe network monitoring tools and interpret a basic packet capture.",
+              "description": "This topic introduces monitoring platforms that use SNMP, ping checks and dashboards, and packet analysers such as Wireshark. It covers capturing traffic on an interface, applying display filters for protocols such as DNS, DHCP and HTTP, following a TCP stream, and recognising retransmissions and resets. It explains privacy and permission considerations before capturing traffic.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Documentation, Ticketing and Escalation",
+              "learning_objective": "The learner will be able to document network incidents clearly and escalate them appropriately using ITIL concepts.",
+              "description": "This topic covers writing clear ticket notes with symptoms, steps taken and results, using a knowledge base, and following ITIL concepts of incidents, problems, service requests and change management. It explains tiered support levels, service level agreements, prioritisation by impact and urgency, and what information network or ISP teams need when an issue is escalated.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Scenario Practice: Real-World Network Support Cases",
+              "learning_objective": "The learner will be able to evaluate realistic support scenarios and justify a complete resolution approach in an interview.",
+              "description": "This topic presents scenarios such as a new joiner unable to connect, a whole floor offline, a printer unreachable after a power cut, a VPN user unable to reach file shares, and one website failing for everyone. For each, the learner reasons from symptoms to causes, tests, fixes and preventive measures, practising concise and structured verbal answers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Scripting Basics for Network Support Automation",
+          "subject_description": "This subject introduces simple scripts that automate repetitive network checks, a skill that distinguishes fresh graduates in IT support interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to write and explain short PowerShell, Bash and Python scripts that collect network configuration, test connectivity to multiple hosts, check DNS resolution and port availability, and save results to a log file, and to describe when automation improves the consistency and speed of support work.",
+          "subject_pathway_json": "This subject covers the value of automation in support, PowerShell network cmdlets, Bash connectivity scripts, Python socket checks, and building a basic network health-check report script.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Why Automate Network Support Tasks",
+              "learning_objective": "The learner will be able to explain the benefits and risks of scripting routine network support tasks.",
+              "description": "This topic explains how scripts reduce repetitive manual checks, improve consistency, speed up diagnostics and produce evidence for tickets. It covers choosing between PowerShell, Bash and Python by platform, running scripts safely with appropriate permissions and execution policies, testing in non-production environments, and keeping scripts under version control.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collecting Network Configuration with PowerShell",
+              "learning_objective": "The learner will be able to write a PowerShell script that gathers and displays a computer's network configuration.",
+              "description": "This topic covers PowerShell cmdlets Get-NetIPConfiguration, Get-NetAdapter, Get-DnsClientServerAddress and Get-NetRoute, selecting and formatting output properties, and exporting results with Export-Csv or Out-File. The learner writes a short script that prints adapter status, IP address, gateway and DNS servers, and saves them for attaching to a support ticket.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Testing Connectivity to Multiple Hosts with PowerShell and Bash",
+              "learning_objective": "The learner will be able to write a loop that pings a list of hosts and reports which are reachable.",
+              "description": "This topic covers reading hostnames from a text file, looping with foreach in PowerShell and for in Bash, using Test-Connection and ping with a count and timeout, checking exit codes or return values, and printing clear up or down results with timestamps. It also covers common pitfalls such as an infinite ping without a count.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Checking DNS Resolution and Open Ports with Python",
+              "learning_objective": "The learner will be able to write a Python script that resolves hostnames and tests whether specific TCP ports are open.",
+              "description": "This topic covers the Python socket module, using gethostbyname for DNS resolution, creating TCP connections with timeouts using connect_ex, and handling exceptions such as socket.gaierror and timeouts. The learner writes a script that checks a list of services such as web, RDP and SMB, and predicts the output for reachable and unreachable hosts.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Simple Network Health-Check Report Script",
+              "learning_objective": "The learner will be able to create a script that combines configuration, connectivity, DNS and port checks into a logged report.",
+              "description": "This topic integrates earlier scripts into one health-check tool that records adapter details, gateway reachability, DNS resolution of key internal and external names, and service port checks, writing timestamped results to a log or CSV file. It covers functions, parameterising target lists, error handling and readable output that a support engineer could share with users or senior engineers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness for Network Support Roles",
+          "subject_description": "This subject prepares fresh graduates to present their networking knowledge confidently in technical, scenario-based and behavioural interview rounds for IT Support Engineer roles.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, the learner will be able to answer common networking interview questions concisely, structure scenario answers, explain technical issues to non-technical users, use the STAR method for behavioural questions, present labs and certifications as evidence of skills, and prepare thoughtful questions for interviewers.",
+          "subject_pathway_json": "This subject covers frequently asked networking questions, structuring technical answers, communicating with non-technical users, behavioural questions using STAR, showcasing home labs and certifications, and final interview preparation including questions to ask the employer.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Networking Basics"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Frequently Asked Networking Interview Questions",
+              "learning_objective": "The learner will be able to answer the most common networking interview questions accurately and concisely.",
+              "description": "This topic consolidates frequently asked questions across the pathway, including the OSI layers, TCP versus UDP, hub versus switch versus router, DHCP DORA, how DNS works, private IP ranges, APIPA, subnetting a given address, common port numbers, VLAN purpose, and what happens when a URL is entered. It practises answering each in under a minute with an example.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Structuring Technical and Scenario Answers",
+              "learning_objective": "The learner will be able to structure technical explanations and troubleshooting answers in a clear, logical sequence.",
+              "description": "This topic teaches answering with a definition, how it works, an example and a practical support implication. For scenarios, it applies the troubleshooting methodology aloud, stating assumptions, asking clarifying questions and explaining the reasoning behind each step. It covers honestly handling questions the candidate cannot answer by describing how they would find the answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Network Issues to Non-Technical Users",
+              "learning_objective": "The learner will be able to explain network problems and solutions in plain language suited to end users and managers.",
+              "description": "This topic covers avoiding jargon, using analogies such as comparing DNS to a phone book, setting expectations about resolution times, communicating outages calmly, and confirming the user's understanding. It includes role-play interview questions where the candidate explains a VPN, Wi-Fi or DNS problem to a frustrated user, demonstrating empathy and customer service skills.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions Using the STAR Method",
+              "learning_objective": "The learner will be able to answer behavioural interview questions using the Situation, Task, Action and Result structure.",
+              "description": "This topic explains the STAR method and applies it to common support-role questions about handling a difficult customer, prioritising multiple urgent tickets, learning a new technology quickly, making and correcting a mistake, and working in a team. It shows how fresh graduates can draw examples from internships, college projects, labs and part-time work.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Showcasing Home Labs, Projects and Certifications",
+              "learning_objective": "The learner will be able to present practical networking experience and certifications as evidence of job readiness.",
+              "description": "This topic covers building a home lab with a router, switch, virtual machines and simulators such as Cisco Packet Tracer or GNS3, documenting projects on a résumé or portfolio, and discussing entry-level certifications such as CompTIA A+, Network+ and Cisco CCNA. It explains how to talk about lab work with specific outcomes during interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Final Preparation and Questions to Ask the Interviewer",
+              "learning_objective": "The learner will be able to prepare a personal interview plan and ask informed questions about the support role.",
+              "description": "This topic covers researching the employer's environment and tools, reviewing the job description against the pathway's subjects, preparing for online technical tests and practical troubleshooting tasks, and managing nerves. It suggests questions about the support team structure, ticketing tools, on-call expectations, training and career progression toward network or systems engineering roles.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "IT Support Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Networking Basics",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Networking Basics"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

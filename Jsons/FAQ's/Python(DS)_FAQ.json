@@ -1,0 +1,2328 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Python - Data Scientist Interview Questions for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "A complete, sequenced interview preparation pathway for fresh graduates applying for Data Scientist roles in the Information Technology industry. It progresses from core Python programming through numerical computing, data manipulation, statistics, SQL, machine learning, deep learning, and specialised data types, to engineering practices, coding rounds, case studies, and behavioral interviews, mirroring the technical and non-technical stages of a typical data scientist hiring process.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "On completing this pathway, learners will be able to answer conceptual and hands-on Python questions with confidence, manipulate and analyse data with NumPy, pandas, and SQL, and apply statistical reasoning to hypothesis testing and A/B experiments. They will be able to build, evaluate, tune, and explain machine learning and introductory deep learning models using scikit-learn, PyTorch, and Keras, and handle text and time series data. Learners will also be able to write efficient, tested, and clean code, solve algorithmic problems in live coding rounds, structure answers to data science case studies, present their projects persuasively, answer behavioral questions using the STAR method, and discuss data ethics and privacy responsibly, so that they are fully prepared for every stage of a data scientist job interview.",
+      "proficiency_pathway_pathway_json": "This pathway prepares fresh graduates for Data Scientist interviews in the Information Technology industry by covering every subject an interviewer is likely to assess, sequenced so that each subject builds on the knowledge of the previous ones. Learners should study the subjects in the following order: (1) Python Fundamentals for Data Science; (2) Python Data Structures and Comprehensions; (3) Functions, Modules and Functional Programming; (4) Object-Oriented Python and Pythonic Idioms; (5) Error Handling, File I/O and Data Formats; (6) NumPy for Numerical Computing; (7) Pandas for Data Manipulation; (8) Data Cleaning and Exploratory Data Analysis; (9) Data Visualization with Matplotlib and Seaborn; (10) Statistics and Probability with Python; (11) SQL and Database Access from Python; (12) Machine Learning Foundations with Scikit-learn; (13) Model Evaluation, Validation and Tuning; (14) Feature Engineering and ML Pipelines; (15) Deep Learning Fundamentals with Python; (16) Text and Time Series Data Analysis; (17) Writing Efficient, Tested and Clean Python; (18) Data Science Tools, Environments and Workflow; (19) Python Coding Interview Problem Solving; (20) Case Studies, Projects and Behavioral Interview Preparation. Together these subjects cover Python programming, data handling, statistics, machine learning, engineering practice, and interview technique, giving learners a complete foundation for technical, case study, and behavioral rounds.",
+      "no_of_subjects": "20",
+      "subjects": [
+        {
+          "subject_name": "Python Fundamentals for Data Science",
+          "subject_description": "Covers the core Python language features that every data science interview assumes, from the execution model and data types to control flow and string handling.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain how Python executes code, distinguish its built-in data types, write correct control flow, and manipulate strings confidently. They will be able to answer common fresher screening questions on mutability, dynamic typing, and truthiness, and predict the output of short code snippets that interviewers use to test fundamentals before moving on to data science libraries.",
+          "subject_pathway_json": "This subject builds the language foundation on which every later data science subject depends, and its topics must be learned in the following order: (1) Python Execution Model and Dynamic Typing; (2) Built-in Data Types and Type Conversion; (3) Mutability, Identity and Equality; (4) Operators, Truthiness and Control Flow; (5) String Manipulation and Formatting; (6) Variable Scope and the LEGB Rule. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on python fundamentals for data science.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Python Execution Model and Dynamic Typing",
+              "learning_objective": "Explain how Python code is interpreted, how names bind to objects, and what dynamic and strong typing mean in interview answers.",
+              "description": "This topic explains CPython, bytecode compilation, and the interpreter loop. It covers names as references to objects, the id() function, dynamic typing versus strong typing, and the difference between interpreted and compiled languages. Learners also review Python 2 versus Python 3 differences that still surface in interviews, and why Python dominates data science through its ecosystem, readability, and C-backed libraries.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Built-in Data Types and Type Conversion",
+              "learning_objective": "Identify Python's numeric, boolean, string, and None types and convert between them correctly while predicting conversion results.",
+              "description": "This topic covers int, float, complex, bool, str, and NoneType. It explains arbitrary-precision integers, floating-point representation errors such as 0.1 + 0.2, integer versus true division, the floor division and modulo operators with negative numbers, explicit casting with int(), float(), and str(), and implicit conversion rules. Learners practise predicting outputs that interviewers commonly ask about.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Mutability, Identity and Equality",
+              "learning_objective": "Distinguish mutable from immutable objects and explain the difference between the is and == operators using code examples.",
+              "description": "This topic explains which built-in types are mutable and immutable, how mutation affects shared references, and why aliasing causes bugs. It contrasts identity with the is operator and equality with ==, covers small integer and string interning, and shows why comparisons to None should use is. Learners predict outputs of snippets involving shared lists and reassignment.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Operators, Truthiness and Control Flow",
+              "learning_objective": "Write correct conditional and loop logic using Python operators, truthy and falsy values, and loop control statements.",
+              "description": "This topic covers arithmetic, comparison, logical, membership, and bitwise operators, short-circuit evaluation, and chained comparisons. It explains truthy and falsy values, if-elif-else chains, the conditional expression, for and while loops, range(), enumerate(), zip(), break, continue, pass, and the often-asked for-else and while-else constructs. Learners trace loops to predict output.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "String Manipulation and Formatting",
+              "learning_objective": "Manipulate and format strings using slicing, built-in methods, and f-strings to solve common text-processing interview questions.",
+              "description": "This topic covers string indexing and slicing with negative indices and steps, immutability of strings, common methods such as split, join, strip, replace, find, upper, and lower, and checks such as isdigit. It explains f-strings, format(), number formatting for reports, raw strings, and Unicode basics. Learners solve classic questions such as reversing strings, palindromes, and counting characters.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Variable Scope and the LEGB Rule",
+              "learning_objective": "Explain how Python resolves names using the LEGB rule and predict the behaviour of the global and nonlocal keywords.",
+              "description": "This topic explains local, enclosing, global, and built-in scopes, the LEGB lookup order, and why assigning inside a function creates a local name. It covers the UnboundLocalError pitfall, the global and nonlocal keywords, and why shadowing built-ins such as list or sum causes bugs in notebooks. Learners predict output for nested-function scope puzzles.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Python Data Structures and Comprehensions",
+          "subject_description": "Covers lists, tuples, sets, dictionaries, comprehensions, and the collections module, together with their time complexity, as tested in data science coding rounds.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to choose the right built-in data structure for a task, justify the choice using time complexity, and write concise comprehensions. They will be able to manipulate lists, dictionaries, and sets fluently, apply the collections module to counting and grouping problems, and avoid copying and default-argument pitfalls that interviewers frequently probe.",
+          "subject_pathway_json": "This subject develops fluency with the core containers used to hold and transform data before libraries such as NumPy and pandas are introduced, and its topics must be learned in the following order: (1) Lists: Operations, Slicing and Sorting; (2) Tuples, Unpacking and Named Tuples; (3) Sets and Set Operations; (4) Dictionaries and Hashing; (5) List, Dictionary and Set Comprehensions; (6) The collections Module: Counter, defaultdict and deque; (7) Shallow Copy, Deep Copy and Mutable Default Arguments; (8) Time Complexity of Python Data Structures. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on python data structures and comprehensions.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Lists: Operations, Slicing and Sorting",
+              "learning_objective": "Use list operations, slicing, and sorting with custom keys to solve data manipulation questions.",
+              "description": "This topic covers list creation, indexing, slicing, append versus extend, insert, pop, remove, and del. It explains in-place sort() versus sorted(), sorting with key functions and lambda, reverse ordering, stable sorting, and sorting by multiple criteria. Learners also review list as a dynamic array and common operations such as finding duplicates, rotating lists, and flattening nested lists.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Tuples, Unpacking and Named Tuples",
+              "learning_objective": "Explain when to use tuples instead of lists and apply tuple unpacking and named tuples in code.",
+              "description": "This topic explains tuple immutability, hashability, and use as dictionary keys. It covers single-element tuple syntax, packing and unpacking, extended unpacking with the star operator, swapping variables, returning multiple values from functions, and collections.namedtuple and typing.NamedTuple for readable records. Learners compare tuples and lists for memory use and intent.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sets and Set Operations",
+              "learning_objective": "Apply sets to deduplication, membership tests, and comparisons between collections using union, intersection, and difference.",
+              "description": "This topic covers set creation, the empty set pitfall, adding and removing elements, and the union, intersection, difference, and symmetric difference operations. It explains hashing requirements, frozenset, average O(1) membership tests, and practical uses such as removing duplicates, finding common customers between datasets, and comparing column names across tables.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dictionaries and Hashing",
+              "learning_objective": "Use dictionaries to build lookups, counts, and groupings and explain how hashing gives fast access.",
+              "description": "This topic covers dictionary creation, access with get(), setdefault(), update(), iteration over keys, values, and items, insertion-order preservation, and merging with the pipe operator. It explains hash tables, hashable keys, and collisions at a conceptual level. Learners solve interview questions such as word frequency, inverting a dictionary, and grouping records by a key.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "List, Dictionary and Set Comprehensions",
+              "learning_objective": "Write list, dictionary, set, and nested comprehensions and rewrite loops as comprehensions where readable.",
+              "description": "This topic covers comprehension syntax with filtering conditions, conditional expressions inside comprehensions, nested comprehensions for matrices, dictionary and set comprehensions, and generator expressions. It discusses readability limits, performance compared with explicit loops, and the walrus operator. Learners convert loop-based code to comprehensions and back.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "The collections Module: Counter, defaultdict and deque",
+              "learning_objective": "Apply Counter, defaultdict, deque, and OrderedDict to solve counting, grouping, and queue problems efficiently.",
+              "description": "This topic covers Counter and most_common() for frequency analysis, defaultdict for grouping without key checks, deque for O(1) appends and pops at both ends and sliding windows, OrderedDict for ordering operations, and ChainMap. Learners solve typical questions such as the top-k frequent elements, anagram grouping, and moving averages using these classes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Shallow Copy, Deep Copy and Mutable Default Arguments",
+              "learning_objective": "Identify bugs caused by shared references and fix them using copy, deepcopy, and safe default arguments.",
+              "description": "This topic explains assignment versus shallow copy versus deep copy, the copy module, list slicing as a shallow copy, and nested list aliasing such as [[0]*3]*3. It covers the mutable default argument pitfall and the None-sentinel fix. Learners predict outputs of trick questions and correct faulty code that interviewers present.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Time Complexity of Python Data Structures",
+              "learning_objective": "Compare the time complexity of common operations on lists, sets, and dictionaries and use Big-O reasoning to justify design choices.",
+              "description": "This topic introduces Big-O notation and explains average and worst-case costs for list indexing, appending, inserting, membership testing, and deletion, compared with set and dictionary operations. It covers amortised analysis for dynamic arrays and why membership checks in lists are slow on large data. Learners justify data structure choices verbally, as expected in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Functions, Modules and Functional Programming",
+          "subject_description": "Covers defining and calling functions, flexible arguments, lambdas, higher-order functions, iterators, generators, decorators, and the module system.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write reusable functions with flexible arguments, use lambdas and higher-order functions for data transformation, build memory-efficient generators for large datasets, and explain decorators and closures. They will also be able to organise code into modules and packages, which interviewers expect of candidates who will write production-ready data pipelines.",
+          "subject_pathway_json": "This subject teaches how to write modular, reusable, and memory-efficient Python code, and its topics must be learned in the following order: (1) Defining Functions and Argument Types; (2) Lambda Functions and Higher-Order Functions; (3) Closures and Decorators; (4) Iterators and Generators; (5) The itertools and functools Modules; (6) Modules, Packages and Imports; (7) Recursion and Memoization. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on functions, modules and functional programming.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Defining Functions and Argument Types",
+              "learning_objective": "Write functions using positional, keyword, default, keyword-only, and variable-length arguments.",
+              "description": "This topic covers def, return values, returning multiple values, positional and keyword arguments, default values, *args and **kwargs, keyword-only and positional-only parameters, argument unpacking at the call site, and docstrings. It also explains pass-by-object-reference semantics. Learners predict how arguments bind in tricky call signatures.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Lambda Functions and Higher-Order Functions",
+              "learning_objective": "Use lambda, map, filter, reduce, and sorted with key functions to transform data concisely.",
+              "description": "This topic covers lambda syntax and limitations, functions as first-class objects, passing functions as arguments, and the built-ins map(), filter(), and functools.reduce(). It compares these with comprehensions, and covers any(), all(), min() and max() with key functions. Learners write lambdas used in sorting records and in pandas apply calls.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Closures and Decorators",
+              "learning_objective": "Explain closures and write decorators for timing, logging, and caching functions.",
+              "description": "This topic explains nested functions, closures that capture enclosing variables, and the late-binding closure pitfall in loops. It covers decorator syntax, writing decorators with and without arguments, functools.wraps, stacking decorators, and built-in decorators such as functools.lru_cache, staticmethod, and property. Learners write a timing decorator, which is a frequent interview task.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Iterators and Generators",
+              "learning_objective": "Build generators with yield and explain how lazy evaluation reduces memory use when processing large datasets.",
+              "description": "This topic explains the iterator protocol with __iter__ and __next__, iterables versus iterators, StopIteration, and generator functions using yield. It covers generator expressions, yield from, chaining generators into pipelines, and reading large files lazily. Learners compare memory use of lists and generators and predict output when a generator is consumed twice.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "The itertools and functools Modules",
+              "learning_objective": "Apply itertools and functools utilities to combinatorics, grouping, and caching problems.",
+              "description": "This topic covers itertools.chain, islice, groupby, product, permutations, combinations, accumulate, and count, together with functools.partial, reduce, and lru_cache. Learners solve interview problems such as generating feature combinations, grouping sorted records, and memoising recursive functions, and they learn the groupby requirement that input be sorted.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Modules, Packages and Imports",
+              "learning_objective": "Explain how Python finds and loads modules and organise project code into packages.",
+              "description": "This topic explains modules, packages, __init__.py, absolute and relative imports, the module search path, import caching, and the if __name__ == '__main__' guard. It covers circular import issues, aliasing conventions such as import numpy as np, and why wildcard imports are discouraged. Learners structure a small data project into importable modules.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Recursion and Memoization",
+              "learning_objective": "Write recursive solutions with base cases and optimise them using memoization.",
+              "description": "This topic covers base and recursive cases, the call stack, Python's recursion limit, and the absence of tail-call optimisation. It explains memoization with dictionaries and lru_cache, and contrasts recursion with iteration. Learners write recursive solutions for factorial, Fibonacci, flattening nested lists, and traversing nested JSON, which are common fresher questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Object-Oriented Python and Pythonic Idioms",
+          "subject_description": "Covers classes, inheritance, dunder methods, properties, dataclasses, and the Pythonic idioms used by scikit-learn-style APIs.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to design simple classes, apply inheritance and polymorphism, implement special methods, and use dataclasses and properties. They will be able to explain how object-oriented ideas underpin libraries such as scikit-learn, write a custom transformer-style class, and answer conceptual OOP questions that appear in data scientist interviews for fresh graduates.",
+          "subject_pathway_json": "This subject explains how Python supports object-oriented design and how the major data science libraries use it, and its topics must be learned in the following order: (1) Classes, Objects and Attributes; (2) Inheritance, Polymorphism and Method Resolution Order; (3) Encapsulation, Properties and Name Mangling; (4) Special Methods and Operator Overloading; (5) Dataclasses and Type Hints; (6) OOP Design in Data Science Libraries. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on object-oriented python and pythonic idioms.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Classes, Objects and Attributes",
+              "learning_objective": "Define classes with constructors, instance attributes, and methods, and distinguish class from instance attributes.",
+              "description": "This topic covers class definition, __init__, self, instance and class attributes, instance methods, class methods, and static methods. It explains the shared class attribute pitfall with mutable values and attribute lookup order. Learners model a simple dataset record or bank account class and predict outputs involving class-level counters.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Inheritance, Polymorphism and Method Resolution Order",
+              "learning_objective": "Apply single and multiple inheritance, override methods, and explain the method resolution order.",
+              "description": "This topic covers subclassing, super(), method overriding, polymorphism through duck typing, multiple inheritance, the diamond problem, and the C3 method resolution order viewed with __mro__. It also introduces abstract base classes with the abc module. Learners build a base model class with specialised subclasses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Encapsulation, Properties and Name Mangling",
+              "learning_objective": "Implement encapsulation using naming conventions, name mangling, and the property decorator.",
+              "description": "This topic explains single and double underscore conventions, name mangling, getters and setters with @property, validation in setters, and read-only attributes. It discusses why Python favours convention over strict access control. Learners write a class whose property validates a value, such as a non-negative learning rate.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Special Methods and Operator Overloading",
+              "learning_objective": "Implement dunder methods such as __repr__, __str__, __len__, __eq__, and __getitem__ to make classes behave like built-ins.",
+              "description": "This topic covers __repr__ versus __str__, __len__, __getitem__, __iter__, __contains__, __eq__ and __hash__, comparison methods, arithmetic operator overloading, __call__, and context managers with __enter__ and __exit__. Learners build a small vector or dataset class that supports indexing, iteration, and addition.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dataclasses and Type Hints",
+              "learning_objective": "Use dataclasses and type hints to write concise, self-documenting data containers.",
+              "description": "This topic covers the dataclasses module, field defaults, default_factory, frozen and ordered dataclasses, __post_init__ validation, and type hints for variables, functions, Optional, Union, and generics. It briefly introduces static checking with mypy and data validation libraries such as Pydantic. Learners convert a plain class into a dataclass.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "OOP Design in Data Science Libraries",
+              "learning_objective": "Explain the estimator, transformer, and predictor interfaces in scikit-learn and implement a custom transformer class.",
+              "description": "This topic explains the scikit-learn API design of fit, transform, predict, and fit_transform, BaseEstimator and TransformerMixin, the get_params and set_params conventions, and why consistent interfaces enable pipelines. Learners write a custom transformer, for example one that log-transforms selected columns, and explain composition versus inheritance in this context.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Error Handling, File I/O and Data Formats",
+          "subject_description": "Covers exceptions, context managers, logging, and reading and writing CSV, JSON, Excel, Parquet, and text files used in data workflows.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write robust code that handles exceptions correctly, manage resources with context managers, and read and write the common data formats a data scientist meets. They will be able to explain trade-offs between formats such as CSV and Parquet, parse nested JSON, and add logging, all of which interviewers use to judge production readiness.",
+          "subject_pathway_json": "This subject prepares learners to load and save data reliably and to write fault-tolerant code, and its topics must be learned in the following order: (1) Exceptions and Exception Handling; (2) Context Managers and File Handling; (3) Working with CSV and JSON Data; (4) Binary and Columnar Formats: Excel, Parquet and Pickle; (5) Logging and Debugging; (6) Regular Expressions for Text Extraction. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on error handling, file i/o and data formats.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Exceptions and Exception Handling",
+              "learning_objective": "Handle exceptions with try, except, else, and finally, and raise custom exceptions where appropriate.",
+              "description": "This topic covers the exception hierarchy, catching specific exceptions, multiple except blocks, else and finally semantics, re-raising, exception chaining with raise from, and custom exception classes. It explains why bare except clauses are an anti-pattern and the EAFP versus LBYL styles. Learners predict execution order when finally contains a return.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Context Managers and File Handling",
+              "learning_objective": "Read and write text files safely using with statements and explain how context managers release resources.",
+              "description": "This topic covers open() modes, encodings, reading whole files versus line by line, writing and appending, the with statement, and custom context managers using classes or contextlib.contextmanager. It also covers pathlib for path handling and os for directory operations. Learners process a large log file line by line.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with CSV and JSON Data",
+              "learning_objective": "Parse and write CSV and nested JSON data using the csv and json modules and convert between them.",
+              "description": "This topic covers csv.reader, csv.DictReader, and csv.writer, delimiters and quoting, json.load, json.loads, json.dump, and json.dumps, serialising custom objects, and traversing nested JSON from APIs. It also introduces pandas.json_normalize for flattening. Learners extract fields from nested API responses, which is a frequent take-home task.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Binary and Columnar Formats: Excel, Parquet and Pickle",
+              "learning_objective": "Compare CSV, Excel, Parquet, Feather, and Pickle and choose a format based on size, speed, schema, and safety.",
+              "description": "This topic explains row-based versus columnar storage, compression, schema preservation, and read performance. It covers reading Excel sheets, Parquet with pyarrow, Feather for fast interchange, Pickle and joblib for model persistence, and the security risk of unpickling untrusted files. Learners justify a storage format for a given scenario.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Logging and Debugging",
+              "learning_objective": "Configure the logging module and use debugging techniques to diagnose errors in data scripts.",
+              "description": "This topic covers logging levels, loggers, handlers, formatters, and why logging is preferred over print in pipelines. It explains reading tracebacks, using pdb and breakpoint(), debugging in Jupyter with %debug, and assert statements for sanity checks. Learners add logging to a data loading function and locate a bug from a traceback.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Regular Expressions for Text Extraction",
+              "learning_objective": "Write regular expressions to validate, extract, and clean text fields in datasets.",
+              "description": "This topic covers the re module, match, search, findall, sub, and compile, character classes, quantifiers, greedy versus lazy matching, groups, and named groups. It includes pandas string methods that accept regex. Learners extract emails, phone numbers, and dates from messy text columns, a common data cleaning interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "NumPy for Numerical Computing",
+          "subject_description": "Covers NumPy arrays, vectorization, broadcasting, indexing, linear algebra, and random number generation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to create and manipulate NumPy arrays, replace loops with vectorized operations, apply broadcasting rules, and use boolean and fancy indexing. They will be able to perform common linear algebra and statistical computations and explain why NumPy is faster than Python lists, which is among the most frequently asked data scientist interview questions.",
+          "subject_pathway_json": "This subject introduces the numerical foundation underlying pandas, scikit-learn, and deep learning frameworks, and its topics must be learned in the following order: (1) NumPy Arrays versus Python Lists; (2) Array Creation, Data Types and Reshaping; (3) Indexing, Slicing, Boolean Masks and Fancy Indexing; (4) Vectorization and Universal Functions; (5) Broadcasting Rules; (6) Linear Algebra with NumPy; (7) Random Numbers, Sampling and Reproducibility. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on numpy for numerical computing.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "NumPy Arrays versus Python Lists",
+              "learning_objective": "Explain why NumPy arrays are faster and more memory-efficient than lists and describe ndarray attributes.",
+              "description": "This topic explains contiguous memory, homogeneous dtypes, C-level loops, and the ndarray attributes shape, ndim, size, dtype, itemsize, and strides. It compares memory and speed of arrays and lists and explains when lists are still preferable. Learners give a structured interview answer on why NumPy is fast.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Array Creation, Data Types and Reshaping",
+              "learning_objective": "Create arrays with NumPy constructors, set dtypes, and reshape, stack, and split arrays.",
+              "description": "This topic covers np.array, zeros, ones, full, arange, linspace, eye, and random constructors, dtype selection and casting, reshape with -1, ravel versus flatten, transpose, expand_dims, squeeze, concatenate, stack, vstack, hstack, and split. Learners reshape image-like and tabular arrays to target shapes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Indexing, Slicing, Boolean Masks and Fancy Indexing",
+              "learning_objective": "Select and modify array elements with slicing, boolean masks, and integer array indexing.",
+              "description": "This topic covers multidimensional indexing and slicing, views versus copies, boolean masking with combined conditions using & and |, np.where, fancy indexing with integer arrays, and assigning through masks. Learners predict whether an operation modifies the original array and filter outliers using masks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Vectorization and Universal Functions",
+              "learning_objective": "Replace Python loops with vectorized expressions and universal functions to speed up computation.",
+              "description": "This topic covers element-wise arithmetic, ufuncs such as np.exp, np.log, and np.sqrt, aggregation functions with the axis parameter, cumulative operations, np.vectorize and its limits, and timing comparisons with %timeit. Learners rewrite loop-based code for normalisation and distance calculation as vectorized code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Broadcasting Rules",
+              "learning_objective": "Apply NumPy broadcasting rules to operate on arrays of different shapes and diagnose shape errors.",
+              "description": "This topic explains the broadcasting rules for aligning trailing dimensions, stretching size-one dimensions, and incompatible shapes. It covers using np.newaxis to control broadcasting, centring and standardising columns of a matrix, and computing pairwise distances. Learners predict the result shape or error of given operations.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Linear Algebra with NumPy",
+              "learning_objective": "Perform matrix multiplication, inversion, decomposition, and solve linear systems with NumPy.",
+              "description": "This topic covers dot, matmul and the @ operator, element-wise versus matrix multiplication, transpose, np.linalg.inv, det, solve, eig, svd, and norm. It connects these operations to linear regression via the normal equation and to principal component analysis. Learners implement the closed-form linear regression solution in NumPy.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Random Numbers, Sampling and Reproducibility",
+              "learning_objective": "Generate random samples from distributions and make experiments reproducible with seeds.",
+              "description": "This topic covers the np.random.default_rng Generator API, seeding, uniform, normal, binomial, and Poisson sampling, choice with and without replacement, shuffling and permutations, and why legacy np.random.seed is discouraged. Learners simulate experiments such as coin tosses and bootstrap samples reproducibly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Pandas for Data Manipulation",
+          "subject_description": "Covers Series and DataFrames, selection, filtering, grouping, merging, reshaping, and time series handling in pandas.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to load, inspect, select, filter, transform, aggregate, join, and reshape tabular data using pandas. They will be able to write idiomatic, vectorized pandas code, avoid common pitfalls such as chained assignment, and solve the pandas coding questions that form a core part of most data scientist technical interviews for fresh graduates.",
+          "subject_pathway_json": "This subject develops the tabular data manipulation skills used daily by data scientists, and its topics must be learned in the following order: (1) Series, DataFrames and Indexes; (2) Selecting and Filtering Data with loc and iloc; (3) Adding, Transforming and Applying Functions to Columns; (4) Grouping and Aggregation; (5) Merging, Joining and Concatenating DataFrames; (6) Reshaping: Pivot Tables, Melt, Stack and Unstack; (7) Working with Dates and Time Series in pandas; (8) pandas Performance and Memory Optimisation. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on pandas for data manipulation.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Series, DataFrames and Indexes",
+              "learning_objective": "Create and inspect Series and DataFrames and explain the role of the index.",
+              "description": "This topic covers creating Series and DataFrames from lists, dictionaries, and arrays, the index and columns objects, dtypes, and inspection methods such as head, tail, info, describe, shape, and value_counts. It explains index alignment during arithmetic, setting and resetting indexes, and MultiIndex basics. Learners predict results of operations on misaligned Series.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Selecting and Filtering Data with loc and iloc",
+              "learning_objective": "Select rows and columns with loc, iloc, boolean conditions, isin, and query.",
+              "description": "This topic covers label-based loc versus position-based iloc, slicing behaviour differences, boolean filtering with multiple conditions, isin, between, query(), and selecting by dtype. It explains the SettingWithCopyWarning, chained assignment, and copy-on-write behaviour. Learners write filters such as selecting top customers in a region.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Adding, Transforming and Applying Functions to Columns",
+              "learning_objective": "Create and transform columns with vectorized operations, apply, map, and assign, choosing the most efficient approach.",
+              "description": "This topic covers creating derived columns, np.where and np.select for conditional columns, map with dictionaries, apply on Series and rows, assign for method chaining, string accessor .str, datetime accessor .dt, and categorical .cat. It explains why apply is slower than vectorized code. Learners refactor slow apply code into vectorized form.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Grouping and Aggregation",
+              "learning_objective": "Aggregate data with groupby, agg, transform, and filter to answer business questions.",
+              "description": "This topic covers the split-apply-combine pattern, groupby with single and multiple keys, agg with multiple and named aggregations, transform for group-wise features, filter for group conditions, and size versus count. Learners answer typical questions such as average order value per city and each customer's share of total spend.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Merging, Joining and Concatenating DataFrames",
+              "learning_objective": "Combine DataFrames using merge, join, and concat with the correct join type and keys.",
+              "description": "This topic covers inner, left, right, outer, and cross joins with merge, joining on multiple keys and indexes, suffixes for overlapping columns, the validate and indicator parameters, concat along rows and columns, and diagnosing row explosion from duplicate keys. Learners relate pandas joins to SQL joins.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Reshaping: Pivot Tables, Melt, Stack and Unstack",
+              "learning_objective": "Reshape data between long and wide formats using pivot, pivot_table, melt, stack, and unstack.",
+              "description": "This topic explains tidy data principles, pivot versus pivot_table with aggregation, margins, melt for unpivoting, stack and unstack with MultiIndex, crosstab for frequency tables, and explode for list columns. Learners convert sales data between wide monthly columns and long format for analysis and plotting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with Dates and Time Series in pandas",
+              "learning_objective": "Parse dates and perform resampling, rolling, shifting, and date-based filtering in pandas.",
+              "description": "This topic covers to_datetime, DatetimeIndex, date components with .dt, time zones, date ranges, resample for upsampling and downsampling, rolling and expanding windows, shift and diff for lags, and pct_change. Learners compute month-over-month growth and seven-day moving averages, which are common interview tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "pandas Performance and Memory Optimisation",
+              "learning_objective": "Reduce memory use and run time of pandas code with appropriate dtypes, chunking, and vectorization.",
+              "description": "This topic covers memory_usage with deep inspection, downcasting numeric types, categorical dtypes, reading only needed columns, chunksize for large files, avoiding iterrows, method chaining, and alternatives such as Polars, Dask, and DuckDB for larger-than-memory data. Learners optimise a DataFrame's memory footprint.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Cleaning and Exploratory Data Analysis",
+          "subject_description": "Covers the data quality checks, missing value handling, outlier treatment, and structured exploratory analysis that precede modelling.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to assess data quality, handle missing values, duplicates, inconsistent types, and outliers, and conduct a structured exploratory data analysis in Python. They will be able to justify cleaning decisions and summarise insights clearly, which interviewers test through scenario questions and take-home assignments.",
+          "subject_pathway_json": "This subject teaches the cleaning and exploration steps that typically take most of a data scientist's time, and its topics must be learned in the following order: (1) Data Quality Assessment; (2) Handling Missing Data; (3) Duplicates, Inconsistent Values and Type Cleaning; (4) Outlier Detection and Treatment; (5) Univariate, Bivariate and Multivariate Analysis; (6) Communicating EDA Findings. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on data cleaning and exploratory data analysis.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Data Quality Assessment",
+              "learning_objective": "Profile a dataset to identify data quality issues across completeness, validity, consistency, and uniqueness.",
+              "description": "This topic covers the dimensions of data quality, initial profiling with info, describe, nunique, and isna, detecting incorrect dtypes, impossible values, inconsistent categories, and duplicates. It introduces automated profiling tools such as ydata-profiling and validation tools such as Great Expectations or pandera. Learners write a reusable data audit function.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Missing Data",
+              "learning_objective": "Choose and apply appropriate strategies for missing values based on the missingness mechanism.",
+              "description": "This topic explains MCAR, MAR, and MNAR mechanisms, visualising missingness, dropping rows or columns, simple imputation with mean, median, mode, or constants, forward and backward fill for time series, group-wise imputation, KNN and iterative imputation, and missing indicators. It warns against imputing before the train-test split. Learners justify a strategy for a scenario.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Duplicates, Inconsistent Values and Type Cleaning",
+              "learning_objective": "Clean duplicate records, inconsistent categories, and incorrectly typed columns with pandas.",
+              "description": "This topic covers duplicated and drop_duplicates with subsets, standardising text case and whitespace, mapping category variants, fixing numeric columns stored as strings with to_numeric and errors='coerce', parsing mixed date formats, and fuzzy matching basics. Learners clean a messy customer table end to end.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Outlier Detection and Treatment",
+              "learning_objective": "Detect outliers using statistical and visual methods and decide whether to remove, cap, or keep them.",
+              "description": "This topic covers z-scores, the IQR rule, percentile capping and winsorisation, log transformation, box plots, and model-based detection such as Isolation Forest. It discusses distinguishing errors from genuine extreme values and domain context. Learners implement IQR-based detection and explain their treatment choice.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Univariate, Bivariate and Multivariate Analysis",
+              "learning_objective": "Conduct structured exploratory data analysis covering single variables, pairs of variables, and multivariate relationships.",
+              "description": "This topic covers distributions, skewness, and kurtosis for numeric variables, frequency tables for categorical variables, correlation matrices, Pearson versus Spearman correlation, cross-tabulations, grouped comparisons, and pair plots. It explains correlation versus causation and Simpson's paradox. Learners produce an EDA summary for a sample dataset.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating EDA Findings",
+              "learning_objective": "Summarise exploratory findings into clear, actionable insights for technical and non-technical audiences.",
+              "description": "This topic covers structuring an EDA report, framing findings around business questions, stating assumptions and data limitations, choosing key charts, and turning observations into hypotheses for modelling. It explains how interviewers evaluate take-home notebooks for clarity, reproducibility, and narrative. Learners practise a two-minute verbal summary of an analysis.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Visualization with Matplotlib and Seaborn",
+          "subject_description": "Covers chart selection principles and building, customising, and interpreting plots with Matplotlib, Seaborn, and Plotly.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to choose an appropriate chart for a given analytical question, build and customise plots with Matplotlib and Seaborn, create interactive charts with Plotly, and critique misleading visualisations. They will be able to explain chart choices in interviews and interpret plots presented to them during case discussions.",
+          "subject_pathway_json": "This subject builds the ability to explore and communicate data visually, and its topics must be learned in the following order: (1) Principles of Effective Visualization; (2) Matplotlib Fundamentals: Figures, Axes and Plot Types; (3) Customising Plots and Subplots; (4) Statistical Visualization with Seaborn; (5) Interactive Visualization with Plotly; (6) Interpreting Plots in Interview Case Discussions. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on data visualization with matplotlib and seaborn.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Principles of Effective Visualization",
+              "learning_objective": "Select appropriate chart types for comparisons, distributions, relationships, compositions, and trends, and identify misleading charts.",
+              "description": "This topic covers chart selection by analytical goal, data-ink ratio, colour use and accessibility, axis scaling and truncated axes, avoiding pie and 3D chart pitfalls, labelling, and annotations. Learners critique flawed charts and recommend improvements, which mirrors common interview discussion questions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Matplotlib Fundamentals: Figures, Axes and Plot Types",
+              "learning_objective": "Create line, bar, scatter, and histogram plots using the Matplotlib object-oriented interface.",
+              "description": "This topic explains the Figure and Axes hierarchy, the pyplot state machine versus the object-oriented interface, and core plot types including line, bar, horizontal bar, scatter, histogram, and box plots. It covers titles, labels, legends, ticks, and saving figures. Learners recreate a requested plot from a DataFrame.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Customising Plots and Subplots",
+              "learning_objective": "Build multi-panel figures and customise styles, colours, annotations, and layouts.",
+              "description": "This topic covers subplots and gridspec, shared axes, tight_layout and constrained layout, styles, colormaps, annotations with arrows, secondary axes, log scales, and date formatting on axes. Learners build a dashboard-style figure comparing several metrics side by side.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Statistical Visualization with Seaborn",
+              "learning_objective": "Use Seaborn to visualize distributions, categorical comparisons, relationships, and correlation matrices.",
+              "description": "This topic covers histplot, kdeplot, boxplot, violinplot, countplot, barplot with confidence intervals, scatterplot and lineplot with hue, regplot, heatmap for correlation matrices, pairplot, and FacetGrid via relplot, displot, and catplot. Learners produce an EDA figure set for a classification dataset.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Interactive Visualization with Plotly",
+              "learning_objective": "Create interactive charts with Plotly Express and explain when interactivity adds value.",
+              "description": "This topic covers Plotly Express for scatter, line, bar, and histogram charts, hover data, faceting, animations, and exporting to HTML. It briefly introduces dashboards with Streamlit or Dash and compares static and interactive outputs for stakeholders. Learners build an interactive chart of sales over time by region.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Interpreting Plots in Interview Case Discussions",
+              "learning_objective": "Interpret histograms, box plots, scatter plots, and residual plots to draw correct conclusions.",
+              "description": "This topic covers reading skewness and modality from histograms, quartiles and outliers from box plots, correlation strength and heteroscedasticity from scatter plots, trend and seasonality from line charts, and model diagnostics from residual and calibration plots. Learners practise explaining what a given chart shows and what they would investigate next.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Statistics and Probability with Python",
+          "subject_description": "Covers descriptive statistics, probability, distributions, sampling, hypothesis testing, A/B testing, and regression basics using SciPy and statsmodels.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to compute and interpret descriptive statistics, apply probability rules, work with common distributions, conduct and interpret hypothesis tests, and design and analyse A/B tests using SciPy and statsmodels. They will be able to answer conceptual statistics questions clearly, which form a major part of data scientist interviews.",
+          "subject_pathway_json": "This subject provides the statistical reasoning that underpins data science decision-making, and its topics must be learned in the following order: (1) Descriptive Statistics; (2) Probability Fundamentals and Bayes' Theorem; (3) Probability Distributions; (4) Sampling, the Central Limit Theorem and Confidence Intervals; (5) Hypothesis Testing; (6) A/B Testing and Experiment Design; (7) Correlation and Linear Regression Inference. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on statistics and probability with python.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Descriptive Statistics",
+              "learning_objective": "Compute and interpret measures of central tendency, spread, and shape using Python.",
+              "description": "This topic covers mean, median, mode, weighted mean, variance, standard deviation, range, IQR, percentiles, skewness, kurtosis, and coefficient of variation, and when to prefer median over mean. It explains population versus sample variance and Bessel's correction, with computations in NumPy, pandas, and SciPy. Learners interpret summary statistics of a skewed income dataset.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Probability Fundamentals and Bayes' Theorem",
+              "learning_objective": "Apply probability rules, conditional probability, and Bayes' theorem to solve interview puzzles.",
+              "description": "This topic covers sample spaces, events, addition and multiplication rules, independence, conditional probability, the law of total probability, Bayes' theorem, expected value, and variance of random variables. It includes classic interview questions on medical test false positives, dice, cards, and the birthday problem, with Monte Carlo verification in Python.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Probability Distributions",
+              "learning_objective": "Describe the common discrete and continuous distributions and use scipy.stats to compute probabilities.",
+              "description": "This topic covers Bernoulli, binomial, Poisson, geometric, uniform, normal, exponential, and log-normal distributions, their parameters, means, variances, and real-world uses. It explains PDF, PMF, CDF, and percent point functions in scipy.stats, and checking normality with Q-Q plots and the Shapiro-Wilk test. Learners compute probabilities for business scenarios.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sampling, the Central Limit Theorem and Confidence Intervals",
+              "learning_objective": "Explain sampling distributions and the central limit theorem and compute confidence intervals in Python.",
+              "description": "This topic covers sampling methods, sampling bias, the law of large numbers, the central limit theorem, standard error, confidence intervals for means and proportions using z and t distributions, and bootstrap confidence intervals. Learners simulate the central limit theorem and interpret a confidence interval correctly, avoiding the common misinterpretation.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Hypothesis Testing",
+              "learning_objective": "Formulate hypotheses, select an appropriate test, and interpret p-values, errors, and power.",
+              "description": "This topic covers null and alternative hypotheses, p-values, significance levels, Type I and Type II errors, statistical power, one-tailed and two-tailed tests, z-tests, one-sample, two-sample, and paired t-tests, chi-square tests, ANOVA, non-parametric tests such as Mann-Whitney U, and multiple testing corrections. Learners run tests with scipy.stats and interpret results.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "A/B Testing and Experiment Design",
+              "learning_objective": "Design an A/B test, calculate sample size, and analyse results with appropriate statistical tests.",
+              "description": "This topic covers defining success and guardrail metrics, randomisation units, sample size and power calculation with statsmodels, test duration, two-proportion z-tests, novelty effects, peeking problems, sample ratio mismatch, and practical versus statistical significance. Learners analyse a conversion-rate experiment and recommend a decision.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Correlation and Linear Regression Inference",
+              "learning_objective": "Fit and interpret linear regression with statsmodels, including coefficients, p-values, and assumptions.",
+              "description": "This topic covers covariance, correlation, simple and multiple linear regression with statsmodels OLS, interpreting coefficients, standard errors, p-values, R-squared and adjusted R-squared, the linearity, independence, homoscedasticity, and normality assumptions, residual diagnostics, and multicollinearity detected with VIF. Learners interpret a regression summary table.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SQL and Database Access from Python",
+          "subject_description": "Covers SQL querying skills for data scientists and how to run queries from Python using sqlite3, SQLAlchemy, and pandas.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write SQL queries involving filtering, joins, aggregation, subqueries, common table expressions, and window functions, and run them from Python using sqlite3, SQLAlchemy, and pandas. They will be able to translate between SQL and pandas operations and solve the SQL questions that almost every data scientist interview includes.",
+          "subject_pathway_json": "This subject equips learners to retrieve and prepare data stored in relational databases, and its topics must be learned in the following order: (1) SQL Fundamentals: SELECT, WHERE, ORDER BY and LIMIT; (2) Aggregation with GROUP BY and HAVING; (3) Joins and Set Operations; (4) Subqueries and Common Table Expressions; (5) Window Functions; (6) Querying Databases from Python; (7) Translating Between SQL and pandas. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on sql and database access from python.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SQL Fundamentals: SELECT, WHERE, ORDER BY and LIMIT",
+              "learning_objective": "Write basic SQL queries to retrieve, filter, and sort data from relational tables.",
+              "description": "This topic covers relational database concepts, tables, primary and foreign keys, SELECT with aliases, WHERE with comparison, logical, IN, BETWEEN, LIKE, and IS NULL operators, DISTINCT, ORDER BY, and LIMIT. It explains NULL semantics in comparisons and logical query processing order. Learners write queries against a sample sales schema.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Aggregation with GROUP BY and HAVING",
+              "learning_objective": "Summarise data with aggregate functions, GROUP BY, and HAVING.",
+              "description": "This topic covers COUNT, SUM, AVG, MIN, MAX, COUNT DISTINCT, grouping by multiple columns, filtering groups with HAVING, the difference between WHERE and HAVING, and conditional aggregation with CASE WHEN. Learners answer questions such as finding customers with more than five orders and computing revenue per category.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Joins and Set Operations",
+              "learning_objective": "Combine tables using inner, left, right, full, self, and cross joins and set operations.",
+              "description": "This topic covers join types and their result sets, join conditions on multiple columns, self-joins for hierarchical data, anti-joins with LEFT JOIN and IS NULL, duplicate row explosion, and UNION, UNION ALL, INTERSECT, and EXCEPT. Learners solve questions such as finding customers who never placed an order.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Subqueries and Common Table Expressions",
+              "learning_objective": "Write subqueries and CTEs to break complex questions into readable steps.",
+              "description": "This topic covers scalar, row, and table subqueries, correlated subqueries, EXISTS, subqueries in FROM, common table expressions with WITH, chaining multiple CTEs, and recursive CTEs at an introductory level. Learners rewrite nested subqueries as CTEs and solve second-highest salary style questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Window Functions",
+              "learning_objective": "Apply ranking, offset, and aggregate window functions to solve analytical SQL problems.",
+              "description": "This topic covers OVER with PARTITION BY and ORDER BY, ROW_NUMBER, RANK, DENSE_RANK, NTILE, LAG, LEAD, running totals, moving averages with frame clauses, and FIRST_VALUE. Learners solve top-N per group, consecutive-day activity, and month-over-month growth questions, which are among the most frequent SQL interview tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Querying Databases from Python",
+              "learning_objective": "Connect to databases from Python and load query results into pandas safely.",
+              "description": "This topic covers sqlite3 connections and cursors, parameterised queries to prevent SQL injection, SQLAlchemy engines, pandas read_sql and to_sql, chunked reads, and DuckDB for querying files directly. Learners write a function that runs a parameterised query and returns a DataFrame.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Translating Between SQL and pandas",
+              "learning_objective": "Express the same data transformation in both SQL and pandas and choose the better tool for a task.",
+              "description": "This topic maps SELECT and WHERE to column selection and boolean filters, GROUP BY to groupby, JOIN to merge, window functions to groupby with transform, rank, and shift, and CASE WHEN to np.where. It discusses when to push computation to the database. Learners solve one problem both ways.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Machine Learning Foundations with Scikit-learn",
+          "subject_description": "Covers core machine learning concepts and the main supervised and unsupervised algorithms, implemented with scikit-learn.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the machine learning workflow, the bias-variance trade-off, and how major supervised and unsupervised algorithms work, and implement them using scikit-learn. They will be able to compare algorithms, state their assumptions and limitations, and answer the conceptual and coding questions that dominate data scientist technical rounds.",
+          "subject_pathway_json": "This subject covers the machine learning algorithms that fresh graduate data scientists are most often asked about, and its topics must be learned in the following order: (1) Machine Learning Concepts and Workflow; (2) Linear and Regularised Regression; (3) Logistic Regression for Classification; (4) k-Nearest Neighbours and Naive Bayes; (5) Decision Trees; (6) Ensemble Methods: Bagging, Random Forests and Boosting; (7) Support Vector Machines; (8) Unsupervised Learning: Clustering; (9) Dimensionality Reduction with PCA. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on machine learning foundations with scikit-learn.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Machine Learning Concepts and Workflow",
+              "learning_objective": "Explain supervised, unsupervised, and reinforcement learning and describe the end-to-end ML workflow.",
+              "description": "This topic covers learning paradigms, regression versus classification, the workflow from problem framing and data collection to training, evaluation, deployment, and monitoring, training, validation, and test sets, overfitting and underfitting, the bias-variance trade-off, and the no free lunch theorem. Learners answer conceptual questions with clear examples.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Linear and Regularised Regression",
+              "learning_objective": "Implement linear, Ridge, Lasso, and ElasticNet regression and explain the effect of regularisation.",
+              "description": "This topic covers the linear regression model, the mean squared error cost, gradient descent versus closed-form solutions, L1 and L2 regularisation, feature selection by Lasso, the importance of scaling, and polynomial features. Learners implement gradient descent from scratch in NumPy and compare it with scikit-learn's LinearRegression.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Logistic Regression for Classification",
+              "learning_objective": "Implement logistic regression and interpret its coefficients, probabilities, and decision threshold.",
+              "description": "This topic covers the sigmoid function, log-odds, log loss, maximum likelihood, regularisation, multiclass strategies such as one-versus-rest and softmax, interpreting coefficients as odds ratios, threshold tuning, and class_weight for imbalance. Learners train a scikit-learn LogisticRegression model and explain why it is a classifier despite its name.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "k-Nearest Neighbours and Naive Bayes",
+              "learning_objective": "Explain and implement k-nearest neighbours and Naive Bayes and describe their assumptions and limitations.",
+              "description": "This topic covers distance metrics, choosing k, the curse of dimensionality, scaling needs, and computational cost for KNN, and Bayes' theorem, the conditional independence assumption, Gaussian, Multinomial, and Bernoulli variants, and Laplace smoothing for Naive Bayes. Learners implement KNN from scratch and apply Naive Bayes to text classification.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Decision Trees",
+              "learning_objective": "Explain how decision trees split data and control their complexity, and implement them in scikit-learn.",
+              "description": "This topic covers recursive partitioning, Gini impurity, entropy and information gain, variance reduction for regression, stopping criteria and pruning with max_depth, min_samples_leaf, and ccp_alpha, feature importance, and interpretability with plot_tree. Learners compute a Gini split by hand and train a tree in scikit-learn.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Ensemble Methods: Bagging, Random Forests and Boosting",
+              "learning_objective": "Compare bagging and boosting and apply random forests, gradient boosting, XGBoost, and LightGBM.",
+              "description": "This topic covers bootstrap aggregation, random feature subsets in random forests, out-of-bag error, AdaBoost, gradient boosting on residuals, learning rate and number of estimators, XGBoost, LightGBM, and CatBoost, stacking and voting, and why ensembles reduce variance or bias. Learners train and compare a random forest and a gradient boosting model.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Support Vector Machines",
+              "learning_objective": "Explain margin maximisation and kernels in SVMs and apply SVC with appropriate hyperparameters.",
+              "description": "This topic covers maximum margin classifiers, support vectors, hard and soft margins, the C parameter, the kernel trick with linear, polynomial, and RBF kernels, the gamma parameter, scaling requirements, and computational limits on large data. Learners train SVC models and explain the effect of C and gamma.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Unsupervised Learning: Clustering",
+              "learning_objective": "Apply k-means, hierarchical clustering, and DBSCAN and evaluate clusters.",
+              "description": "This topic covers k-means objective and initialisation with k-means++, choosing k with the elbow method and silhouette score, hierarchical agglomerative clustering and dendrograms, linkage methods, DBSCAN density parameters, and clustering limitations. Learners segment customers using k-means and interpret the clusters.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dimensionality Reduction with PCA",
+              "learning_objective": "Explain principal component analysis and apply it to reduce dimensionality and visualise data.",
+              "description": "This topic covers the curse of dimensionality, PCA via eigen decomposition and SVD, explained variance ratio, choosing the number of components, the need for standardisation, and limitations of linear projections, with a brief comparison to t-SNE and UMAP for visualisation. Learners apply PCA in scikit-learn and interpret loadings.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Model Evaluation, Validation and Tuning",
+          "subject_description": "Covers evaluation metrics, validation strategies, data leakage, hyperparameter tuning, imbalanced data, and model interpretability.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to select appropriate evaluation metrics, validate models correctly with cross-validation, detect and prevent data leakage, tune hyperparameters efficiently, handle imbalanced datasets, and explain model predictions. They will be able to defend their evaluation choices in interviews, which distinguishes strong candidates from those who only know algorithms.",
+          "subject_pathway_json": "This subject teaches how to measure and improve model performance reliably, and its topics must be learned in the following order: (1) Regression Metrics; (2) Classification Metrics and the Confusion Matrix; (3) Cross-Validation Strategies; (4) Data Leakage and How to Prevent It; (5) Hyperparameter Tuning; (6) Handling Imbalanced Datasets; (7) Model Interpretability and Explainability. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on model evaluation, validation and tuning.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Regression Metrics",
+              "learning_objective": "Compute and choose among MAE, MSE, RMSE, R-squared, and MAPE for regression problems.",
+              "description": "This topic covers mean absolute error, mean squared error, root mean squared error, R-squared and adjusted R-squared, mean absolute percentage error and its issues near zero, sensitivity of each metric to outliers, and aligning metrics with business cost. Learners compute metrics with scikit-learn and justify a choice for a pricing scenario.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Classification Metrics and the Confusion Matrix",
+              "learning_objective": "Compute and interpret accuracy, precision, recall, F1, ROC-AUC, and PR-AUC and choose metrics for the business context.",
+              "description": "This topic covers the confusion matrix, accuracy and its failure on imbalanced data, precision, recall, specificity, F1 and F-beta, ROC curves and AUC, precision-recall curves, log loss, macro and weighted averaging, and threshold selection. Learners compute metrics from a confusion matrix by hand and with scikit-learn.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Cross-Validation Strategies",
+              "learning_objective": "Apply k-fold, stratified, group, and time series cross-validation appropriately.",
+              "description": "This topic covers hold-out validation, k-fold and stratified k-fold, leave-one-out, GroupKFold for grouped data, TimeSeriesSplit for temporal data, cross_val_score and cross_validate, and nested cross-validation for unbiased estimates. Learners choose and implement the right scheme for a given dataset.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Leakage and How to Prevent It",
+              "learning_objective": "Identify target leakage and train-test contamination and restructure code to prevent them.",
+              "description": "This topic explains target leakage from future information, preprocessing fitted on the full dataset, duplicate records across splits, leakage in time series, and leakage through feature engineering such as target encoding. It shows how pipelines prevent leakage. Learners spot leakage in a flawed notebook and fix it.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Hyperparameter Tuning",
+              "learning_objective": "Tune hyperparameters with grid search, random search, and Bayesian optimisation.",
+              "description": "This topic covers parameters versus hyperparameters, GridSearchCV, RandomizedSearchCV, HalvingGridSearchCV, Bayesian optimisation with Optuna, choosing search spaces, the scoring parameter, refitting, and avoiding overfitting the validation set. Learners tune a gradient boosting model and report the best configuration.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Imbalanced Datasets",
+              "learning_objective": "Apply resampling, class weights, and threshold tuning to improve models on imbalanced data.",
+              "description": "This topic covers the problems imbalanced data causes, choosing suitable metrics, random over- and under-sampling, SMOTE with imbalanced-learn, class_weight parameters, threshold moving, and resampling only inside cross-validation folds. Learners compare approaches on a fraud detection style dataset.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Model Interpretability and Explainability",
+              "learning_objective": "Explain model predictions using feature importance, permutation importance, partial dependence, and SHAP.",
+              "description": "This topic covers global versus local explanations, impurity-based versus permutation importance, partial dependence and ICE plots, SHAP values, LIME, interpreting linear model coefficients, and fairness and bias considerations. Learners generate SHAP explanations for a tree model and explain them in plain language.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Feature Engineering and ML Pipelines",
+          "subject_description": "Covers encoding, scaling, feature creation and selection, and building reproducible scikit-learn pipelines.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to transform raw variables into informative features, encode categorical data, scale numeric data, select features, and assemble preprocessing and models into reproducible scikit-learn pipelines. They will be able to explain why pipelines prevent leakage and build an end-to-end pipeline during a live coding or take-home interview.",
+          "subject_pathway_json": "This subject turns cleaned data into model-ready features within reproducible workflows, and its topics must be learned in the following order: (1) Encoding Categorical Variables; (2) Feature Scaling and Transformation; (3) Creating New Features; (4) Feature Selection Techniques; (5) Building Pipelines with Pipeline and ColumnTransformer; (6) Saving, Loading and Serving Models. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on feature engineering and ml pipelines.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Encoding Categorical Variables",
+              "learning_objective": "Apply one-hot, ordinal, frequency, and target encoding and choose an approach based on cardinality.",
+              "description": "This topic covers nominal versus ordinal variables, OneHotEncoder with handle_unknown, OrdinalEncoder, pandas get_dummies, the dummy variable trap, frequency encoding, target encoding with smoothing and leakage risk, and strategies for high-cardinality features. Learners encode a mixed-type dataset.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Feature Scaling and Transformation",
+              "learning_objective": "Apply standardisation, normalisation, robust scaling, and power transforms and explain which algorithms need them.",
+              "description": "This topic covers StandardScaler, MinMaxScaler, RobustScaler, log transforms, Box-Cox and Yeo-Johnson power transforms, binning with KBinsDiscretizer, and which algorithms are sensitive to scale, such as KNN, SVM, and gradient-based models, versus tree models. Learners scale features correctly using training statistics only.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Creating New Features",
+              "learning_objective": "Engineer features from dates, text, aggregates, and interactions to improve model performance.",
+              "description": "This topic covers extracting date parts, cyclical encoding with sine and cosine, lag and rolling features, group-level aggregates, ratio and interaction features, polynomial features, simple text features such as length and counts, and domain-driven features. Learners create features for a customer churn dataset.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Feature Selection Techniques",
+              "learning_objective": "Select informative features using filter, wrapper, and embedded methods.",
+              "description": "This topic covers variance thresholds, correlation filtering, univariate tests with SelectKBest, mutual information, recursive feature elimination, L1-based selection, tree-based importance with SelectFromModel, and multicollinearity. Learners reduce a wide dataset's features and compare model performance before and after.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Pipelines with Pipeline and ColumnTransformer",
+              "learning_objective": "Build end-to-end scikit-learn pipelines that combine preprocessing for different column types with a model.",
+              "description": "This topic covers Pipeline and make_pipeline, ColumnTransformer for numeric and categorical branches, SimpleImputer inside pipelines, accessing step parameters with double-underscore names for grid search, FunctionTransformer, and custom transformers. Learners build and tune a complete pipeline on a mixed-type dataset.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Saving, Loading and Serving Models",
+              "learning_objective": "Persist trained pipelines and expose them for predictions through a simple API.",
+              "description": "This topic covers saving models with joblib and pickle, versioning artefacts, ensuring the same preprocessing at inference, building a minimal prediction endpoint with FastAPI or Flask, input validation, and an introduction to experiment tracking with MLflow and model monitoring for drift. Learners save a pipeline and serve predictions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Deep Learning Fundamentals with Python",
+          "subject_description": "Covers neural network fundamentals and building, training, and evaluating models with PyTorch and Keras.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain how neural networks learn through forward propagation, loss functions, backpropagation, and optimisers, and build and train simple networks in PyTorch or TensorFlow Keras. They will be able to describe CNNs, RNNs, and transformers at a conceptual level and answer the introductory deep learning questions asked of fresh graduate data scientists.",
+          "subject_pathway_json": "This subject introduces deep learning at the depth expected in fresher data scientist interviews, and its topics must be learned in the following order: (1) Neural Network Fundamentals; (2) Implementing a Neural Network from Scratch in NumPy; (3) Optimisers and Regularisation in Deep Learning; (4) Building Models with PyTorch; (5) Building Models with TensorFlow Keras; (6) CNNs, RNNs and Transformers Overview. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on deep learning fundamentals with python.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Neural Network Fundamentals",
+              "learning_objective": "Explain neurons, layers, activation functions, forward propagation, and backpropagation.",
+              "description": "This topic covers perceptrons, multilayer networks, weights and biases, activation functions including sigmoid, tanh, ReLU, and softmax, forward propagation, loss functions such as MSE and cross-entropy, the chain rule in backpropagation, and vanishing and exploding gradients. Learners explain why non-linear activations are necessary.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing a Neural Network from Scratch in NumPy",
+              "learning_objective": "Implement forward and backward passes of a small neural network using NumPy.",
+              "description": "This topic covers initialising weights, matrix-based forward propagation, computing loss, deriving gradients for a two-layer network, gradient descent updates, and training on a toy dataset. It reinforces the link between linear algebra and deep learning. Learners implement and train the network and verify that the loss decreases.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Optimisers and Regularisation in Deep Learning",
+              "learning_objective": "Compare optimisers and regularisation techniques and explain their effect on training.",
+              "description": "This topic covers batch, mini-batch, and stochastic gradient descent, momentum, RMSProp, Adam, learning rate schedules, weight initialisation, dropout, L2 weight decay, batch normalisation, early stopping, and data augmentation. Learners diagnose overfitting from training curves and recommend fixes.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Models with PyTorch",
+              "learning_objective": "Build, train, and evaluate a neural network using PyTorch tensors, modules, and training loops.",
+              "description": "This topic covers tensors and autograd, nn.Module, layers, loss functions, optimisers, Dataset and DataLoader, writing a training and validation loop, train and eval modes, moving computation to GPU, and saving model state. Learners train a classifier on a tabular or image dataset.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Building Models with TensorFlow Keras",
+              "learning_objective": "Build, compile, train, and evaluate neural networks with the Keras Sequential and Functional APIs.",
+              "description": "This topic covers the Sequential and Functional APIs, Dense and Dropout layers, compile with optimiser, loss, and metrics, fit with validation data, callbacks such as EarlyStopping and ModelCheckpoint, evaluate and predict, and saving models. Learners build a Keras model and compare the experience with PyTorch.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "CNNs, RNNs and Transformers Overview",
+              "learning_objective": "Describe convolutional, recurrent, and transformer architectures and the problems each solves.",
+              "description": "This topic covers convolution, pooling, and feature maps in CNNs for images, recurrent networks, LSTMs, and GRUs for sequences, attention and the transformer architecture, pre-trained models and transfer learning, and an introduction to large language models and embeddings. Learners match architectures to example use cases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Text and Time Series Data Analysis",
+          "subject_description": "Covers working with text data for NLP and with time series for forecasting, two specialised data types frequently featured in interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to preprocess text, convert it into numerical features, and build a text classifier, and to analyse time series for trend and seasonality, test for stationarity, and build and evaluate basic forecasting models. They will be able to discuss approaches and pitfalls for both data types in interview case studies.",
+          "subject_pathway_json": "This subject extends Python data skills to two specialised data types commonly encountered in industry projects, and its topics must be learned in the following order: (1) Text Preprocessing for NLP; (2) Text Vectorisation and Embeddings; (3) Text Classification and Sentiment Analysis; (4) Time Series Components and Stationarity; (5) Forecasting Models; (6) Evaluating Time Series Models. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on text and time series data analysis.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Text Preprocessing for NLP",
+              "learning_objective": "Clean and normalise text using tokenisation, stop-word removal, stemming, and lemmatisation.",
+              "description": "This topic covers lowercasing, removing punctuation and noise with regex, tokenisation with NLTK and spaCy, stop words, stemming versus lemmatisation, n-grams, and handling emojis and special characters. Learners build a reusable text cleaning function and apply it to product reviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Text Vectorisation and Embeddings",
+              "learning_objective": "Convert text into numerical features using bag-of-words, TF-IDF, and word embeddings.",
+              "description": "This topic covers CountVectorizer, TfidfVectorizer, vocabulary size, sparse matrices, n-gram ranges, word embeddings such as Word2Vec and GloVe, sentence embeddings from transformer models, and cosine similarity. Learners compute TF-IDF features and find the most similar documents.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Text Classification and Sentiment Analysis",
+              "learning_objective": "Build and evaluate a text classification pipeline for tasks such as sentiment analysis.",
+              "description": "This topic covers building a TF-IDF and logistic regression or Naive Bayes pipeline, evaluating with precision, recall, and F1, inspecting misclassifications, lexicon-based sentiment with VADER, and fine-tuning pre-trained transformers with Hugging Face at an introductory level. Learners build a sentiment classifier end to end.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Time Series Components and Stationarity",
+              "learning_objective": "Decompose time series into trend, seasonality, and residuals and test for stationarity.",
+              "description": "This topic covers time series components, seasonal decomposition with statsmodels, stationarity, the augmented Dickey-Fuller test, differencing, autocorrelation and partial autocorrelation plots, and white noise. Learners decompose a monthly sales series and transform it to stationarity.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Forecasting Models",
+              "learning_objective": "Build baseline, ARIMA-family, and machine learning forecasting models and compare them.",
+              "description": "This topic covers naive and moving average baselines, exponential smoothing and Holt-Winters, ARIMA and SARIMA with statsmodels, Prophet, and framing forecasting as supervised learning with lag features and gradient boosting. Learners forecast a series and compare models against a baseline.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Evaluating Time Series Models",
+              "learning_objective": "Evaluate forecasts using time-aware validation and appropriate error metrics.",
+              "description": "This topic covers why random splits fail for time series, walk-forward validation and TimeSeriesSplit, forecast horizons, MAE, RMSE, MAPE, and MASE, residual analysis, and avoiding look-ahead leakage in features. Learners implement walk-forward validation for a forecasting model.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Writing Efficient, Tested and Clean Python",
+          "subject_description": "Covers performance profiling, memory management, concurrency, testing, and code quality practices for data science code.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to profile and optimise slow Python code, explain memory management and the Global Interpreter Lock, choose between threading, multiprocessing, and asynchronous approaches, write unit tests with pytest, and follow PEP 8 and clean-code practices. These skills show interviewers that a candidate can write maintainable, production-quality code.",
+          "subject_pathway_json": "This subject develops the engineering quality expected of data scientists who write production code, and its topics must be learned in the following order: (1) Profiling and Optimising Python Code; (2) Memory Management and Garbage Collection; (3) Concurrency: GIL, Threading, Multiprocessing and Asyncio; (4) Unit Testing with pytest; (5) Code Quality, PEP 8 and Pythonic Style. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on writing efficient, tested and clean python.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Profiling and Optimising Python Code",
+              "learning_objective": "Profile code to find bottlenecks and apply optimisation techniques such as vectorization and caching.",
+              "description": "This topic covers timeit and %timeit, cProfile, line_profiler, memory_profiler, choosing better algorithms and data structures, vectorization, caching, avoiding repeated work in loops, and acceleration with Numba or Cython at an introductory level. Learners profile and speed up a slow feature computation function.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Memory Management and Garbage Collection",
+              "learning_objective": "Explain Python's reference counting, garbage collection, and strategies to reduce memory use.",
+              "description": "This topic covers reference counting, the cyclic garbage collector, sys.getrefcount and sys.getsizeof, memory leaks from lingering references in notebooks, __slots__, generators for streaming, and memory-mapped arrays. Learners explain how Python frees memory and reduce memory in a data loading script.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Concurrency: GIL, Threading, Multiprocessing and Asyncio",
+              "learning_objective": "Choose between threading, multiprocessing, and asyncio based on whether work is CPU-bound or I/O-bound.",
+              "description": "This topic explains the Global Interpreter Lock, CPU-bound versus I/O-bound tasks, the threading module, multiprocessing and process pools, concurrent.futures executors, asyncio basics with async and await, joblib parallelism used in scikit-learn n_jobs, and free-threaded Python developments. Learners parallelise a data processing task.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Unit Testing with pytest",
+              "learning_objective": "Write unit tests with pytest for data processing functions, including fixtures and parametrisation.",
+              "description": "This topic covers why testing matters for data code, writing test functions and assertions, pytest fixtures, parametrised tests, testing exceptions, testing DataFrames with pandas.testing utilities, mocking external calls, and test coverage. Learners write tests for a data cleaning function, including edge cases.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Code Quality, PEP 8 and Pythonic Style",
+              "learning_objective": "Refactor code to follow PEP 8 and Pythonic idioms and explain clean-code principles.",
+              "description": "This topic covers PEP 8 naming and layout conventions, PEP 20 the Zen of Python, docstrings, meaningful names, small functions, DRY, idioms such as enumerate, zip, unpacking, and context managers, and tooling with Ruff, Black, and mypy. Learners refactor a messy notebook function into clean, Pythonic code.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Science Tools, Environments and Workflow",
+          "subject_description": "Covers Jupyter, virtual environments, package management, Git, reproducibility, and cloud and big data tools used in data science teams.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to set up reproducible Python environments, work productively in Jupyter, use Git for version control and collaboration, structure data science projects, and describe the role of cloud platforms and big data tools such as Spark. Interviewers use these questions to assess whether a fresh graduate can work effectively in a team.",
+          "subject_pathway_json": "This subject covers the tools and practices that surround Python code in a professional data science workflow, and its topics must be learned in the following order: (1) Jupyter Notebooks and IDEs; (2) Virtual Environments and Package Management; (3) Version Control with Git and GitHub; (4) Project Structure and Reproducibility; (5) Big Data and Cloud Platforms Overview. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on data science tools, environments and workflow.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Jupyter Notebooks and IDEs",
+              "learning_objective": "Use Jupyter notebooks effectively and explain their strengths and weaknesses compared with scripts and IDEs.",
+              "description": "This topic covers Jupyter cells, kernels, magic commands, hidden state and execution-order pitfalls, restarting and running all cells, converting notebooks to scripts, JupyterLab, VS Code, and Google Colab, and when to move code from notebooks into modules. Learners describe a reproducible notebook practice.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Virtual Environments and Package Management",
+              "learning_objective": "Create isolated environments and manage dependencies with pip, venv, conda, and modern tools.",
+              "description": "This topic covers why isolation matters, venv, pip and requirements files, version pinning, conda environments and environment.yml, pyproject.toml, and modern tools such as Poetry and uv. It explains dependency conflicts and reproducibility. Learners outline commands to recreate a project's environment on a new machine.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Version Control with Git and GitHub",
+              "learning_objective": "Use Git commands and collaboration workflows to manage data science code.",
+              "description": "This topic covers repositories, staging, commits, branches, merging, resolving conflicts, rebasing basics, remotes, pull requests, code review, .gitignore for data and secrets, and tools such as DVC for data versioning and nbstripout for notebooks. Learners describe a feature-branch workflow.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Project Structure and Reproducibility",
+              "learning_objective": "Organise a data science project for reproducibility and collaboration.",
+              "description": "This topic covers project templates such as Cookiecutter Data Science, separating raw and processed data, configuration files, random seeds, documenting assumptions, README files, Docker containers at a conceptual level, and experiment tracking. Learners design a folder structure and explain how another person would reproduce their results.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Big Data and Cloud Platforms Overview",
+              "learning_objective": "Describe when to use distributed tools such as PySpark and the role of cloud ML platforms.",
+              "description": "This topic covers the limits of single-machine pandas, distributed computing concepts, PySpark DataFrames and lazy evaluation, Dask and Polars as alternatives, data warehouses such as BigQuery and Snowflake, and managed ML services such as AWS SageMaker, Azure ML, and Vertex AI. Learners explain how they would process a dataset too large for memory.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Python Coding Interview Problem Solving",
+          "subject_description": "Covers the algorithmic problem-solving patterns and live coding techniques used in data scientist coding rounds.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to approach live coding problems methodically, apply common algorithmic patterns such as hashing, two pointers, sliding windows, binary search, and recursion in Python, analyse time and space complexity, and communicate their reasoning while coding. This prepares them for the online assessments and live coding rounds that most data scientist hiring processes include.",
+          "subject_pathway_json": "This subject prepares learners for the algorithmic coding rounds used in data scientist hiring, and its topics must be learned in the following order: (1) Problem-Solving Framework for Live Coding; (2) Hashing and Frequency Counting Patterns; (3) Two Pointers and Sliding Window; (4) Sorting and Searching Algorithms; (5) Stacks, Queues, Linked Lists and Trees in Python; (6) Data-Focused Coding Challenges. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on python coding interview problem solving.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Problem-Solving Framework for Live Coding",
+              "learning_objective": "Apply a structured approach to clarify, plan, code, and test solutions while thinking aloud.",
+              "description": "This topic covers clarifying requirements and edge cases, working through examples, stating a brute-force approach, optimising, writing clean code, testing with examples, analysing complexity, and communicating throughout. It also covers handling hints and getting stuck, and the formats of online assessments on platforms such as HackerRank and LeetCode. Learners practise the framework on sample problems.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Hashing and Frequency Counting Patterns",
+              "learning_objective": "Solve array and string problems using dictionaries and sets for constant-time lookups.",
+              "description": "This topic covers the two-sum pattern, duplicate detection, anagram checks, first non-repeating character, frequency-based top-k problems, and subarray sums with prefix sums and hash maps. Learners implement optimal solutions in Python and compare them with brute-force approaches.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Two Pointers and Sliding Window",
+              "learning_objective": "Solve sequence problems using two-pointer and sliding-window techniques.",
+              "description": "This topic covers opposite-direction two pointers on sorted arrays, removing duplicates in place, merging sorted arrays, fixed-size sliding windows for moving averages, variable-size windows for the longest substring without repeating characters, and maximum subarray with Kadane's algorithm. Learners implement each pattern in Python.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sorting and Searching Algorithms",
+              "learning_objective": "Implement binary search and common sorting algorithms and analyse their complexity.",
+              "description": "This topic covers linear and binary search, the bisect module, binary search on answer spaces, bubble, insertion, merge, and quick sort, stability, Python's Timsort, and heapq for top-k and median problems. Learners implement binary search and merge sort and explain their complexity.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Stacks, Queues, Linked Lists and Trees in Python",
+              "learning_objective": "Implement basic data structures in Python and solve classic problems with them.",
+              "description": "This topic covers stacks with lists for balanced parentheses, queues with deque, linked list implementation and reversal, binary trees and binary search trees, depth-first and breadth-first traversal, and an introduction to graphs with adjacency lists. Learners implement reversal of a linked list and level-order tree traversal.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data-Focused Coding Challenges",
+              "learning_objective": "Solve data-manipulation coding problems that combine Python, pandas, and statistics.",
+              "description": "This topic covers implementing metrics such as precision, recall, and RMSE from scratch, computing moving averages, sampling from a weighted distribution, implementing k-means or train-test split manually, parsing logs into tables, and pandas take-home style tasks under time limits. Learners solve several timed data-focused problems.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Case Studies, Projects and Behavioral Interview Preparation",
+          "subject_description": "Covers product and business case questions, presenting portfolio projects, behavioral answers, and ethical and legal considerations for data scientists.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to structure answers to data science case studies, define metrics for business problems, present their academic and personal projects convincingly, and answer behavioral questions using the STAR method. They will also be able to discuss data privacy, ethics, and responsible AI, and prepare questions and logistics for the full interview process.",
+          "subject_pathway_json": "This subject brings technical knowledge together for the case, project, and behavioral stages of the interview process, and its topics must be learned in the following order: (1) The Data Scientist Role and Interview Process; (2) Data Science Case Study Interviews; (3) Product Sense and Metrics Questions; (4) Presenting Portfolio Projects and Resume Walkthroughs; (5) Behavioral Questions with the STAR Method; (6) Data Ethics, Privacy and Responsible AI; (7) Offer Evaluation and Interview Logistics. Each topic builds on the previous one so that learners can confidently answer both conceptual and hands-on interview questions on case studies, projects and behavioral interview preparation.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Data Scientist Role and Interview Process",
+              "learning_objective": "Describe the responsibilities of data scientist roles and the stages of a typical hiring process.",
+              "description": "This topic covers differences between data analyst, data scientist, machine learning engineer, and data engineer roles, typical responsibilities in IT services, product companies, and startups, the stages of resume screening, online assessments, technical rounds, case studies, and HR interviews, and how to research a company and role before applying.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Science Case Study Interviews",
+              "learning_objective": "Structure an end-to-end answer to an open-ended data science case study.",
+              "description": "This topic covers clarifying the business objective, defining success metrics, identifying data sources, proposing features and models, choosing evaluation methods, considering deployment and monitoring, and discussing trade-offs. It includes common cases such as churn prediction, recommendation systems, fraud detection, and demand forecasting. Learners practise structured verbal answers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Product Sense and Metrics Questions",
+              "learning_objective": "Define, prioritise, and diagnose product and business metrics in interview scenarios.",
+              "description": "This topic covers north-star and guardrail metrics, funnel metrics, retention and engagement measures, investigating sudden metric drops by segmenting data, distinguishing internal from external causes, and connecting metrics to experiments. Learners answer questions such as why daily active users fell by ten percent.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting Portfolio Projects and Resume Walkthroughs",
+              "learning_objective": "Present academic and personal projects clearly, highlighting decisions, results, and lessons learned.",
+              "description": "This topic covers writing a data science resume for fresh graduates, selecting and structuring portfolio projects on GitHub and Kaggle, explaining problem, data, approach, results, and impact, defending design choices, discussing limitations and improvements, and avoiding overstating contributions. Learners prepare a three-minute walkthrough of a project.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioral Questions with the STAR Method",
+              "learning_objective": "Answer behavioral and HR questions using the STAR method with relevant examples.",
+              "description": "This topic covers the Situation, Task, Action, Result structure, common questions on teamwork, conflict, failure, deadlines, learning new tools, and explaining technical work to non-technical stakeholders, questions such as tell me about yourself and why data science, and preparing questions to ask interviewers. Learners draft STAR stories from their academic experience.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Ethics, Privacy and Responsible AI",
+              "learning_objective": "Explain ethical, privacy, and legal obligations that affect data science work and discuss them in interviews.",
+              "description": "This topic covers algorithmic bias and fairness, transparency and explainability, informed consent, data minimisation, anonymisation and pseudonymisation, India's Digital Personal Data Protection Act 2023, the GDPR, the EU AI Act at an overview level, licensing of datasets and models, and responsible use of generative AI. Learners discuss an ethical dilemma scenario.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Offer Evaluation and Interview Logistics",
+              "learning_objective": "Prepare for interview logistics and evaluate job offers responsibly and professionally.",
+              "description": "This topic covers preparing for remote and in-person interviews, technical setup for online assessments, following up after interviews, handling rejection and feedback, understanding offer components such as fixed and variable pay, probation and notice periods, background verification, reviewing service agreements or bonds carefully, and communicating acceptance or decline professionally.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Scientist",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Python"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

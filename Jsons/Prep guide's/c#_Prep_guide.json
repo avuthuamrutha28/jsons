@@ -1,0 +1,1975 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "C# Interview Prep Guide for Fresh Graduates in Gaming",
+      "proficiency_pathway_description": "A complete, sequenced interview preparation pathway for fresh graduates applying for Game Developer roles that use C#. It covers the language, computer science fundamentals, game mathematics, Unity engine scripting, gameplay, AI, networking, optimisation, professional tooling, industry knowledge and the full interview process, with each topic tagged for whether code examples are required.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to write correct, efficient and readable C# code and explain how it executes on .NET, Mono and IL2CPP. They will be able to apply object-oriented design, generics, delegates, events and LINQ, and reason about memory, garbage collection and allocation-free code to protect frame rate. They will be able to solve data structure and algorithm problems in live coding rounds, apply vector, trigonometric and quaternion mathematics to gameplay, and build gameplay systems in Unity using the MonoBehaviour lifecycle, physics, input, prefabs and ScriptableObjects. They will be able to implement coroutines and async code, apply design patterns such as State, Observer, Command and Object Pool, program game AI including A* pathfinding, and explain multiplayer networking concepts. Finally, they will be able to debug and profile games, use version control and testing professionally, present a strong portfolio, understand intellectual property and contract obligations, and perform confidently in technical, take-home and behavioural interviews.",
+      "proficiency_pathway_pathway_json": "This proficiency pathway prepares fresh graduates for Game Developer interviews in the gaming industry with C# as the core skill. It begins with C# language fundamentals and object-oriented programming, advances through modern language features, memory and performance, and data structures and algorithms, then builds the game-specific mathematics and Unity engine knowledge needed to implement gameplay. It continues with asynchronous programming, architecture and design patterns, game AI, presentation systems, multiplayer networking, debugging and optimisation, and professional engineering practices, and concludes with industry knowledge, portfolio building and complete interview readiness. The pathway contains 17 subjects and 112 topics, sequenced as follows: 1. C# Language Fundamentals; 2. Object-Oriented Programming in C#; 3. Advanced C# Language Features; 4. Memory Management and Performance in C#; 5. Data Structures and Algorithms for Games; 6. Mathematics for Game Development; 7. Unity Engine Fundamentals with C# Scripting; 8. Gameplay Programming: Input, Physics and Character Control; 9. Asynchronous Programming and Concurrency; 10. Game Architecture and Design Patterns; 11. Game AI Programming; 12. User Interface, Audio, Animation and Visual Effects Scripting; 13. Multiplayer and Networking Fundamentals; 14. Debugging, Profiling and Optimisation; 15. Testing, Version Control and Development Tools; 16. Game Development Process, Industry Knowledge and Portfolio; 17. Interview Readiness: Technical Rounds, Take-Home Tests and Behavioural Questions.",
+      "no_of_subjects": "17",
+      "subjects": [
+        {
+          "subject_name": "C# Language Fundamentals",
+          "subject_description": "This subject covers the core syntax and building blocks of C# and the .NET runtime that every game programming interview assumes, from types and operators to control flow, methods, strings and exception handling.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain how C# code is compiled and executed on .NET and Mono, declare and use value and reference types correctly, write clean control flow and methods with ref, out and in parameters, manipulate strings and collections safely, and handle exceptions in a way that keeps a game running. They will also be able to predict the output of short code snippets that interviewers commonly use to test fundamentals.",
+          "subject_pathway_json": "The C# Language Fundamentals subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. The .NET and Mono Runtime, CLR and IL2CPP; 2. Value Types, Reference Types and Built-in Data Types; 3. Operators, Expressions and Control Flow; 4. Methods, Parameters and Overloading; 5. Arrays, Strings and Basic Collections; 6. Exception Handling; 7. Namespaces, Access Modifiers and Code Organisation.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The .NET and Mono Runtime, CLR and IL2CPP",
+              "learning_objective": "Explain how C# source code becomes running code in a game, from compilation to Intermediate Language, JIT or AOT compilation, and execution on the CLR, Mono or IL2CPP.",
+              "description": "This topic covers the C# compiler, Common Intermediate Language, the Common Language Runtime, Just-In-Time versus Ahead-Of-Time compilation, and why consoles and iOS require AOT. It explains Unity's Mono and IL2CPP scripting backends, managed versus unmanaged code, assemblies and namespaces, .NET Standard versus .NET versions, and the practical consequences for game builds such as code stripping, build size and reflection limits. Learners prepare to answer conceptual interview questions about how their scripts actually run on target platforms.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Value Types, Reference Types and Built-in Data Types",
+              "learning_objective": "Distinguish value types from reference types and choose appropriate built-in numeric, boolean, character and string types for game data.",
+              "description": "This topic covers int, long, float, double, decimal, bool, char, byte and string, their sizes and ranges, and why games favour float. It explains value versus reference semantics, assignment copying behaviour, default values, implicit and explicit conversions, casting, integer overflow with checked and unchecked, floating-point precision and comparison with an epsilon, var type inference, const versus readonly, and nullable value types. Interview snippets asking what a variable holds after assignment or comparison are practised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Operators, Expressions and Control Flow",
+              "learning_objective": "Write correct conditional and looping logic using C# operators, switch expressions and loop constructs.",
+              "description": "This topic covers arithmetic, relational, logical, bitwise and assignment operators, operator precedence, short-circuit evaluation, integer division and modulo, the ternary, null-coalescing and null-conditional operators, if-else chains, classic switch statements, switch expressions with pattern matching, for, foreach, while and do-while loops, break, continue and return. It highlights bitwise flags for layers and masks, off-by-one errors, and modifying a collection inside foreach. Learners practise predicting the output of tricky expression snippets.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Methods, Parameters and Overloading",
+              "learning_objective": "Implement methods using value, ref, out, in and params parameters, optional and named arguments, and method overloading.",
+              "description": "This topic covers method declaration, return types, void, expression-bodied members, local functions, passing by value versus by reference, ref, out and in parameter modifiers, params arrays, optional parameters with defaults, named arguments, method overloading resolution, recursion and stack depth, and static versus instance methods. It explains why passing a reference type by value still allows mutation of the object, a frequent interview trap, and shows TryGet-style methods that use out parameters common in game code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Arrays, Strings and Basic Collections",
+              "learning_objective": "Use arrays, multidimensional and jagged arrays, strings and StringBuilder efficiently in game code.",
+              "description": "This topic covers single, multidimensional and jagged arrays for grids and tilemaps, array bounds, Array methods, string immutability, interning, interpolation, formatting, comparison with StringComparison, StringBuilder for repeated concatenation, and the garbage cost of building strings every frame for UI. It introduces List<T> and Dictionary<TKey,TValue> basics, iteration and indexing. Learners practise writing and debugging snippets such as reversing strings, counting characters and traversing a 2D grid, which appear frequently in fresher coding rounds.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Exception Handling",
+              "learning_objective": "Implement robust error handling with try, catch, finally, custom exceptions and guard clauses without hurting game performance.",
+              "description": "This topic covers the exception hierarchy, try-catch-finally, multiple catch blocks, exception filters with when, throw versus throw ex and stack trace preservation, custom exception classes, the using statement and IDisposable, guard clauses, and common exceptions such as NullReferenceException, IndexOutOfRangeException and InvalidOperationException. It explains why exceptions should not drive normal gameplay flow, their performance cost, and how unhandled exceptions surface in Unity's console. Learners practise predicting execution order when finally blocks and returns interact.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Namespaces, Access Modifiers and Code Organisation",
+              "learning_objective": "Organise C# code using namespaces, assemblies and access modifiers, and follow standard C# naming conventions.",
+              "description": "This topic covers namespaces and using directives, global and file-scoped namespaces, public, private, protected, internal, protected internal and private protected modifiers, default accessibility, partial classes, Unity assembly definition files to reduce compile times, and Microsoft C# naming and formatting conventions such as PascalCase and camelCase. It explains encapsulation through access control and why serialised private fields are preferred over public fields in game scripts. Interviewers use these questions to judge code readability and professional habits.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Object-Oriented Programming in C#",
+          "subject_description": "This subject covers object-oriented design in C#, including classes, structs, the four pillars of OOP, interfaces, abstract classes, properties, static members and SOLID principles, as applied to modelling game entities.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to model game entities such as players, enemies, weapons and items using classes, structs, interfaces and inheritance, explain and demonstrate encapsulation, inheritance, polymorphism and abstraction with code, choose between abstract classes and interfaces, apply SOLID principles, and justify when composition is a better choice than inheritance. They will be able to answer the OOP questions that dominate fresher game developer interviews with clear examples.",
+          "subject_pathway_json": "The Object-Oriented Programming in C# subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Classes, Objects and Constructors; 2. Properties, Indexers and Encapsulation; 3. Inheritance and Polymorphism; 4. Abstract Classes and Interfaces; 5. Structs, Enums and Records; 6. Static Members, Static Classes and Extension Methods; 7. Composition over Inheritance and SOLID Principles.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Classes, Objects and Constructors",
+              "learning_objective": "Create classes and objects with fields, constructors, constructor chaining and object initialisers.",
+              "description": "This topic covers class declaration, fields, instantiation with new, default and parameterised constructors, constructor overloading and chaining with this and base, static constructors, object initialiser syntax, the this keyword, object lifetime and references, and records for immutable data. It contrasts plain C# constructors with Unity components, which must not use constructors for initialisation and instead rely on Awake and Start. Learners practise questions such as how many objects a snippet creates and which constructor runs first.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Properties, Indexers and Encapsulation",
+              "learning_objective": "Apply encapsulation using properties, auto-properties, init accessors, validation logic and indexers.",
+              "description": "This topic covers fields versus properties, get and set accessors, auto-implemented properties, private setters, read-only and init-only properties, computed properties, validation inside setters such as clamping health, backing fields, indexers for grid and inventory classes, and expression-bodied members. It explains that Unity does not serialise properties by default and shows the SerializeField attribute and field-targeted attributes. Interview questions about why encapsulation matters and how to protect game state from invalid values are practised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Inheritance and Polymorphism",
+              "learning_objective": "Implement inheritance hierarchies with virtual, override, new, sealed and base, and demonstrate runtime polymorphism.",
+              "description": "This topic covers base and derived classes, single inheritance in C#, virtual and override methods, method hiding with new and its pitfalls, sealed classes and methods, calling base implementations, upcasting and downcasting, the is and as operators, compile-time versus runtime polymorphism, and the object base class methods ToString, Equals and GetHashCode. A typical example models Enemy, Zombie and Boss types. Learners practise predicting which method runs when a derived object is held in a base-type variable.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Abstract Classes and Interfaces",
+              "learning_objective": "Compare abstract classes with interfaces and implement interfaces such as IDamageable and IInteractable in game code.",
+              "description": "This topic covers abstract classes and abstract members, interface declaration and implementation, multiple interface implementation, explicit interface implementation, default interface methods, interface segregation, and when to choose each construct. It shows gameplay interfaces such as IDamageable, IInteractable and ISaveable, and querying components through interfaces with GetComponent and TryGetComponent. The classic interview question on the differences between abstract classes and interfaces is practised with clear, game-flavoured examples.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Structs, Enums and Records",
+              "learning_objective": "Decide when to use structs, enums, flags enums and records, and implement them correctly.",
+              "description": "This topic covers struct declaration, value semantics, struct constructors, readonly structs, the risks of mutable structs, when structs beat classes for small data such as Vector3, enums with explicit values, Flags enums with bitwise operations for abilities or states, enum conversions and parsing, and records and record structs for value equality. It explains why modifying transform.position.x directly fails to compile in Unity due to struct copies. Learners practise snippets demonstrating struct copy behaviour.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Static Members, Static Classes and Extension Methods",
+              "learning_objective": "Use static fields, methods and classes appropriately and write extension methods for game utilities.",
+              "description": "This topic covers static fields and methods, static classes, static constructors, shared state risks, constants, utility classes such as math helpers, extension methods and their syntax, extension methods on Unity types such as Vector3 and Transform, and how static state persists across scene loads or when domain reload is disabled in the Unity editor. It discusses the testability problems of global static state and its relationship to the Singleton pattern, a frequent interview discussion point.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Composition over Inheritance and SOLID Principles",
+              "learning_objective": "Evaluate designs using SOLID principles and justify composition over deep inheritance hierarchies in games.",
+              "description": "This topic covers the Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation and Dependency Inversion principles, coupling and cohesion, the fragile base class problem, the diamond problem and why C# avoids multiple class inheritance, and how component-based game engines favour composition. It walks through refactoring a monolithic Player class into Health, Movement and Inventory components. Learners practise explaining these principles with concrete before-and-after code during design discussions.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Advanced C# Language Features",
+          "subject_description": "This subject covers the intermediate and advanced C# features used heavily in modern game code, including generics, delegates, events, lambdas, LINQ, collections, nullable reference types, pattern matching and attributes.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write type-safe reusable code with generics and constraints, build event-driven gameplay systems with delegates, Action, Func and events, use lambdas and LINQ while understanding their allocation costs, choose the right collection for a gameplay problem, and apply pattern matching, attributes and reflection. They will be able to explain closures, event unsubscription and memory leaks, which interviewers frequently probe.",
+          "subject_pathway_json": "The Advanced C# Language Features subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Generics and Generic Constraints; 2. Delegates, Action, Func and Lambdas; 3. Events and the Observer Mechanism; 4. Collections: List, Dictionary, HashSet, Queue and Stack; 5. LINQ and Its Performance Trade-offs; 6. IEnumerable, Iterators and yield; 7. Nullable Types, Null Handling and Pattern Matching; 8. Attributes and Reflection.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Generics and Generic Constraints",
+              "learning_objective": "Implement generic classes and methods with constraints to build reusable game systems such as object pools and singletons.",
+              "description": "This topic covers generic type parameters, generic methods, generic classes, constraints such as where T : class, struct, new(), a base class or an interface, default(T), covariance and contravariance with in and out, and how generics avoid boxing compared with object-based collections. It demonstrates a generic ObjectPool<T>, a generic Singleton<T> MonoBehaviour and Unity's generic GetComponent<T>. Learners practise writing and explaining generic code during live coding interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Delegates, Action, Func and Lambdas",
+              "learning_objective": "Use delegates, built-in Action and Func types, lambda expressions and closures correctly.",
+              "description": "This topic covers delegate declaration and invocation, multicast delegates, Action, Func and Predicate, anonymous methods, lambda expressions, closures and captured variables, the classic loop variable capture bug, static lambdas, and the heap allocations caused by closures in per-frame code. It shows callbacks for timers, input handling and UI buttons. Learners practise predicting output for closure snippets inside loops and explaining how delegates enable decoupled gameplay code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Events and the Observer Mechanism",
+              "learning_objective": "Implement events with the event keyword, EventHandler and UnityEvent, and prevent leaks through correct unsubscription.",
+              "description": "This topic covers the event keyword and how it restricts delegate access, EventHandler and EventArgs conventions, raising events safely with the null-conditional operator, subscribing and unsubscribing, memory leaks and errors caused by forgotten subscriptions on destroyed objects, subscribing in OnEnable and unsubscribing in OnDisable, UnityEvent versus C# events in the Inspector, and static event buses for game-wide messages such as OnPlayerDied or OnScoreChanged. Interview discussions of event-driven architecture are practised.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Collections: List, Dictionary, HashSet, Queue and Stack",
+              "learning_objective": "Choose and use the appropriate .NET collection for a gameplay problem based on access patterns and complexity.",
+              "description": "This topic covers List<T>, Dictionary<TKey,TValue>, HashSet<T>, Queue<T>, Stack<T>, LinkedList<T>, SortedDictionary and SortedSet, their time complexity for add, remove and lookup, capacity pre-allocation, TryGetValue, custom key equality with IEquatable and GetHashCode, read-only collections, and iterating while modifying. Game examples include inventories, spawn queues, undo stacks and visited sets for pathfinding. Learners practise justifying a collection choice, which is a common interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "LINQ and Its Performance Trade-offs",
+              "learning_objective": "Write LINQ queries for game data and evaluate when LINQ should be avoided in performance-critical code.",
+              "description": "This topic covers LINQ method and query syntax, Where, Select, OrderBy, GroupBy, First, FirstOrDefault, Any, All, Count, Sum and Aggregate, deferred versus immediate execution, multiple enumeration bugs, ToList and ToArray, and the allocations LINQ introduces through enumerators and delegates. It contrasts LINQ in editor tools, loading and menus with hand-written loops inside Update. Learners practise writing queries such as finding the nearest enemy or top scores and explaining the performance trade-off.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "IEnumerable, Iterators and yield",
+              "learning_objective": "Implement custom iterators with yield return and explain how they underpin Unity coroutines.",
+              "description": "This topic covers IEnumerable and IEnumerator interfaces, how foreach works, iterator methods with yield return and yield break, lazy evaluation, the compiler-generated state machine, implementing IEnumerable on a custom collection, and the direct link between C# iterators and Unity coroutines, where yield return null, WaitForSeconds and WaitUntil drive execution across frames. Learners practise predicting the order of execution in iterator snippets, a classic way interviewers test deeper language understanding.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Nullable Types, Null Handling and Pattern Matching",
+              "learning_objective": "Handle null values safely and use modern pattern matching, while understanding Unity's custom null behaviour.",
+              "description": "This topic covers nullable value types, nullable reference types and annotations, the null-coalescing, null-coalescing assignment and null-conditional operators, type, property, relational and logical patterns, switch expressions, and deconstruction. It explains Unity's overloaded == operator for destroyed objects, why ?. and ?? can bypass that check on UnityEngine.Object, and the safe alternatives. Learners practise identifying null-related bugs in snippets, a very common source of game crashes and interview questions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Attributes and Reflection",
+              "learning_objective": "Use attributes to control serialisation and editor behaviour, and explain the costs and limits of reflection.",
+              "description": "This topic covers declaring and applying attributes, built-in attributes such as Obsolete and Serializable, Unity attributes including SerializeField, Header, Tooltip, Range, RequireComponent, HideInInspector and ContextMenu, creating custom attributes, reading attributes with reflection, Type, GetMethod and GetField, the performance cost of reflection, and IL2CPP code stripping issues with link.xml. Learners practise explaining how Unity uses reflection to find message methods such as Update.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Memory Management and Performance in C#",
+          "subject_description": "This subject covers how C# manages memory and why it matters for frame rate, including the stack and heap, garbage collection, boxing, allocation-free coding patterns, Span and object pooling.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain stack versus heap allocation and how the garbage collector works in .NET and Unity, identify code that allocates every frame, eliminate boxing and unnecessary allocations, apply object pooling and caching, and reason about frame budgets such as 16.67 milliseconds at 60 FPS. They will be able to answer the performance questions that distinguish strong game programming candidates from general software candidates.",
+          "subject_pathway_json": "The Memory Management and Performance in C# subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Stack, Heap and Object Lifetime; 2. Garbage Collection in .NET and Unity; 3. Boxing, Unboxing and Hidden Allocations; 4. Writing Allocation-Free Gameplay Code; 5. Object Pooling; 6. Span, Memory, Unsafe Code and Native Collections.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Stack, Heap and Object Lifetime",
+              "learning_objective": "Explain how value and reference types are stored on the stack and heap and how object lifetime is determined.",
+              "description": "This topic covers stack frames, heap allocation, where locals, fields, struct members and array elements live, references and pointers conceptually, object lifetime and reachability, the difference between scope and lifetime, and common misconceptions such as value types always living on the stack. It connects memory layout to cache efficiency and data-oriented design in games. Learners practise drawing memory diagrams for short snippets, a technique interviewers use to probe understanding.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Garbage Collection in .NET and Unity",
+              "learning_objective": "Describe how garbage collection works in .NET and Unity and analyse how GC spikes cause frame hitches.",
+              "description": "This topic covers mark-and-sweep collection, generations in .NET, the Boehm-Demers-Weiser collector used by Unity, incremental garbage collection, stop-the-world pauses, why GC spikes cause stutter, GC.Collect and when to call it during loading screens, finalizers, IDisposable and the dispose pattern, weak references, and Unity's native versus managed memory including UnityEngine.Object lifecycles and Resources.UnloadUnusedAssets. Learners practise explaining garbage collection behaviour and its gameplay impact during interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Boxing, Unboxing and Hidden Allocations",
+              "learning_objective": "Identify boxing and other hidden allocations in C# code and rewrite them to be allocation-free.",
+              "description": "This topic covers boxing and unboxing mechanics, boxing through object parameters, non-generic collections, interfaces on structs and string formatting, enum dictionary keys in older runtimes, closures, params arrays, LINQ, string concatenation, foreach over certain collections, Unity APIs that return new arrays such as GetComponents and Physics.RaycastAll, and their non-allocating alternatives such as RaycastNonAlloc. Learners practise spotting allocations in code review snippets and rewriting them.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Allocation-Free Gameplay Code",
+              "learning_objective": "Apply caching, pre-allocation and reuse techniques to keep Update loops free of garbage.",
+              "description": "This topic covers caching component references in Awake, avoiding Find and GetComponent in Update, comparing tags with CompareTag, caching WaitForSeconds in coroutines, pre-sizing lists, reusing buffers, using StringBuilder and cached strings for UI text, avoiding Camera.main lookups in older versions, structs for small data, and frame budget thinking at 30, 60 and 120 FPS. It includes before-and-after refactoring of a wasteful script. Learners practise the optimisation reasoning interviewers expect.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Object Pooling",
+              "learning_objective": "Implement an object pool for projectiles or enemies and evaluate when pooling is worthwhile.",
+              "description": "This topic covers why Instantiate and Destroy are expensive, the object pool pattern, pre-warming pools, Get and Release operations, resetting pooled object state, handling pool exhaustion through growth or recycling, Unity's built-in UnityEngine.Pool.ObjectPool<T>, pooling particle systems and audio sources, and pitfalls such as lingering coroutines or event subscriptions on reused objects. Implementing a bullet pool is one of the most common practical coding tasks in game developer interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Span, Memory, Unsafe Code and Native Collections",
+              "learning_objective": "Explain modern high-performance memory tools in C# and when they are useful in game development.",
+              "description": "This topic covers Span<T> and ReadOnlySpan<T>, stackalloc, Memory<T>, ArrayPool<T>, ref returns and ref locals, unsafe code and fixed pointers, the unmanaged constraint, and Unity's NativeArray and NativeList used with the Job System, including manual disposal and allocator types such as Temp, TempJob and Persistent. It explains why these tools reduce garbage and improve cache locality. Learners practise describing these features at an awareness level suitable for a fresher interview.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Structures and Algorithms for Games",
+          "subject_description": "This subject covers the data structures, algorithms and complexity analysis tested in technical coding rounds, with emphasis on the structures and problems that appear in game development such as grids, graphs, priority queues and spatial partitioning.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to analyse time and space complexity using Big-O notation, implement and use arrays, linked lists, stacks, queues, hash tables, trees, heaps and graphs in C#, solve common interview problems with searching, sorting, recursion, two pointers and dynamic programming, and apply grid and graph traversal to game problems such as flood fill and pathfinding. They will be able to talk through their solution clearly during live coding rounds.",
+          "subject_pathway_json": "The Data Structures and Algorithms for Games subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Big-O Complexity Analysis; 2. Arrays, Strings and Two-Pointer Techniques; 3. Linked Lists, Stacks and Queues; 4. Hash Tables and Sets; 5. Trees, Heaps and Priority Queues; 6. Graphs, BFS, DFS and Grid Traversal; 7. Searching and Sorting Algorithms; 8. Recursion, Backtracking and Dynamic Programming; 9. Spatial Data Structures.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Big-O Complexity Analysis",
+              "learning_objective": "Analyse the time and space complexity of algorithms and game loops using Big-O notation.",
+              "description": "This topic covers Big-O, Big-Omega and Big-Theta, constant, logarithmic, linear, linearithmic, quadratic and exponential growth, best, average and worst case, amortised analysis such as List<T> growth, space complexity, and why an O(n squared) collision check across all objects becomes a problem with many entities. Learners practise analysing nested loops and recursive functions verbally, as interviewers commonly ask candidates to state the complexity of their own solution.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Arrays, Strings and Two-Pointer Techniques",
+              "learning_objective": "Solve classic array and string interview problems using iteration, two pointers and sliding windows.",
+              "description": "This topic covers array traversal, in-place modification, reversing, rotating, finding duplicates, two-sum with a dictionary, two-pointer techniques, sliding windows, prefix sums, string palindromes, anagram checks and character frequency counting. Each problem is written in C# with attention to edge cases such as empty input and off-by-one boundaries. These problems form the backbone of the first coding round in many game studio and general software interviews for fresh graduates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Linked Lists, Stacks and Queues",
+              "learning_objective": "Implement linked lists, stacks and queues in C# and apply them to game problems such as undo systems and turn order.",
+              "description": "This topic covers singly and doubly linked lists, insertion, deletion, reversal and cycle detection, stack operations and use cases such as undo and redo, bracket matching and state history, queue operations for event processing, spawn waves and turn-based order, circular buffers for input buffering and replays, and implementing a stack and queue with arrays. Learners practise writing these structures from scratch, which interviewers use to test pointer and reference reasoning.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Hash Tables and Sets",
+              "learning_objective": "Explain how hash tables work and use Dictionary and HashSet to solve lookup-heavy problems efficiently.",
+              "description": "This topic covers hashing functions, buckets, collision resolution through chaining and open addressing, load factor and resizing, average and worst-case complexity, overriding GetHashCode and Equals correctly for custom keys, and problems such as first non-repeating character, grouping anagrams and detecting duplicates. Game examples include item lookups by ID, spatial hashing for neighbour queries and caching. Learners practise explaining hash table internals and solving lookup problems in C#.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Trees, Heaps and Priority Queues",
+              "learning_objective": "Implement and traverse binary trees and heaps, and use priority queues for scheduling and pathfinding.",
+              "description": "This topic covers binary trees, binary search trees, insertion, search and deletion, depth-first traversals in-order, pre-order and post-order, breadth-first level order traversal, tree height and balance, min-heaps and max-heaps, heapify, PriorityQueue<TElement,TPriority> in .NET 6 and later, and game uses such as scene hierarchies, behaviour trees, quadtrees and the A* open set. Learners practise recursive tree problems frequently asked in technical rounds.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Graphs, BFS, DFS and Grid Traversal",
+              "learning_objective": "Represent graphs and grids in C# and apply breadth-first and depth-first search to game problems.",
+              "description": "This topic covers graph terminology, adjacency lists and matrices, directed and weighted graphs, breadth-first search for shortest unweighted paths, depth-first search, connected components, cycle detection, topological sort for dependency ordering such as tech trees, flood fill for paint tools and territory, grid neighbour enumeration with four and eight directions, and maze generation and solving. Learners practise grid-based problems, which are very common in game developer coding tests.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Searching and Sorting Algorithms",
+              "learning_objective": "Implement binary search and common sorting algorithms and compare their trade-offs.",
+              "description": "This topic covers linear and binary search, binary search on answers, bubble, selection and insertion sort, merge sort, quicksort, heap sort and counting sort, stability, in-place sorting, average and worst-case complexity, using Array.Sort and List.Sort with Comparison delegates and IComparer, and sorting game data such as leaderboards and render order by depth. Learners practise implementing merge sort or quicksort from memory and explaining why one is chosen over another.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Recursion, Backtracking and Dynamic Programming",
+              "learning_objective": "Solve problems using recursion, backtracking and dynamic programming with memoisation and tabulation.",
+              "description": "This topic covers base and recursive cases, call stack depth and stack overflow, converting recursion to iteration, backtracking for permutations, subsets and puzzle solving such as Sudoku or N-Queens, dynamic programming with memoisation and bottom-up tabulation, and classic problems such as Fibonacci, climbing stairs, coin change, grid paths and longest common subsequence. Game examples include puzzle solvers and procedural generation. Learners practise identifying overlapping subproblems during interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Spatial Data Structures",
+              "learning_objective": "Explain spatial partitioning structures and evaluate their use for collision detection and proximity queries.",
+              "description": "This topic covers the broad phase and narrow phase of collision detection, uniform grids and spatial hashing, quadtrees and octrees, bounding volume hierarchies, k-d trees, binary space partitioning, sweep and prune, and how engines such as Unity use these internally for physics and culling. It explains how spatial structures reduce neighbour queries from quadratic to near-linear cost. Learners practise discussing design trade-offs in a game-specific technical interview.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Mathematics for Game Development",
+          "subject_description": "This subject covers the applied mathematics that game programmers use daily and that interviewers test directly, including vectors, trigonometry, matrices, transforms, quaternions, interpolation, intersection tests and probability.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to apply vector arithmetic, dot and cross products, trigonometry and interpolation to gameplay problems such as movement, aiming, field-of-view checks and smooth camera follow, explain coordinate spaces, matrices and quaternions, implement basic intersection tests, and use randomness and probability for loot and procedural content. They will be able to solve the whiteboard maths questions common in game programming interviews.",
+          "subject_pathway_json": "The Mathematics for Game Development subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Vectors and Vector Operations; 2. Dot Product, Cross Product and Their Applications; 3. Trigonometry and Angles; 4. Coordinate Spaces, Matrices and Transforms; 5. Rotations, Euler Angles and Quaternions; 6. Interpolation, Easing and Smoothing; 7. Intersection and Collision Mathematics; 8. Randomness, Probability and Procedural Generation Basics.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Vectors and Vector Operations",
+              "learning_objective": "Apply vector addition, subtraction, scaling, magnitude and normalisation to movement and direction problems.",
+              "description": "This topic covers points versus vectors, 2D and 3D vectors, addition and subtraction, scalar multiplication, magnitude and sqrMagnitude, normalisation, direction from one object to another, distance checks without square roots, Unity's Vector2, Vector3 and Mathf utilities, frame-rate independent movement with Time.deltaTime, and clamping speed. Learners practise writing code to move an object toward a target at constant speed, a very common interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dot Product, Cross Product and Their Applications",
+              "learning_objective": "Use dot and cross products to solve gameplay problems such as facing checks, field of view and surface normals.",
+              "description": "This topic covers the dot product formula and its geometric meaning, angle between vectors, determining whether a target is in front of or behind, field-of-view cone checks, projection of one vector onto another, the cross product, perpendicular vectors and surface normals, determining left or right with the sign of the cross product, and handedness in Unity's left-handed coordinate system. Learners practise implementing an enemy vision cone check, a favourite game interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Trigonometry and Angles",
+              "learning_objective": "Apply sine, cosine, tangent and atan2 to rotation, orbiting and aiming problems.",
+              "description": "This topic covers degrees and radians, Mathf.Deg2Rad and Rad2Deg, sine and cosine on the unit circle, polar to Cartesian conversion, circular and orbital motion, Mathf.Atan2 for aiming a turret or rotating a sprite toward the mouse, oscillation with Mathf.Sin for bobbing effects, angle wrapping, Mathf.DeltaAngle, and spawning objects evenly around a circle. Learners practise deriving and coding these formulas, as interviewers often request them on a whiteboard.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Coordinate Spaces, Matrices and Transforms",
+              "learning_objective": "Explain world, local, view and screen spaces and how matrices transform points between them.",
+              "description": "This topic covers world, local, object, view, clip and screen space, parent-child transform hierarchies, translation, rotation and scale matrices, matrix multiplication order, homogeneous coordinates, the model-view-projection pipeline, TransformPoint, InverseTransformPoint and TransformDirection, Camera.ScreenToWorldPoint and WorldToScreenPoint, and converting a mouse click into a world ray. Learners practise explaining these spaces conceptually and converting between them in short Unity code snippets.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Rotations, Euler Angles and Quaternions",
+              "learning_objective": "Compare Euler angles with quaternions and apply Quaternion methods for smooth, gimbal-lock-free rotations.",
+              "description": "This topic covers Euler angles and gimbal lock, axis-angle representation, quaternions conceptually as rotations without full mathematical derivation, why Unity stores rotation as a Quaternion, Quaternion.Euler, LookRotation, AngleAxis, FromToRotation, RotateTowards, Slerp versus Lerp, combining rotations through multiplication and its order, and the common mistake of editing quaternion x, y, z, w components directly. Learners practise writing code to smoothly rotate a character toward a target.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Interpolation, Easing and Smoothing",
+              "learning_objective": "Implement linear interpolation, easing curves and damping for smooth motion and camera behaviour.",
+              "description": "This topic covers Lerp, LerpUnclamped, InverseLerp, Slerp, MoveTowards, SmoothDamp, the frame-rate dependent Lerp with deltaTime pitfall and the exponential decay fix, easing functions such as ease-in and ease-out, AnimationCurve, Bezier and Catmull-Rom splines for paths, and remapping values between ranges. Learners practise implementing a smooth camera follow and explaining why naive lerping behaves differently at different frame rates, a well-known interview discussion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Intersection and Collision Mathematics",
+              "learning_objective": "Implement basic intersection tests between points, circles, spheres, rectangles and rays.",
+              "description": "This topic covers point-in-rectangle and point-in-circle tests, circle-circle and sphere-sphere overlap, axis-aligned bounding box overlap, ray-sphere and ray-plane intersection, line segment intersection, the separating axis theorem at a conceptual level, signed distance, and reflection vectors for bouncing projectiles using Vector3.Reflect. Learners practise writing AABB and circle collision checks by hand, which interviewers use to test applied maths without relying on a physics engine.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Randomness, Probability and Procedural Generation Basics",
+              "learning_objective": "Apply random number generation, weighted probability and noise to loot, spawning and procedural content.",
+              "description": "This topic covers pseudo-random number generators and seeds, UnityEngine.Random versus System.Random, deterministic randomness for replays and multiplayer, uniform and weighted random selection for loot tables, shuffling with Fisher-Yates, expected value, pity systems, Perlin noise for terrain, random points inside circles and spheres, and the legal and ethical considerations of disclosing loot box odds in regulated markets. Learners practise implementing a weighted loot table in C#.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Unity Engine Fundamentals with C# Scripting",
+          "subject_description": "This subject covers the Unity engine concepts every C# game developer is expected to know, including the editor, GameObjects and components, the MonoBehaviour lifecycle, prefabs, ScriptableObjects, serialisation, scenes and asset management.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain Unity's component-based architecture, write MonoBehaviour scripts that use lifecycle methods in the correct order, communicate between components and GameObjects, build reusable prefabs and data-driven ScriptableObjects, manage scenes and persistent objects, and explain serialisation rules and asset loading options. They will also be able to discuss how these ideas map to other engines such as Godot with C#, preparing them for engine-focused interview questions.",
+          "subject_pathway_json": "The Unity Engine Fundamentals with C# Scripting subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Unity Editor, Project Structure and Workflow; 2. GameObjects, Components and Transforms; 3. MonoBehaviour Lifecycle and Execution Order; 4. Script Communication Between Objects; 5. Prefabs, Prefab Variants and Instantiation; 6. ScriptableObjects and Data-Driven Design; 7. Serialisation and the Inspector; 8. Scenes, Scene Management and Persistence; 9. Asset Management: Resources, Asset Bundles and Addressables.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Unity Editor, Project Structure and Workflow",
+              "learning_objective": "Describe the Unity editor windows, project folder conventions and the basic workflow from scene setup to build.",
+              "description": "This topic covers the Scene, Game, Hierarchy, Project, Inspector and Console windows, project folder conventions, the Assets and Packages folders, the Package Manager, meta files and GUIDs, render pipelines including Built-in, URP and HDRP at an awareness level, Build Settings and target platforms, Player Settings, play mode and its changes being lost, and LTS release versions. It briefly compares Unity with Unreal Engine and Godot. Interviewers often open with questions about the candidate's engine workflow.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "GameObjects, Components and Transforms",
+              "learning_objective": "Explain the GameObject-component model and manipulate GameObjects, components and transforms from C#.",
+              "description": "This topic covers GameObjects as containers, components as behaviour, the Transform component and hierarchy, parenting and SetParent, GetComponent, TryGetComponent, GetComponentInChildren, AddComponent, RequireComponent, enabling and disabling components versus SetActive on GameObjects, tags and layers, Instantiate and Destroy with delays, and DontDestroyOnLoad. Learners practise writing code that finds, modifies and creates GameObjects at runtime and explaining the cost of lookup methods.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "MonoBehaviour Lifecycle and Execution Order",
+              "learning_objective": "Explain the order of MonoBehaviour event functions and choose the correct method for initialisation, updates and cleanup.",
+              "description": "This topic covers Awake, OnEnable, Start, FixedUpdate, Update, LateUpdate, OnGUI, OnDisable, OnDestroy and OnApplicationQuit, when each is called, the difference between Awake and Start for dependency setup, why physics belongs in FixedUpdate and camera follow in LateUpdate, Script Execution Order settings, DefaultExecutionOrder, and why constructors should not be used in MonoBehaviours. Learners practise predicting the console output order for scripts, one of the most frequently asked Unity interview questions.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Script Communication Between Objects",
+              "learning_objective": "Implement communication between GameObjects using references, events, interfaces and messages, and evaluate each approach.",
+              "description": "This topic covers serialised Inspector references, GetComponent on collision targets, FindObjectOfType and its cost, SendMessage and BroadcastMessage and why they are discouraged, C# events and UnityEvents, interface-based interactions, ScriptableObject event channels, static managers and singletons, and dependency injection frameworks such as Zenject or VContainer at an awareness level. Learners practise choosing a communication approach for scenarios such as updating the UI when the player takes damage.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Prefabs, Prefab Variants and Instantiation",
+              "learning_objective": "Create and instantiate prefabs, prefab variants and nested prefabs to build reusable game objects.",
+              "description": "This topic covers creating prefabs, prefab instances and overrides, applying and reverting overrides, nested prefabs, prefab variants for enemy types, instantiating prefabs with position, rotation and parent, referencing prefabs in scripts, prefab mode, and avoiding the mistake of modifying the prefab asset instead of the instance at runtime. Learners practise writing a spawner script that instantiates prefabs at random spawn points, a common take-home and practical interview task.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "ScriptableObjects and Data-Driven Design",
+              "learning_objective": "Use ScriptableObjects to separate game data from behaviour and build data-driven systems.",
+              "description": "This topic covers creating ScriptableObject classes with CreateAssetMenu, storing configuration data such as weapon stats, enemy definitions and level settings, sharing data between scenes without singletons, runtime modification pitfalls in the editor versus builds, ScriptableObject-based event channels and runtime sets, and comparing ScriptableObjects with JSON or CSV data files. Learners practise building a weapon data asset used by a shooting script and explaining the benefits of data-driven design to designers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Serialisation and the Inspector",
+              "learning_objective": "Explain Unity's serialisation rules and expose data safely to the Inspector.",
+              "description": "This topic covers which field types Unity serialises, public versus SerializeField private fields, the Serializable attribute on custom classes and structs, NonSerialized, SerializeReference for polymorphic data, why dictionaries and properties are not serialised by default, OnValidate, Inspector attributes such as Range, Header, Tooltip and Space, field renaming with FormerlySerializedAs, and JSON serialisation with JsonUtility versus Newtonsoft Json. Learners practise interview questions about why a field does not appear in the Inspector.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Scenes, Scene Management and Persistence",
+              "learning_objective": "Implement scene loading, additive scenes and persistent data across scenes.",
+              "description": "This topic covers SceneManager.LoadScene, LoadSceneAsync with loading screens and progress bars, additive scene loading for large worlds, unloading scenes, the sceneLoaded event, DontDestroyOnLoad managers and duplicate prevention, passing data between scenes through static classes, ScriptableObjects or persistent managers, and bootstrap scene patterns. Learners practise writing an asynchronous loading screen script and explaining trade-offs between persistence approaches.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Asset Management: Resources, Asset Bundles and Addressables",
+              "learning_objective": "Compare Unity's asset loading approaches and explain when to use Addressables over Resources.",
+              "description": "This topic covers direct references, the Resources folder and its drawbacks, AssetBundles, the Addressables system with labels, groups and asynchronous loading, reference counting and releasing assets, remote content delivery for live games and downloadable content, memory implications of loaded assets, and build size management. Learners practise explaining why large studios avoid the Resources folder and how Addressables support live operations, a growing topic in modern game interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Gameplay Programming: Input, Physics and Character Control",
+          "subject_description": "This subject covers programming the moment-to-moment gameplay that players feel, including input handling, physics, collisions, raycasting, character controllers, cameras, time and game state.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to read player input with both the legacy Input Manager and the new Input System, move characters using Rigidbody physics or CharacterController, detect collisions and triggers, use raycasts and layer masks for shooting and ground checks, build camera follow systems, use time correctly for pausing and slow motion, and implement game state such as health, scoring and spawning. They will be able to build and explain small playable prototypes in interviews and take-home tests.",
+          "subject_pathway_json": "The Gameplay Programming: Input, Physics and Character Control subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Handling Player Input; 2. Rigidbody Physics and Forces; 3. Colliders, Collisions and Triggers; 4. Raycasting, Overlap Queries and Layer Masks; 5. Character Controllers and Movement Systems; 6. Camera Systems; 7. Time, Frame Rate and Pausing; 8. Gameplay Systems: Health, Damage, Scoring and Spawning.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Handling Player Input",
+              "learning_objective": "Implement player input using the legacy Input Manager and the new Input System, including rebinding and multiple devices.",
+              "description": "This topic covers Input.GetAxis, GetAxisRaw, GetKeyDown, GetKey and GetButton, mouse and touch input, the Input System package with Input Actions, action maps, bindings, PlayerInput component and callback contexts, gamepad support, local multiplayer devices, key rebinding, input buffering for responsive controls, and reading input in Update while applying physics in FixedUpdate. Learners practise writing a movement script with both systems and explaining why input should not be read inside FixedUpdate.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Rigidbody Physics and Forces",
+              "learning_objective": "Apply Rigidbody physics, forces, velocity and physics materials to create believable movement.",
+              "description": "This topic covers Rigidbody and Rigidbody2D, mass, drag, gravity, AddForce with ForceMode options, setting velocity directly, kinematic bodies, MovePosition and MoveRotation, interpolation and extrapolation for smooth visuals, continuous collision detection for fast objects, physics materials for friction and bounciness, constraints, the fixed timestep, and why moving a Rigidbody through its Transform causes problems. Learners practise implementing a jump with variable height and explaining tunnelling in physics questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Colliders, Collisions and Triggers",
+              "learning_objective": "Implement collision and trigger responses and explain the requirements for collision events to fire.",
+              "description": "This topic covers primitive, mesh and composite colliders, convex mesh limits, OnCollisionEnter, Stay and Exit, OnTriggerEnter, Stay and Exit, 2D variants, the Collision object, contact points and impulse, which Rigidbody and collider combinations generate events, layer collision matrix configuration, and common bugs such as missing Rigidbodies or mismatched 2D and 3D components. Learners practise writing a pickup and damage-on-touch script and debugging why a trigger event does not fire.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Raycasting, Overlap Queries and Layer Masks",
+              "learning_objective": "Use raycasts, shape casts and overlap queries with layer masks for shooting, ground checks and line of sight.",
+              "description": "This topic covers Physics.Raycast and RaycastHit, RaycastAll and RaycastNonAlloc, SphereCast and BoxCast, OverlapSphere and OverlapSphereNonAlloc, LayerMask creation and bitwise layer operations, QueryTriggerInteraction, ray from camera through mouse position, hitscan weapons, ground detection for jumping, line-of-sight checks for AI, and visualising rays with Debug.DrawRay and Gizmos. Learners practise writing a hitscan shooting script and a grounded check, both common practical interview tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Character Controllers and Movement Systems",
+              "learning_objective": "Implement first-person, third-person and 2D platformer character movement and compare controller approaches.",
+              "description": "This topic covers the CharacterController component and Move versus SimpleMove, Rigidbody-based controllers, kinematic custom controllers, camera-relative movement, slopes and steps, gravity accumulation, coyote time and jump buffering for responsive platforming, acceleration and deceleration curves, dashing, and how game feel is shaped by these parameters. Learners practise building a 2D platformer or third-person controller and justifying design choices, frequently requested in take-home assignments.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Camera Systems",
+              "learning_objective": "Implement camera follow, orbit and shake behaviours and explain when to use Cinemachine.",
+              "description": "This topic covers perspective and orthographic cameras, field of view, camera follow in LateUpdate with smoothing, look-ahead, dead zones, orbit cameras with mouse input, camera collision avoidance, screen shake with noise, split-screen viewports, Cinemachine virtual cameras, priorities, blends and Confiner, and pixel-perfect 2D cameras. Learners practise writing a smooth follow camera and explaining why camera code runs in LateUpdate, a typical Unity interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Time, Frame Rate and Pausing",
+              "learning_objective": "Use deltaTime, fixedDeltaTime, timeScale and unscaled time correctly for frame-rate independent gameplay.",
+              "description": "This topic covers Time.deltaTime, Time.fixedDeltaTime, Time.time, Time.unscaledDeltaTime, timeScale for pausing and slow motion, the effects of timeScale on physics, animations and coroutines, WaitForSecondsRealtime, frame-rate independence, target frame rate and VSync, variable versus fixed timestep game loops, and building countdown and cooldown timers. Learners practise implementing a pause menu and ability cooldown and explaining why forgetting deltaTime causes faster movement on faster machines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Gameplay Systems: Health, Damage, Scoring and Spawning",
+              "learning_objective": "Design and implement core gameplay systems such as health, damage, scoring, spawning and win or lose conditions.",
+              "description": "This topic covers health components with damage and healing, invulnerability frames, damage types and modifiers, death handling and events, score and combo systems, wave and timed spawners, spawn point selection, difficulty scaling, collectibles, checkpoints and respawning, and game state management for start, play, pause and game over. Learners practise building these systems in a modular way using interfaces and events, reflecting the practical tasks set in many game developer interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Asynchronous Programming and Concurrency",
+          "subject_description": "This subject covers how game code handles work across multiple frames and threads, including Unity coroutines, C# async and await, Tasks, threading, synchronisation and Unity's Job System and Burst compiler.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write coroutines for timed sequences and explain how they relate to iterators, use async and await with Tasks and UniTask or Awaitable for loading and network calls, explain the main thread restriction on Unity APIs, identify race conditions and use locking correctly, and describe how the Job System and Burst compiler enable safe multithreaded performance. They will be able to compare these approaches clearly when asked in interviews.",
+          "subject_pathway_json": "The Asynchronous Programming and Concurrency subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Unity Coroutines; 2. Async and Await with Tasks; 3. Cancellation and Async Lifecycle Management; 4. Threads, Race Conditions and Synchronisation; 5. Unity Job System and Burst Compiler.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Unity Coroutines",
+              "learning_objective": "Implement coroutines for timed and multi-frame behaviour and explain their lifecycle and limitations.",
+              "description": "This topic covers StartCoroutine and StopCoroutine, IEnumerator methods, yield return null, WaitForSeconds, WaitForSecondsRealtime, WaitForFixedUpdate, WaitForEndOfFrame, WaitUntil and WaitWhile, nested coroutines, coroutines stopping when the GameObject is deactivated or destroyed, coroutine handles, garbage from repeated WaitForSeconds allocation, and use cases such as fades, spawning waves and cooldowns. Learners practise writing a fade-out coroutine and explaining that coroutines run on the main thread and are not multithreading.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Async and Await with Tasks",
+              "learning_objective": "Use async and await with Task, ValueTask and Unity's Awaitable to write non-blocking game code.",
+              "description": "This topic covers the async and await keywords, Task and Task<T>, ValueTask, async void dangers, exception handling in async methods, Task.WhenAll and WhenAny, Task.Delay, synchronisation context and Unity's main thread continuation, Unity 2023 Awaitable, the UniTask library for allocation-free async, and the lifetime problem when an awaited method resumes after its GameObject was destroyed. Learners practise converting a coroutine into an async method and comparing both approaches.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Cancellation and Async Lifecycle Management",
+              "learning_objective": "Implement cancellation of asynchronous operations tied to object and scene lifetime.",
+              "description": "This topic covers CancellationTokenSource and CancellationToken, passing tokens through async calls, ThrowIfCancellationRequested, OperationCanceledException handling, linking tokens, cancelling when a GameObject is destroyed using destroyCancellationToken, timeouts, and preventing orphaned tasks from touching destroyed objects or leaking memory. Learners practise writing a cancellable loading or ability sequence and explaining why missing cancellation causes MissingReferenceException errors after scene changes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Threads, Race Conditions and Synchronisation",
+              "learning_objective": "Explain threads and thread safety, identify race conditions and apply synchronisation primitives correctly.",
+              "description": "This topic covers processes and threads, the Thread class and ThreadPool, Task.Run for background work, the rule that most Unity APIs must be called on the main thread, race conditions, deadlocks and starvation, the lock statement, Monitor, Interlocked operations, volatile, concurrent collections such as ConcurrentQueue for passing results back to the main thread, and immutable data. Learners practise spotting a race condition in a snippet and fixing it, a common question in concurrency rounds.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Unity Job System and Burst Compiler",
+              "learning_objective": "Describe how the C# Job System and Burst compiler enable safe, high-performance parallel code.",
+              "description": "This topic covers the motivation for data-oriented multithreading, IJob, IJobParallelFor and IJobFor, scheduling and completing jobs with JobHandle, dependencies between jobs, NativeArray and native containers, the safety system that prevents race conditions, the Burst compiler and its restrictions on managed types, and an awareness-level overview of DOTS and the Entity Component System. Learners practise writing a simple parallel job that moves many objects and explaining when the complexity is justified.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Game Architecture and Design Patterns",
+          "subject_description": "This subject covers how game codebases are structured, including the game loop, classic Gang of Four and game programming patterns, state machines, event systems, managers, dependency injection and the Entity Component System.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain the game loop, implement the design patterns most frequently used in games including Singleton, Observer, State, Command, Object Pool, Factory, Strategy and Component, critically evaluate the trade-offs of global managers and singletons, structure a small game into clear layers, and describe entity component system architecture. They will be able to discuss architecture choices confidently, which interviewers use to judge whether a candidate can work in a larger team codebase.",
+          "subject_pathway_json": "The Game Architecture and Design Patterns subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. The Game Loop; 2. Singleton Pattern and Manager Classes; 3. Observer Pattern and Event Systems; 4. State Pattern and Finite State Machines; 5. Command, Strategy and Factory Patterns; 6. Component Pattern and Entity Component System; 7. Dependency Management and Clean Game Architecture.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Game Loop",
+              "learning_objective": "Explain the structure of a game loop and compare fixed, variable and semi-fixed timestep approaches.",
+              "description": "This topic covers the process input, update and render cycle, frames and frame time, fixed timestep, variable timestep and the accumulator approach, decoupling physics and rendering, interpolation between physics states, how Unity's player loop maps onto this model through FixedUpdate, Update and LateUpdate, and the consequences of each approach for determinism and networking. Learners practise explaining the game loop on a whiteboard, which is a foundational interview question in game programming.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Singleton Pattern and Manager Classes",
+              "learning_objective": "Implement a Unity singleton correctly and evaluate the pitfalls of global state.",
+              "description": "This topic covers the classic singleton pattern, a MonoBehaviour singleton with duplicate destruction and DontDestroyOnLoad, lazy initialisation, thread-safe singletons in plain C#, generic singleton base classes, manager classes such as GameManager, AudioManager and UIManager, and the downsides of singletons including hidden dependencies, testing difficulty, initialisation order bugs and scene reload issues. Learners practise writing a singleton and then critiquing it, as interviewers often ask for both the code and its drawbacks.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Observer Pattern and Event Systems",
+              "learning_objective": "Implement the observer pattern and a decoupled event bus for game-wide messaging.",
+              "description": "This topic covers the observer pattern's subject and observer roles, implementing it with C# events, interfaces and UnityEvents, a type-safe global event bus, ScriptableObject event channels, event ordering and re-entrancy issues, unsubscription and memory leaks, and when events make debugging harder. Game examples include achievement systems, UI updates and audio triggers that react to gameplay events. Learners practise building an achievement unlock system using events in an interview-style exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "State Pattern and Finite State Machines",
+              "learning_objective": "Implement finite state machines using enums and the State pattern for player and enemy behaviour.",
+              "description": "This topic covers states, transitions, entry and exit actions, an enum and switch-based state machine and its scaling problems, the object-oriented State pattern with an IState interface, hierarchical state machines, pushdown automata for stacked states such as pause menus, Unity's Animator as a state machine, and game state management for menus, gameplay and game over. Learners practise implementing an enemy with idle, patrol, chase and attack states, a very common practical interview task.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Command, Strategy and Factory Patterns",
+              "learning_objective": "Apply the Command, Strategy and Factory patterns to input handling, interchangeable behaviours and object creation.",
+              "description": "This topic covers the Command pattern for input remapping, undo and redo, replays and AI-driven actions, the Strategy pattern for swappable behaviours such as weapon firing modes or movement styles, the Factory and Abstract Factory patterns for spawning enemies and items, the Builder pattern for complex object setup, and the Prototype pattern as reflected in Unity prefabs. Learners practise implementing an undo system with commands and explaining how each pattern improves flexibility in a game codebase.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Component Pattern and Entity Component System",
+              "learning_objective": "Explain the Component pattern and compare object-oriented component architecture with data-oriented ECS.",
+              "description": "This topic covers the Component pattern and why game engines adopted it, Unity's GameObject-component model as an example, the Entity Component System architecture with entities, components and systems, data-oriented design and cache-friendly memory layouts, archetypes and chunks, Unity DOTS at an awareness level, and when ECS is worth its complexity, such as games with thousands of simulated units. Learners practise explaining the difference between object-oriented and data-oriented design in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Dependency Management and Clean Game Architecture",
+              "learning_objective": "Structure a game into decoupled layers using dependency injection, service locators and separation of concerns.",
+              "description": "This topic covers coupling and dependency graphs, constructor and method injection, service locator pattern, dependency injection frameworks such as Zenject, Extenject and VContainer, separating game logic from presentation through MVC, MVP or MVVM for UI, assembly definitions to enforce boundaries, bootstrap scenes and initialisation order, and writing plain C# classes that can be tested outside the engine. Learners practise describing the architecture of their own portfolio project in a structured way.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Game AI Programming",
+          "subject_description": "This subject covers the artificial intelligence techniques used to make game characters behave believably, including decision-making structures, pathfinding, navigation meshes, steering behaviours and perception systems.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to implement AI decision-making using finite state machines, behaviour trees and utility scoring, explain and implement A* pathfinding on a grid, use Unity's NavMesh system for navigation, apply steering behaviours for movement, and build perception systems for sight and hearing. They will be able to explain the trade-offs between AI approaches and solve the AI-related coding and design questions that appear in game developer interviews.",
+          "subject_pathway_json": "The Game AI Programming subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. AI Decision Making with State Machines and Behaviour Trees; 2. Pathfinding with A* and Dijkstra; 3. Navigation Meshes and Unity NavMesh; 4. Steering Behaviours and Flocking; 5. Perception Systems and Utility AI.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "AI Decision Making with State Machines and Behaviour Trees",
+              "learning_objective": "Implement AI decision-making with state machines and behaviour trees and compare their scalability.",
+              "description": "This topic covers finite state machines for AI, their transition explosion problem, behaviour tree node types including selector, sequence, decorator and leaf action and condition nodes, success, failure and running statuses, blackboards for shared data, ticking a tree, and tools such as Unity Behavior and Unreal behaviour trees at an awareness level. Learners practise implementing a minimal behaviour tree in C# and explaining when to choose behaviour trees over state machines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Pathfinding with A* and Dijkstra",
+              "learning_objective": "Implement A* pathfinding on a grid and explain heuristics, admissibility and performance considerations.",
+              "description": "This topic covers graph search for navigation, breadth-first search, Dijkstra's algorithm, A* with open and closed sets, cost functions g, h and f, Manhattan, Euclidean and octile heuristics, admissible and consistent heuristics, priority queues for the open set, path reconstruction, diagonal movement and corner cutting, weighted terrain, and optimisations such as hierarchical pathfinding and caching. Implementing A* on a grid is one of the most frequent game-specific coding interview problems.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Navigation Meshes and Unity NavMesh",
+              "learning_objective": "Use Unity's NavMesh system to move agents and explain how navigation meshes work.",
+              "description": "This topic covers navigation meshes versus grids and waypoints, baking NavMesh surfaces with the AI Navigation package, NavMeshAgent properties such as speed, stopping distance and avoidance, SetDestination and path status, NavMeshObstacle and carving, Off-Mesh Links for jumps and ladders, area costs, runtime NavMesh building for procedural levels, and syncing agents with root motion animation. Learners practise writing a script that makes an enemy chase the player using NavMeshAgent.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Steering Behaviours and Flocking",
+              "learning_objective": "Implement steering behaviours such as seek, flee, arrive and wander, and combine them for flocking.",
+              "description": "This topic covers Craig Reynolds' steering behaviours, seek, flee, arrive with slowing radius, pursue and evade with prediction, wander, obstacle avoidance, path following, combining behaviours with weighted sums or priorities, and boids flocking with separation, alignment and cohesion. It discusses performance with many agents and the use of spatial partitioning. Learners practise implementing seek and arrive in C# and explaining the vector maths behind them.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Perception Systems and Utility AI",
+              "learning_objective": "Implement sight and hearing perception for AI and explain utility-based decision making.",
+              "description": "This topic covers vision cones with distance, angle and line-of-sight raycasts, hearing through noise events and radius checks, memory of last known player position, alert levels and investigation behaviour, perception update frequency for performance, utility AI with scoring considerations and response curves, goal-oriented action planning at an awareness level, and making AI fun rather than perfect, including deliberate imperfection. Learners practise writing a vision check component for a stealth game enemy.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "User Interface, Audio, Animation and Visual Effects Scripting",
+          "subject_description": "This subject covers scripting the presentation layer of a game, including UI systems, menus and HUDs, audio playback and mixing, animation control, shaders and particle effects, and the polish that creates game feel.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to build HUDs and menus with Unity UI and UI Toolkit, connect UI to gameplay without tight coupling, play and manage sounds and music with AudioSource and AudioMixer, control animations through Animator parameters and events, trigger particle effects, explain the basics of the rendering pipeline and shaders, and add juice such as screen shake and hit-stop. They will be able to discuss how they implemented these features in their portfolio projects.",
+          "subject_pathway_json": "The User Interface, Audio, Animation and Visual Effects Scripting subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Unity UI: Canvas, uGUI and UI Toolkit; 2. Menus, Settings and Save Systems; 3. Audio Programming; 4. Animation Scripting and the Animator; 5. Rendering Basics, Shaders and Visual Effects; 6. Game Feel and Juice.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Unity UI: Canvas, uGUI and UI Toolkit",
+              "learning_objective": "Build responsive HUDs and menus using uGUI and UI Toolkit and connect them to gameplay data.",
+              "description": "This topic covers Canvas render modes, Canvas Scaler for multiple resolutions, RectTransform anchors and pivots, layout groups, TextMeshPro, buttons and onClick listeners, sliders for health bars, UI Toolkit with UXML and USS at an introductory level, updating UI through events rather than polling in Update, canvas rebuild costs and splitting static and dynamic canvases, safe areas on mobile, and accessibility considerations such as text scaling and colourblind modes. Learners practise building a health bar bound to a health component.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Menus, Settings and Save Systems",
+              "learning_objective": "Implement main menus, pause menus, settings persistence and save and load systems.",
+              "description": "This topic covers menu navigation and scene transitions, pause menus with timeScale, controller-navigable UI with EventSystem, saving settings with PlayerPrefs and its limitations, saving game state to JSON or binary files in Application.persistentDataPath, versioning save data, encryption and tamper resistance basics, cloud saves at an awareness level, and data protection obligations when save data includes personal information. Learners practise implementing a JSON-based save and load system, a common take-home task.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Audio Programming",
+              "learning_objective": "Implement sound effects, music and audio mixing using AudioSource, AudioClip and AudioMixer.",
+              "description": "This topic covers AudioSource and AudioListener, Play, PlayOneShot and PlayClipAtPoint, 2D versus 3D spatial sound, volume rolloff, audio clip import settings and compression, AudioMixer groups, snapshots and exposed parameters for volume sliders, music crossfading, pitch variation to avoid repetition, pooling audio sources, and middleware such as FMOD and Wwise at an awareness level. Learners practise writing an audio manager that plays pooled sound effects and controls volume through a mixer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Animation Scripting and the Animator",
+              "learning_objective": "Control character animation from C# using Animator parameters, blend trees, events and root motion.",
+              "description": "This topic covers Animator Controllers, states and transitions, parameters of type float, int, bool and trigger, setting parameters with cached hashes from Animator.StringToHash, blend trees for locomotion, animation layers and avatar masks, animation events calling script methods, root motion versus script-driven movement, inverse kinematics basics, and tweening libraries such as DOTween for UI and simple motion. Learners practise wiring a character controller's speed and grounded state into an Animator.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Rendering Basics, Shaders and Visual Effects",
+              "learning_objective": "Explain the rendering pipeline at a high level and trigger shaders, materials and particle effects from scripts.",
+              "description": "This topic covers the graphics pipeline from vertices to pixels, draw calls, materials and shaders, material instances versus sharedMaterial and the memory leak from accessing renderer.material, MaterialPropertyBlock, Shader Graph at an awareness level, lighting and baked versus real-time lights, post-processing, particle systems and the VFX Graph, and triggering hit flashes and dissolve effects from code. Learners practise explaining the cost of draw calls and modifying material properties safely in C#.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Game Feel and Juice",
+              "learning_objective": "Apply feedback techniques such as screen shake, hit-stop, tweening and particles to improve game feel.",
+              "description": "This topic covers the concept of game feel and juice, responsiveness and input latency, screen shake with trauma-based decay, hit-stop and freeze frames, squash and stretch, easing and tweening, camera kick, controller rumble, combining audio, particles and animation for impactful feedback, and the risk of overusing effects, including photosensitivity and motion sickness accessibility options. Learners practise implementing hit-stop and screen shake and explaining how they improved the feel of a portfolio project.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Multiplayer and Networking Fundamentals",
+          "subject_description": "This subject covers the networking concepts and multiplayer architectures that game developers should understand, including protocols, client-server and peer-to-peer models, state synchronisation, latency compensation, Unity networking frameworks and online services.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain how TCP and UDP differ and why games favour UDP, describe client-server, authoritative server and peer-to-peer architectures, explain state synchronisation, client-side prediction, reconciliation, interpolation and lag compensation, write basic networked behaviours with Netcode for GameObjects or Mirror, and discuss cheating prevention and online service considerations. They will be able to answer conceptual networking questions confidently, even if their projects were single-player.",
+          "subject_pathway_json": "The Multiplayer and Networking Fundamentals subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Networking Fundamentals: TCP, UDP and Sockets; 2. Multiplayer Architectures; 3. Latency Compensation Techniques; 4. Unity Netcode for GameObjects and Mirror; 5. Online Services, Security and Anti-Cheat.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Networking Fundamentals: TCP, UDP and Sockets",
+              "learning_objective": "Explain networking basics including TCP, UDP, sockets, latency, bandwidth and packet loss as they apply to games.",
+              "description": "This topic covers the client and server model, IP addresses and ports, TCP reliability and ordering versus UDP speed, why real-time games use UDP with custom reliability layers, latency, jitter, packet loss and bandwidth, serialisation of messages, NAT traversal and relay servers, HTTP and REST APIs for leaderboards and accounts, WebSockets, and System.Net.Sockets at an awareness level. Learners practise explaining why a fast-paced shooter uses UDP while a turn-based game may use TCP or HTTP.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Multiplayer Architectures",
+              "learning_objective": "Compare authoritative server, client-hosted, peer-to-peer and lockstep architectures for different game genres.",
+              "description": "This topic covers dedicated authoritative servers, listen servers and client-hosted games, peer-to-peer networking, deterministic lockstep used in real-time strategy and fighting games, rollback networking, state synchronisation versus input synchronisation, tick rate, server authority for cheat prevention, host migration, and the cost and scalability trade-offs of each model. Learners practise recommending an architecture for a given game concept and justifying it, a typical design-style interview question.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Latency Compensation Techniques",
+              "learning_objective": "Explain client-side prediction, server reconciliation, entity interpolation and lag compensation.",
+              "description": "This topic covers why latency makes naive networking feel unresponsive, client-side prediction of local player movement, server reconciliation by replaying unacknowledged inputs, entity interpolation for remote players with a render delay, dead reckoning and extrapolation, server-side lag compensation through rewinding hitboxes for hit detection, and the trade-offs players perceive such as being shot behind cover. Learners practise explaining these techniques step by step, as they are classic multiplayer interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Unity Netcode for GameObjects and Mirror",
+              "learning_objective": "Implement basic networked gameplay using Netcode for GameObjects or Mirror concepts such as NetworkObjects, RPCs and synchronised variables.",
+              "description": "This topic covers NetworkManager, NetworkObject and NetworkBehaviour, ownership and IsOwner, IsServer and IsClient checks, NetworkVariable synchronisation and change callbacks, ServerRpc and ClientRpc or the newer Rpc attribute, spawning networked prefabs, NetworkTransform, scene management in multiplayer, Mirror's SyncVar and Command equivalents, and Unity Gaming Services such as Relay and Lobby at an awareness level. Learners practise writing a networked player movement script with server authority.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Online Services, Security and Anti-Cheat",
+              "learning_objective": "Describe online services, common cheating vectors and security practices for multiplayer and live games.",
+              "description": "This topic covers authentication and accounts, leaderboards, matchmaking, cloud saves and analytics services, never trusting the client, server-side validation of actions, rate limiting, common cheats such as speed hacks, aimbots and memory editing, obfuscation and anti-cheat tools at an awareness level, secure handling of API keys, and legal obligations under privacy laws such as GDPR and children's privacy rules such as COPPA when collecting player data. Learners practise discussing secure design choices in interviews.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Debugging, Profiling and Optimisation",
+          "subject_description": "This subject covers the skills used to find and fix bugs and performance problems in games, including debugging tools and techniques, the Unity Profiler and Frame Debugger, CPU, GPU and memory optimisation, and platform-specific considerations.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to debug C# game code systematically using logs, breakpoints, gizmos and visual debugging, read the Unity Profiler and Memory Profiler to locate CPU, GPU and memory bottlenecks, apply common optimisation techniques for scripts, physics, rendering and assets, and explain optimisation decisions for mobile and console targets. They will be able to describe a real bug or performance issue they solved, a question asked in almost every game developer interview.",
+          "subject_pathway_json": "The Debugging, Profiling and Optimisation subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Debugging Techniques and Tools; 2. Common Unity and C# Bugs; 3. Profiling with Unity Profiler and Frame Debugger; 4. CPU and Script Optimisation; 5. Rendering, Asset and Memory Optimisation.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Debugging Techniques and Tools",
+              "learning_objective": "Debug game code systematically using logging, breakpoints, conditional breakpoints and visual debugging tools.",
+              "description": "This topic covers a systematic debugging process of reproduce, isolate, hypothesise, fix and verify, Debug.Log, LogWarning and LogError with context objects, conditional compilation with Conditional attributes and scripting define symbols, attaching Visual Studio or JetBrains Rider debuggers to Unity, breakpoints, conditional breakpoints, watches and call stacks, Debug.DrawLine, Gizmos and OnDrawGizmos for visualising AI and physics, and reading stack traces from player builds and log files. Learners practise debugging a broken snippet in an interview setting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Unity and C# Bugs",
+              "learning_objective": "Diagnose and fix the most common runtime errors and logic bugs in Unity C# projects.",
+              "description": "This topic covers NullReferenceException and UnassignedReferenceException, MissingReferenceException after Destroy, execution order bugs between Awake and Start, frame-rate dependent movement, physics in Update instead of FixedUpdate, modifying collections during iteration, floating-point equality comparisons, struct copy bugs with transform.position, event subscription leaks, coroutines stopping on disabled objects, and Unity null comparison pitfalls. Learners practise spotting the bug in short code samples, a highly common interview format for fresh graduates.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Profiling with Unity Profiler and Frame Debugger",
+              "learning_objective": "Use the Unity Profiler, Memory Profiler and Frame Debugger to identify CPU, GPU and memory bottlenecks.",
+              "description": "This topic covers frame budgets, the CPU Usage module with hierarchy and timeline views, GC Alloc columns, deep profiling and its overhead, Profiler markers and ProfilerMarker API for custom sections, the GPU and Rendering modules, the Memory Profiler package, the Frame Debugger for inspecting draw calls, profiling on target devices rather than in the editor, and identifying whether a game is CPU-bound or GPU-bound. Learners practise describing a profiling workflow step by step in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "CPU and Script Optimisation",
+              "learning_objective": "Apply script-level optimisation techniques to reduce CPU cost in gameplay code.",
+              "description": "This topic covers reducing work in Update through caching, events and time-slicing, avoiding many small Update calls by using manager-driven updates, distance checks with sqrMagnitude, reducing physics cost with layers, simpler colliders and fewer raycasts, staggering AI updates across frames, using data-oriented layouts, early exits, avoiding string operations and allocations, and measuring before and after optimisation instead of guessing. Learners practise refactoring an inefficient script and explaining the measured improvement.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Rendering, Asset and Memory Optimisation",
+              "learning_objective": "Evaluate rendering and asset optimisation techniques such as batching, culling, LOD and texture compression.",
+              "description": "This topic covers draw calls and SetPass calls, static and dynamic batching, the SRP Batcher and GPU instancing, frustum and occlusion culling, level of detail groups, texture atlases, texture compression formats and mipmaps, mesh and audio compression, lightmapping versus real-time lighting, overdraw and transparency costs on mobile, shader complexity, and memory budgets on mobile and console devices. Learners practise recommending optimisations for a mobile game that runs at a low frame rate.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Testing, Version Control and Development Tools",
+          "subject_description": "This subject covers the professional engineering practices used in game studios, including unit and play mode testing, version control with Git and Perforce, collaboration workflows, continuous integration, build pipelines and editor tool scripting.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write unit and play mode tests with NUnit and the Unity Test Framework, use Git and Git LFS for game projects and explain why many studios use Perforce or Unity Version Control, follow branching and code review workflows, describe continuous integration and automated builds, and create simple custom editor tools in C#. They will be able to demonstrate team-ready engineering habits, which interviewers value highly in fresh graduates.",
+          "subject_pathway_json": "The Testing, Version Control and Development Tools subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Unit Testing with NUnit and the Unity Test Framework; 2. Version Control with Git, Git LFS and Perforce; 3. Code Reviews, Coding Standards and Collaboration; 4. Build Pipelines and Continuous Integration; 5. Editor Scripting and Custom Tools.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Unit Testing with NUnit and the Unity Test Framework",
+              "learning_objective": "Write edit mode and play mode tests for game logic using NUnit and the Unity Test Framework.",
+              "description": "This topic covers why automated testing matters in games, the Unity Test Framework, edit mode versus play mode tests, NUnit attributes such as Test, TestCase, SetUp and TearDown, assertions, UnityTest coroutines for multi-frame tests, separating logic into plain C# classes to make it testable, mocking dependencies with interfaces, test-driven development basics, and the limits of automated testing for game feel. Learners practise writing tests for a health and damage calculation class.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Version Control with Git, Git LFS and Perforce",
+              "learning_objective": "Use version control effectively for game projects, including handling large binary assets and merge conflicts.",
+              "description": "This topic covers repositories, commits, branches, merging and rebasing, pull requests, writing good commit messages, the Unity .gitignore, visible meta files and force text serialisation, Git LFS for large binary assets, scene and prefab merge conflicts and Smart Merge, file locking for binary assets, Perforce Helix Core and Unity Version Control at an awareness level and why large studios use them, and branching strategies such as trunk-based development and feature branches. Learners practise explaining their team workflow in interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Code Reviews, Coding Standards and Collaboration",
+              "learning_objective": "Participate effectively in code reviews and follow coding standards and documentation practices in a game team.",
+              "description": "This topic covers studio coding standards and style guides, readable naming and small functions, XML documentation comments, giving and receiving constructive code review feedback, static analysis and Roslyn analyzers, technical debt, collaborating with designers, artists and QA, writing clear bug reports with reproduction steps, using task trackers such as Jira, Trello or HacknPlan, and communicating estimates. Learners practise answering questions about how they handled feedback or disagreements in team projects.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Build Pipelines and Continuous Integration",
+              "learning_objective": "Explain automated build pipelines, continuous integration and platform build requirements for games.",
+              "description": "This topic covers the build process for PC, mobile, consoles and WebGL, build configurations and scripting define symbols, development builds and debugging builds, automated builds with command-line Unity and BuildPipeline scripts, continuous integration services such as Unity Build Automation, Jenkins, GitHub Actions and GameCI, automated test runs on commit, versioning and build numbering, and platform certification requirements such as console technical requirements at an awareness level. Learners practise describing a CI pipeline for a small team.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Editor Scripting and Custom Tools",
+              "learning_objective": "Create custom Unity editor tools such as inspectors, windows and menu items in C# to speed up team workflows.",
+              "description": "This topic covers the Editor folder and editor-only assemblies, MenuItem attributes, custom inspectors with the Editor class and OnInspectorGUI, PropertyDrawers, EditorWindow, SerializedObject and SerializedProperty for undo support, Undo.RecordObject, AssetDatabase operations, ExecuteInEditMode and ExecuteAlways, Gizmos and Handles for scene tools, and conditional compilation with UNITY_EDITOR. Learners practise building a simple level editing helper, as tools programming roles frequently test this skill.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Game Development Process, Industry Knowledge and Portfolio",
+          "subject_description": "This subject covers the knowledge of how games are made and sold that interviewers expect from candidates, including development phases, team roles, game design fundamentals, platforms, monetisation, intellectual property and building a strong portfolio.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the stages of game production and the roles of a game team, apply core game design concepts when discussing their work, explain platform, monetisation and live operations considerations, understand intellectual property, NDA and licensing responsibilities, and present a portfolio, game jam entries and GitHub projects that demonstrate their C# skills. They will be able to connect their technical knowledge to how a studio actually ships games.",
+          "subject_pathway_json": "The Game Development Process, Industry Knowledge and Portfolio subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. Game Development Lifecycle and Team Roles; 2. Game Design Fundamentals for Programmers; 3. Platforms, Monetisation and Live Operations; 4. Intellectual Property, Licensing and Professional Ethics; 5. Building a Game Developer Portfolio.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Game Development Lifecycle and Team Roles",
+              "learning_objective": "Describe the phases of game development and the responsibilities of different disciplines in a studio.",
+              "description": "This topic covers concept, pre-production, prototyping, vertical slice, production, alpha, beta, gold and post-launch live operations, agile, Scrum and Kanban in game teams, milestones and crunch, roles such as gameplay, engine, tools, AI, network, UI and graphics programmers, game designers, artists, animators, audio designers, producers and QA testers, and the differences between AAA, AA, indie and mobile studios. Learners practise explaining where a junior game developer fits within a team.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Game Design Fundamentals for Programmers",
+              "learning_objective": "Explain core game design concepts and apply them when discussing and prototyping gameplay.",
+              "description": "This topic covers core gameplay loops, mechanics, dynamics and aesthetics, player motivation, difficulty curves and flow, feedback and reward systems, level design basics, game design documents, rapid prototyping and playtesting, iteration based on player feedback, balancing with data and spreadsheets, and accessibility in design. Learners practise analysing a game they enjoy and describing how they would implement one of its mechanics, a frequent interview conversation starter at game studios.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Platforms, Monetisation and Live Operations",
+              "learning_objective": "Explain the technical and business differences between game platforms and common monetisation models.",
+              "description": "This topic covers PC, console, mobile, web, VR and cloud platforms and their technical constraints, storefronts such as Steam, the App Store, Google Play and console stores, premium, free-to-play, subscription and ad-supported models, in-app purchases and battle passes, live operations and content updates, analytics and key metrics such as retention and daily active users, and consumer protection rules on loot boxes, refunds and advertising to minors in various regions. Learners practise discussing platform trade-offs.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Intellectual Property, Licensing and Professional Ethics",
+              "learning_objective": "Explain intellectual property, open source licensing, NDA obligations and professional ethics relevant to game developers.",
+              "description": "This topic covers copyright in code, art and audio, trademarks, using assets legally with appropriate licences, asset store licence terms, open source licences such as MIT, Apache and GPL and their obligations, engine licensing and runtime terms at an awareness level, non-disclosure agreements and why candidates must not share confidential work from internships, ownership of student and game jam projects, crediting collaborators, and ethical design concerns such as dark patterns. Learners practise answering questions on portfolio ownership responsibly.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building a Game Developer Portfolio",
+              "learning_objective": "Create a focused portfolio, GitHub profile and resume that demonstrate C# game programming skills.",
+              "description": "This topic covers choosing two to four polished projects over many unfinished ones, playable builds on itch.io or WebGL, gameplay videos and GIFs, clear documentation of personal contributions in team projects, clean GitHub repositories with readable C# code and READMEs, game jam participation such as Global Game Jam and Ludum Dare, technical write-ups explaining systems built, tailoring a resume to the studio and role, and keeping confidential or third-party work out of public portfolios. Learners prepare portfolio walkthroughs for interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness: Technical Rounds, Take-Home Tests and Behavioural Questions",
+          "subject_description": "This subject brings together all previous subjects into practical interview preparation, covering the game studio hiring process, live coding and whiteboard rounds, take-home tests, technical design discussions, behavioural questions and offer evaluation.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to navigate each stage of a game developer hiring process, solve live coding problems while communicating their thinking, complete and document a take-home game test to a professional standard, discuss technical design and their past projects in depth, answer behavioural questions using the STAR method, and evaluate offers, contracts and employment terms responsibly. They will finish ready to perform confidently in fresher game developer interviews.",
+          "subject_pathway_json": "The Interview Readiness: Technical Rounds, Take-Home Tests and Behavioural Questions subject is sequenced so that learners progress from foundational ideas to applied, interview-ready skills. It includes the following topics in order: 1. The Game Studio Hiring Process; 2. Live Coding and Whiteboard Problem Solving; 3. Unity and C# Technical Question Practice; 4. Take-Home Game Programming Tests; 5. Technical Design and Project Deep-Dive Discussions; 6. Behavioural Questions and the STAR Method; 7. Offers, Contracts and Professional Conduct.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "The Game Studio Hiring Process",
+              "learning_objective": "Describe the typical stages of a game developer hiring process and how to prepare for each.",
+              "description": "This topic covers job descriptions and how to read required versus preferred skills, application and resume screening, online assessments on platforms such as HackerRank, recruiter and HR screens, technical phone screens, take-home tests, onsite or virtual loops, studio culture-fit interviews, art and design collaboration interviews, timelines and follow-ups, and researching the studio's games, engine and technology before the interview. Learners prepare a personal study plan mapped to each hiring stage.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Live Coding and Whiteboard Problem Solving",
+              "learning_objective": "Solve coding problems live in C# while clearly communicating approach, trade-offs and testing.",
+              "description": "This topic covers a structured approach of clarifying requirements, discussing examples and edge cases, proposing a brute force solution, optimising, coding cleanly, and testing by walking through inputs, thinking aloud, handling hints, writing C# without an IDE, and typical game-flavoured problems such as grid traversal, inventory management, collision checks, cooldown timers and string parsing. Learners practise timed mock problems and receive guidance on recovering when stuck, which interviewers value as much as correct answers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Unity and C# Technical Question Practice",
+              "learning_objective": "Answer the most frequently asked Unity and C# conceptual questions accurately and concisely.",
+              "description": "This topic consolidates high-frequency questions such as the MonoBehaviour lifecycle order, Update versus FixedUpdate versus LateUpdate, class versus struct, interface versus abstract class, value versus reference types, boxing, garbage collection and avoiding allocations, coroutines versus async, events and delegates, singletons and their drawbacks, prefabs versus ScriptableObjects, raycasting, collision versus trigger, quaternions and object pooling. Learners practise structured answers that define the concept, give an example and state a trade-off.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Take-Home Game Programming Tests",
+              "learning_objective": "Plan, build and document a take-home game test that demonstrates clean architecture and good engineering practice.",
+              "description": "This topic covers understanding the brief and constraints, clarifying ambiguities with the recruiter, scoping to the available time, prioritising a working core loop before polish, clean folder and script structure, readable C# with sensible patterns, avoiding over-engineering, using version control with meaningful commits, writing a README that explains decisions, known issues and next steps, testing builds before submission, and respecting confidentiality of the test materials. Learners practise building a small timed prototype to these standards.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Technical Design and Project Deep-Dive Discussions",
+              "learning_objective": "Explain and defend the design of a game system or portfolio project, including trade-offs and improvements.",
+              "description": "This topic covers describing a project's goals, your specific role and the systems you built, explaining architecture with simple diagrams, discussing design patterns and data structures chosen, challenges faced and how they were debugged, performance work, what you would do differently, and answering open design questions such as designing an inventory, quest, dialogue, save or ability system. Learners practise structured project walkthroughs, the stage where interviewers most often decide on fresher candidates.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Questions and the STAR Method",
+              "learning_objective": "Answer behavioural and culture-fit questions using the STAR method with authentic examples.",
+              "description": "This topic covers the Situation, Task, Action and Result structure, preparing stories about teamwork, conflict, failure, learning a new technology, meeting deadlines and receiving feedback, questions about passion for games and favourite titles, why this studio, handling crunch and work-life balance, collaboration across disciplines, asking thoughtful questions to the interviewer, and answering honestly about gaps in skills. Learners practise concise, specific answers that avoid exaggeration and respect confidentiality of past employers and teammates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Offers, Contracts and Professional Conduct",
+              "learning_objective": "Evaluate job offers and employment contracts responsibly and maintain professional conduct throughout the process.",
+              "description": "This topic covers understanding offer components such as salary, bonuses, benefits and probation, researching fair market compensation, polite negotiation, reading employment contracts including intellectual property assignment, moonlighting clauses for personal projects and game jams, non-compete and non-disclosure terms, internship and contract roles, seeking legal advice where terms are unclear, avoiding recruitment scams that request fees, handling rejections gracefully and requesting feedback, and continuing learning after joining. Learners practise reviewing a sample offer checklist.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Game Developer",
+                  "industry": "Gaming",
+                  "level": "Fresh Graduates",
+                  "skill": "C#",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "C# Game Development"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

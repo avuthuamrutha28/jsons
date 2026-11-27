@@ -1,0 +1,2778 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "Python - Data Engineer Interview Questions for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "A complete, sequenced interview preparation pathway for fresh graduates targeting Data Engineer roles in the Information Technology industry, with Python as the primary programming skill. It covers Python programming, SQL, data modelling, pipeline engineering, big data, orchestration, streaming, cloud, data quality, DevOps, coding rounds and behavioural preparation, drawing on widely used books, popular courses, white papers, articles, blogs and university curricula.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_freshgraduates",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, learners will be able to explain the responsibilities of a Data Engineer and the modern data lifecycle, and write clean, tested, idiomatic Python for data processing. They will write advanced SQL queries, design dimensional data models, and build idempotent ETL and ELT pipelines that ingest data from files, databases and APIs. They will process large datasets with PySpark, orchestrate workflows with Airflow, describe streaming systems built on Kafka, and use cloud storage and services responsibly. They will apply data quality, security and privacy practices, use Git, Docker and CI/CD, solve Python coding-round problems, and present projects, system designs and behavioural answers with confidence in Data Engineer interviews.",
+      "proficiency_pathway_pathway_json": "This pathway contains 20 subjects sequenced in the order they should be learned, moving from role awareness and Python foundations to data systems, distributed processing, production practices and final interview readiness. The subjects are: Data Engineering Role and Ecosystem Foundations, Python Language Fundamentals, Python Data Structures and Collections, Functions, Iterators, Generators and Functional Programming, Object-Oriented Programming and Code Organisation in Python, File Handling and Data Formats, Error Handling, Logging, Configuration and Testing, SQL Fundamentals for Data Engineers, Database Interaction from Python, Data Manipulation with NumPy and pandas, Data Modelling and Data Warehousing, ETL and ELT Pipeline Design and Implementation, Big Data Processing with Apache Spark and PySpark, Workflow Orchestration with Apache Airflow, Streaming Data and Event-Driven Pipelines, Cloud Data Platforms and Infrastructure, Data Quality, Governance, Security and Observability, DevOps and Software Engineering Practices for Data Engineers, Python Coding Round: Data Structures and Algorithms, and Interview Readiness: System Design, Projects and Behavioural Preparation. Together these subjects cover the complete competency and knowledge set a fresh graduate needs to prepare for and clear Data Engineer interviews that focus on Python.",
+      "no_of_subjects": "20",
+      "subjects": [
+        {
+          "subject_name": "Data Engineering Role and Ecosystem Foundations",
+          "subject_description": "Introduces what a Data Engineer does in the IT industry, how the role differs from adjacent roles, and the vocabulary interviewers expect freshers to use confidently.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to describe the responsibilities of a Data Engineer, distinguish the role from Data Analyst, Data Scientist and ML Engineer roles, and explain the modern data lifecycle from ingestion to consumption. They will use core terminology such as batch, streaming, OLTP, OLAP, data lake and data warehouse accurately, and articulate why Python is the dominant language for data engineering work in interview answers.",
+          "subject_pathway_json": "This subject guides learners through 7 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Role of a Data Engineer, Data Engineer vs Data Analyst vs Data Scientist vs ML Engineer, The Data Engineering Lifecycle, Batch vs Streaming Processing, OLTP vs OLAP Systems, Data Lake, Data Warehouse and Lakehouse, and Why Python for Data Engineering. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on data engineering role and ecosystem foundations for a Data Engineer role.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Role of a Data Engineer",
+              "learning_objective": "Explain the day-to-day responsibilities of a Data Engineer and how they create value for an organisation.",
+              "description": "Covers building and maintaining data pipelines, ingesting data from source systems, transforming and modelling data, ensuring data quality and availability, and supporting analysts and data scientists. Discusses typical deliverables, stakeholders and success metrics such as freshness, reliability and cost, and how to answer 'What does a Data Engineer do?' in an interview.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Engineer vs Data Analyst vs Data Scientist vs ML Engineer",
+              "learning_objective": "Differentiate the Data Engineer role from adjacent data roles using concrete examples.",
+              "description": "Compares skill sets, tools, outputs and collaboration patterns across data roles. Explains where responsibilities overlap, such as SQL and Python usage, and where they diverge, such as pipeline ownership versus modelling. Prepares learners to justify their career choice and position their project experience appropriately during interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "The Data Engineering Lifecycle",
+              "learning_objective": "Describe each stage of the data engineering lifecycle and the undercurrents that span all stages.",
+              "description": "Walks through generation, ingestion, storage, transformation and serving of data. Introduces undercurrents such as security, data management, DataOps, orchestration and software engineering practices. Uses a simple e-commerce example to show how raw clickstream and order data become dashboards and machine learning features.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Batch vs Streaming Processing",
+              "learning_objective": "Compare batch and streaming processing and select the appropriate approach for a given business scenario.",
+              "description": "Defines batch, micro-batch and real-time streaming, with latency, throughput, cost and complexity trade-offs. Discusses use cases such as nightly reporting, fraud detection and IoT monitoring. Introduces the Lambda and Kappa architectures at a conceptual level and common interview questions on choosing between them.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "OLTP vs OLAP Systems",
+              "learning_objective": "Distinguish transactional and analytical systems and explain why data is moved between them.",
+              "description": "Explains row-oriented transactional databases versus column-oriented analytical stores, normalised versus denormalised schemas, and read versus write optimisation. Covers why pipelines extract data from OLTP sources into OLAP warehouses and the performance implications for queries, indexing and storage.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Lake, Data Warehouse and Lakehouse",
+              "learning_objective": "Compare data lakes, data warehouses and lakehouses and identify when each architecture is appropriate.",
+              "description": "Covers schema-on-read versus schema-on-write, structured, semi-structured and unstructured data, and the risk of data swamps. Introduces lakehouse table formats such as Delta Lake, Apache Iceberg and Apache Hudi, and medallion architecture with bronze, silver and gold layers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Why Python for Data Engineering",
+              "learning_objective": "Justify the use of Python in data engineering and name the key libraries used across the lifecycle.",
+              "description": "Discusses Python's readability, ecosystem and integration capabilities. Maps libraries to lifecycle stages: requests and boto3 for ingestion, pandas and PySpark for transformation, SQLAlchemy for databases, Airflow for orchestration and pytest for testing. Addresses limitations such as the GIL and performance, and when other languages such as Scala or SQL are preferred.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Python Language Fundamentals",
+          "subject_description": "Builds a solid command of core Python syntax and semantics that every Data Engineer interview tests in the first technical round.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write correct, idiomatic Python using variables, data types, operators, control flow and string handling. They will explain Python's dynamic typing, mutability and object model, predict the output of short code snippets, and avoid common beginner pitfalls such as mutable default arguments and identity versus equality confusion. This foundation enables them to tackle data processing scripts confidently.",
+          "subject_pathway_json": "This subject guides learners through 8 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Python Execution Model and Environment Setup, Variables, Data Types and Dynamic Typing, Mutability, Identity and the Object Model, Operators and Expressions, Control Flow: Conditionals and Loops, String Handling and Text Processing, Regular Expressions for Data Extraction, and Common Python Pitfalls in Interviews. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on python language fundamentals for a Data Engineer role.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Python Execution Model and Environment Setup",
+              "learning_objective": "Explain how Python code is executed and set up an isolated development environment.",
+              "description": "Covers the interpreter, bytecode compilation, CPython, the REPL and script execution. Explains virtual environments with venv, package installation with pip, requirements.txt and pyproject.toml, and checking Python versions. Discusses why isolated environments matter for reproducible data pipelines and common interview questions about interpreted versus compiled languages.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Variables, Data Types and Dynamic Typing",
+              "learning_objective": "Use Python's built-in data types correctly and explain dynamic and strong typing.",
+              "description": "Covers int, float, complex, bool, str, NoneType, and type conversion with int(), float() and str(). Explains dynamic typing, strong typing, the type() and isinstance() functions, and floating-point precision issues with decimal.Decimal for financial data. Includes output-prediction exercises commonly asked in fresher interviews.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Mutability, Identity and the Object Model",
+              "learning_objective": "Predict program behaviour based on mutability, object identity and references.",
+              "description": "Explains that everything in Python is an object, the id() function, the difference between is and ==, mutable versus immutable types, and how assignment creates references rather than copies. Covers small integer and string interning, shallow versus deep copying with the copy module, and pitfalls when modifying shared lists.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Operators and Expressions",
+              "learning_objective": "Apply arithmetic, comparison, logical, membership and bitwise operators to solve problems.",
+              "description": "Covers operator precedence, floor division, modulus, exponentiation, chained comparisons, short-circuit evaluation of and/or, the walrus operator, and membership tests with in. Includes tricky output questions involving truthiness of empty collections, None and zero values.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Control Flow: Conditionals and Loops",
+              "learning_objective": "Write programs using if-elif-else, for and while loops, and loop control statements.",
+              "description": "Covers conditional expressions, the ternary operator, iterating with range(), enumerate() and zip(), break, continue, pass, and the for-else and while-else constructs. Introduces match-case structural pattern matching. Includes classic interview programs such as FizzBuzz, prime checks and number reversal.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "String Handling and Text Processing",
+              "learning_objective": "Manipulate strings using slicing, methods and formatting for data cleaning tasks.",
+              "description": "Covers indexing, slicing, immutability, common methods such as split, join, strip, replace, lower and find, f-strings and format specifiers, encoding and decoding with UTF-8, and raw strings. Includes data-cleaning examples like normalising names and parsing log lines, plus interview problems such as palindromes and anagrams.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Regular Expressions for Data Extraction",
+              "learning_objective": "Use the re module to validate and extract patterns from text data.",
+              "description": "Covers re.match, re.search, re.findall, re.sub and compiled patterns, character classes, quantifiers, groups, named groups and greedy versus lazy matching. Applies regex to extracting emails, dates and IDs from logs and validating input formats, which are common data engineering interview tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Python Pitfalls in Interviews",
+              "learning_objective": "Identify and correct frequent Python mistakes that interviewers use as trick questions.",
+              "description": "Covers mutable default arguments, late binding in closures and lambdas, modifying a list while iterating, integer division differences, variable scope with LEGB and the global and nonlocal keywords, and comparing floats. Each pitfall is shown with incorrect code, its surprising output, and the corrected version.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Python Data Structures and Collections",
+          "subject_description": "Develops mastery of Python's built-in and standard-library data structures, which underpin efficient data transformation code and coding-round answers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to choose and use lists, tuples, sets and dictionaries appropriately, write comprehensions, and apply collections module types such as Counter, defaultdict, deque and namedtuple. They will explain the time complexity of common operations and use sorting, grouping and nested structures to transform records, enabling efficient and readable data manipulation in interviews and on the job.",
+          "subject_pathway_json": "This subject guides learners through 8 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Lists and Tuples, Dictionaries, Sets and Set Operations, Comprehensions and Generator Expressions, The collections Module, Sorting, Searching and Grouping Records, Nested Data Structures and JSON-like Records, and Time and Space Complexity of Built-in Operations. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on python data structures and collections for a Data Engineer role.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Lists and Tuples",
+              "learning_objective": "Use lists and tuples to store and manipulate ordered data and explain when to choose each.",
+              "description": "Covers creation, indexing, slicing, append, extend, insert, pop, remove, sort versus sorted, and list copying. Explains tuple immutability, packing and unpacking, extended unpacking with *, and using tuples as dictionary keys. Includes interview questions on the difference between lists and tuples and their memory characteristics.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dictionaries",
+              "learning_objective": "Use dictionaries to model records and perform fast lookups, aggregations and merges.",
+              "description": "Covers creation, access with get(), setdefault(), update(), iteration over keys, values and items, dictionary merging with | and **, insertion ordering, and hashability requirements for keys. Applies dictionaries to counting, grouping and mapping lookup tables in data transformation tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sets and Set Operations",
+              "learning_objective": "Apply sets to deduplicate data and compute differences between datasets.",
+              "description": "Covers set creation, add, discard, union, intersection, difference, symmetric difference, subset checks and frozenset. Shows data engineering uses such as finding new or deleted records between two loads, deduplicating IDs and fast membership testing. Includes complexity discussion of membership tests in sets versus lists.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Comprehensions and Generator Expressions",
+              "learning_objective": "Write list, dict and set comprehensions and generator expressions to transform data concisely.",
+              "description": "Covers comprehension syntax, filtering with conditions, nested comprehensions for flattening, dictionary inversion, and when to prefer generator expressions for memory efficiency. Contrasts readable and over-complicated comprehensions and converts loop-based code to comprehensions, a frequent interview exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "The collections Module",
+              "learning_objective": "Use Counter, defaultdict, OrderedDict, deque and namedtuple to solve data problems efficiently.",
+              "description": "Covers Counter for frequency counts and most_common(), defaultdict for grouping, deque for queues and sliding windows, namedtuple and its comparison with dataclasses, and ChainMap for layered configuration. Each type is applied to a typical data engineering task such as counting event types or grouping records by key.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sorting, Searching and Grouping Records",
+              "learning_objective": "Sort and group lists of records using key functions and standard library tools.",
+              "description": "Covers sorted() with key and reverse, sorting by multiple fields, operator.itemgetter and attrgetter, stable sorting, itertools.groupby and its requirement for pre-sorted input, bisect for binary search, and heapq for top-N queries. Applies these to lists of dictionaries representing transactions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Nested Data Structures and JSON-like Records",
+              "learning_objective": "Navigate, flatten and transform nested dictionaries and lists representing API data.",
+              "description": "Covers safe access to nested keys, recursive flattening of nested JSON, handling missing keys and None values, normalising lists of records into tabular rows, and building nested output structures. These skills are directly tested in interviews involving API responses and semi-structured data.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Time and Space Complexity of Built-in Operations",
+              "learning_objective": "Analyse the time complexity of common operations on Python data structures.",
+              "description": "Covers Big-O notation and average-case costs for list indexing, appending, inserting and searching, dictionary and set lookups, and string concatenation. Explains why membership tests in sets are faster than in lists and how complexity affects pipeline performance at scale. Focuses on reasoning rather than writing programs.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Functions, Iterators, Generators and Functional Programming",
+          "subject_description": "Covers function design and Python's iteration protocol, which enable reusable, memory-efficient data processing code.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define functions with flexible arguments, use lambdas and higher-order functions, and write closures and decorators. They will implement iterators and generators to stream large datasets lazily, use itertools and functools, and add type hints. These skills allow them to build modular, memory-efficient transformation logic and answer intermediate Python interview questions confidently.",
+          "subject_pathway_json": "This subject guides learners through 8 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Defining Functions and Argument Types, Scope, Closures and Lambda Functions, Higher-Order Functions: map, filter, reduce, Decorators, Iterators and the Iteration Protocol, Generators and Lazy Evaluation, itertools and functools, and Type Hints and Static Checking. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on functions, iterators, generators and functional programming for a Data Engineer role.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Defining Functions and Argument Types",
+              "learning_objective": "Write functions using positional, keyword, default, *args and **kwargs arguments.",
+              "description": "Covers def, return values, multiple returns via tuples, default arguments, keyword-only and positional-only parameters, *args and **kwargs, argument unpacking, and docstrings. Includes interview questions on argument ordering rules and how Python passes arguments by object reference.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Scope, Closures and Lambda Functions",
+              "learning_objective": "Use closures and lambda functions and explain how Python resolves variable scope.",
+              "description": "Covers the LEGB rule, global and nonlocal, closures that capture enclosing variables, factory functions, and lambda syntax and limitations. Shows lambdas as sort keys and with map and filter. Includes the late-binding closure pitfall and how to fix it with default arguments.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Higher-Order Functions: map, filter, reduce",
+              "learning_objective": "Apply map, filter and functools.reduce to transform collections and compare them with comprehensions.",
+              "description": "Covers functions as first-class objects, passing functions as arguments, map, filter, reduce, any, all, zip and enumerate. Compares functional style with comprehensions for readability and performance, and applies them to cleaning and aggregating lists of records.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Decorators",
+              "learning_objective": "Write decorators to add cross-cutting behaviour such as logging, timing and retries to functions.",
+              "description": "Covers decorator syntax, wrapping functions, functools.wraps, decorators with arguments, stacking decorators, and class-based decorators. Implements practical data engineering decorators for execution timing, retry with exponential backoff for flaky API calls, and logging function inputs. Writing a decorator is a very common interview task.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Iterators and the Iteration Protocol",
+              "learning_objective": "Explain the iteration protocol and implement custom iterators.",
+              "description": "Covers iterables versus iterators, iter() and next(), the __iter__ and __next__ methods, StopIteration, and how for loops work internally. Implements a custom iterator that reads records in batches. Includes interview questions distinguishing iterables, iterators and generators.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Generators and Lazy Evaluation",
+              "learning_objective": "Write generator functions to process large datasets without loading them fully into memory.",
+              "description": "Covers yield, generator state, generator expressions, yield from, chaining generators into processing pipelines, and memory benefits over lists. Builds a generator pipeline that reads a large file line by line, filters records and transforms them, a pattern central to data engineering interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "itertools and functools",
+              "learning_objective": "Use itertools and functools utilities to solve iteration and caching problems efficiently.",
+              "description": "Covers itertools.chain, islice, groupby, product, combinations, permutations, accumulate and batched, and functools.partial, lru_cache and cache. Applies islice for chunking data, chain for combining sources and lru_cache for memoising expensive lookups.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Type Hints and Static Checking",
+              "learning_objective": "Annotate Python functions with type hints and explain their benefits in team codebases.",
+              "description": "Covers annotations for built-in types, Optional, Union, list and dict generics, Callable, TypedDict, and the typing module. Explains that hints are not enforced at runtime and how tools like mypy catch errors. Shows annotated data-transformation functions and discusses why typed code improves pipeline maintainability.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Object-Oriented Programming and Code Organisation in Python",
+          "subject_description": "Teaches object-oriented design and project structure so learners can write maintainable, reusable pipeline components.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to design classes with attributes, methods and properties, apply inheritance, composition and polymorphism, and use dunder methods, dataclasses and abstract base classes. They will organise code into modules and packages, manage dependencies, and apply SOLID principles to data pipeline components such as extractors, transformers and loaders, demonstrating professional software engineering practice in interviews.",
+          "subject_pathway_json": "This subject guides learners through 8 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Classes, Objects and Instance Attributes, Class Methods, Static Methods and Properties, Inheritance, Polymorphism and Composition, Abstract Base Classes and Interfaces, Dunder Methods and Data Model, Dataclasses and Pydantic Models, Modules, Packages and Project Structure, and SOLID Principles and Clean Code for Pipelines. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on object-oriented programming and code organisation in python for a Data Engineer role.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Classes, Objects and Instance Attributes",
+              "learning_objective": "Define classes with constructors, instance attributes and methods.",
+              "description": "Covers class syntax, __init__, self, instance versus class attributes, instance methods, and creating objects. Models a simple DatabaseConnector or FileReader class. Includes questions on the difference between class and instance variables and the pitfall of mutable class attributes shared across instances.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Class Methods, Static Methods and Properties",
+              "learning_objective": "Use classmethod, staticmethod and property decorators appropriately.",
+              "description": "Covers @classmethod for alternative constructors such as from_config, @staticmethod for utility functions, and @property with setters for validation and computed attributes. Explains encapsulation conventions with single and double underscores and name mangling.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Inheritance, Polymorphism and Composition",
+              "learning_objective": "Apply inheritance and composition to build extensible pipeline components.",
+              "description": "Covers single and multiple inheritance, super(), method overriding, method resolution order, duck typing and polymorphism. Contrasts inheritance with composition and explains when to favour composition. Builds a base Extractor class with CSV and API subclasses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Abstract Base Classes and Interfaces",
+              "learning_objective": "Define abstract base classes to enforce interfaces for pluggable components.",
+              "description": "Covers the abc module, ABC, @abstractmethod, and why abstract classes cannot be instantiated. Designs a Source and Sink interface for an ETL framework, enabling new connectors to be added consistently. Also introduces typing.Protocol for structural typing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dunder Methods and Data Model",
+              "learning_objective": "Implement special methods to make custom objects behave like built-in types.",
+              "description": "Covers __str__, __repr__, __eq__, __hash__, __lt__, __len__, __getitem__, __iter__, __contains__ and __enter__/__exit__ for context managers. Explains how these integrate with built-in functions and operators and the relationship between __eq__ and __hash__.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Dataclasses and Pydantic Models",
+              "learning_objective": "Use dataclasses and Pydantic models to represent and validate structured records.",
+              "description": "Covers @dataclass, field defaults, default_factory, frozen and ordered dataclasses, and __post_init__ validation. Introduces Pydantic BaseModel for schema validation and parsing of API or config data, with type coercion and validation errors. Compares dataclasses, namedtuples and Pydantic for data engineering use cases.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Modules, Packages and Project Structure",
+              "learning_objective": "Organise Python code into modules and packages with a clean project layout.",
+              "description": "Covers import mechanics, absolute and relative imports, __init__.py, the __name__ == '__main__' idiom, sys.path, circular import issues, and a standard pipeline project layout with src, tests and config folders. Discusses dependency management with pip, Poetry and lock files.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SOLID Principles and Clean Code for Pipelines",
+              "learning_objective": "Evaluate pipeline code against SOLID and clean code principles and refactor it.",
+              "description": "Covers single responsibility, open-closed, Liskov substitution, interface segregation and dependency inversion with data pipeline examples. Discusses naming, small functions, avoiding hard-coded configuration and PEP 8. Includes a before-and-after refactoring of a monolithic ETL script into testable components.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "File Handling and Data Formats",
+          "subject_description": "Covers reading and writing the file formats Data Engineers handle daily, from CSV and JSON to columnar formats like Parquet.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to read and write text, CSV, JSON, XML, Excel, Parquet and Avro files using Python, handle encodings and compression, and process large files in chunks. They will compare row-based and columnar formats, explain schema evolution and partitioning, and select an appropriate format for a given workload, demonstrating practical data handling ability in technical interviews.",
+          "subject_pathway_json": "This subject guides learners through 8 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: File I/O and Context Managers, Working with CSV Files, Working with JSON and Semi-Structured Data, XML, Excel and Other Source Formats, Columnar Formats: Parquet and ORC, Avro and Schema Evolution, Compression, Partitioning and File Sizing, and Processing Large Files Efficiently. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on file handling and data formats for a Data Engineer role.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "File I/O and Context Managers",
+              "learning_objective": "Read and write files safely using context managers and pathlib.",
+              "description": "Covers open() modes, text versus binary files, reading line by line, the with statement, encoding errors, pathlib.Path operations, listing and globbing files, and the os and shutil modules. Writes a custom context manager using contextlib. Includes reading a large file without loading it into memory.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with CSV Files",
+              "learning_objective": "Parse and write CSV files using the csv module and handle messy delimited data.",
+              "description": "Covers csv.reader, csv.writer, DictReader and DictWriter, delimiters, quoting, escaped characters, headers, missing values and malformed rows. Discusses CSV limitations such as lack of types and schema. Includes an exercise to clean and aggregate a CSV of transactions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with JSON and Semi-Structured Data",
+              "learning_objective": "Serialise and parse JSON data and handle nested structures and newline-delimited JSON.",
+              "description": "Covers json.load, json.loads, json.dump, json.dumps, indentation, custom encoders for dates and decimals, JSON Lines format for streaming logs, and flattening nested JSON into tabular form. Discusses schema variability and validation with jsonschema.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "XML, Excel and Other Source Formats",
+              "learning_objective": "Extract data from XML and Excel files commonly encountered in enterprise sources.",
+              "description": "Covers parsing XML with xml.etree.ElementTree, XPath-like navigation, namespaces, and reading Excel workbooks with pandas and openpyxl, including multiple sheets and header rows. Discusses typical enterprise integration scenarios and their data quality challenges.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Columnar Formats: Parquet and ORC",
+              "learning_objective": "Explain columnar storage and read and write Parquet files with pandas and PyArrow.",
+              "description": "Covers row versus columnar layout, compression and encoding, predicate pushdown, column pruning, row groups and metadata. Writes and reads Parquet using pandas and pyarrow, including partitioned datasets. Explains why Parquet dominates analytical workloads and compares it with ORC.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Avro and Schema Evolution",
+              "learning_objective": "Describe Avro serialisation and explain schema evolution and compatibility rules.",
+              "description": "Covers Avro's row-based binary format, embedded schemas, use in Kafka with schema registries, and backward, forward and full compatibility. Discusses adding, removing and renaming fields safely, and how Parquet and table formats handle schema evolution.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Compression, Partitioning and File Sizing",
+              "learning_objective": "Choose compression codecs, partitioning schemes and file sizes for efficient storage and querying.",
+              "description": "Covers gzip, snappy, zstd and bzip2 trade-offs, splittable versus non-splittable compression, Hive-style partitioning by date or region, partition pruning, and the small files problem. Discusses how these choices affect query cost and performance in data lakes.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Processing Large Files Efficiently",
+              "learning_objective": "Process files larger than memory using chunking, streaming and parallelism.",
+              "description": "Covers reading in chunks with pandas chunksize, generator-based line processing, memory profiling, multiprocessing for CPU-bound parsing, and choosing tools such as Polars, DuckDB or PySpark when data outgrows a single machine. Includes the classic interview question 'How would you process a 50 GB file on a laptop?'",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Error Handling, Logging, Configuration and Testing",
+          "subject_description": "Builds the reliability skills that distinguish production-grade pipeline code from scripts.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to handle exceptions robustly, define custom exceptions, implement structured logging, manage configuration and secrets safely, and write unit and integration tests with pytest including fixtures, parametrisation and mocking. They will explain how these practices make data pipelines observable, debuggable and safe to change, and answer interview questions on reliability and code quality.",
+          "subject_pathway_json": "This subject guides learners through 8 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Exception Handling Fundamentals, Custom Exceptions and Error Strategies in Pipelines, Logging for Data Pipelines, Configuration and Secrets Management, Unit Testing with pytest, Mocking and Integration Testing, Data Pipeline Testing Strategies, and Debugging and Profiling Python Code. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on error handling, logging, configuration and testing for a Data Engineer role.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Exception Handling Fundamentals",
+              "learning_objective": "Handle errors using try, except, else and finally blocks correctly.",
+              "description": "Covers the exception hierarchy, catching specific exceptions, multiple except clauses, else and finally semantics, raising exceptions, re-raising and exception chaining with from. Discusses why bare except is dangerous. Includes output-prediction questions on finally with return statements.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Custom Exceptions and Error Strategies in Pipelines",
+              "learning_objective": "Design custom exceptions and error-handling strategies such as retries and dead-letter handling.",
+              "description": "Covers defining custom exception classes, fail-fast versus fail-safe processing, retrying transient errors with backoff, quarantining bad records, and partial failure handling. Implements a record processor that routes invalid rows to an error file while continuing the run.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Logging for Data Pipelines",
+              "learning_objective": "Configure Python logging to produce useful, structured logs for pipelines.",
+              "description": "Covers the logging module, log levels, loggers, handlers, formatters, logging to files and console, avoiding print statements, structured JSON logging, and logging exceptions with tracebacks. Discusses what to log in a pipeline such as row counts, durations and run identifiers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Configuration and Secrets Management",
+              "learning_objective": "Manage pipeline configuration and credentials securely using environment variables and config files.",
+              "description": "Covers environment variables with os.environ, .env files with python-dotenv, YAML and TOML configuration, argparse for command-line arguments, and separating configuration per environment. Explains why credentials must never be hard-coded and introduces secret managers such as AWS Secrets Manager.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Unit Testing with pytest",
+              "learning_objective": "Write unit tests for transformation functions using pytest.",
+              "description": "Covers test discovery, assertions, test organisation, fixtures, parametrised tests, testing for exceptions with pytest.raises, and measuring coverage. Writes tests for a data-cleaning function with edge cases such as empty input, nulls and malformed values.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Mocking and Integration Testing",
+              "learning_objective": "Use mocking to isolate external dependencies and design integration tests for pipelines.",
+              "description": "Covers unittest.mock, patch, MagicMock, mocking API calls and database connections, monkeypatch in pytest, and using temporary files and in-memory databases such as SQLite for integration tests. Discusses the testing pyramid applied to data pipelines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Pipeline Testing Strategies",
+              "learning_objective": "Evaluate testing approaches for data pipelines including data tests and contract tests.",
+              "description": "Covers the difference between code tests and data tests, testing transformations with small fixture datasets, schema and contract tests, regression testing with golden datasets, and testing in CI. Discusses how testing reduces production incidents, a frequent behavioural-technical interview theme.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Debugging and Profiling Python Code",
+              "learning_objective": "Diagnose bugs and performance bottlenecks in Python code using standard tools.",
+              "description": "Covers reading tracebacks, using pdb and IDE debuggers, breakpoint(), cProfile, timeit, and memory profiling with tracemalloc. Discusses a systematic debugging approach and how to explain debugging steps clearly during interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SQL Fundamentals for Data Engineers",
+          "subject_description": "Develops strong SQL skills, which are tested in virtually every Data Engineer interview alongside Python.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to write SQL queries using filtering, joins, aggregations, subqueries, CTEs and window functions, and design tables with appropriate keys and constraints. They will explain normalisation, indexing and query execution plans, and solve common interview problems such as finding duplicates, nth highest salary, running totals and gaps-and-islands, demonstrating readiness for SQL technical rounds.",
+          "subject_pathway_json": "This subject guides learners through 10 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Relational Database Concepts, Basic Querying: SELECT, WHERE, ORDER BY, Joins, Aggregations and GROUP BY, Subqueries and Common Table Expressions, Window Functions, Advanced SQL Interview Problems, Normalisation and Database Design, Indexes, Query Plans and Performance Tuning, and Transactions, Isolation Levels and Concurrency. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on sql fundamentals for data engineers for a Data Engineer role.",
+          "no_of_topics": "10",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Relational Database Concepts",
+              "learning_objective": "Explain relational database fundamentals including tables, keys and constraints.",
+              "description": "Covers tables, rows, columns, data types, primary keys, foreign keys, unique and not-null constraints, referential integrity, and ACID properties. Introduces DDL, DML, DCL and TCL categories of SQL statements and common interview questions on keys and transactions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Basic Querying: SELECT, WHERE, ORDER BY",
+              "learning_objective": "Write SQL queries to filter, sort and limit data.",
+              "description": "Covers SELECT, DISTINCT, WHERE with comparison and logical operators, IN, BETWEEN, LIKE, IS NULL, ORDER BY, LIMIT and OFFSET, and CASE expressions. Explains NULL handling and three-valued logic, a common source of interview trick questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Joins",
+              "learning_objective": "Combine tables using inner, outer, cross and self joins correctly.",
+              "description": "Covers INNER, LEFT, RIGHT, FULL OUTER, CROSS and SELF joins, join conditions, anti-joins and semi-joins using NOT EXISTS and EXISTS, and duplicate row explosion from many-to-many joins. Includes interview problems such as finding employees with their managers and customers without orders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Aggregations and GROUP BY",
+              "learning_objective": "Summarise data using aggregate functions, GROUP BY and HAVING.",
+              "description": "Covers COUNT, SUM, AVG, MIN, MAX, COUNT DISTINCT, GROUP BY on multiple columns, HAVING versus WHERE, and conditional aggregation with CASE. Solves problems such as finding duplicate records, departments with more than N employees and daily active users.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Subqueries and Common Table Expressions",
+              "learning_objective": "Write subqueries and CTEs, including recursive CTEs, to structure complex queries.",
+              "description": "Covers scalar, row and table subqueries, correlated subqueries, WITH clauses for readability, chaining multiple CTEs, and recursive CTEs for hierarchies such as organisation charts. Compares performance and readability of subqueries versus CTEs versus joins.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Window Functions",
+              "learning_objective": "Use window functions to compute rankings, running totals and comparisons across rows.",
+              "description": "Covers OVER, PARTITION BY, ORDER BY, ROW_NUMBER, RANK, DENSE_RANK, LAG, LEAD, FIRST_VALUE, running sums and moving averages with frame clauses. Solves classic interview questions: nth highest salary, top N per group, deduplication with ROW_NUMBER, and month-over-month growth.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Advanced SQL Interview Problems",
+              "learning_objective": "Solve advanced SQL problems such as gaps and islands, sessionisation and pivoting.",
+              "description": "Covers gaps-and-islands for consecutive days, user sessionisation from event timestamps, pivoting and unpivoting, date and string functions, handling time zones, and set operations UNION, UNION ALL, INTERSECT and EXCEPT. Focuses on breaking down a problem and explaining the approach aloud.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Normalisation and Database Design",
+              "learning_objective": "Design normalised schemas and explain when to denormalise.",
+              "description": "Covers 1NF, 2NF, 3NF and BCNF with examples, functional dependencies, anomalies caused by poor design, and trade-offs of denormalisation for analytical performance. Includes designing a schema for a simple library or e-commerce system, a common interview exercise.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Indexes, Query Plans and Performance Tuning",
+              "learning_objective": "Analyse query execution plans and apply indexing strategies to improve performance.",
+              "description": "Covers B-tree and hash indexes, clustered versus non-clustered indexes, composite index column ordering, covering indexes, reading EXPLAIN output, and anti-patterns such as functions on indexed columns and SELECT *. Discusses the write-cost trade-off of indexes.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Transactions, Isolation Levels and Concurrency",
+              "learning_objective": "Explain transactions, isolation levels and concurrency anomalies.",
+              "description": "Covers BEGIN, COMMIT and ROLLBACK, isolation levels read uncommitted, read committed, repeatable read and serializable, and anomalies such as dirty reads, non-repeatable reads and phantom reads. Introduces locking, deadlocks and MVCC at a conceptual level.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Database Interaction from Python",
+          "subject_description": "Connects Python to relational and NoSQL databases, a core daily task for Data Engineers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to connect to relational databases from Python using DB-API drivers and SQLAlchemy, execute parameterised queries safely, perform bulk loads and upserts, and manage transactions and connection pools. They will compare SQL and NoSQL databases and interact with a document store, enabling them to explain and implement reliable data loading code in interviews.",
+          "subject_pathway_json": "This subject guides learners through 7 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Python DB-API and Database Drivers, Parameterised Queries and SQL Injection Prevention, SQLAlchemy Core and ORM, Bulk Loading, Upserts and Incremental Loads, Connection Management and Pooling, NoSQL Databases Overview, and Working with MongoDB and Redis from Python. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on database interaction from python for a Data Engineer role.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Python DB-API and Database Drivers",
+              "learning_objective": "Connect to databases using DB-API compliant drivers and execute queries.",
+              "description": "Covers the DB-API 2.0 interface, connection and cursor objects, sqlite3, psycopg2 or psycopg for PostgreSQL, and mysql-connector. Shows execute, fetchone, fetchall, fetchmany, commit, rollback and closing resources with context managers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Parameterised Queries and SQL Injection Prevention",
+              "learning_objective": "Write parameterised queries to prevent SQL injection.",
+              "description": "Covers the dangers of string formatting in SQL, placeholder styles, passing parameters safely, and executemany for batches. Demonstrates a vulnerable query and its safe equivalent. SQL injection prevention is a frequent security-related interview question.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SQLAlchemy Core and ORM",
+              "learning_objective": "Use SQLAlchemy to define tables and query databases through Core and ORM interfaces.",
+              "description": "Covers engines, connection URLs, Core table metadata and expressions, ORM declarative models, sessions, querying, and the trade-offs of ORMs for data engineering. Shows integration with pandas via read_sql and to_sql.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Bulk Loading, Upserts and Incremental Loads",
+              "learning_objective": "Implement efficient bulk inserts, upserts and incremental loads from Python.",
+              "description": "Covers batch inserts with executemany and execute_values, PostgreSQL COPY, INSERT ... ON CONFLICT and MERGE for upserts, watermark-based incremental extraction using updated_at columns, and idempotent loading. Discusses performance differences between row-by-row and bulk loading.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Connection Management and Pooling",
+              "learning_objective": "Explain connection pooling and manage database connections efficiently in pipelines.",
+              "description": "Covers connection lifecycle costs, connection pools in SQLAlchemy, pool sizing, timeouts, retries for transient failures, and closing connections reliably. Discusses why opening connections inside loops is an anti-pattern.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "NoSQL Databases Overview",
+              "learning_objective": "Compare document, key-value, wide-column and graph databases with relational databases.",
+              "description": "Covers MongoDB, Redis, Cassandra, DynamoDB and Neo4j categories, the CAP theorem, eventual consistency, horizontal scaling, and data modelling around access patterns. Discusses when a Data Engineer would ingest from or load into NoSQL stores.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with MongoDB and Redis from Python",
+              "learning_objective": "Perform basic operations on MongoDB and Redis using Python client libraries.",
+              "description": "Covers pymongo for inserting, querying, updating and aggregating documents, and redis-py for key-value operations, expiry and caching lookup data. Shows extracting documents from MongoDB and flattening them for warehouse loading.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Manipulation with NumPy and pandas",
+          "subject_description": "Develops the in-memory data wrangling skills used for exploration, transformation and small-to-medium-scale processing.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use NumPy arrays and vectorised operations, and use pandas to load, inspect, clean, transform, join, aggregate and reshape tabular data. They will handle missing values, dates and data types, optimise memory and performance, and explain pandas limitations at scale, enabling them to solve pandas coding questions and justify tool choices in interviews.",
+          "subject_pathway_json": "This subject guides learners through 10 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: NumPy Arrays and Vectorisation, pandas Series and DataFrame Basics, Selecting, Filtering and Indexing Data, Data Cleaning and Missing Values, Transformations: apply, map and Vectorised Operations, Grouping and Aggregation, Merging, Joining and Concatenating, Reshaping: Pivot, Melt and Explode, Working with Dates and Time Series, and pandas Performance and Alternatives. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on data manipulation with numpy and pandas for a Data Engineer role.",
+          "no_of_topics": "10",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "NumPy Arrays and Vectorisation",
+              "learning_objective": "Use NumPy arrays and vectorised operations instead of Python loops.",
+              "description": "Covers ndarray creation, dtypes, shape, indexing, slicing, boolean masks, broadcasting, universal functions and aggregation along axes. Demonstrates performance gains of vectorisation over loops and explains why pandas is built on NumPy.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "pandas Series and DataFrame Basics",
+              "learning_objective": "Create, load and inspect pandas Series and DataFrames.",
+              "description": "Covers Series and DataFrame structures, indexes, reading CSV, JSON, Excel, Parquet and SQL sources, head, info, describe, dtypes, shape, value_counts and selecting columns. Introduces the index concept and its role in alignment.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Selecting, Filtering and Indexing Data",
+              "learning_objective": "Select and filter data using loc, iloc, boolean indexing and query.",
+              "description": "Covers label-based and position-based selection, boolean conditions with & and |, isin, between, query(), setting and resetting indexes, and the SettingWithCopyWarning pitfall with chained assignment and how to avoid it.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Cleaning and Missing Values",
+              "learning_objective": "Clean data by handling nulls, duplicates, inconsistent types and invalid values.",
+              "description": "Covers isna, fillna, dropna, interpolate, drop_duplicates, astype, to_numeric with errors='coerce', string methods via .str, replacing values and trimming whitespace. Applies a cleaning workflow to a messy customer dataset, a common take-home interview task.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Transformations: apply, map and Vectorised Operations",
+              "learning_objective": "Create derived columns using vectorised operations and evaluate when apply is appropriate.",
+              "description": "Covers arithmetic on columns, assign, map, apply with axis, np.where and np.select for conditional logic, and the performance cost of row-wise apply. Includes a before-and-after refactoring from apply to vectorised code.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Grouping and Aggregation",
+              "learning_objective": "Aggregate data using groupby with single and multiple aggregations.",
+              "description": "Covers groupby, agg with named aggregations, transform versus aggregate, filter on groups, cumulative functions, and ranking within groups. Solves problems such as revenue per customer per month and top products per category.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Merging, Joining and Concatenating",
+              "learning_objective": "Combine DataFrames using merge, join and concat and validate join results.",
+              "description": "Covers inner, left, right and outer merges, merging on multiple keys, suffixes, the indicator and validate parameters, concat along rows and columns, and detecting duplicate key explosions. Relates pandas merges to SQL joins.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Reshaping: Pivot, Melt and Explode",
+              "learning_objective": "Reshape data between wide and long formats.",
+              "description": "Covers pivot, pivot_table, melt, stack, unstack, crosstab and explode for list-valued columns. Applies reshaping to reporting and to normalising nested API data into rows.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with Dates and Time Series",
+              "learning_objective": "Parse, manipulate and aggregate datetime data in pandas.",
+              "description": "Covers to_datetime, format strings, time zones with tz_localize and tz_convert, the .dt accessor, date ranges, resampling, rolling windows and handling late or out-of-order timestamps. Time zone bugs are a common real-world and interview topic.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "pandas Performance and Alternatives",
+              "learning_objective": "Optimise pandas memory and speed and evaluate alternatives such as Polars and DuckDB.",
+              "description": "Covers memory_usage, downcasting numeric types, categorical dtype, PyArrow-backed dtypes, chunked processing, and avoiding loops. Compares pandas with Polars, DuckDB and PySpark and explains when data size or concurrency demands a different tool.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Modelling and Data Warehousing",
+          "subject_description": "Explains how analytical data is modelled and stored so that it is reliable, performant and easy to consume.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to design dimensional models using facts and dimensions, choose between star and snowflake schemas, implement slowly changing dimensions, and explain grain, surrogate keys and conformed dimensions. They will describe modern cloud warehouse architecture, compare Kimball, Inmon and Data Vault approaches, and solve schema design questions typical of Data Engineer interviews.",
+          "subject_pathway_json": "This subject guides learners through 8 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Data Modelling Fundamentals, Dimensional Modelling: Facts and Dimensions, Star Schema vs Snowflake Schema, Keys, Grain and Conformed Dimensions, Slowly Changing Dimensions, Kimball, Inmon and Data Vault Approaches, Cloud Data Warehouse Architecture, and Analytics Engineering with dbt. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on data modelling and data warehousing for a Data Engineer role.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Data Modelling Fundamentals",
+              "learning_objective": "Explain conceptual, logical and physical data models and their purpose.",
+              "description": "Covers entities, attributes and relationships, entity-relationship diagrams, cardinality, and moving from business requirements to conceptual, logical and physical models. Discusses why modelling matters for data quality and usability.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Dimensional Modelling: Facts and Dimensions",
+              "learning_objective": "Design fact and dimension tables for an analytical use case.",
+              "description": "Covers business processes, grain declaration, additive, semi-additive and non-additive measures, transaction, periodic snapshot and accumulating snapshot fact tables, and descriptive dimensions such as date, customer and product. Includes designing a sales data mart.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Star Schema vs Snowflake Schema",
+              "learning_objective": "Compare star and snowflake schemas and select one for a given scenario.",
+              "description": "Covers structure, query performance, storage, maintenance and BI tool friendliness of each schema. Discusses why denormalised star schemas are typically preferred in modern columnar warehouses, and introduces one big table designs.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Keys, Grain and Conformed Dimensions",
+              "learning_objective": "Apply surrogate keys, natural keys and conformed dimensions correctly.",
+              "description": "Covers natural versus surrogate keys, hashing keys, the importance of a single consistent grain, degenerate dimensions, junk dimensions, role-playing dimensions such as order and ship date, and conformed dimensions shared across fact tables.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Slowly Changing Dimensions",
+              "learning_objective": "Implement SCD Type 1, 2 and 3 logic to track dimension history.",
+              "description": "Covers SCD types 0 through 3 and 6, effective and expiry dates, current flags, and implementing SCD Type 2 using SQL MERGE or pandas comparisons. SCD Type 2 implementation is one of the most frequently asked data modelling interview questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Kimball, Inmon and Data Vault Approaches",
+              "learning_objective": "Compare major data warehousing methodologies.",
+              "description": "Covers Kimball's bottom-up dimensional approach, Inmon's top-down enterprise warehouse, and Data Vault's hubs, links and satellites. Discusses strengths, weaknesses and where each is used in industry today.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cloud Data Warehouse Architecture",
+              "learning_objective": "Explain the architecture and features of modern cloud data warehouses.",
+              "description": "Covers separation of storage and compute, massively parallel processing, columnar storage, clustering and partitioning, materialised views and cost models in Snowflake, Google BigQuery, Amazon Redshift and Azure Synapse. Discusses performance and cost optimisation considerations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Analytics Engineering with dbt",
+              "learning_objective": "Build modular SQL transformations with dbt models, tests and documentation.",
+              "description": "Covers dbt models, ref and source functions, materialisations such as view, table, incremental and ephemeral, schema tests, Jinja templating, seeds, snapshots for SCD Type 2, and lineage documentation. Explains how dbt brings software engineering practices to SQL transformations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "ETL and ELT Pipeline Design and Implementation",
+          "subject_description": "Brings together Python, SQL and storage knowledge to design and build end-to-end data pipelines.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to design and implement ETL and ELT pipelines in Python that extract from files, databases and APIs, transform and validate data, and load it idempotently into targets. They will apply incremental loading, change data capture, backfilling and error handling patterns, and explain pipeline design choices clearly, demonstrating they can build reliable pipelines during interviews and take-home assignments.",
+          "subject_pathway_json": "This subject guides learners through 9 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: ETL vs ELT, Extracting Data from REST APIs, Extracting from Databases and Files, Change Data Capture, Transformation and Validation Logic, Loading Strategies and Idempotency, Backfills, Reprocessing and Late Data, Building an End-to-End Python ETL Pipeline, and Pipeline Design Interview Questions. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on etl and elt pipeline design and implementation for a Data Engineer role.",
+          "no_of_topics": "9",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "ETL vs ELT",
+              "learning_objective": "Compare ETL and ELT and explain why ELT has become common with cloud warehouses.",
+              "description": "Covers where transformation happens, compute and storage implications, flexibility, governance, and tooling for each approach. Discusses hybrid approaches and how the choice affects latency, cost and team responsibilities.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Extracting Data from REST APIs",
+              "learning_objective": "Write Python code to extract data from REST APIs with pagination, authentication and rate limits.",
+              "description": "Covers the requests library, HTTP methods and status codes, query parameters, headers, API keys and OAuth tokens, offset and cursor pagination, rate limit handling with backoff, timeouts and retries using urllib3 Retry or tenacity. API extraction is a very common take-home exercise.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Extracting from Databases and Files",
+              "learning_objective": "Implement extraction from relational databases and file drops.",
+              "description": "Covers full versus incremental extraction, watermark columns, chunked reads from databases, monitoring landing folders or object storage prefixes, handling late-arriving files, and recording extraction metadata for auditability.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Change Data Capture",
+              "learning_objective": "Explain change data capture techniques and their trade-offs.",
+              "description": "Covers timestamp-based, trigger-based, snapshot-diff and log-based CDC, tools such as Debezium, handling deletes and updates, and ordering guarantees. Discusses when CDC is preferable to periodic full loads.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Transformation and Validation Logic",
+              "learning_objective": "Implement modular transformation and validation steps in Python.",
+              "description": "Covers designing pure transformation functions, type casting, standardisation, deduplication, enrichment via lookups, business rule validation, and separating valid and rejected records. Builds a transformation module with unit-testable functions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Loading Strategies and Idempotency",
+              "learning_objective": "Implement idempotent load strategies including overwrite, append, upsert and partition swap.",
+              "description": "Covers full refresh, append-only, merge/upsert, insert-overwrite of partitions, staging tables with atomic swaps, and why idempotent reruns are essential. Explains how to safely re-run a failed pipeline without creating duplicates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Backfills, Reprocessing and Late Data",
+              "learning_objective": "Design pipelines that support backfills and handle late-arriving data.",
+              "description": "Covers parameterising pipelines by execution date, partition-based reprocessing, handling late and out-of-order data, reconciling counts after backfills, and communicating data corrections to downstream consumers.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building an End-to-End Python ETL Pipeline",
+              "learning_objective": "Create a complete ETL pipeline in Python from extraction to loading with logging and tests.",
+              "description": "Integrates prior topics into a mini project: extract from a public API, transform with pandas, validate records, load to PostgreSQL with upserts, log metrics, parameterise via configuration, and write tests. Prepares learners to present a portfolio project and handle take-home assignments.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Pipeline Design Interview Questions",
+              "learning_objective": "Evaluate and articulate pipeline designs for open-ended interview scenarios.",
+              "description": "Covers a structured approach: clarify requirements, estimate volume and latency, choose ingestion, storage and processing, address data quality, failure handling, monitoring and cost. Practises scenarios such as designing a daily sales pipeline or an event analytics pipeline.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Big Data Processing with Apache Spark and PySpark",
+          "subject_description": "Introduces distributed data processing with Spark, the most commonly requested big data skill in Data Engineer job descriptions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain distributed computing concepts and Spark architecture, and write PySpark code using DataFrames and Spark SQL to read, transform, join, aggregate and write data. They will understand lazy evaluation, partitions, shuffles and caching, diagnose skew and performance problems, and answer the PySpark coding and conceptual questions commonly asked of freshers.",
+          "subject_pathway_json": "This subject guides learners through 10 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Distributed Computing and the Hadoop Ecosystem, Spark Architecture, RDDs, DataFrames and Datasets, Transformations, Actions and Lazy Evaluation, PySpark DataFrame Operations, Joins, Aggregations and Window Functions in PySpark, Spark SQL and User-Defined Functions, Partitioning, Shuffles and Data Skew, Caching, Persistence and Performance Tuning, and Delta Lake and Lakehouse Table Formats. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on big data processing with apache spark and pyspark for a Data Engineer role.",
+          "no_of_topics": "10",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Distributed Computing and the Hadoop Ecosystem",
+              "learning_objective": "Explain distributed computing concepts and the role of Hadoop components.",
+              "description": "Covers horizontal scaling, data locality, fault tolerance, HDFS blocks and replication, MapReduce's map, shuffle and reduce phases, YARN, and Hive. Explains why Spark largely replaced MapReduce for processing while HDFS concepts persist in cloud object storage.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Spark Architecture",
+              "learning_objective": "Describe Spark's driver, executor and cluster manager architecture and execution model.",
+              "description": "Covers driver, executors, cores, cluster managers, SparkSession, jobs, stages and tasks, DAG scheduling, and deployment modes. Explains how a PySpark program is translated into distributed tasks and why the driver can become a bottleneck with collect().",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "RDDs, DataFrames and Datasets",
+              "learning_objective": "Compare RDDs and DataFrames and explain why DataFrames are preferred.",
+              "description": "Covers RDD characteristics, immutability and lineage, DataFrame schemas, the Catalyst optimiser and Tungsten engine, and the Python-JVM boundary. Explains why DataFrame operations outperform RDD and Python UDF code in PySpark.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Transformations, Actions and Lazy Evaluation",
+              "learning_objective": "Distinguish transformations from actions and predict when Spark executes work.",
+              "description": "Covers narrow versus wide transformations, actions such as count, show, collect and write, lazy evaluation, the logical and physical plans, and explain(). Includes questions on how many jobs a given PySpark snippet triggers.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "PySpark DataFrame Operations",
+              "learning_objective": "Write PySpark code to read, select, filter, transform and write data.",
+              "description": "Covers reading CSV, JSON and Parquet with schemas, select, withColumn, filter, when/otherwise, cast, handling nulls, dropDuplicates, string and date functions, and writing with modes and partitionBy. Includes common PySpark coding interview tasks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Joins, Aggregations and Window Functions in PySpark",
+              "learning_objective": "Implement joins, groupBy aggregations and window functions in PySpark.",
+              "description": "Covers join types, broadcast joins, groupBy with agg, pivot, Window.partitionBy and orderBy, row_number, rank, lag and lead, and running totals. Solves problems such as latest record per key and top N per group in PySpark.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Spark SQL and User-Defined Functions",
+              "learning_objective": "Use Spark SQL and evaluate the performance trade-offs of UDFs.",
+              "description": "Covers temporary views, spark.sql queries, mixing SQL and DataFrame APIs, Python UDFs, pandas UDFs with Arrow, and why built-in functions are preferred over UDFs. Includes refactoring a slow UDF to native functions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Partitioning, Shuffles and Data Skew",
+              "learning_objective": "Analyse partitioning and shuffle behaviour and mitigate data skew.",
+              "description": "Covers partitions and parallelism, repartition versus coalesce, shuffle cost, spark.sql.shuffle.partitions, identifying skew in the Spark UI, salting keys, broadcast joins and Adaptive Query Execution. Skew handling is a favourite Spark interview question.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Caching, Persistence and Performance Tuning",
+              "learning_objective": "Apply caching and tuning techniques to optimise Spark jobs.",
+              "description": "Covers cache and persist with storage levels, when caching helps or hurts, predicate pushdown, column pruning, file sizing, memory configuration, avoiding collect on large data, and reading the Spark UI to diagnose slow stages.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Delta Lake and Lakehouse Table Formats",
+              "learning_objective": "Use Delta Lake features such as ACID transactions, MERGE and time travel.",
+              "description": "Covers the Delta transaction log, ACID guarantees on object storage, MERGE INTO for upserts, schema enforcement and evolution, time travel, OPTIMIZE and Z-ordering, and VACUUM. Compares Delta Lake with Apache Iceberg and Hudi.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Workflow Orchestration with Apache Airflow",
+          "subject_description": "Teaches how pipelines are scheduled, coordinated and monitored in production using Airflow, the most widely used orchestrator.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain orchestration concepts and Airflow architecture, write DAGs in Python using operators, the TaskFlow API, dependencies, XComs, connections and variables, and configure scheduling, retries, backfills and alerts. They will apply best practices for idempotent, maintainable DAGs and compare Airflow with alternatives such as Prefect and Dagster in interview discussions.",
+          "subject_pathway_json": "This subject guides learners through 8 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Orchestration Concepts and Why It Matters, Airflow Architecture, Writing DAGs with Operators, TaskFlow API and XComs, Scheduling, Data Intervals and Backfills, Connections, Variables, Hooks and Sensors, Error Handling, Retries and Alerting, and Airflow Best Practices and Alternatives. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on workflow orchestration with apache airflow for a Data Engineer role.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Orchestration Concepts and Why It Matters",
+              "learning_objective": "Explain why data pipelines need orchestration and what an orchestrator provides.",
+              "description": "Covers scheduling, dependency management, retries, alerting, observability and backfilling, and the limitations of cron. Introduces DAGs as a concept and the difference between orchestration and data processing.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Airflow Architecture",
+              "learning_objective": "Describe Airflow components and how tasks are executed.",
+              "description": "Covers the scheduler, webserver, metadata database, executors such as Sequential, Local, Celery and Kubernetes, workers, the DAG folder, and task lifecycle states. Discusses managed offerings such as Amazon MWAA and Google Cloud Composer.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing DAGs with Operators",
+              "learning_objective": "Write Airflow DAGs in Python using core operators and task dependencies.",
+              "description": "Covers DAG definition, default_args, start_date, schedule, catchup, PythonOperator, BashOperator, SQL operators, setting dependencies with >> and <<, and task groups. Builds a simple extract-transform-load DAG.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "TaskFlow API and XComs",
+              "learning_objective": "Use the TaskFlow API and XComs to pass data between tasks.",
+              "description": "Covers the @dag and @task decorators, automatic XCom passing, XCom size limitations, and why large data should be passed via storage references rather than XComs. Refactors a classic operator DAG into TaskFlow style.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Scheduling, Data Intervals and Backfills",
+              "learning_objective": "Configure schedules and explain logical dates, data intervals and backfills.",
+              "description": "Covers cron and preset schedules, logical date versus run time, data_interval_start and data_interval_end, catchup behaviour, backfill commands, templated macros such as {{ ds }}, and dataset-driven scheduling.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Connections, Variables, Hooks and Sensors",
+              "learning_objective": "Use connections, variables, hooks and sensors to interact with external systems.",
+              "description": "Covers storing credentials in connections, variables and their misuse, hooks for databases and cloud services, sensors for waiting on files or partitions, poke versus reschedule modes, and deferrable operators.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Error Handling, Retries and Alerting",
+              "learning_objective": "Configure retries, timeouts, SLAs and failure callbacks for reliable DAGs.",
+              "description": "Covers retries and retry_delay, execution_timeout, on_failure_callback, email and Slack alerts, trigger rules such as all_success and one_failed, and designing tasks to be idempotent and atomic.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Airflow Best Practices and Alternatives",
+              "learning_objective": "Evaluate DAG design best practices and compare Airflow with Prefect and Dagster.",
+              "description": "Covers avoiding top-level code, keeping tasks small and idempotent, not processing heavy data in the scheduler, testing DAGs, and version control. Compares Airflow with Prefect, Dagster and cloud-native orchestrators on developer experience and features.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Streaming Data and Event-Driven Pipelines",
+          "subject_description": "Introduces real-time data processing using message brokers and stream processing frameworks.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain streaming concepts such as events, topics, partitions, offsets, consumer groups, delivery semantics and windowing. They will write Python producers and consumers for Apache Kafka, describe stream processing with Spark Structured Streaming, and reason about late data, watermarks and exactly-once processing, enabling them to answer streaming questions in Data Engineer interviews.",
+          "subject_pathway_json": "This subject guides learners through 7 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Streaming Fundamentals, Apache Kafka Architecture, Kafka Producers and Consumers in Python, Delivery Semantics and Exactly-Once Processing, Spark Structured Streaming, Windowing, Watermarks and Late Data, and Streaming Architecture Patterns. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on streaming data and event-driven pipelines for a Data Engineer role.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Streaming Fundamentals",
+              "learning_objective": "Explain events, streams, message queues and publish-subscribe patterns.",
+              "description": "Covers events versus messages, producers and consumers, queues versus logs, publish-subscribe, backpressure, and use cases such as clickstream analytics, monitoring and fraud detection. Compares Kafka, RabbitMQ, Amazon Kinesis and Google Pub/Sub.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Apache Kafka Architecture",
+              "learning_objective": "Describe Kafka's brokers, topics, partitions, offsets and replication.",
+              "description": "Covers brokers, topics, partitions, ordering within partitions, offsets, replication factor, leaders and followers, in-sync replicas, retention, log compaction, and KRaft versus ZooKeeper. Includes common Kafka conceptual interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Kafka Producers and Consumers in Python",
+              "learning_objective": "Write Kafka producers and consumers in Python.",
+              "description": "Covers confluent-kafka and kafka-python clients, producing messages with keys, serialisation with JSON and Avro, acks configuration, consumer groups, partition assignment, committing offsets manually and automatically, and handling rebalances.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Delivery Semantics and Exactly-Once Processing",
+              "learning_objective": "Compare at-most-once, at-least-once and exactly-once semantics.",
+              "description": "Covers how offset commit timing affects delivery guarantees, idempotent producers, transactions, deduplication with keys, and designing idempotent sinks. Explains why exactly-once is hard and how systems approximate it.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Spark Structured Streaming",
+              "learning_objective": "Build streaming pipelines with Spark Structured Streaming in Python.",
+              "description": "Covers readStream and writeStream, Kafka sources, output modes append, update and complete, triggers, checkpointing for fault tolerance, and writing to Delta Lake. Builds a simple streaming aggregation from a Kafka topic.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Windowing, Watermarks and Late Data",
+              "learning_objective": "Apply event-time windowing and watermarks to handle late-arriving data.",
+              "description": "Covers event time versus processing time, tumbling, sliding and session windows, watermarks to bound state, and dropping or reprocessing late events. Applies windowed aggregation to count events per five-minute window.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Streaming Architecture Patterns",
+              "learning_objective": "Evaluate Lambda and Kappa architectures and change-data-capture streaming designs.",
+              "description": "Covers Lambda and Kappa architectures, streaming CDC with Debezium and Kafka Connect, schema registries, dead-letter queues, and monitoring consumer lag. Practises designing a real-time dashboard pipeline in interview format.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Cloud Data Platforms and Infrastructure",
+          "subject_description": "Covers the cloud services and infrastructure concepts Data Engineers use to store, process and serve data.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to explain cloud computing models and map data engineering needs to services on AWS, Azure and Google Cloud, including object storage, compute, serverless functions, managed warehouses and IAM. They will interact with cloud storage using Python SDKs, explain cost and security considerations, and describe infrastructure as code, demonstrating cloud awareness expected of entry-level Data Engineers.",
+          "subject_pathway_json": "This subject guides learners through 8 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Cloud Computing Fundamentals, Cloud Data Services Across AWS, Azure and GCP, Object Storage with Python SDKs, Serverless Compute for Data Pipelines, Identity, Access Management and Networking Basics, Managed Data Platforms: Databricks and Snowflake, Cost Optimisation in the Cloud, and Infrastructure as Code Basics. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on cloud data platforms and infrastructure for a Data Engineer role.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Cloud Computing Fundamentals",
+              "learning_objective": "Explain cloud service models, regions and the shared responsibility model.",
+              "description": "Covers IaaS, PaaS and SaaS, regions and availability zones, elasticity, pay-as-you-go pricing, managed versus self-managed services, and the shared responsibility model for security. Discusses why most data platforms run in the cloud.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cloud Data Services Across AWS, Azure and GCP",
+              "learning_objective": "Map common data engineering services across the three major cloud providers.",
+              "description": "Covers equivalents for object storage (S3, ADLS, GCS), warehouses (Redshift, Synapse, BigQuery), processing (EMR and Glue, Databricks, Dataproc and Dataflow), orchestration (MWAA, Data Factory, Composer) and streaming (Kinesis, Event Hubs, Pub/Sub).",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Object Storage with Python SDKs",
+              "learning_objective": "Read and write data in cloud object storage using Python SDKs.",
+              "description": "Covers buckets, keys and prefixes, storage classes, lifecycle policies, uploading, downloading and listing objects with boto3, multipart uploads, presigned URLs, and reading Parquet directly from S3 with pandas or PyArrow. Includes equivalent patterns for GCS and Azure Blob.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Serverless Compute for Data Pipelines",
+              "learning_objective": "Implement event-driven processing using serverless functions.",
+              "description": "Covers AWS Lambda, Azure Functions and Google Cloud Functions, triggers from storage events or queues, writing a Python handler that processes a newly uploaded file, limits on runtime and memory, and when serverless is or is not suitable.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Identity, Access Management and Networking Basics",
+              "learning_objective": "Explain IAM roles, policies and network basics that affect data pipelines.",
+              "description": "Covers users, roles, policies, least privilege, service accounts, VPCs, private endpoints and security groups at a conceptual level. Discusses common access issues Data Engineers troubleshoot such as permission-denied errors on buckets.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Managed Data Platforms: Databricks and Snowflake",
+              "learning_objective": "Describe the features and use cases of Databricks and Snowflake.",
+              "description": "Covers Databricks workspaces, clusters, notebooks, Unity Catalog and Delta Lake, and Snowflake virtual warehouses, stages, Snowpipe, time travel and zero-copy cloning. Discusses the Snowflake Python connector and Snowpark at an introductory level.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Cost Optimisation in the Cloud",
+              "learning_objective": "Evaluate cost drivers and apply cost optimisation strategies for data workloads.",
+              "description": "Covers storage tiering, compute right-sizing, auto-scaling and auto-suspend, spot instances, query cost in BigQuery and Snowflake, partition pruning to reduce scanned bytes, and monitoring spend with budgets and tags.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Infrastructure as Code Basics",
+              "learning_objective": "Explain infrastructure as code and its benefits for data platforms.",
+              "description": "Covers declarative versus imperative provisioning, Terraform providers, resources, state and plan/apply workflow, and CloudFormation at a conceptual level. Discusses reproducibility, code review and environment parity for data infrastructure.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Quality, Governance, Security and Observability",
+          "subject_description": "Ensures learners can deliver trustworthy, compliant and observable data, a growing focus in Data Engineer interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to define data quality dimensions, implement validation checks in Python with tools such as Great Expectations or Pandera, and design monitoring for freshness, volume and schema changes. They will explain metadata, lineage and data catalogues, apply security controls such as encryption and masking, and describe privacy obligations under regulations such as GDPR and India's DPDP Act in a legally safe manner.",
+          "subject_pathway_json": "This subject guides learners through 7 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Data Quality Dimensions, Implementing Data Validation in Python, Data Observability and Monitoring, Metadata, Lineage and Data Catalogues, Data Governance Fundamentals, Data Security: Encryption, Masking and Access Control, and Privacy Regulations and Compliance Awareness. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on data quality, governance, security and observability for a Data Engineer role.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Data Quality Dimensions",
+              "learning_objective": "Explain the key dimensions of data quality with examples.",
+              "description": "Covers accuracy, completeness, consistency, timeliness, validity and uniqueness, the cost of poor data quality, and assigning ownership. Uses examples such as duplicate customers, missing order totals and stale dashboards to illustrate each dimension.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Implementing Data Validation in Python",
+              "learning_objective": "Write data validation checks using Python and libraries such as Pandera and Great Expectations.",
+              "description": "Covers hand-written checks for nulls, ranges, uniqueness and referential integrity, Pandera schemas for DataFrames, Great Expectations suites and checkpoints, and failing or quarantining on validation errors. Includes building a reusable validation function.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Observability and Monitoring",
+              "learning_objective": "Design monitoring for pipeline health and data freshness, volume and schema.",
+              "description": "Covers the pillars of data observability, row count and freshness checks, anomaly detection on volumes, schema drift detection, SLAs and SLOs for data, and alerting. Discusses incident response when bad data reaches dashboards.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Metadata, Lineage and Data Catalogues",
+              "learning_objective": "Explain metadata management, data lineage and the role of data catalogues.",
+              "description": "Covers technical, business and operational metadata, column-level lineage, impact analysis, and tools such as DataHub, Amundsen, OpenLineage and Unity Catalog. Explains how lineage helps debug issues and assess the impact of schema changes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Governance Fundamentals",
+              "learning_objective": "Describe data governance roles, policies and data contracts.",
+              "description": "Covers data owners and stewards, data classification, retention policies, master data management, data contracts between producers and consumers, and data mesh concepts. Discusses how Data Engineers enforce governance through pipelines.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Security: Encryption, Masking and Access Control",
+              "learning_objective": "Apply security controls such as encryption, masking and role-based access to data.",
+              "description": "Covers encryption at rest and in transit, key management, role-based and attribute-based access control, row- and column-level security, masking, tokenisation and pseudonymisation of PII. Includes hashing identifiers in Python with salts for analytics use.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Privacy Regulations and Compliance Awareness",
+              "learning_objective": "Explain how privacy regulations shape data engineering practices.",
+              "description": "Covers core principles of GDPR, India's Digital Personal Data Protection Act 2023, and HIPAA at an awareness level: lawful purpose, data minimisation, consent, retention limits, and data subject rights such as erasure. Explains engineering implications such as deletion pipelines and audit logs, noting that legal interpretation should be referred to compliance teams.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "DevOps and Software Engineering Practices for Data Engineers",
+          "subject_description": "Covers version control, containerisation, CI/CD and collaboration practices expected in modern data teams.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to use Git for branching, committing and collaborating through pull requests, containerise Python pipelines with Docker, and describe CI/CD workflows that lint, test and deploy data code. They will use the Linux command line and shell scripting for routine tasks, and explain DataOps practices, demonstrating that they can work effectively within an engineering team from day one.",
+          "subject_pathway_json": "This subject guides learners through 7 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Linux Command Line and Shell Basics, Git Version Control, Collaborative Workflows and Code Reviews, Code Quality Tooling, Containerisation with Docker, CI/CD for Data Pipelines, and DataOps and Kubernetes Awareness. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on devops and software engineering practices for data engineers for a Data Engineer role.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Linux Command Line and Shell Basics",
+              "learning_objective": "Use Linux commands to navigate systems, inspect files and manage processes.",
+              "description": "Covers navigation, file permissions, grep, awk, sed, head, tail, wc, sort, uniq, pipes and redirection, environment variables, cron, ssh and process management with ps and kill. Includes quick file inspection tasks commonly asked in interviews such as counting lines in a large CSV.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Git Version Control",
+              "learning_objective": "Use Git commands for branching, merging and resolving conflicts.",
+              "description": "Covers init, clone, add, commit, status, log, diff, branch, checkout or switch, merge, rebase, stash, reset versus revert, .gitignore, and resolving merge conflicts. Includes interview questions comparing merge and rebase.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Collaborative Workflows and Code Reviews",
+              "learning_objective": "Explain branching strategies and effective pull request and code review practices.",
+              "description": "Covers feature branching, GitFlow and trunk-based development, writing good commit messages, pull requests, code review etiquette, and keeping notebooks and secrets out of repositories.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Code Quality Tooling",
+              "learning_objective": "Apply linters, formatters and pre-commit hooks to maintain code quality.",
+              "description": "Covers PEP 8, black, ruff, flake8, isort, mypy and pre-commit configuration, and how these tools enforce consistency across a team. Discusses integrating them into CI pipelines.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Containerisation with Docker",
+              "learning_objective": "Containerise a Python pipeline using Docker.",
+              "description": "Covers images, containers, Dockerfile instructions such as FROM, COPY, RUN, CMD and ENTRYPOINT, layer caching, building and running containers, volumes, environment variables, docker-compose for local Postgres and Airflow stacks, and image size optimisation.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "CI/CD for Data Pipelines",
+              "learning_objective": "Describe CI/CD pipelines that test and deploy data code and infrastructure.",
+              "description": "Covers continuous integration and delivery concepts, GitHub Actions or GitLab CI workflows that run linting and tests, building images, deploying DAGs or dbt projects, environment promotion from dev to prod, and rollback strategies.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "DataOps and Kubernetes Awareness",
+              "learning_objective": "Explain DataOps principles and the role of Kubernetes in data platforms.",
+              "description": "Covers DataOps principles such as automation, monitoring and collaboration, environment separation, and Kubernetes concepts including pods, deployments and jobs at an introductory level. Discusses running Spark and Airflow on Kubernetes.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Python Coding Round: Data Structures and Algorithms",
+          "subject_description": "Prepares learners for the live coding rounds used by most companies to screen fresher Data Engineers.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to solve common coding problems in Python using arrays, strings, hash maps, two pointers, sliding windows, stacks, queues, recursion, sorting, binary search, linked lists, trees and basic graphs. They will analyse time and space complexity, communicate their approach clearly, test edge cases, and solve data-flavoured problems such as log parsing and record merging under time pressure.",
+          "subject_pathway_json": "This subject guides learners through 8 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Problem-Solving Framework for Coding Rounds, Arrays, Strings and Hashing Problems, Two Pointers and Sliding Window, Stacks, Queues and Heaps, Recursion and Sorting Algorithms, Binary Search, Linked Lists, Trees and Graph Basics, and Data-Engineering-Flavoured Coding Problems. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on python coding round: data structures and algorithms for a Data Engineer role.",
+          "no_of_topics": "8",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Problem-Solving Framework for Coding Rounds",
+              "learning_objective": "Apply a structured approach to understanding, solving and communicating coding problems.",
+              "description": "Covers clarifying requirements, identifying inputs, outputs and constraints, working through examples, starting with brute force, optimising, writing clean code, testing edge cases, and analysing complexity. Explains how interviewers evaluate communication as well as correctness.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Arrays, Strings and Hashing Problems",
+              "learning_objective": "Solve array and string problems using hash maps and sets.",
+              "description": "Covers two sum, duplicates detection, frequency counting, anagram grouping, first non-repeating character, longest common prefix, and string compression. Emphasises dictionary and Counter usage to reach linear-time solutions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Two Pointers and Sliding Window",
+              "learning_objective": "Apply two-pointer and sliding-window techniques to optimise solutions.",
+              "description": "Covers reversing arrays, removing duplicates from sorted arrays, merging sorted lists, pair sums, longest substring without repeating characters, maximum sum subarray of size k, and moving averages on streams.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Stacks, Queues and Heaps",
+              "learning_objective": "Use stacks, queues and heaps to solve ordering and priority problems.",
+              "description": "Covers valid parentheses, next greater element, implementing queues with deque, min stack, top-K frequent elements, merging K sorted lists with heapq, and running median. Relates heaps to top-N queries in data processing.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Recursion and Sorting Algorithms",
+              "learning_objective": "Implement recursive solutions and classic sorting algorithms.",
+              "description": "Covers base and recursive cases, call stack and recursion limits, factorial, Fibonacci with memoisation, permutations, and implementing bubble, insertion, merge and quick sort with complexity analysis. Explains Python's Timsort and stable sorting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Binary Search",
+              "learning_objective": "Apply binary search to sorted data and answer-space problems.",
+              "description": "Covers iterative and recursive binary search, first and last occurrence, search in rotated sorted arrays, square root computation, and the bisect module. Discusses off-by-one errors and loop invariants.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Linked Lists, Trees and Graph Basics",
+              "learning_objective": "Implement and traverse linked lists, binary trees and simple graphs.",
+              "description": "Covers reversing a linked list, cycle detection, tree traversals in-order, pre-order, post-order and level-order, binary search tree insertion and search, tree depth, and graph BFS and DFS with adjacency lists. Relates graphs to DAG dependency resolution and topological sort.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Data-Engineering-Flavoured Coding Problems",
+              "learning_objective": "Solve practical coding problems involving logs, records and file processing.",
+              "description": "Covers parsing log files to compute error counts per hour, merging and deduplicating records by latest timestamp, flattening nested JSON, sessionising user events, implementing an LRU cache, rate limiter or simple word count in map-reduce style. These mirror real tasks and are increasingly common in Data Engineer interviews.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Interview Readiness: System Design, Projects and Behavioural Preparation",
+          "subject_description": "Prepares learners for the non-coding parts of the interview process, from resume screening to system design and HR rounds.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_freshgraduates",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "Learners will be able to present their academic and personal projects compellingly, answer introductory data system design questions using a structured framework, and respond to behavioural questions using the STAR method. They will understand the typical Data Engineer hiring process, build a credible portfolio, ask thoughtful questions of interviewers, and navigate offers professionally and ethically.",
+          "subject_pathway_json": "This subject guides learners through 7 sequenced topics, progressing from foundational concepts to applied interview-ready skills. The topics covered, in learning order, are: Data Engineer Hiring Process and Resume, Building and Presenting a Portfolio Project, Introductory Data System Design, Explaining Trade-offs and Technical Decisions, Behavioural Interviews and the STAR Method, Professional Communication and Questions for Interviewers, and Offers, Ethics and Continuous Learning. Each topic builds on the previous one so that by the end of the subject the learner can confidently answer conceptual and practical interview questions on interview readiness: system design, projects and behavioural preparation for a Data Engineer role.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "Python for Data Engineering"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Data Engineer Hiring Process and Resume",
+              "learning_objective": "Explain the typical hiring stages and craft a targeted Data Engineer resume.",
+              "description": "Covers online assessments, technical screens, SQL and Python rounds, system design, managerial and HR rounds, ATS-friendly resume formatting, quantifying project impact, tailoring to job descriptions, and avoiding exaggerated or false claims.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Building and Presenting a Portfolio Project",
+              "learning_objective": "Create and present an end-to-end data engineering portfolio project.",
+              "description": "Covers choosing a realistic dataset, designing an ingestion-to-dashboard pipeline, documenting architecture with diagrams and a README, publishing on GitHub, and explaining design decisions, challenges and trade-offs in a two-minute walkthrough.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Introductory Data System Design",
+              "learning_objective": "Design a basic data platform for a given scenario using a structured framework.",
+              "description": "Covers requirement gathering, back-of-envelope volume estimation, choosing ingestion, storage, processing, serving and orchestration components, and addressing scalability, reliability, data quality and cost. Practises scenarios such as designing a ride-sharing analytics platform or a log analytics system.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Explaining Trade-offs and Technical Decisions",
+              "learning_objective": "Evaluate and justify technology choices during technical discussions.",
+              "description": "Covers framing trade-offs such as batch versus streaming, pandas versus Spark, warehouse versus lakehouse, and managed versus self-hosted tools. Practises answering 'Why did you choose X?' and handling follow-up questions with honesty when unsure.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Behavioural Interviews and the STAR Method",
+              "learning_objective": "Answer behavioural questions using the STAR method with authentic examples.",
+              "description": "Covers Situation, Task, Action and Result structure, preparing stories on teamwork, conflict, failure, learning a new technology and meeting deadlines from academic and internship experience. Discusses common questions like 'Tell me about yourself' and 'Why data engineering?'",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Professional Communication and Questions for Interviewers",
+              "learning_objective": "Communicate clearly with technical and non-technical stakeholders and ask insightful questions.",
+              "description": "Covers thinking aloud during problem solving, explaining technical concepts simply, active listening, virtual interview etiquette, and preparing questions about the team's data stack, on-call practices, mentoring and growth paths.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Offers, Ethics and Continuous Learning",
+              "learning_objective": "Navigate offers professionally and plan continued skill development.",
+              "description": "Covers evaluating offers on role, learning opportunities and compensation, professional negotiation etiquette, honouring commitments, background verification, confidentiality obligations, and building a learning plan with certifications such as AWS, Azure, GCP, Databricks or Snowflake data engineering tracks.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Data Engineer",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "Python",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "Python for Data Engineering"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}

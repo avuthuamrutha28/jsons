@@ -1,0 +1,1444 @@
+{
+  "no_of_proficiency_pathways": "1",
+  "proficiency_pathways": [
+    {
+      "proficiency_pathway_name": "SQL - Business Analyst Prep Guide for Fresh Graduates in Information Technology",
+      "proficiency_pathway_description": "A sequenced interview-preparation pathway that equips fresh graduates with the SQL knowledge, query-writing skills and business-analysis reasoning needed to clear Business Analyst interviews in the Information Technology industry, progressing from database fundamentals to analytical case questions and interview strategy.",
+      "proficiency_pathway_course_category": "Interview Preparation",
+      "proficiency_pathway_prompt_category": "interview_questions_prepguide_freshers",
+      "proficiency_pathway_year": "2026",
+      "proficiency_pathway_certification_name": "Interviews",
+      "proficiency_pathway_learning_objective": "By completing this pathway, fresh graduates will be able to explain relational database concepts, write accurate SQL queries to retrieve, filter, transform, aggregate and join business data, and solve multi-step problems using subqueries, common table expressions and window functions. They will be able to validate and clean data, translate stakeholder questions into SQL logic, compute KPIs, funnels, cohorts and segments, discuss performance and data warehousing concepts, and communicate results as business insights. Finally, they will be able to approach live SQL rounds and case interviews for Business Analyst roles with a structured, confident method.",
+      "proficiency_pathway_pathway_json": "This pathway is sequenced so that each subject builds on the previous one, moving from conceptual foundations to hands-on querying, analytical techniques, business application and finally interview execution. It includes the following subjects: 1. Relational Database Fundamentals for Business Analysts; 2. Data Retrieval Basics: SELECT, Filtering and Sorting; 3. SQL Functions: String, Numeric, Date and Conditional Logic; 4. Aggregation and Grouping for Business Metrics; 5. Joins and Combining Data from Multiple Tables; 6. Subqueries, CTEs and Set Operations; 7. Window Functions for Analytical Reporting; 8. Data Manipulation, Definition and Transactions; 9. Data Quality, Cleaning and Validation with SQL; 10. Business Analysis Scenarios: KPIs, Funnels, Cohorts and Retention; 11. Query Performance and Optimization Basics; 12. Data Warehousing, Data Modeling and BI Reporting Concepts; 13. SQL Interview Strategy for Business Analyst Fresh Graduates.",
+      "no_of_subjects": "13",
+      "subjects": [
+        {
+          "subject_name": "Relational Database Fundamentals for Business Analysts",
+          "subject_description": "Introduces the relational model, tables, keys, relationships and normalization so learners can explain how business data is stored before writing queries.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to explain how relational databases organize business data into tables, rows and columns, describe the purpose of primary and foreign keys, interpret entity relationships and cardinality, and justify why normalization reduces redundancy. They will confidently answer conceptual interview questions on databases and connect these concepts to typical business systems such as CRM, ERP and order management platforms.",
+          "subject_pathway_json": "This subject builds the conceptual foundation for SQL interviews. It covers the role of data in business analysis, the relational model, data types, keys and constraints, entity relationship diagrams, cardinality, normalization forms and the difference between SQL dialects used in industry.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Role of SQL and Data in Business Analysis",
+              "learning_objective": "Explain why Business Analysts use SQL to answer business questions, validate requirements and support decision making.",
+              "description": "This topic covers how Business Analysts use SQL to extract data, validate assumptions, support requirement gathering and build reports. It explains the difference between a Business Analyst, Data Analyst and Data Engineer, typical data requests from stakeholders, and how SQL complements Excel and BI tools in day-to-day analysis work.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Relational Model: Tables, Rows, Columns and Schemas",
+              "learning_objective": "Describe the structure of a relational database and identify tables, records, attributes and schemas in a business dataset.",
+              "description": "This topic explains the relational model, including tables as entities, rows as records, columns as attributes, schemas as logical containers and databases as collections of schemas. It introduces common business tables such as customers, orders, products and employees, and explains how metadata describes structure.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Data Types and NULL Semantics",
+              "learning_objective": "Select appropriate data types for business attributes and explain how NULL differs from zero or an empty string.",
+              "description": "This topic covers numeric types such as INT and DECIMAL, character types such as CHAR and VARCHAR, date and timestamp types, and boolean values. It explains precision for currency values, the meaning of NULL as unknown or missing, three-valued logic, and why NULL comparisons need IS NULL rather than the equals operator.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Primary Keys, Foreign Keys and Constraints",
+              "learning_objective": "Explain how keys and constraints enforce data integrity and identify them in a given table design.",
+              "description": "This topic explains primary keys, candidate keys, composite keys, surrogate versus natural keys, foreign keys and referential integrity. It also covers UNIQUE, NOT NULL, CHECK and DEFAULT constraints, and cascading actions on delete and update, with examples drawn from customer and order tables.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Entity Relationship Diagrams and Cardinality",
+              "learning_objective": "Interpret an ER diagram and identify one-to-one, one-to-many and many-to-many relationships between business entities.",
+              "description": "This topic covers entities, attributes and relationships, crow's foot notation, cardinality and optionality, and bridge or junction tables that resolve many-to-many relationships. Learners practise reading ER diagrams for e-commerce, banking and HR scenarios that frequently appear in Business Analyst interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Normalization and Denormalization",
+              "learning_objective": "Analyse a table design for redundancy and explain first, second and third normal forms with trade-offs of denormalization.",
+              "description": "This topic explains update, insert and delete anomalies, functional dependency, first normal form, second normal form, third normal form and a brief view of Boyce-Codd normal form. It discusses when denormalization is preferred for reporting and analytics, and how to explain normalization clearly in interviews.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Language Categories and Popular Dialects",
+              "learning_objective": "Classify SQL commands into DDL, DML, DQL, DCL and TCL and recognise differences across MySQL, PostgreSQL, SQL Server and Oracle.",
+              "description": "This topic covers the categories of SQL statements, the order in which SQL is standardised by ANSI, and common dialect differences such as LIMIT versus TOP, string concatenation, date functions and identifier quoting. It prepares learners to mention dialect awareness confidently during interviews.",
+              "blooms_taxonomy": "Remember",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Retrieval Basics: SELECT, Filtering and Sorting",
+          "subject_description": "Covers writing basic queries to retrieve, filter, sort and limit business data, including logical query processing order.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to write SELECT queries that retrieve specific columns, filter rows with WHERE using comparison, logical, range, list and pattern operators, handle NULL values correctly, sort and limit results, and remove duplicates. They will also explain the logical order in which SQL clauses are processed, which is a frequent interview question for fresh graduates.",
+          "subject_pathway_json": "This subject develops core query-writing skills. It covers SELECT and aliases, WHERE filtering, operators such as BETWEEN, IN and LIKE, NULL handling, ORDER BY, LIMIT and TOP, DISTINCT, and the logical query processing order of SQL clauses.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "SELECT Statement, Column Selection and Aliases",
+              "learning_objective": "Write SELECT queries that return chosen columns with meaningful aliases and calculated expressions.",
+              "description": "This topic covers SELECT and FROM syntax, selecting all versus specific columns, why SELECT star is discouraged in production, column and table aliases using AS, and computed columns such as price multiplied by quantity. Examples use customer and order tables to produce stakeholder-friendly output.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Filtering Rows with WHERE and Comparison Operators",
+              "learning_objective": "Apply WHERE clauses with comparison and logical operators to return rows that meet business conditions.",
+              "description": "This topic explains equals, not equals, greater than and less than operators, combining conditions with AND, OR and NOT, operator precedence, and the use of parentheses to avoid logic errors. Learners filter orders by status, amount and date to answer typical stakeholder questions.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "BETWEEN, IN and LIKE Operators",
+              "learning_objective": "Use range, list and pattern-matching operators to filter data efficiently.",
+              "description": "This topic covers BETWEEN with inclusive boundaries for numbers and dates, IN and NOT IN for value lists, LIKE with percent and underscore wildcards, case sensitivity differences across databases, and the NOT IN pitfall when the list contains NULL values.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling NULL Values in Queries",
+              "learning_objective": "Write queries that correctly test for and replace NULL values using IS NULL, COALESCE and related functions.",
+              "description": "This topic covers IS NULL and IS NOT NULL, why column equals NULL never returns rows, COALESCE and IFNULL or ISNULL for default values, NULLIF to avoid division by zero, and how NULLs affect filters, sorting and aggregates. It includes correct versus incorrect query comparisons.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Sorting with ORDER BY and Limiting Results",
+              "learning_objective": "Sort query results by one or more columns and return top N rows using LIMIT, TOP or FETCH.",
+              "description": "This topic covers ascending and descending sorting, multi-column sorting, sorting by alias or expression, NULL ordering behaviour, and limiting results with LIMIT and OFFSET, TOP, or FETCH FIRST. It addresses common interview tasks such as finding the top five customers by revenue.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Removing Duplicates with DISTINCT",
+              "learning_objective": "Use DISTINCT to return unique values and explain its effect on multiple columns and performance.",
+              "description": "This topic explains DISTINCT on single and multiple columns, COUNT DISTINCT for unique counts, the difference between DISTINCT and GROUP BY, and why overusing DISTINCT can hide join problems. Learners practise identifying unique customers, cities and product categories.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Logical Query Processing Order",
+              "learning_objective": "Explain the order in which SQL evaluates FROM, WHERE, GROUP BY, HAVING, SELECT and ORDER BY and predict resulting behaviour.",
+              "description": "This topic explains why SQL is written in one order but processed in another: FROM and JOIN, WHERE, GROUP BY, HAVING, SELECT, DISTINCT, ORDER BY and LIMIT. It shows why a SELECT alias cannot be used in WHERE but can be used in ORDER BY, and predicts query errors.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SQL Functions: String, Numeric, Date and Conditional Logic",
+          "subject_description": "Covers built-in functions and CASE expressions used to transform, clean and categorise business data.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to apply string, numeric, date and conversion functions to transform raw business data into analysis-ready values, and use CASE expressions to implement business rules such as customer segmentation and order classification. They will be able to explain function differences across popular SQL dialects and solve common interview problems involving dates and text manipulation.",
+          "subject_pathway_json": "This subject teaches data transformation inside queries. It covers string functions, numeric and rounding functions, date and time functions, type conversion with CAST and CONVERT, CASE expressions for business rules, and NULL-handling functions.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "String Functions for Text Data",
+              "learning_objective": "Use string functions to clean, combine and extract parts of text values.",
+              "description": "This topic covers CONCAT and concatenation operators, UPPER and LOWER, TRIM, LTRIM and RTRIM, LENGTH or LEN, SUBSTRING, LEFT and RIGHT, REPLACE, and POSITION or CHARINDEX. Examples include building full names, extracting email domains and standardising product codes.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Numeric and Mathematical Functions",
+              "learning_objective": "Apply numeric functions to calculate and format business figures accurately.",
+              "description": "This topic covers ROUND, CEILING, FLOOR, ABS, MOD, POWER and integer division pitfalls, along with calculating percentages, margins and growth rates. It explains why multiplying by 1.0 or casting to DECIMAL prevents truncated results in ratio calculations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Date and Time Functions",
+              "learning_objective": "Use date functions to extract parts of dates, calculate intervals and filter by time periods.",
+              "description": "This topic covers current date functions, EXTRACT and DATEPART, DATE_TRUNC, DATEADD and DATEDIFF or interval arithmetic, formatting dates, and filtering for last month, year-to-date and rolling periods. It highlights time zone and timestamp boundary issues common in reporting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Type Conversion with CAST and CONVERT",
+              "learning_objective": "Convert values between data types safely and explain implicit conversion risks.",
+              "description": "This topic covers CAST and CONVERT syntax, converting strings to dates and numbers, implicit versus explicit conversion, errors from invalid formats, TRY_CAST or safe conversion functions, and the performance impact of converting indexed columns in WHERE clauses.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "CASE Expressions for Business Rules",
+              "learning_objective": "Write simple and searched CASE expressions to categorise records according to business rules.",
+              "description": "This topic covers simple CASE and searched CASE syntax, ELSE defaults, evaluation order, nested conditions, and using CASE inside SELECT, ORDER BY and aggregates. Examples include segmenting customers by spend, flagging late deliveries and building conditional counts for pivot-style reports.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "NULL-Handling Functions: COALESCE, NULLIF and IFNULL",
+              "learning_objective": "Apply NULL-handling functions to produce reliable calculations and readable reports.",
+              "description": "This topic covers COALESCE for fallback values across multiple columns, NULLIF to prevent division by zero, dialect-specific functions such as IFNULL, ISNULL and NVL, and how these functions interact with aggregates and joins in real reporting queries.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Aggregation and Grouping for Business Metrics",
+          "subject_description": "Teaches aggregate functions, GROUP BY and HAVING to compute business KPIs and summary reports.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to calculate business metrics such as total revenue, average order value and customer counts using aggregate functions, group data across one or more dimensions, filter groups with HAVING, and build conditional aggregations for pivot-style reports. They will clearly explain the difference between WHERE and HAVING, a classic Business Analyst interview question.",
+          "subject_pathway_json": "This subject covers summarising data for reporting. It includes COUNT, SUM, AVG, MIN and MAX, NULL behaviour in aggregates, GROUP BY on multiple columns, HAVING versus WHERE, conditional aggregation, and subtotals with ROLLUP and CUBE.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Aggregate Functions: COUNT, SUM, AVG, MIN and MAX",
+              "learning_objective": "Use aggregate functions to compute summary metrics from transactional data.",
+              "description": "This topic covers each aggregate function, the difference between COUNT star, COUNT column and COUNT DISTINCT, how aggregates ignore NULL values, and calculating metrics such as total sales, average order value and earliest and latest order dates.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "GROUP BY with Single and Multiple Columns",
+              "learning_objective": "Group data by business dimensions to produce summary reports.",
+              "description": "This topic covers GROUP BY syntax, the rule that non-aggregated selected columns must appear in GROUP BY, grouping by multiple columns such as region and month, grouping by expressions, and common errors that interviewers ask candidates to identify and fix.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Filtering Groups with HAVING versus WHERE",
+              "learning_objective": "Distinguish WHERE from HAVING and apply each correctly in grouped queries.",
+              "description": "This topic explains that WHERE filters rows before grouping while HAVING filters groups after aggregation, combining both in one query, performance implications, and interview tasks such as finding customers with more than three orders or categories with revenue above a threshold.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Conditional Aggregation and Pivot-Style Reports",
+              "learning_objective": "Build pivot-style summary reports using CASE inside aggregate functions.",
+              "description": "This topic covers SUM with CASE and COUNT with CASE patterns, FILTER clauses where supported, converting rows into columns for monthly or category reports, the PIVOT operator in SQL Server, and calculating percentage share within a single query.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Subtotals with ROLLUP, CUBE and GROUPING SETS",
+              "learning_objective": "Produce subtotal and grand total rows for management reports using advanced grouping.",
+              "description": "This topic covers ROLLUP for hierarchical subtotals, CUBE for all combinations, GROUPING SETS for custom combinations, the GROUPING function to label subtotal rows, and dialect support differences. Examples include sales by region and product with grand totals.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Aggregation Pitfalls",
+              "learning_objective": "Evaluate grouped queries for errors such as double counting, NULL distortion and integer division.",
+              "description": "This topic examines inflated totals after joins, averaging averages, integer division producing zero, NULLs changing averages, and grouping at the wrong grain. Learners compare incorrect and corrected queries and practise explaining the root cause to an interviewer.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Joins and Combining Data from Multiple Tables",
+          "subject_description": "Covers all join types, join conditions, and techniques for combining related business tables accurately.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to combine data from multiple related tables using inner, left, right, full outer, cross and self joins, choose the correct join for a business question, find unmatched records with anti-join patterns, and detect row duplication caused by incorrect join grain. They will confidently answer the most frequently asked join questions in Business Analyst SQL interviews.",
+          "subject_pathway_json": "This subject focuses on joining tables. It covers INNER JOIN, LEFT and RIGHT JOIN, FULL OUTER JOIN, CROSS JOIN, SELF JOIN, multi-table joins, anti-joins for missing records, and join pitfalls such as fan-out and filtering in ON versus WHERE.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "INNER JOIN and Join Conditions",
+              "learning_objective": "Write INNER JOIN queries that combine matching rows from related tables.",
+              "description": "This topic covers INNER JOIN syntax, joining on primary and foreign keys, table aliases, joining on multiple columns, the older comma-join syntax, and predicting row counts. Examples combine customers with orders and orders with products.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "LEFT, RIGHT and FULL OUTER JOIN",
+              "learning_objective": "Apply outer joins to retain unmatched rows and explain the resulting NULL values.",
+              "description": "This topic covers LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN, how unmatched rows produce NULL columns, converting RIGHT joins into LEFT joins for readability, and business questions such as listing all customers including those without orders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Finding Unmatched Records with Anti-Joins",
+              "learning_objective": "Identify records that have no match in another table using LEFT JOIN with IS NULL, NOT EXISTS and NOT IN.",
+              "description": "This topic covers anti-join patterns for customers with no orders and products never sold, compares LEFT JOIN IS NULL, NOT EXISTS and NOT IN, and explains the NOT IN NULL trap. It also covers semi-joins with EXISTS for presence checks.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SELF JOIN and CROSS JOIN",
+              "learning_objective": "Use self joins for hierarchical or comparative data and cross joins for generating combinations.",
+              "description": "This topic covers self joins for employee-manager hierarchies and comparing rows within a table, cross joins for producing every combination of dates and products, Cartesian product risks, and interview questions such as finding employees earning more than their managers.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Multi-Table Joins and Join Order",
+              "learning_objective": "Write queries joining three or more tables and reason about the effect of join order and types.",
+              "description": "This topic covers chaining joins across customers, orders, order items and products, mixing inner and outer joins, how an inner join after a left join can remove rows, and structuring readable multi-join queries for reporting.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Join Pitfalls: Fan-Out, Duplicates and ON versus WHERE",
+              "learning_objective": "Analyse join results for duplication and filtering errors and correct them.",
+              "description": "This topic examines one-to-many fan-out inflating sums, joining at the wrong grain, duplicate keys in lookup tables, and the difference between filtering in the ON clause and the WHERE clause for outer joins. Learners compare incorrect and corrected queries.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Subqueries, CTEs and Set Operations",
+          "subject_description": "Teaches nested queries, common table expressions and set operators to solve multi-step business questions.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to break complex business questions into logical steps using scalar, multi-row and correlated subqueries, derived tables and common table expressions, including recursive CTEs for hierarchies. They will combine result sets with UNION, UNION ALL, INTERSECT and EXCEPT, and justify choosing a subquery, join or CTE based on readability and correctness.",
+          "subject_pathway_json": "This subject develops multi-step query design. It covers subqueries in WHERE, FROM and SELECT, correlated subqueries, EXISTS, derived tables, CTEs, recursive CTEs and set operations.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Scalar and Multi-Row Subqueries",
+              "learning_objective": "Write subqueries that return single values or lists to filter and compare data.",
+              "description": "This topic covers scalar subqueries in SELECT and WHERE, multi-row subqueries with IN, ANY and ALL, comparing values against an overall average, and finding records above or below a benchmark such as products priced above the category average.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Correlated Subqueries and EXISTS",
+              "learning_objective": "Apply correlated subqueries and EXISTS to evaluate conditions row by row.",
+              "description": "This topic explains how correlated subqueries reference the outer query, EXISTS and NOT EXISTS semantics, performance considerations, and typical interview tasks such as finding each customer's latest order or employees earning above their department average.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Derived Tables in the FROM Clause",
+              "learning_objective": "Use subqueries in the FROM clause to build intermediate result sets.",
+              "description": "This topic covers derived tables and inline views, required aliases, aggregating then joining summarised results, and using derived tables to avoid fan-out when combining metrics computed at different levels of detail.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Table Expressions (WITH Clause)",
+              "learning_objective": "Write readable multi-step queries using one or more CTEs.",
+              "description": "This topic covers WITH clause syntax, chaining multiple CTEs, referencing a CTE more than once, comparing CTEs with subqueries and temporary tables, and structuring analysis queries step by step so that interviewers can follow the reasoning.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Recursive CTEs for Hierarchies and Sequences",
+              "learning_objective": "Use recursive CTEs to traverse hierarchies and generate sequences.",
+              "description": "This topic covers anchor and recursive members, termination conditions, traversing organisational charts and category trees, generating date series for gap-filling reports, and safeguards against infinite recursion.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Set Operations: UNION, UNION ALL, INTERSECT and EXCEPT",
+              "learning_objective": "Combine and compare result sets using set operators.",
+              "description": "This topic covers union compatibility rules, UNION versus UNION ALL duplicate handling and performance, INTERSECT for common records, EXCEPT or MINUS for differences, ordering combined results, and reconciliation tasks such as comparing two monthly customer lists.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Window Functions for Analytical Reporting",
+          "subject_description": "Covers ranking, offset and running-aggregate window functions widely tested in analyst SQL interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to use window functions to rank records, compute running totals and moving averages, compare values with previous periods, calculate percentage of total within groups, and solve top-N-per-group and deduplication problems. They will explain how window functions differ from GROUP BY and select the appropriate ranking function for ties.",
+          "subject_pathway_json": "This subject covers analytical SQL. It includes the OVER clause with PARTITION BY and ORDER BY, ranking functions, LAG and LEAD, running and moving aggregates with frame clauses, FIRST_VALUE and LAST_VALUE, NTILE, and common window-function interview patterns.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Window Function Basics: OVER and PARTITION BY",
+              "learning_objective": "Explain how window functions compute values across related rows without collapsing them.",
+              "description": "This topic covers OVER clause syntax, PARTITION BY, ORDER BY within windows, the difference from GROUP BY, using aggregate functions as window functions, and calculating each row's share of a group total.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Ranking with ROW_NUMBER, RANK and DENSE_RANK",
+              "learning_objective": "Apply ranking functions and choose the right one based on tie handling.",
+              "description": "This topic compares ROW_NUMBER, RANK and DENSE_RANK on tied values, ranking within partitions, top-N-per-group queries such as top three products per category, finding the second highest salary, and removing duplicate rows while keeping the latest record.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "LAG and LEAD for Period Comparisons",
+              "learning_objective": "Use offset functions to compare each row with previous or next rows.",
+              "description": "This topic covers LAG and LEAD syntax, offsets and default values, month-over-month and year-over-year growth, days between consecutive orders, and detecting changes in status across time-ordered records.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Running Totals, Moving Averages and Frame Clauses",
+              "learning_objective": "Calculate cumulative and rolling metrics using window frames.",
+              "description": "This topic covers running totals with SUM OVER ORDER BY, ROWS versus RANGE frames, UNBOUNDED PRECEDING and CURRENT ROW, seven-day moving averages, cumulative percentages, and default-frame surprises that cause incorrect results.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "FIRST_VALUE, LAST_VALUE and NTILE",
+              "learning_objective": "Use value and distribution window functions for segmentation and comparison.",
+              "description": "This topic covers FIRST_VALUE and LAST_VALUE with correct frames, finding first purchase details per customer, NTILE for quartile and decile segmentation, and PERCENT_RANK and CUME_DIST for relative positioning.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Common Window Function Interview Patterns",
+              "learning_objective": "Analyse business problems and solve them using appropriate window function patterns.",
+              "description": "This topic consolidates patterns including deduplication, top N per group, consecutive-day streaks using gaps and islands, cumulative revenue thresholds, and filtering window results using a CTE because window functions cannot appear in WHERE.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Manipulation, Definition and Transactions",
+          "subject_description": "Covers creating and modifying tables and data, views, and transaction control at the level expected of a Business Analyst.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to create and alter tables with appropriate constraints, insert, update and delete data safely, create views to simplify reporting, and explain transactions and ACID properties. They will distinguish DELETE, TRUNCATE and DROP and describe safe practices for modifying data, which are common fresh graduate interview questions.",
+          "subject_pathway_json": "This subject covers changing data and structures. It includes CREATE, ALTER and DROP, INSERT, UPDATE, DELETE and MERGE, DELETE versus TRUNCATE versus DROP, views, transactions with COMMIT and ROLLBACK, ACID properties and basic access control.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Creating and Altering Tables (DDL)",
+              "learning_objective": "Write DDL statements to create and modify tables with keys and constraints.",
+              "description": "This topic covers CREATE TABLE with data types, primary keys, foreign keys and constraints, ALTER TABLE to add, modify or drop columns, CREATE TABLE AS SELECT for snapshots, temporary tables, and naming conventions for analysis tables.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "INSERT, UPDATE and DELETE (DML)",
+              "learning_objective": "Write DML statements to add, change and remove data safely.",
+              "description": "This topic covers single and multi-row INSERT, INSERT INTO SELECT, UPDATE with WHERE and with joins, DELETE with conditions, the danger of omitting WHERE, previewing affected rows with SELECT first, and upsert patterns using MERGE or ON CONFLICT.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "DELETE versus TRUNCATE versus DROP",
+              "learning_objective": "Compare DELETE, TRUNCATE and DROP in terms of scope, logging, rollback and performance.",
+              "description": "This topic contrasts removing selected rows, removing all rows and removing the table structure, identity reset behaviour, transaction logging, trigger firing, rollback capability across databases, and how to answer this frequently asked interview question concisely.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Views and Materialized Views",
+              "learning_objective": "Create views to simplify and secure reporting queries and explain when materialized views help.",
+              "description": "This topic covers CREATE VIEW syntax, using views to hide complexity and restrict columns, updatable view limitations, materialized views for precomputed reporting, refresh strategies, and the trade-off between freshness and performance.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Transactions and ACID Properties",
+              "learning_objective": "Explain transactions, ACID properties and isolation concepts using business examples.",
+              "description": "This topic covers BEGIN, COMMIT and ROLLBACK, savepoints, atomicity, consistency, isolation and durability illustrated with a bank transfer, and isolation problems such as dirty reads, non-repeatable reads and phantom reads at a conceptual level.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Access Control and Data Security Basics",
+              "learning_objective": "Describe how GRANT, REVOKE and roles protect sensitive business data.",
+              "description": "This topic covers DCL commands GRANT and REVOKE, role-based access, read-only reporting accounts, least privilege, masking personally identifiable information, and awareness of data protection obligations such as India's Digital Personal Data Protection Act and GDPR when querying customer data.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Quality, Cleaning and Validation with SQL",
+          "subject_description": "Teaches SQL techniques to profile, clean, reconcile and validate business data before analysis.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to profile tables to assess completeness and validity, detect and remove duplicates, standardise inconsistent text and dates, handle missing values, reconcile figures between systems, and write validation checks for requirement acceptance and user acceptance testing. They will explain how data quality issues affect business decisions and how to communicate them to stakeholders.",
+          "subject_pathway_json": "This subject applies SQL to data quality work. It covers data profiling, duplicate detection, standardisation, missing-value strategies, outlier detection, source-to-target reconciliation and SQL-based test cases for UAT.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Data Profiling Queries",
+              "learning_objective": "Write profiling queries to assess row counts, completeness, distinct values and ranges.",
+              "description": "This topic covers counting rows and NULLs per column, distinct value counts, minimum and maximum values, frequency distributions, detecting unexpected categories, and summarising profiling results as a data quality report for stakeholders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Detecting and Removing Duplicate Records",
+              "learning_objective": "Identify exact and near duplicates and write queries to keep one valid record.",
+              "description": "This topic covers GROUP BY with HAVING COUNT greater than one, ROW_NUMBER-based deduplication, choosing the surviving record by latest timestamp, near-duplicate detection using normalised text, and safely deleting duplicates after verification.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Standardising Text, Dates and Categories",
+              "learning_objective": "Apply transformations to standardise inconsistent values for accurate reporting.",
+              "description": "This topic covers trimming spaces, fixing letter case, mapping inconsistent category labels with CASE or lookup tables, parsing dates stored as text, standardising phone numbers and codes, and documenting cleaning rules for reproducibility.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Handling Missing Values and Outliers",
+              "learning_objective": "Evaluate strategies for missing and extreme values and implement them in SQL.",
+              "description": "This topic covers identifying missing data patterns, replacing with defaults using COALESCE, excluding versus imputing records, detecting outliers using thresholds, percentiles and standard deviation, and explaining the business impact of each choice.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Source-to-Target Reconciliation",
+              "learning_objective": "Write reconciliation queries comparing counts and totals between source and target tables.",
+              "description": "This topic covers comparing row counts and control totals, finding missing or extra records with EXCEPT and anti-joins, column-level mismatch checks, and reconciling report figures against source systems during migration or ETL validation projects.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL Test Cases for Requirements and UAT",
+              "learning_objective": "Create SQL-based validation checks that verify business rules and acceptance criteria.",
+              "description": "This topic covers translating acceptance criteria into SQL checks, validating business rules such as discount limits and mandatory fields, boundary testing, writing expected versus actual result queries, and recording defects clearly for development teams.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Business Analysis Scenarios: KPIs, Funnels, Cohorts and Retention",
+          "subject_description": "Applies SQL to realistic business case questions commonly used in Business Analyst interviews.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to translate ambiguous stakeholder questions into precise SQL logic, calculate KPIs such as revenue, growth and average order value, build conversion funnels, perform cohort and retention analysis, segment customers using RFM, and analyse time-series trends. They will explain assumptions and present results in business language during case-style interviews.",
+          "subject_pathway_json": "This subject connects SQL to business outcomes. It covers requirement translation, KPI calculation, growth metrics, funnel analysis, cohort retention, RFM segmentation, churn and time-series analysis, and A/B test result summaries.",
+          "no_of_topics": "7",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Translating Business Questions into SQL Logic",
+              "learning_objective": "Analyse a stakeholder request to identify metrics, dimensions, filters and grain before writing SQL.",
+              "description": "This topic covers clarifying ambiguous requests, defining metrics precisely, identifying required tables and grain, stating assumptions, sketching expected output, and handling edge cases such as cancelled orders, refunds and test accounts before writing any query.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Calculating Core Business KPIs",
+              "learning_objective": "Write queries that compute revenue, average order value, conversion rate and similar KPIs.",
+              "description": "This topic covers total and net revenue, average order value, orders per customer, active users, conversion rate, gross margin, and building a KPI summary query by period with consistent metric definitions agreed with stakeholders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Growth Metrics: Month-over-Month and Year-over-Year",
+              "learning_objective": "Calculate period-over-period growth and cumulative metrics for trend reporting.",
+              "description": "This topic covers aggregating by month using date truncation, computing month-over-month and year-over-year growth with LAG, handling missing months with a calendar table, year-to-date totals, and presenting percentage changes correctly.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Funnel and Conversion Analysis",
+              "learning_objective": "Build funnel queries that measure drop-off between sequential user steps.",
+              "description": "This topic covers event-based funnels such as visit, add to cart, checkout and purchase, counting distinct users per step, ensuring step order using timestamps, calculating step and overall conversion rates, and identifying the largest drop-off for recommendations.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Cohort and Retention Analysis",
+              "learning_objective": "Write cohort queries that measure customer retention over time.",
+              "description": "This topic covers defining cohorts by first purchase or sign-up month, computing months since cohort start, building retention matrices with conditional aggregation, calculating retention and churn percentages, and interpreting cohort trends for stakeholders.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Customer Segmentation with RFM",
+              "learning_objective": "Segment customers by recency, frequency and monetary value using SQL.",
+              "description": "This topic covers calculating recency, frequency and monetary metrics per customer, scoring with NTILE, combining scores into segments such as champions and at-risk, and recommending actions for each segment to marketing teams.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "A/B Test and Experiment Result Summaries",
+              "learning_objective": "Evaluate experiment results by computing metrics per variant and checking data validity.",
+              "description": "This topic covers summarising control and treatment groups, conversion rates and lift, checking sample ratio mismatch, avoiding double counting of users, and explaining at a conceptual level why statistical significance must be confirmed before recommending a change.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Query Performance and Optimization Basics",
+          "subject_description": "Introduces indexes, execution plans and query-writing practices that make analytical SQL efficient.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to explain how indexes speed up data retrieval, read a basic execution plan, identify inefficient query patterns such as non-sargable filters and unnecessary SELECT star, and rewrite queries for better performance. They will discuss performance trade-offs at a level appropriate for a Business Analyst and know when to involve database administrators.",
+          "subject_pathway_json": "This subject covers efficient SQL. It includes clustered and non-clustered indexes, composite indexes, execution plans and EXPLAIN, sargable predicates, query rewriting, and partitioning and large-table practices.",
+          "no_of_topics": "5",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "How Indexes Work",
+              "learning_objective": "Explain clustered, non-clustered and composite indexes and their impact on reads and writes.",
+              "description": "This topic covers B-tree index structure conceptually, clustered versus non-clustered indexes, composite index column order, covering indexes, index selectivity, and the cost of indexes on inserts and updates. It prepares learners to answer common index interview questions.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Reading Execution Plans with EXPLAIN",
+              "learning_objective": "Interpret a basic execution plan to identify scans, seeks and costly operations.",
+              "description": "This topic covers running EXPLAIN or viewing estimated plans, recognising full table scans versus index seeks, join algorithms such as nested loop and hash join at a conceptual level, estimated row counts and identifying the most expensive step.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Writing Sargable Queries",
+              "learning_objective": "Rewrite filters so the database can use indexes effectively.",
+              "description": "This topic covers why functions on indexed columns prevent index use, rewriting date filters as ranges, leading wildcard LIKE problems, implicit conversions, OR conditions versus UNION, and comparing slow and optimised versions of the same query.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Query Optimization Best Practices",
+              "learning_objective": "Evaluate queries for inefficiencies and apply rewrites that reduce processing cost.",
+              "description": "This topic covers selecting only needed columns, filtering early, aggregating before joining, EXISTS versus IN versus JOIN, avoiding unnecessary DISTINCT and ORDER BY, limiting result sets during exploration, and using CTEs for clarity without assuming performance gains.",
+              "blooms_taxonomy": "Evaluate",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Working with Large Tables and Partitioning",
+              "learning_objective": "Describe partitioning and sampling approaches for querying large datasets responsibly.",
+              "description": "This topic covers table partitioning by date, partition pruning, sampling data during exploration, incremental queries, summary tables, cost awareness in cloud warehouses such as BigQuery and Snowflake, and coordinating heavy queries with data teams.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "Data Warehousing, Data Modeling and BI Reporting Concepts",
+          "subject_description": "Covers analytical data architecture and how SQL feeds dashboards and reports used by business stakeholders.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to distinguish OLTP and OLAP systems, explain data warehouses, data lakes and ETL or ELT pipelines, describe star and snowflake schemas with fact and dimension tables, explain slowly changing dimensions, and describe how SQL datasets feed BI tools such as Power BI and Tableau. They will answer conceptual architecture questions confidently in interviews.",
+          "subject_pathway_json": "This subject covers analytics architecture. It includes OLTP versus OLAP, data warehouses and lakes, ETL and ELT, dimensional modeling, fact and dimension tables, slowly changing dimensions, querying star schemas and connecting SQL to BI dashboards.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "OLTP versus OLAP Systems",
+              "learning_objective": "Compare transactional and analytical systems in purpose, design and query patterns.",
+              "description": "This topic covers characteristics of OLTP systems such as order entry and banking, OLAP systems for reporting and analysis, normalised versus denormalised designs, read and write workloads, and why analysts typically query warehouses rather than production databases.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Data Warehouses, Data Lakes and ETL or ELT",
+              "learning_objective": "Explain the components of a modern data pipeline and the role of ETL and ELT.",
+              "description": "This topic covers data sources, staging layers, data warehouses, data lakes and lakehouses, extract-transform-load versus extract-load-transform, batch versus near real-time loading, and popular platforms such as Snowflake, BigQuery, Redshift and Azure Synapse at an awareness level.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Dimensional Modeling: Star and Snowflake Schemas",
+              "learning_objective": "Analyse a business process and identify facts, dimensions and grain in a star schema.",
+              "description": "This topic covers fact tables and measures, dimension tables and attributes, declaring grain, star versus snowflake schemas, conformed dimensions, date dimensions and surrogate keys, with examples from retail sales and insurance claims.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Slowly Changing Dimensions",
+              "learning_objective": "Explain SCD types and how they preserve or overwrite history.",
+              "description": "This topic covers SCD Type 0, Type 1 overwrite, Type 2 history rows with effective dates and current flags, Type 3 previous-value columns, and how the chosen type affects historical reporting accuracy and stakeholder expectations.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Querying Star Schemas for Reports",
+              "learning_objective": "Write queries joining fact and dimension tables to produce business reports.",
+              "description": "This topic covers joining facts to multiple dimensions, filtering by dimension attributes, aggregating measures by date hierarchy, selecting the current record in Type 2 dimensions, and avoiding double counting with bridge tables.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "SQL for BI Tools and Dashboards",
+              "learning_objective": "Describe how SQL datasets, views and custom queries power dashboards in BI tools.",
+              "description": "This topic covers connecting Power BI, Tableau and Looker to databases, import versus live or direct query modes, preparing reporting views, defining consistent metrics, refresh schedules, and validating dashboard numbers against SQL results.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subject_name": "SQL Interview Strategy for Business Analyst Fresh Graduates",
+          "subject_description": "Prepares learners to approach SQL technical rounds, case questions and communication of results with confidence.",
+          "course_pathway_course_category": "Interview Preparation",
+          "course_pathway_prompt_category": "interview_questions_prepguide_freshers",
+          "course_certification_name": "Interviews",
+          "subject_learning_objective": "By the end of this subject, learners will be able to follow a structured approach to live SQL problems, recognise frequently asked SQL question patterns, debug queries under time pressure, explain query logic and business insights clearly, and present SQL projects from academic work or internships. They will also prepare for take-home assignments and online assessment platforms used in IT company hiring.",
+          "subject_pathway_json": "This subject prepares learners for the interview itself. It covers the hiring process, problem-solving frameworks, frequently asked SQL questions, debugging, communicating results, portfolio projects and online assessments.",
+          "no_of_topics": "6",
+          "tags": [
+            "Interview Questions",
+            "SQL"
+          ],
+          "indicator_status": "complete",
+          "topics": [
+            {
+              "topic_name": "Business Analyst Hiring Process in IT Companies",
+              "learning_objective": "Describe the typical interview stages and SQL assessment formats for Business Analyst roles.",
+              "description": "This topic covers aptitude and online assessments, SQL technical rounds, case study and stakeholder scenario rounds, HR and managerial interviews, differences between service companies, product companies and consultancies, and how fresh graduates should prepare for each stage.",
+              "blooms_taxonomy": "Understand",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "A Structured Approach to Live SQL Problems",
+              "learning_objective": "Apply a step-by-step framework to solve SQL questions during live interviews.",
+              "description": "This topic covers restating the question, asking about tables, grain and edge cases, sketching expected output, building the query incrementally, testing with sample data, thinking aloud, and reviewing for NULLs, duplicates and ties before finalising the answer.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Frequently Asked SQL Interview Questions",
+              "learning_objective": "Solve the most commonly asked SQL interview problems for analyst roles.",
+              "description": "This topic covers classic problems including second highest salary, duplicate detection, customers without orders, top N per group, running totals, month-over-month growth, consecutive login streaks and employees earning more than managers, with alternative solutions and their trade-offs.",
+              "blooms_taxonomy": "Apply",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Debugging and Correcting SQL Queries",
+              "learning_objective": "Analyse faulty queries, identify errors and correct them.",
+              "description": "This topic covers syntax errors, GROUP BY violations, wrong join types, misplaced filters, NULL comparison mistakes, integer division and ambiguous column names. Learners practise reading error messages and fixing given broken queries, a common interview exercise.",
+              "blooms_taxonomy": "Analyse",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": true
+                }
+              ]
+            },
+            {
+              "topic_name": "Communicating Query Results and Insights",
+              "learning_objective": "Present SQL findings as clear business insights and recommendations.",
+              "description": "This topic covers explaining query logic in plain language, stating assumptions and limitations, turning numbers into insights, structuring answers with situation, finding and recommendation, choosing appropriate charts, and handling follow-up questions from non-technical interviewers.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            },
+            {
+              "topic_name": "Presenting SQL Projects and Take-Home Assignments",
+              "learning_objective": "Prepare and present a portfolio SQL project or take-home assignment effectively.",
+              "description": "This topic covers choosing public datasets, structuring a project around business questions, documenting queries on GitHub, presenting results concisely, approaching timed take-home assignments, practising on platforms such as LeetCode, HackerRank and StrataScratch, and answering project deep-dive questions honestly.",
+              "blooms_taxonomy": "Create",
+              "metadata": [
+                {
+                  "role": "Business Analyst",
+                  "industry": "Information Technology",
+                  "level": "Fresh Graduates",
+                  "skill": "SQL",
+                  "code_example_required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Interview Questions",
+        "SQL"
+      ],
+      "indicator_status": "complete"
+    }
+  ]
+}
